@@ -1,0 +1,154 @@
+{
+  "status": "completed_workpoint23",
+  "pid": 1898436,
+  "proc_start_ticks": "194576434",
+  "created_utc": "2026-11-14T20:15:42.062111+00:00",
+  "runs": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "denoise_model_calls_per_block": 3,
+      "cached_conditioning_unchanged": true,
+      "conditioning_sha256": "fb4fe433fdce2cc19948c9733f56093a68a09d1bb2c7bcc8c43e4fa37f96caef",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_workpoint_23/episode466_frames.pt",
+        "bytes": 2359408179,
+        "sha256": "a2c2f90a8c0c37511621ae5f7d9fc4a7790a275a88280e6affbe0a9bda001bbb"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_workpoint_23/episode466_prefix_state.pt",
+        "bytes": 2288304043,
+        "sha256": "3a69e5baccf6b7c94326bd212d64bcb769d40629ace2ece16ebc3b56dc468b12"
+      },
+      "prefix_state_sha256": "3f9cf1406fcfa9bb0f80afe286fe7e22746bf83ef5ba8658d870b168a1088a75",
+      "arm": "native_P4",
+      "protocol_sha256": "62b6aa2329775cf63ccf7c546f508a4e33bf8860b4181d47aa3087cc2551a15f",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "source_pid": 1898744,
+      "consumer_pid": 1898436,
+      "source_metadata": {
+        "type": "ready",
+        "pid": 1898744,
+        "count": 1094,
+        "schedule_sha256": "79af3e2c22765116f83f1eb9d603f67b8b4a2d512fb2e51017a9372f64dd895b"
+      },
+      "origin_ns": 1945927395425634,
+      "clock_anchor": {
+        "perf_ns": 1945927377361949,
+        "unix_ns": 1794687503539334489
+      },
+      "quant": "fp8w8a8",
+      "finite_latent_checks": 375,
+      "final_KV_finite": true,
+      "input_audit": {
+        "events": 1094,
+        "eligible_updates": 1086,
+        "macro_events": 18,
+        "mouse_stops": 6,
+        "complete_ordered_event_consumption": true,
+        "actual_arrival_causality": true,
+        "coalesced_key_edges": [],
+        "opposite_mouse_contexts": [],
+        "visible_response_verified": false
+      },
+      "new_live_graphs": 0,
+      "tasks_drained": true,
+      "private_tasks_created": 0,
+      "prefill_seconds": 12.457633781,
+      "measured_wall_seconds": 24.988667351,
+      "measured_end_ns": 1945952384092985,
+      "drain_after_producer_ms": 0.0,
+      "final_frame_ts": 512,
+      "peak_allocated_GiB": 3.464035987854004,
+      "peak_reserved_GiB": 4.64453125
+    },
+    {
+      "ordinal": 1,
+      "episode": 467,
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "denoise_model_calls_per_block": 3,
+      "cached_conditioning_unchanged": true,
+      "conditioning_sha256": "fb4fe433fdce2cc19948c9733f56093a68a09d1bb2c7bcc8c43e4fa37f96caef",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_workpoint_23/episode467_frames.pt",
+        "bytes": 2359408179,
+        "sha256": "38777d00127c3b49de0d713e23cf73aa4af15ac53d9bf0a1767cdec2d2716faf"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_workpoint_23/episode467_prefix_state.pt",
+        "bytes": 2288304043,
+        "sha256": "f208d3ab3be716f76003825272a146cee4a10db4a578301f0f065e47188e9bf9"
+      },
+      "prefix_state_sha256": "a4dbea4e830489a07c3569ff95bfff5ed63b64c52498e8486dd3eca2f0ee86a2",
+      "arm": "native_P4",
+      "protocol_sha256": "62b6aa2329775cf63ccf7c546f508a4e33bf8860b4181d47aa3087cc2551a15f",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "source_pid": 1898753,
+      "consumer_pid": 1898436,
+      "source_metadata": {
+        "type": "ready",
+        "pid": 1898753,
+        "count": 1094,
+        "schedule_sha256": "e34ac1247798964c03e2938b739cb281a08b3caa54ca5b4008e6512bbc3ea0a8"
+      },
+      "origin_ns": 1945978170630709,
+      "clock_anchor": {
+        "perf_ns": 1945978152221112,
+        "unix_ns": 1794687554314193612
+      },
+      "quant": "fp8w8a8",
+      "finite_latent_checks": 375,
+      "final_KV_finite": true,
+      "input_audit": {
+        "events": 1094,
+        "eligible_updates": 1086,
+        "macro_events": 18,
+        "mouse_stops": 6,
+        "complete_ordered_event_consumption": true,
+        "actual_arrival_causality": true,
+        "coalesced_key_edges": [],
+        "opposite_mouse_contexts": [],
+        "visible_response_verified": false
+      },
+      "new_live_graphs": 0,
+      "tasks_drained": true,
+      "private_tasks_created": 0,
+      "prefill_seconds": 12.661610179,
+      "measured_wall_seconds": 24.988833851,
+      "measured_end_ns": 1946003159464560,
+      "drain_after_producer_ms": 0.0,
+      "final_frame_ts": 512,
+      "peak_allocated_GiB": 3.464035987854004,
+      "peak_reserved_GiB": 4.64453125
+    }
+  ],
+  "method": "native_P4",
+  "updated_utc": "2026-11-14T20:19:45.824425+00:00",
+  "sampler_pid": null,
+  "torch_version": "2.12.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "ts_mult": 1,
+  "model_fps": 60,
+  "playback_fps": 60,
+  "mode": "three",
+  "ordinal": 1,
+  "episode": 467,
+  "phase": "post_timing_audit",
+  "action": 511,
+  "cached_conditioning_unchanged": true,
+  "fourstep_schedule_restored": true,
+  "measurement_qualification": true
+}

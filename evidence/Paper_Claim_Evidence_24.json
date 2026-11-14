@@ -1,0 +1,51 @@
+{
+  "status": "evidence_map_not_novelty_or_full_paper_acceptance_claim",
+  "updated_utc": "2026-11-14T20:31:16.743071+00:00",
+  "claims": [
+    {
+      "claim": "Task placement reduces long host output gaps at identical visible execution semantics",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Progressive_Attribution_20_summary.json"
+      ],
+      "strong_comparison": "nativeP4 as practical baseline; private same-visible reference forcausal placement attribution",
+      "size": "vsnative~13.3percenttailreduction at0.25to0.79percentthroughputcost; same-visible~14.4percenttailreduction",
+      "scope": "Unpacedhostoutputs; no additionalFPSoractualdisplayclaim"
+    },
+    {
+      "claim": "Completion-driven group retirement lowers private version ownership",
+      "evidence": [
+        "Waypoint_Progressive_20_summary.json",
+        "Waypoint_Continuation_21_summary.json"
+      ],
+      "size": "Correctionpayload48to12MiB; sampledprivateownership63.397to39.397MiB",
+      "scope": "vsatomicROB; notnativepathorwholeGPUmemory"
+    },
+    {
+      "claim": "Real-time admission feasibility is insufficient to establish visible smoothness improvement",
+      "evidence": [
+        "Waypoint_Workpoint_23_summary.json",
+        "Waypoint_Deadline_Headroom_23_summary.json"
+      ],
+      "size": "Meanwork~58ms<66.667ms;87maintenance-delayedtargets/run;ordinaryhas0steadyrepeats/drops;free-maintenancekeepsall5520displaypositions",
+      "scope": "One initialscene,twofixedcontrol/RNGtraces,twofixedphases; conditionaltimingcounterfactual only"
+    },
+    {
+      "claim": "Quality/value control remains incomplete",
+      "evidence": [
+        "review04verbalfeedback",
+        "Waypoint_Continuation_Review_21_summary.json"
+      ],
+      "size": "review04mainpairs5/equal;review21pending",
+      "scope": "No跨batchscoretransfer; no learnedlifetimepredictor,calibratedQconfidenceorcontinuous21qualitycertificate"
+    }
+  ],
+  "next_paper_question": "Which supported natural local workload converts residual maintenance bursts into application deadline loss after strong ordinary scheduling and buffering?",
+  "preserve_negative_branches": [
+    "native30 ordinary has slack",
+    "native60 FP8fourstep average overload",
+    "Qwen ordinaryasync hides mostH2D",
+    "packedattention slower",
+    "earlyscalar/KVnorm qualitysignals failedheldout"
+  ]
+}

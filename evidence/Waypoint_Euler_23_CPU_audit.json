@@ -1,0 +1,46 @@
+{
+  "status": "passed_CPU_Euler_subset23_audit",
+  "CUDA_initialized": false,
+  "actual_three_sigmas": [
+    1.0,
+    0.75,
+    0.30078125,
+    0.0
+  ],
+  "model_calls": [
+    1.0,
+    0.75,
+    0.30078125
+  ],
+  "exact_manual_Euler": true,
+  "exact_fourstep_restore": true,
+  "clean_call_sigma_zero": true,
+  "cached_condition_buffers_and_weight_unchanged": true,
+  "rejected_guards": [
+    "unknown_mode",
+    "foreign_tensor",
+    "original_mutation",
+    "subset_mutation",
+    "conditioning_change",
+    "wrong_dtype"
+  ],
+  "sources": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/world_engine.py",
+      "sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/patch_model.py",
+      "sha256": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/audit_waypoint_euler_23.py",
+      "sha256": "22310e24f36a3c71481210447930b1ca767898b4332dfff13efcd0a44bed6b40"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_euler_subset_23.py",
+      "sha256": "f01e825dbdd9e8bf052a75e4e6030711c3aeafd55dfa39c6d3d28ebfa5fd0fdb"
+    }
+  ],
+  "scope": "Actual official control flow and cache lookup on CPU with a small deterministic model; no real-model quality or GPU speed claim."
+}

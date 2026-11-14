@@ -1,0 +1,121 @@
+{
+  "status": "completed_conditional_deadline_headroom23",
+  "created_utc": "2026-11-14T20:25:02.427168+00:00",
+  "results": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "phase": 0,
+      "slots": 1380,
+      "identical_batch_and_frame_slots": 1380,
+      "ordinary_repeated_slots": 0,
+      "free_maintenance_repeated_slots": 0,
+      "ordinary_dropped_frames": 0,
+      "free_maintenance_dropped_frames": 0,
+      "latest_feasible_admission_bound_gain_ms": {
+        "count": 345,
+        "min": 0.0,
+        "mean": 0.5477314550724638,
+        "max": 2.615391
+      },
+      "blocks_with_nonzero_latest_admission_gain": 87,
+      "ordinary_host_to_first_presentation_margin_ms": {
+        "count": 345,
+        "min": 8.834363,
+        "mean": 11.274812837681159,
+        "max": 12.463824
+      },
+      "gen_duration_held_fixed": true,
+      "real_ROB_cost_included": false
+    },
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "phase": 0.008333333333333333,
+      "slots": 1380,
+      "identical_batch_and_frame_slots": 1380,
+      "ordinary_repeated_slots": 0,
+      "free_maintenance_repeated_slots": 0,
+      "ordinary_dropped_frames": 0,
+      "free_maintenance_dropped_frames": 0,
+      "latest_feasible_admission_bound_gain_ms": {
+        "count": 345,
+        "min": 0.0,
+        "mean": 0.5477314550724638,
+        "max": 2.615392
+      },
+      "blocks_with_nonzero_latest_admission_gain": 87,
+      "ordinary_host_to_first_presentation_margin_ms": {
+        "count": 345,
+        "min": 0.501029,
+        "mean": 2.941479504347826,
+        "max": 4.130491
+      },
+      "gen_duration_held_fixed": true,
+      "real_ROB_cost_included": false
+    },
+    {
+      "ordinal": 1,
+      "episode": 467,
+      "phase": 0,
+      "slots": 1380,
+      "identical_batch_and_frame_slots": 1380,
+      "ordinary_repeated_slots": 0,
+      "free_maintenance_repeated_slots": 0,
+      "ordinary_dropped_frames": 0,
+      "free_maintenance_dropped_frames": 0,
+      "latest_feasible_admission_bound_gain_ms": {
+        "count": 345,
+        "min": 0.0,
+        "mean": 0.6137799449275362,
+        "max": 3.045776
+      },
+      "blocks_with_nonzero_latest_admission_gain": 87,
+      "ordinary_host_to_first_presentation_margin_ms": {
+        "count": 345,
+        "min": 8.685971,
+        "mean": 11.09876379710145,
+        "max": 13.239269
+      },
+      "gen_duration_held_fixed": true,
+      "real_ROB_cost_included": false
+    },
+    {
+      "ordinal": 1,
+      "episode": 467,
+      "phase": 0.008333333333333333,
+      "slots": 1380,
+      "identical_batch_and_frame_slots": 1380,
+      "ordinary_repeated_slots": 0,
+      "free_maintenance_repeated_slots": 0,
+      "ordinary_dropped_frames": 0,
+      "free_maintenance_dropped_frames": 0,
+      "latest_feasible_admission_bound_gain_ms": {
+        "count": 345,
+        "min": 0.0,
+        "mean": 0.6137799449275362,
+        "max": 3.045775
+      },
+      "blocks_with_nonzero_latest_admission_gain": 87,
+      "ordinary_host_to_first_presentation_margin_ms": {
+        "count": 345,
+        "min": 0.352638,
+        "mean": 2.7654304637681157,
+        "max": 4.905936
+      },
+      "gen_duration_held_fixed": true,
+      "real_ROB_cost_included": false
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_Q_scores": 0,
+  "synthetic_solver_fixtures": 3,
+  "scope": [
+    "Frozen original60Hz/FIFO4/two phases; no phase or deadline search.",
+    "Removing all maintenance and wakeup jitter is a timing counterfactual with measured generation durations held fixed, not executable ROB performance.",
+    "Only frame identifiers compared. Actual RGB and input response would change if admissions changed; no Q or visible-response inference.",
+    "Latest feasible serial starts solved backward using known future durations: an oracle comparison, not a deployable policy or universal hardware bound.",
+    "Compares an equally deadline-optimized native schedule against zero-maintenance. Current early pacing is not assumed to be the strongest admission policy.",
+    "Any measured gain must pay real ROB cost and meet same Q; ordinary path already has zero steady repeated/dropped slots."
+  ]
+}

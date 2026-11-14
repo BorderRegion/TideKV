@@ -24,7 +24,8 @@
 | review21 | 两组三路盲评、六条972帧视频、完整输入提示、可调Q及独立接受性；归档完整性和表单检查通过 | 83,159,808字节，未传输，等待本批反馈；各批独立 | review_packages/Waypoint_Continuation_Review_21.zip；reports/Waypoint_Continuation_Review_21 |
 | cost22 | 16窗口/1024计时块：对普通P4尾间隔−13.3%，吞吐−0.25%至−0.79%；同输出调度尾间隔−14.4% | 相对旧原子ROB无稳定速度增益；完整复核通过；2.517GB原始数据留远端 | reports/Waypoint_Cost_22；runs/waypoint_cost_22 |
 | cost_bridge22 | 384对已有块核验，普通跨批精确，分组RGB平均差1.760/1.568（满量程255） | 无新GPU；不把数值差异直接当Q或已隔离的原因 | reports/Waypoint_Cost_Bridge_22 |
-| workpoint23 | 设计：一个共同三步FP8原生60策略，先审计源码与普通路径机会 | 未冻结/执行，Q要求不降低，所有通用增益共享给强基线 | NEXT_DESIGN.json |
+| workpoint23 | 750计时块，原生60平均57.99/58.16ms，各87次维护拖延接入 | 普通两相位播放均零稳定重复/丢帧；9.295GB原始留远端；不追加ROB/新Q包 | reports/Waypoint_Workpoint_23 |
+| deadline_headroom23 | 免费维护反事实的5520显示位置全部不变；同样优化普通接入后的均值空间仅0.55–0.61ms | 条件时序分析，未生成新RGB，不是真实ROB/可见响应收益 | reports/Waypoint_Deadline_Headroom_23 |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 

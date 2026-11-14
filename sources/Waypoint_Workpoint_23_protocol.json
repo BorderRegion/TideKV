@@ -1,0 +1,100 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-14T20:14:43.037699+00:00",
+  "design_sha256": "187afd8d15eb666d87a3f0978ca336db1f5353e847854e042325c19b79b83d17",
+  "CPU_Euler_audit_sha256": "b69ca0d12c320ab60e82e36f339783225b269ec4d311694ab24b49de47ee630c",
+  "shared_source_audit_sha256": "ab8d53135e11d22ead109c883c865a6358b3deda5b59b1d88b461455f671b761",
+  "question": "Does one common three-step FP8 policy leave a natural native60 maintenance deadline opportunity?",
+  "settings": {
+    "model_revision": "391f92827075edcf4a8b3c8a2ddae010698f8636",
+    "source_commit": "68b316390d576dd9f671f552803526bbf8eb2ed5",
+    "quant": "fp8w8a8",
+    "KV_dtype": "bfloat16",
+    "attention": "original",
+    "resolution": [
+      1024,
+      512
+    ],
+    "inference_fps": 60,
+    "ts_mult": 1,
+    "clean_policy": "native_P4",
+    "model_config_sigmas": [
+      1,
+      0.9,
+      0.75,
+      0.3,
+      0
+    ],
+    "runtime_sigma_subset": [
+      1,
+      0.75,
+      0.3,
+      0
+    ],
+    "actual_BF16_subset": [
+      1,
+      0.75,
+      0.30078125,
+      0
+    ],
+    "denoise_calls": 3,
+    "conditioning": "Keep original five-level lookup tables unchanged. Switch only engine.scheduler_sigmas; exact restored original tensor checked.",
+    "constructor_seed": 464,
+    "episodes": [
+      466,
+      467
+    ],
+    "common_initial_scene": "crystal_desert_blade.jpg",
+    "prefix": "Original four-step nativeP4,136 generated neutral blocks after initial encoded block, per episode. Full state saved remotely.",
+    "warmup": "11 generated blocks per four/three mode, alternating current W and mouse +/-1, same seed464. Both modes prewarmed before either live qualification."
+  },
+  "budget": {
+    "GPU_attempts": 1,
+    "ordinary_qualifications": 2,
+    "ROB_runs": 0,
+    "source_seconds": 24,
+    "scheduled_run_seconds": 25,
+    "scheduled_blocks": 375,
+    "max_blocks": 405,
+    "max_wall_seconds_per_run": 90,
+    "precision_resolution_step_power_grid": false,
+    "favorable_outcome_retry": false,
+    "new_downloads": 0,
+    "new_review_pack_before_gate": false
+  },
+  "timing": {
+    "admission": "Independent ProcessControls10. Absolute origin+0.5ms+j*(4/60)s; consume only received actual inputs. All375 scheduled blocks plus bounded drain. No history skips, resets or future control prediction.",
+    "steady_seconds": [
+      1,
+      24
+    ],
+    "four_frame_budget_ms": 66.66666666666667,
+    "measurement": "Charge input prep, RNG, denoise, async finite reduction, decode, CPU delivery, nativeP4 maintenance, sync, row bookkeeping and inter-row loop housekeeping. Preserve actual waits, source delivery/receipt, full wall time and final drain. Hashing and file writes outside measured windows.",
+    "finite": "Async finite flag charged inside generation, read after timing. Actual control and timestamp tensors checked after timing; all RGB and RNG hashes checked.",
+    "GPU": "1Hz GPU utilization, boardMiB, power and clocks; allocator peak reset just before each live window. Both compiled modes resident; instrumentation retains CPU RGB and small GPU control/finite references.",
+    "playout": "Trace-only FIFO4 at60Hz for both fixed phases0 and1/120,1380steady slots each. Report repeated/dropped slots,100/150/200/250ms input-carrying deadlines. Not actual visible-response or presentation."
+  },
+  "opportunity_rule": {
+    "generation": "Every steady generation-to-host including input prep <=66.666667ms.",
+    "amortized": "Mean steady complete active work including inter-row housekeeping <66.666667ms.",
+    "maintenance": "In each run at least one full clean has host_ready <= next scheduled admission < actual maintenance_end. Journal-only delay does not qualify.",
+    "model_time": "Both steady nominal-model/wall ratios within1%. No changed fps/time multiplier.",
+    "decision": "If generation or mean fails:too_slow. Else if no exposed maintenance:ordinary_already_fits. Else potential_ROB_window_only. Both runs must qualify before followup.",
+    "stop": "No neighboring precision/steps/resolution/power search. If stopped, retain negative evidence and reflect."
+  },
+  "correctness": {
+    "source": "Pin official/assets and all shared dependencies against existing frozen12/19/22 manifests. Copy23bundle to run sources, check at launch and analyzer.",
+    "runtime": "Inventory actualFP8 layers and24BF16KVlayers; original model config exceptexistingcodec/autoaspect/inference60 overrides. Hash conditioning before/after all schedule changes. Zero new compiled graphs live.",
+    "postprocess": "Independent CUDA-disabled CPU analyzer only after model and sampler exit. Verify every rawRGB block/fullprefix hash and signature, RNG continuity,1094events/1086eligible each and actual source/admission causality."
+  },
+  "storage": {
+    "raw": "Keep timedRGB CPU lists plus fullfourstep prefix snapshots in5080. Expectedabout9.5GB total; require>=20GiBfree. No raw data or media transfer.",
+    "network": "Small source/JSON only. Necessary future large transfer/download IPv6 first. Existing weights/environment only."
+  },
+  "followup": {
+    "if_qualified": "Design matched three/four-step Q from exact saved prefix and supplied controls, and minimal same-policy native/atomic/progressive/private execution comparison. Freeze separately after reflection.",
+    "Q": "Existing user adjustable compositeQ, higher better, explicitacceptability separate. Priorreviews cannotcertify three-step. No Q thresholds or labels invented.",
+    "attribution": "Generation policy gain shared by all strong baselines. ROB increment requires matched policy/quality/time/resource comparison.",
+    "scope": "Two control/RNG trajectories, one initialscene. This qualification measures no ROB improvement and no humanQ. Complete goal remainsactive."
+  }
+}

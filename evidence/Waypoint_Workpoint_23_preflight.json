@@ -1,0 +1,51 @@
+{
+  "status": "passed_workpoint23_remote_CPU_import",
+  "protocol_sha256": "62b6aa2329775cf63ccf7c546f508a4e33bf8860b4181d47aa3087cc2551a15f",
+  "source_sha256": {
+    "probe_waypoint_workpoint_23.py": "511de5970bfa711947f0de82be9b91377bf710cb0279947459f44b99440187d9",
+    "analyze_waypoint_workpoint_23.py": "bad7643c2c1decf6cb0553e7df9fd9a0eecc4b06ae2c779b0cd4026819859184",
+    "check_waypoint_workpoint_23.py": "1fc7dc54ff530af772891bf5aae530762004bc37a6182a4db842cf090f16ba33",
+    "Waypoint_Workpoint_23_protocol.json": "62b6aa2329775cf63ccf7c546f508a4e33bf8860b4181d47aa3087cc2551a15f",
+    "waypoint_euler_subset_23.py": "f01e825dbdd9e8bf052a75e4e6030711c3aeafd55dfa39c6d3d28ebfa5fd0fdb",
+    "audit_waypoint_euler_23.py": "22310e24f36a3c71481210447930b1ca767898b4332dfff13efcd0a44bed6b40",
+    "Waypoint_Euler_23_CPU_audit.json": "b69ca0d12c320ab60e82e36f339783225b269ec4d311694ab24b49de47ee630c",
+    "launch_waypoint_workpoint_23.py": "d5fd743ef5719cfadc556ac2aad09051a816d98ffc4923d74dc3a74e8c9e163f",
+    "preflight_waypoint_workpoint_23.py": "cbaf6569a3d3511ce937b342af19f06acaf5493952062af23c3cad9e618edfbe",
+    "probe_waypoint_consumer_deferral_19.py": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70",
+    "waypoint_process_inputs_10.py": "0a10414cd9a73b042de3bae3e27755ec51a3bb57d3bbe35c885c92f22b756532",
+    "waypoint_timed_inputs_08.py": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385",
+    "Waypoint_Next_08_protocol.json": "b90c1794d76b5e430bad24c5815cec0163b039f1c46351c49e56355c683b0f1b",
+    "waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+    "waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+    "probe_waypoint_confirmation_08.py": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f",
+    "probe_waypoint_masked_live_04.py": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27",
+    "probe_waypoint_official_g0_01.py": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e",
+    "waypoint_timed_inputs_02.py": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb",
+    "analyze_lingbot_continuous_playout_01.py": "101b280fefde158717e4d2a276ddd17b81d2de642f636025c7af29abc8bbcba7",
+    "analyze_lingbot_continuous_control_01.py": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8",
+    "lingbot_continuous_control_01.py": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03",
+    "Waypoint_Workpoint_23_shared_source_audit.json": "ab8d53135e11d22ead109c883c865a6358b3deda5b59b1d88b461455f671b761",
+    "Waypoint_Workpoint_23_CPU_check.json": "f8e6dbf9702a70ed0e29e69e989cb7b571fedbefeb1b621d4d7b71a30a7526bf",
+    "Waypoint_Realtime_Workpoint_23_design.json": "187afd8d15eb666d87a3f0978ca336db1f5353e847854e042325c19b79b83d17"
+  },
+  "contract": {
+    "status": "passed_workpoint23_CPU_accounting",
+    "checks": [
+      "episode466_complete_inputs_and_exposed_maintenance",
+      "episode467_complete_inputs_and_exposed_maintenance",
+      "ordinary_has_slack",
+      "generation_overload",
+      "amortized_overload",
+      "journal_only_lateness_not_maintenance",
+      "wrong_schedule",
+      "conditioning_changed",
+      "future_source_not_separate",
+      "uncharged_bookkeeping",
+      "live_compilation",
+      "wrong_model_time"
+    ],
+    "synthetic_clocks_only": true,
+    "new_GPU_runs": 0
+  },
+  "CUDA_initialized": false
+}
