@@ -1,0 +1,107 @@
+{
+  "status": "goal_service_blocked_waiting_existing_review21",
+  "condition_id": "review21_quality_direction_missing_after_bounded_independent_work",
+  "checks": [
+    {
+      "ordinal": 1,
+      "checked_utc": "2026-11-14T21:21:48.192893+00:00",
+      "previous_goal_turn": "progress: minWMsource25completed_actualCPUcontrol/lifetimeaudit_andindependentremotereplay",
+      "current_turn": "no_progress_existing_human_quality_dependency",
+      "same_condition_consecutive_goal_turns": 1,
+      "condition": "No review21 quality/acceptability feedback; bounded source screening completed with no justified newGPU experiment. Need a quality direction before further mechanism selection.",
+      "remote5080": {
+        "checked_utc": "2026-11-14T21:19:50.814409+00:00",
+        "GPU_compute_processes": [],
+        "review_archive_exists": true,
+        "review_archive_bytes": 83159808,
+        "label_candidates": []
+      },
+      "ac6": {
+        "checked_utc": "2026-11-14T21:20:24.742191+00:00",
+        "transport": "IPv6SSH",
+        "root": "/home/ubuntu/ftp",
+        "new_or_review21_label_candidates": [],
+        "metadata_only": true
+      },
+      "local_expected_labels": [],
+      "new_GPU_runs": 0,
+      "new_models_or_media_transferred": 0,
+      "live_job_wait": false,
+      "scope_question": "Optional. Working interpretation remains single5080generation/response deadlines; physicaldisplay is not an additional mandatory gate.",
+      "quality_request": "Text feedback requested asynchronously, no forced format or file upload.",
+      "completion": "Not achieved: Q, independentvalue/confidence, normal-timeapplicationbenefit andresponseevidence remain incomplete."
+    },
+    {
+      "ordinal": 2,
+      "checked_utc": "2026-11-14T21:22:59.515983+00:00",
+      "previous_goal_turn": "no_progress: missingreview21feedback; stateaccountingonly",
+      "current_turn": "no_progress_existing_human_quality_dependency",
+      "same_condition_consecutive_goal_turns": 2,
+      "condition": "No review21 quality/acceptability feedback; bounded source screening completed with no justified newGPU experiment. Need a quality direction before further mechanism selection.",
+      "remote5080": {
+        "checked_utc": "2026-11-14T21:22:35.601549+00:00",
+        "GPU_compute_processes": [],
+        "label_candidates": []
+      },
+      "ac6": {
+        "checked_utc": "2026-11-14T21:22:35.789183+00:00",
+        "transport": "IPv6SSH",
+        "root": "/home/ubuntu/ftp",
+        "new_or_review21_label_candidates": [],
+        "metadata_only": true
+      },
+      "local_expected_labels": [],
+      "new_GPU_runs": 0,
+      "new_models_or_media_transferred": 0,
+      "live_job_wait": false,
+      "scope_question": "Optional. Working interpretation remains single5080generation/response deadlines; physicaldisplay is not an additional mandatory gate.",
+      "quality_request": "Text feedback requested asynchronously, no forced format or file upload.",
+      "completion": "Not achieved: Q, independentvalue/confidence, normal-timeapplicationbenefit andresponseevidence remain incomplete."
+    },
+    {
+      "ordinal": 3,
+      "checked_utc": "2026-11-14T21:24:06.207442+00:00",
+      "previous_goal_turn": "no_progress: missingreview21feedback; stateaccountingonly",
+      "current_turn": "no_progress_existing_human_quality_dependency",
+      "same_condition_consecutive_goal_turns": 3,
+      "condition": "No review21 quality/acceptability feedback; bounded source screening completed with no justified newGPU experiment. Need a quality direction before further mechanism selection.",
+      "remote5080": {
+        "checked_utc": "2026-11-14T21:23:37.256411+00:00",
+        "GPU_compute_processes": [],
+        "label_candidates": [],
+        "review_archive_bytes": 83159808
+      },
+      "ac6": {
+        "checked_utc": "2026-11-14T21:23:37.775153+00:00",
+        "transport": "IPv6SSH",
+        "root": "/home/ubuntu/ftp",
+        "new_or_review21_label_candidates": [],
+        "metadata_only": true
+      },
+      "local_expected_labels": [],
+      "new_GPU_runs": 0,
+      "new_models_or_media_transferred": 0,
+      "live_job_wait": false,
+      "scope_question": "Optional. Working interpretation remains single5080generation/response deadlines; physicaldisplay is not an additional mandatory gate.",
+      "quality_request": "Text feedback requested asynchronously, no forced format or file upload.",
+      "completion": "Not achieved: Q, independentvalue/confidence, normal-timeapplicationbenefit andresponseevidence remain incomplete.",
+      "independent_work_audit": [
+        "Existing20/21versioncorrectness andstorage evidence completed;22timingattribution completed.",
+        "23native-time opportunity qualification andconditionalpresentationheadroom completed; thatworkpointstopped beforeunnecessaryROB/Qpack.",
+        "24/25boundedmodelscreen completed; nojustifiednewGPU/downloadselected.",
+        "Q/proximity cannot be interchanged; no received21batchacceptability todefine worthwhile nextmaintenancecomparison.",
+        "Physicaldisplay scopequestionoptional; neither a mandatory newrequirement nor the blocking reason.",
+        "No liveGPU/CPU task towaitfor; no pendingauthorizationfor alreadyapproved actions."
+      ]
+    }
+  ],
+  "blocked_audit": {
+    "same_condition_consecutive_goal_turns": 3,
+    "full_goal_achieved": false,
+    "meaningful_independent_action_selected": false,
+    "missing_input": "review21within-batchquality/acceptabilityfeedback; textaccepted",
+    "resume_condition": "Feedback arrives or new evidence establishes a justified independent mechanism workpoint."
+  },
+  "goal_service_status": "blocked",
+  "goal_service_updated_unix": 1794691446
+}

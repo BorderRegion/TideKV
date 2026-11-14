@@ -36,3 +36,6 @@
 
 
 minWM审计25：11份功能源码哈希、30层双KV容量计算，真实generate控制流的5块/20前向/5刷新CPU观察器；独立5080 CPU重放完全相同。发现最后cache引用残留，属于普通修复。未晋升新GPU或下载。证据 `evidence/MinWM_Source_25_summary.json`；远端 `reports/Research_Reflection_25`（含冻结loop及上游LICENSE/NOTICE）；已有review21仍待批内反馈。
+
+
+连续检查26：三轮仅状态核查，review21无新反馈；目标服务已返回blocked，完整目标未完成。无GPU任务等待，无新增实验/模型/视频传输。检查账本与状态回执见 `evidence/Research_Continuation_26_checks.json`、`evidence/Research_Continuation_26_goal_status.json`；原始证据与科学结论不变。恢复目标后重新开始阻塞计数。
