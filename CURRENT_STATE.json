@@ -1,17 +1,12 @@
 {
-  "snapshot_utc": "2026-11-14T17:22:06.132569+00:00",
+  "snapshot_utc": "2026-11-14T17:29:09.875357+00:00",
   "goal_status": "active_not_complete",
-  "phase": "attention17_actualmodel_qualification_running",
-  "active_GPU_job_at_last_check": {
-    "pid": 1889992,
-    "proc_start_ticks": "193497718",
-    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_attention_model_17",
-    "remote_receipt": "/home/ws/work/kv_video_exp/runs/waypoint_attention_model_17.launch.json"
-  },
-  "last_job_check": "PID1889992 start193497718 live; prewarming_packed, frame144, packed_graph_capture. No timedwindow outcome yet. Check remote state again.",
+  "phase": "attention17_completed_candidate_stopped_next_existing_branch_audit",
+  "active_GPU_job_at_last_check": null,
+  "last_job_check": "Model17PID1889992/start193497718 andsampler1890029 bothabsent; completed_attention_model17; sampler_pidnull; frozenanalyzercompleted. NoactiveGPUjob.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Observe exactmodel17PID/start andfrozenstatus; preservefailures. Analyze allfourwindows onlyafterterminalprocess. Onlythen decide actualnative60livequalification; noROB fromoperatorchecks.",
+  "next_action": "Read Research_Next_18_design.json and existing pairedbranch summaries/manifests; do not rerun operator16/model17 or launch conditionalnative60runs. Preserve allfailedsignalbranches and existingreviewfeedback.",
   "method_evidence": {
     "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
     "KV_storage": "Sharedcanonicalhistory and visibility-based oldslotbackup reduce versionoverhead.",
@@ -87,13 +82,45 @@
       "source_state_unchanged_all_cases": true
     },
     "attention17": {
-      "status": "running",
+      "status": "completed_analyzed_candidate_stopped",
       "protocol": "Waypoint_Attention_Model_17_protocol.json",
       "protocol_sha256": "f2404c05f00bb61350a9891513c0a6f3c3b0a7e914465e342ff16434a16c89b8",
       "timed_windows": 4,
       "timed_blocks": 64,
       "new_ROB_runs": 0,
-      "new_live_runs": 0
+      "new_live_runs": 0,
+      "summary": "Waypoint_Attention_Model_17_summary.json",
+      "conclusion": "Waypoint_Attention_Model_17_conclusion.txt",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_attention_model_17",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Attention_Model_17",
+      "decision": "stop_no_consistent_net_gain",
+      "comparisons": [
+        {
+          "native_ordinal": 0,
+          "packed_ordinal": 1,
+          "mean_block_ms_saved": -4.640591687500006,
+          "service_fps_gain_percent": -6.04952162544945
+        },
+        {
+          "native_ordinal": 3,
+          "packed_ordinal": 2,
+          "mean_block_ms_saved": -4.520361750000006,
+          "service_fps_gain_percent": -5.846899581099462
+        }
+      ],
+      "native_mean_block_ms": [
+        72.069468625,
+        72.791753625
+      ],
+      "packed_mean_block_ms": [
+        76.7100603125,
+        77.312115375
+      ],
+      "same_native_prefix": true,
+      "same_arm_RGB_latent_RNG_fullKV_exact": true,
+      "live_process": false,
+      "sampler_closed": true,
+      "followup_native60_runs_launched": 0
     }
   },
   "review09": {
@@ -138,7 +165,8 @@
     "deeperROB withoutblocked usefulwork",
     "globalcapacity/precision/steps/power grids",
     "QwenextraROB withoutnew exposedcost",
-    "Lingbotfastmotion qualification grid"
+    "Lingbotfastmotion qualification grid",
+    "packedFLASH commonbackend candidate or its conditionalnative60 livequalifications"
   ],
   "storage": {
     "remote_root": "/home/ws/work/kv_video_exp",
@@ -150,11 +178,16 @@
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
   "remote_snapshot_sync": {
     "status": "archived_verified",
-    "receipt": "Research_Reflection_16_receipt.json",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_16"
+    "receipt": "evidence/Research_Reflection_17_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_17"
   },
   "remote_access": {
     "status": "recovered_authenticated",
-    "last_check": "Verified targethost/RTX5080 and exactmodel17 process; previous gatewayblock is historical."
+    "last_check": "Verified exactterminalmodel17 andsamplerprocesses absent; no currentaccessblock."
+  },
+  "next_existing_evidence_audit18": {
+    "status": "planned_readonly",
+    "design": "Research_Next_18_design.json",
+    "new_GPU_runs": 0
   }
 }

@@ -14,7 +14,7 @@
 | cost14 | 96块同引擎检查；去噪63.5ms，日志只差0.05–0.13ms | 短回放成本诊断 | reports/Waypoint_Cost_14 |
 | compiled14 / kernel15 | 48块检查；注意力占去噪图内核时间约62.3% | 原始追踪76.7MB留远端；后续候选见attention16/model17 | reports/Waypoint_Compiled_14；reports/Waypoint_Kernel_15 |
 | attention16 | CPU索引及六种GPU状态通过；实际Flash内核、缓存不变、FP32参考误差约0.23% | 算子资格，不是模型性能或Q | reports/Waypoint_Attention_Operator_16 |
-| model17 | 原路径/打包/打包/原路径，64块完整模型成本与状态对照 | 正在预热；未出计时结果；启动前检查实际PID | runs/waypoint_attention_model_17 |
+| model17 | 64块对照完成：打包路径吞吐下降5.85%–6.05%，两顺序一致 | 共同优化分支停止，不追加普通60或ROB；当前无GPU任务 | reports/Waypoint_Attention_Model_17；runs/waypoint_attention_model_17 |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 
