@@ -15,7 +15,10 @@
 | compiled14 / kernel15 | 48块检查；注意力占去噪图内核时间约62.3% | 原始追踪76.7MB留远端；后续候选见attention16/model17 | reports/Waypoint_Compiled_14；reports/Waypoint_Kernel_15 |
 | attention16 | CPU索引及六种GPU状态通过；实际Flash内核、缓存不变、FP32参考误差约0.23% | 算子资格，不是模型性能或Q | reports/Waypoint_Attention_Operator_16 |
 | model17 | 64块对照完成：打包路径吞吐下降5.85%–6.05%，两顺序一致 | 共同优化分支停止，不追加普通60或ROB；当前无GPU任务 | reports/Waypoint_Attention_Model_17；runs/waypoint_attention_model_17 |
-| branch_value18 | 两条184块恢复轨迹、16个干预重新核对；旧8对匹配父控制均改变后继输入 | 所有年龄1/P1前史/一个后继；不支持生命周期或Q；下一项19仅设计 | reports/Waypoint_Branch_Value_18；NEXT_DESIGN.json |
+| branch_value18 | 两条184块恢复轨迹、16个干预重新核对；旧8对匹配父控制均改变后继输入 | 所有年龄1/P1前史/一个后继；不支持生命周期或Q；后续19已完成 | reports/Waypoint_Branch_Value_18；NEXT_DESIGN.json |
+
+| consumer_deferral19 | 64块同状态对照与CPU原始内容核验通过；晚校正只影响后续读取，首次后继仅部分接近立即轨迹 | 数值因果诊断，不是Q或FPS；5.20GB原始张量留5080 | reports/Waypoint_Consumer_Deferral_19；evidence/Waypoint_Consumer_Deferral_19_conclusion.txt |
+| progressive_retirement20 | 设计：已完成6层组及时发布并释放校正副本，维护量不变 | 尚未实现或冻结GPU；先生命周期审计及同可见性私算参考 | NEXT_DESIGN.json |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 

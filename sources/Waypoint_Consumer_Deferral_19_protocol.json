@@ -1,0 +1,44 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "question": "Separate known consumer control and one parent correction's publication time at identical P4 parent states.",
+  "parent_design": "Research_Next_19_design.json",
+  "fixed": {
+    "model": "Pinned Waypoint BF16 original compiled attention; quant=None;1024x512;four denoise steps;inference_fps60;ts_mult1",
+    "constructor_seed": 464,
+    "episodes": [466,467],
+    "parent_index": 160,
+    "prefix": "Seed plus136nativeclean blocks, followed by nativeP4 blocks137..160 using the frozen actual admitted controls below",
+    "sources": [
+      {"episode":466,"ordinal":3,"sha256":"b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"},
+      {"episode":467,"ordinal":9,"sha256":"0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"}
+    ],
+    "controls": [{"name":"neutral","buttons":[],"mouse_dx":0},{"name":"mouse_plus12","buttons":[],"mouse_dx":12}],
+    "control_sequence": "Each chosen supplied control is held identically for children161..164. This is a fixed offline intervention, not a forecast of future actions. All arms and both controls reuse the same four noise draws from the saved parent RNG."
+  },
+  "chronology": [
+    "Generate parent160 normally. Save provisional tail before original fullclean, then compute/save its complete original clean correction from the unchanged parent context. Register parent ownership.",
+    "Publish provisional values into parent160 ring slots and disposable tails; retain original written/maskmetadata, frame161, decoder afterparent, RNG and poolownership. This is the common restored branchbase.",
+    "For each currentcontrol execute immediate,deferred,omitted,immediate_repeat in that order from the same branchbase.",
+    "Immediate commits parent160 before child161. Deferred commits after child163 generation, decode and provisional publication. Omitted never commits within this window. Repeat matches immediate exactly.",
+    "Children161..163 use ordinary provisional publication. Child164 gets original fullP4clean only after its generation/decode. Parentcommit changes only its ring values and never rewrites child slots, tails, decoder or inputs."
+  ],
+  "budget": {"engines":1,"initial_native_warmup_blocks":11,"parent_states":2,"controls_per_state":2,"arms_including_repeat":4,"children_per_arm":4,"descendant_blocks":64,"live_runs":0,"profiler_traces":0,"new_review_packages":0},
+  "state_checks": [
+    "Pin existing official source, assets and imported pool/helpers; preserve original files",
+    "Snapshot all named canonical cache buffers, frozenflag, engine frame/context, mutable model timeposition, decoder memory/count, CPU/CUDA RNG and poolmetadata to CPU; restore in place to preserve cache addresses",
+    "Hash full restored state before every arm and after every arm; both currentcontrol settings start from the identical saved state",
+    "Reject incomplete correction and superseded owner before writes; verify unchanged complete state after both negative checks",
+    "Before andafter each valid commit hash all cache content except parent ring slices, plus decoder/context/RNG/owners; only parent values may change",
+    "Immediate repeat has exact four latent/RGB/noise/RNG results and full finalstate; within each control deferred/omitted firstthree outputs and complete precommit state are exact",
+    "Preserve all64 outputs, all version events, finite checks and no privatepooltasks. Compare same-state noise across both supplied controls."
+  ],
+  "analysis": {
+    "contrasts": ["deferred versus immediate for everychild", "omitted versus immediate for everychild", "deferred versus omitted for everychild"],
+    "control_interaction": "Difference in the maintenance contrast between neutral andmouse_plus12 within the same savedparent. Report absolute andrelative differences descriptively, no fitted cutoffs.",
+    "postcommit": "Child164 is the first reader after deferredcommit. Compare it to both immediate andomitted; a closer result is not automatically betterQ, and previouschildKV is not repaired.",
+    "inference": "Two fixed states are a mechanism diagnostic, not independent scene generalization. No feature selection, confidence score, threshold fitting or FPS result."
+  },
+  "storage_and_cost": "All snapshot/restore/fullclean/extra forwards/hashcost is offline diagnostic work, never free online information. Keep two full CPUparent snapshots plus clean/provisional values and descendant tensors on5080, expected about5GiB total; no tensor/media transfer. Report actualbytes. Existing environment/assets only.",
+  "stop": "Preserve any firstfailedattempt andpartialoutputs. No automatic rerun, controlamplitude/seed/layer/precision/backend grid. Numerical variation alone doesnot promote an online policy or satisfy compositeQ. Native60meanwork and intendedlocalpresentation requirements remain open.",
+  "traffic": "Small sources,protocol andsummaries only. Necessaryfuturelarge transfers prioritizeIPv6."
+}

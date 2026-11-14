@@ -1,0 +1,41 @@
+{
+  "status": "design_only_not_implemented_or_GPU_frozen",
+  "question": "Can already-completed parent correction groups become visible earlier, at the same maintenance computation, while reducing retained private correction storage?",
+  "evidence": "consumer_deferral19:12 precommit blocks exactlymatch omission; parent+3 correction onlypartly changes the firstlaterreader toward the immediate trajectory. Current pool privately holds every completed6layergroup untilall24layers aredone.",
+  "candidate_count": 1,
+  "candidate": "Extend the existing masked versioned pool with owner-checked retirement of one completed6layergroup at each existing generation boundary; free that group's private correction references after ordered publication. Keep the same24layerclean, four6layersegments, P4selection andsingleCUDAstream.",
+  "internal_information": "Actual completed verification groups, original parentversion, current owner/epoch and known readvisibility. No new model forward, futureaction prediction, refitted errornorm or unmeasured Qconfidence.",
+  "expected_change_not_result": {
+    "correction_tensor_payload": "At most one newly completed6layergroup held by the interleaved implementation: about12MiB versus48MiB for24layeratomic retention, assuming prompt retirement. Other taskscratch,activations,historybackup andallocator cost stillcount.",
+    "visibility": "Descendants read corrected earliergroups andprovisional unfinishedgroups. This differs from atomic parent+3 semantics and requires separate Qevidence.",
+    "throughput": "Totalclean work isunchanged. No largeFPSgain ispredicted; measure ownership/publication overhead andresourcecost beforeanyperformanceclaim."
+  },
+  "first_work": [
+    "CPU ownership/lifetime ledger: completion precedes retirement, no incomplete group, duplicate retirement or staleepoch/owner write, correct local/global nonwrite masking",
+    "Implement one pool subclass without editing pinned officialcode or prior atomicpool",
+    "Define partialcancel: preserve alreadypublished prefix andcancelonlyremainingprivate work; do not claim rollback of alreadyconsumed children",
+    "Audit remaining parentcomputation: retired layers are not re-executed; live x/v and originalparentview remain valid; premature release mustnot free activations or in-flight copy sources",
+    "Freeze a finite same-state reference qualification onlyafter restore/admission mechanics andexact runbudget are concrete"
+  ],
+  "required_strong_controls": [
+    "Privateprogressive: compute allfour groups immediately but retire each at the identical pergroup boundary; compare output,RNG,ownership andfullfinalstate exactly to interleavedprogressive",
+    "Existing atomicROB: same splitcompute schedule, allcorrections retire atparent+3; visibility/quality contrast ratherthan claiming bitidentity",
+    "Ordinary nativeP4: retain as practical baseline; generic changes shared; separate monolithic/split numerical differences"
+  ],
+  "reuse": "Inspect consumer19 savedparentstates andruntimefingerprints for safe reuse. A snapshotafterprovisional publication isnot automatically a pre-begin task snapshot; explicitly verify how originalparentreadview andownerledger are admitted. Do not regenerate largehistories or mutate archivedstates without a concrete need.",
+  "qualification_scope": [
+    "Fixed currentinputs, allsource/asset fingerprints, unchangedmodel/steps/precision/resolution",
+    "Globalwrite andnonwrite parent cases, ring ownership, cancellation/reset/stalehandles",
+    "All state checks, diagnostic memoryledger andprivate correction lifetime; no humanQ inferred from closeness to fullclean",
+    "The first ready-state comparison must be complete before considering longlive tests or newreview packages"
+  ],
+  "stop_conditions": [
+    "Parentview orsamevisibility reference disagrees: preserve failure and stop promotion",
+    "Early visibility causes unacceptable Q oroverhead defeatsbenefit: retain negative result; no layergroup/period/depth sweep",
+    "Native60meanwork still exceedsbudget orordinarynative30maintenancealreadyfits: no newliveROB comparison onthat setting solelyfromthis diagnostic"
+  ],
+  "scope_discipline": "Existing Matrixgroup-ready andordinarysharedwavefront results remain relevant strong references. Grouping alone is not claimednovel. Ready metadata is not a calibratedqualityscore. FullKV+internalinformation+ROB+adjustableQ+localrealtime goal remainsopen.",
+  "initial_new_GPU_runs": 0,
+  "new_downloads_or_media_transfers": 0,
+  "traffic": "Largecompute,storedparentstates andoutputs stay5080. Necessarylarge transfers useIPv6 first; onlysmallprotocol/source/summary traffic now."
+}

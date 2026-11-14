@@ -1,61 +1,41 @@
 {
-  "status": "design_only_not_a_frozen_GPU_protocol",
-  "question": "At the same realistic P4 parent state, how do an already-arrived consumer input and correction publication time affect the descendant trajectory?",
-  "motivation": "Audit18 found all8 old parent-control matched pairs change childinput, all16 cases have age1 and onechild under P1history, with no branch-specific Qlabels. Fix the intervention unit before proposing another internal score.",
-  "planned_contexts": {
-    "parent_states": 2,
-    "source": "Existing confirmation08 episodes466 and467, fixed actual admitted controls from original first-round ROB rows, replayed as known offline inputs",
-    "parent_index": 160,
-    "history": "Same pinned BF16 original attention, 136nativeclean prefix, then ordinary nativeP4 with provisional publication between clean passes. This explicitly tests P4 history; it is not claimed to reproduce every delayedROB ancestor state.",
-    "structural_control": "Parent160 writes both local andglobal history in both episodes, so publication-layer geometry is held fixed.",
-    "consumer_controls": [
-      {"button": [], "mouse": [0, 0]},
-      {"button": [], "mouse": [12, 0]}
-    ],
-    "control_semantics": "Two offline interventions on a supplied current control, not predictions of future userinput. Within each intervention all branches receive the same prespecified successor sequence. No online signal may read future controls."
+  "status": "design_only_not_implemented_or_GPU_frozen",
+  "question": "Can already-completed parent correction groups become visible earlier, at the same maintenance computation, while reducing retained private correction storage?",
+  "evidence": "consumer_deferral19:12 precommit blocks exactlymatch omission; parent+3 correction onlypartly changes the firstlaterreader toward the immediate trajectory. Current pool privately holds every completed6layergroup untilall24layers aredone.",
+  "candidate_count": 1,
+  "candidate": "Extend the existing masked versioned pool with owner-checked retirement of one completed6layergroup at each existing generation boundary; free that group's private correction references after ordered publication. Keep the same24layerclean, four6layersegments, P4selection andsingleCUDAstream.",
+  "internal_information": "Actual completed verification groups, original parentversion, current owner/epoch and known readvisibility. No new model forward, futureaction prediction, refitted errornorm or unmeasured Qconfidence.",
+  "expected_change_not_result": {
+    "correction_tensor_payload": "At most one newly completed6layergroup held by the interleaved implementation: about12MiB versus48MiB for24layeratomic retention, assuming prompt retirement. Other taskscratch,activations,historybackup andallocator cost stillcount.",
+    "visibility": "Descendants read corrected earliergroups andprovisional unfinishedgroups. This differs from atomic parent+3 semantics and requires separate Qevidence.",
+    "throughput": "Totalclean work isunchanged. No largeFPSgain ispredicted; measure ownership/publication overhead andresourcecost beforeanyperformanceclaim."
   },
-  "planned_arms": [
-    "Parent correction visible before child161",
-    "Parent correction visible after child163, the existing parent+3 boundary; child164 is first postcommit reader",
-    "Parent correction not committed within the fourchild diagnostic window",
-    "Repeat immediate arm after other arms to check exact restoration"
+  "first_work": [
+    "CPU ownership/lifetime ledger: completion precedes retirement, no incomplete group, duplicate retirement or staleepoch/owner write, correct local/global nonwrite masking",
+    "Implement one pool subclass without editing pinned officialcode or prior atomicpool",
+    "Define partialcancel: preserve alreadypublished prefix andcancelonlyremainingprivate work; do not claim rollback of alreadyconsumed children",
+    "Audit remaining parentcomputation: retired layers are not re-executed; live x/v and originalparentview remain valid; premature release mustnot free activations or in-flight copy sources",
+    "Freeze a finite same-state reference qualification onlyafter restore/admission mechanics andexact runbudget are concrete"
   ],
-  "planned_budget": {
-    "engines": 1,
-    "episodes": 2,
-    "parent_states_per_episode": 1,
-    "current_control_interventions_per_parent": 2,
-    "arms_including_restore_reference": 4,
-    "descendant_blocks_per_arm": 4,
-    "descendant_blocks_total": 64,
-    "live_input_runs": 0,
-    "performance_or_Q_claim_runs": 0,
-    "new_scenes_models_downloads_or_review_packages": 0
-  },
-  "required_before_launch": [
-    "Freeze exact source and parent control-row fingerprints and actual state restoration implementation",
-    "Define chronological parentpublication, childgeneration and childmaintenance operations without implicitly repairing previouslygenerated childKV",
-    "Parentclean correction is computed offline; do not treat that computation or restoration as free online information",
-    "Preserve same noise, decoder memory, canonicalhistory, owners and frameindices across arms; exact repeated reference and full restoredstate checks",
-    "Verify no incomplete correction is published and no superseded owner overwritten",
-    "Freeze the single diagnostic and preserve alloutcomes; no threshold,layer or control-amplitude sweep"
+  "required_strong_controls": [
+    "Privateprogressive: compute allfour groups immediately but retire each at the identical pergroup boundary; compare output,RNG,ownership andfullfinalstate exactly to interleavedprogressive",
+    "Existing atomicROB: same splitcompute schedule, allcorrections retire atparent+3; visibility/quality contrast ratherthan claiming bitidentity",
+    "Ordinary nativeP4: retain as practical baseline; generic changes shared; separate monolithic/split numerical differences"
   ],
-  "measurements": [
-    "Per-child RGB/latent differences as trajectory sensitivity, with no sign of quality improvement inferred",
-    "Effect of same-state consumercontrol on the maintenance contrast",
-    "Effect before andafter parent+3 commit, and comparison to omitted correction",
-    "Exact restoration and metadata/ownership correctness",
-    "Inventory what further quality orresponse evidence would make a maintenance-value target meaningful"
+  "reuse": "Inspect consumer19 savedparentstates andruntimefingerprints for safe reuse. A snapshotafterprovisional publication isnot automatically a pre-begin task snapshot; explicitly verify how originalparentreadview andownerledger are admitted. Do not regenerate largehistories or mutate archivedstates without a concrete need.",
+  "qualification_scope": [
+    "Fixed currentinputs, allsource/asset fingerprints, unchangedmodel/steps/precision/resolution",
+    "Globalwrite andnonwrite parent cases, ring ownership, cancellation/reset/stalehandles",
+    "All state checks, diagnostic memoryledger andprivate correction lifetime; no humanQ inferred from closeness to fullclean",
+    "The first ready-state comparison must be complete before considering longlive tests or newreview packages"
   ],
-  "signal_timing_constraint": "Pinned source injects ctrl_mlpfusion after layer0attention, period3. Firstdenoise-step layer0Q withfixednoise/history is independentofcurrentcontrol; layer1 can depend onit. Subsequentdenoisesteps differ. A laterconsumer-sensitive signal must name its causal availabilitypoint and include extraction/replaycost.",
-  "decisions": [
-    "If state restoration fails, preserve the failedattempt and diagnose before new inference",
-    "If the contrasts do not support the intended consumer/deferral distinction, stop before proposing a signal",
-    "Numerical differences alone do not promote any policy; obtain a meaningful quality/response direction before online control",
-    "Do not infer realtimegain: originalnative60 meanwork remains too slow, and currentnative30 ordinarymaintenancefits",
-    "No automatic followup feature sweep, backend rescue or deeperROB from a positive diagnostic"
+  "stop_conditions": [
+    "Parentview orsamevisibility reference disagrees: preserve failure and stop promotion",
+    "Early visibility causes unacceptable Q oroverhead defeatsbenefit: retain negative result; no layergroup/period/depth sweep",
+    "Native60meanwork still exceedsbudget orordinarynative30maintenancealreadyfits: no newliveROB comparison onthat setting solelyfromthis diagnostic"
   ],
-  "prior_stops_preserved": ["denoise scalars", "earlyKVnorm", "current-actionclean guard", "packedFLASH common backend"],
-  "full_goal_preserved": "KV lifecycle/maintenance management, internal speculation/verification information, ROB and adjustable compositeQ under normal-time local realtime with correct visible response.",
-  "traffic": "Allmodelcompute,rawtensors andmedia stay5080. Onlysmall protocol/source/summary traffic; necessarylarge transfers prioritizeIPv6."
+  "scope_discipline": "Existing Matrixgroup-ready andordinarysharedwavefront results remain relevant strong references. Grouping alone is not claimednovel. Ready metadata is not a calibratedqualityscore. FullKV+internalinformation+ROB+adjustableQ+localrealtime goal remainsopen.",
+  "initial_new_GPU_runs": 0,
+  "new_downloads_or_media_transfers": 0,
+  "traffic": "Largecompute,storedparentstates andoutputs stay5080. Necessarylarge transfers useIPv6 first; onlysmallprotocol/source/summary traffic now."
 }
