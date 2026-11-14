@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-14T16:35:18.543830+00:00",
+  "snapshot_utc": "2026-11-14T17:00:52.073871+00:00",
   "goal_status": "active_not_complete",
-  "phase": "reflection16_complete_attention16_design_only",
+  "phase": "attention16_CPU_verified_GPU_operator_pending_gateway_access",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "kernel15 PID1887262 absent; completed_kernel15; sampler_pid null; GPU0percent15MiB at check. Recheck before launch.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "One common validKV+TorchFLASH SDPA candidate: first CPUvisibility/backend/numerical protocol preparation, then bounded qualification. Design is not a frozen execution protocol. Existing user authorization persists; do not ask again for in-scope reversible work.",
+  "next_action": "Restore/check5080SSH access; syncsmall pendingnotes andoperator16sources; inspect existingreceipts/processes and launch frozen sixcase operator qualification once. Do not rerun completedkernel15. Actualmodel/ROB followups remain conditional.",
   "method_evidence": {
     "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
     "KV_storage": "Sharedcanonicalhistory and visibility-based oldslotbackup reduce versionoverhead.",
@@ -56,6 +56,21 @@
       "same_engine48blocks_exact": true,
       "trace_bytes": 76721872,
       "denoise_attention_ms_per_block": 39.318357375
+    },
+    "attention16": {
+      "status": "adapter_implemented_CPU_index_checked_GPU_operator_pending",
+      "operator_protocol": "Waypoint_Attention_16_Operator_protocol.json",
+      "operator_protocol_sha256": "bbc4ae8124541801e1b60422207bd076f30f32556b9c403cb1ee4273e6cea74a",
+      "CPU_index_result": "Waypoint_Attention_16_CPU_Index.json",
+      "source_upsert_calls_checked": 9620,
+      "native_dimension_masks_checked": 256,
+      "rejected_counterexamples": 8,
+      "preparation_manifest": "Waypoint_Attention_16_Preparation_manifest.json",
+      "conclusion": "Waypoint_Attention_16_Operator_preparation.txt",
+      "GPU_operator_executed": false,
+      "model_runs": 0,
+      "speedup_measured": false,
+      "remote_access": "SSH gateway returns Not allowed at this time before authentication; user asyncquestion pending."
     }
   },
   "review09": {
@@ -115,6 +130,13 @@
     "last_check_utc": "2026-11-14T16:39:01.583537+00:00",
     "planned_remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_16",
     "reason": "SSH control socket expired; fresh transport closed on port22333. No remote archive receipt exists.",
-    "next_action": "After connection returns, inspect destination, then sync only small reflection/state files and verify hashes. Do not rerun completedGPUwork."
+    "next_action": "After connection returns, inspect destination, then sync only small reflection/state files and verify hashes. Do not rerun completedGPUwork.",
+    "pending_additional_stage": "attention16operator sources/protocol/results"
+  },
+  "remote_access": {
+    "status": "gateway_rejects_before_SSH_authentication",
+    "banner": "Not allowed at this time",
+    "user_question": "Pending async request to check instance/port access",
+    "task_classification": "progress: completed CPU checks and concrete operator implementation/preparation"
   }
 }

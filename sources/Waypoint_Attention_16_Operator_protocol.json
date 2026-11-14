@@ -1,0 +1,86 @@
+{
+  "status": "frozen_before_GPU_operator_execution",
+  "stage": "operator_support_and_numerics_only",
+  "parent_design": "Waypoint_Attention_16_design.json",
+  "source_commit": "68b316390d576dd9f671f552803526bbf8eb2ed5",
+  "kv_cache_source_sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+  "budget": {
+    "processes": 1,
+    "seed": 1601,
+    "cases": [
+      {
+        "name": "local_frozen137",
+        "history": 16,
+        "dilation": 1,
+        "frame": 137,
+        "frozen": true
+      },
+      {
+        "name": "global_frozen137",
+        "history": 128,
+        "dilation": 8,
+        "frame": 137,
+        "frozen": true
+      },
+      {
+        "name": "global_frozen144",
+        "history": 128,
+        "dilation": 8,
+        "frame": 144,
+        "frozen": true
+      },
+      {
+        "name": "local_clean144",
+        "history": 16,
+        "dilation": 1,
+        "frame": 144,
+        "frozen": false
+      },
+      {
+        "name": "global_clean145",
+        "history": 128,
+        "dilation": 8,
+        "frame": 145,
+        "frozen": false
+      },
+      {
+        "name": "global_clean152",
+        "history": 128,
+        "dilation": 8,
+        "frame": 152,
+        "frozen": false
+      }
+    ],
+    "candidate_repeats_per_case": 2,
+    "new_model_runs": 0,
+    "ROB_runs": 0,
+    "dispatch_profile_calls": 1
+  },
+  "input": "Seeded synthetic BF16 Q/K/V at actual1x32x512x64 Q,1x16xcapacityx64 KV dimensions; RMS-normalizedQ/K. Six states exercise actual pinned LayerKVCache.upsert. This is operator qualification, not realmodel quality/performance evidence.",
+  "candidate": "Original BlockMask full_kv_indices row0 -> valid token indices -> index_select K and V -> SDPA. Preserve original canonical buffers and mask construction. Explicit FLASH_ATTENTION-only SDPA context; no fallback.",
+  "reference": "Original compiled flex_attention on the same upserted canonical cache; independent FP32 explicit softmax reference at query positions0,1,127,128,255,256,510,511. Reference selects tokens directly from source _mask_written, independent of candidate BlockMask packing. TF32 disabled for reference math.",
+  "numerical_limits_per_case_for_both_native_and_candidate": {
+    "relative_L2_to_FP32_reference_max": 0.01,
+    "max_abs_to_FP32_reference_max": 0.03
+  },
+  "checks": [
+    "Run original-source CPU index contract; verify sourceSHA before importing the actual GPU cache",
+    "Reject candidate activation on reset/cold history; verify no partial/query-dependent blocks",
+    "Exact packed token index equality to actual _mask_written;32Q/16KV GQA preserved",
+    "Candidate calls do not mutate canonicalKV,written or _mask_written; actual upsert mutation tested separately",
+    "Record both numerical reference errors and native/candidate differences; require exact repetition of this deterministic candidate operator, without treating this as humanQ.",
+    "Record actual SDPA dispatch with a small Torch profiler window after compilation; require flash kernel and reject math fallback",
+    "Preserve first failure and partial outputs; no automatic backend,precision,shape or tolerance change"
+  ],
+  "timing_claim": "No serviceFPS/ROB/realmodel acceleration is inferred. Compilation and validation are outside future end-to-end timing. This stage only decides whether the single candidate can enter actualmodel qualification.",
+  "artifacts": "Small status,result,source manifest and selectedoperator dispatch names; raw smalloperator trace stays5080 if produced.",
+  "next_on_pass": "Prepare a separate same-input actualmodel correctness and unprofiled cost qualification before the two native60 ordinary live runs. Do not jump from syntheticoperator success to ROB claims.",
+  "traffic": "No packages,weights ormedia download/transfer. Existing remoteenv; localCPUchecks use stdlib only.",
+  "environment": {
+    "python": "/home/ws/work/kv_video_exp/envs/world-engine-waypoint-01/bin/python",
+    "torch": "2.12.1+cu130",
+    "cuda": "13.0",
+    "GPU": "RTX 5080",
+    "new_installation": false
+  }
+}

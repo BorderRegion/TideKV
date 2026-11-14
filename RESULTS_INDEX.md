@@ -13,7 +13,7 @@
 | presentation13 | FIFO5加一帧启动等待可以消除现有轨迹重复 | 延迟与画面年龄增加；不是ROB收益，也非真实呈现 | reports/Waypoint_Presentation_13 |
 | cost14 | 96块同引擎检查；去噪63.5ms，日志只差0.05–0.13ms | 短回放成本诊断 | reports/Waypoint_Cost_14 |
 | compiled14 / kernel15 | 48块检查；注意力占去噪图内核时间约62.3% | 原始追踪76.7MB留远端；候选加速尚未执行 | reports/Waypoint_Compiled_14；reports/Waypoint_Kernel_15 |
-| reflection16 / attention16 | 下一步只设计有效KV视图+既有融合SDPA共同路径 | 先核对语义/开销，再判断实时机会 | 本仓库 CURRENT_DECISION.txt / NEXT_DESIGN.json；5080新增副本待SSH恢复后同步 |
+| reflection16 / attention16 | 适配器已实现；原源码9620次CPU索引操作、256个实际尺寸掩码、8个反例通过 | GPU算子支持/数值/性能尚未测；先恢复网关访问，再运行冻结六状态资格 | 本仓库 CURRENT_DECISION.txt / NEXT_DESIGN.json / sources/Waypoint_Attention_16_Operator_protocol.json；5080新增副本待同步 |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 

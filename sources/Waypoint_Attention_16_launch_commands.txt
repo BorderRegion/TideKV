@@ -1,0 +1,31 @@
+Only after5080 access returns. Use existing local SSH configuration; no credentials in this file.
+
+1. Read-only remote check. Existing attempts must be inspected, not overwritten:
+   /home/ws/work/kv_video_exp/runs/waypoint_attention_operator_16.launch.json
+   /home/ws/work/kv_video_exp/runs/waypoint_attention_operator_16/status.json
+   /home/ws/work/kv_video_exp/runs/waypoint_attention_operator_16.launch.log
+   nvidia-smi --query-compute-apps=pid --format=csv,noheader,nounits
+
+2. Sync only the new small source/protocol/report files to remote research/ and verify SHA256.
+   Pinned official sources and existing environments must remain unchanged.
+   ProtocolSHA: bbc4ae8124541801e1b60422207bd076f30f32556b9c403cb1ee4273e6cea74a
+   Required files:
+     Waypoint_Attention_16_Operator_protocol.json
+     waypoint_packed_attention_index_16.py
+     check_waypoint_attention_index_16.py
+     waypoint_packed_attention_16.py
+     probe_waypoint_attention_operator_16.py
+     launch_waypoint_attention_operator_16.py
+
+3. From /home/ws/work/kv_video_exp/research only:
+   /home/ws/work/kv_video_exp/.venv/bin/python3.12 launch_waypoint_attention_operator_16.py
+
+4. Inspect the exact PID/start tick from its exclusive receipt and status/log.
+   An observation timeout is not a terminal job. Never restart from timeout.
+   completed_operator16_qualification only qualifies an operator candidate.
+   failed_operator16 preserves the first failure and partial case records.
+
+5. All numerical fields, actualCUDA dispatch, source manifests and terminalprocess state
+   must be inspected before proceeding to actualmodel preparation. Keep operator_trace.json
+   on5080. No automatic backend fallback, installation, shape/precision/tolerance changes,
+   extra repeats or ROB comparison.
