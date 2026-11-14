@@ -12,7 +12,7 @@
 4. `NEXT_DESIGN.json`：设计状态，不等于已实现、已批准科学结论或已执行。
 5. `RESULTS_INDEX.md` 与 `evidence/`：结果及适用范围。
 
-当前结论：cost22确认分组ROB对普通路径的主机尾间隔约减少13.3%，吞吐代价不到0.8%；分组生命周期减少24MiB私有持有量。新workpoint23以共同三步FP8策略进入原生60平均预算，但普通播放已经零稳定重复/丢帧；免费维护的条件分析也不改变显示位置，最晚输入接入空间仅约0.55–0.61ms均值。因此停止这个工作点的ROB扩展和新打标包，下一自然负载先检查实际展示截止时间是否受损。review21仍远端待反馈。所有23GPU/CPU任务已退出，完整目标继续active。
+当前结论：cost22支持约13.3%的主机长间隔下降，吞吐代价不到0.8%；分组生命周期减少24MiB私有持有量。workpoint23普通播放已经零稳定重复/丢帧，停止该工作点的ROB扩展。最新audit24核查公开源码与部署，未把AlayaWorld、EdenLive或ReWorld晋升为5080实验；下一步仅检查minWM1.3B实际AR循环/当前输入/缓存消费。SpecStream与WorldPager的直接覆盖范围已记录，不能仅靠“本地实时”措辞主张差异。review21仍远端待反馈，无GPU任务。完整目标继续active。
 
 大文件根目录：5080 的 `/home/ws/work/kv_video_exp`。源码与适配器在 `research/`，实验在 `runs/`，分析在 `reports/`，评审包在 `review_packages/`。本地工作区为 `/home/jiu/vedio_kv_exp`。SSH 使用本机已有别名和凭证配置，仓库不保存认证资料。
 

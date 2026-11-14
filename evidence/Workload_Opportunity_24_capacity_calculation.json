@@ -1,0 +1,38 @@
+{
+  "status": "source_derived_arithmetic_not_GPU_measurement",
+  "model": "ReWorld recommended 720p budget12 configuration",
+  "inputs": {
+    "batch": 1,
+    "cache_chunks": 13,
+    "latent_frames_per_chunk": 4,
+    "latent_height": 44,
+    "latent_width": 80,
+    "patch_area": 4,
+    "layers": 30,
+    "heads": 24,
+    "head_dim": 128,
+    "KV_tensors": 2,
+    "bytes_per_element": 2
+  },
+  "single_branch_cache_bytes": 16868966400,
+  "single_branch_cache_GiB": 15.71044921875,
+  "two_branch_base_allocator_GiB": 31.4208984375,
+  "active12chunk_single_branch_GiB": 14.501953125,
+  "excluded_from_calculation": [
+    "model weights",
+    "cross attention KV",
+    "activations",
+    "landmark bank",
+    "VAE",
+    "allocator workspace"
+  ],
+  "source_chain": [
+    "configs/plucker720p_dmd_infer.yaml:4 latent frames; shape48x44x80; inference_local_attn_size=-1",
+    "utils/wan_default_config.py:Wan2.2-TI2V-5B=30layers/24heads/128dim",
+    "pipeline/causal_diffusion_inference_compressed.py:cache_chunks=budget_chunks+1",
+    "pipeline/causal_diffusion_inference.py:_initialize_kv_cache allocates both pos/neg",
+    "inference_action.py:noise and pipeline use bfloat16; generator resident during inference",
+    "inference_action_v2.py and memfix_720p_decode.py:bank swap, text offload and end-of-rollout decode fix do not remove active generation KV"
+  ],
+  "interpretation": "Even removing unused negative-branch allocation as an ordinary optimization leaves15.710GiB active KV before weights. Host-bank offload alone cannot make this published setting fit16GiB. This does not prove every redesigned/quantized configuration impossible."
+}

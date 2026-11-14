@@ -1,0 +1,96 @@
+{
+  "status": "bounded_source_audit_completed_no_GPU_candidate_promoted",
+  "checked_utc": "2026-11-14T20:54:41.889511+00:00",
+  "basis": [
+    "Research_Next_24_design.json",
+    "Waypoint_Workpoint_23_conclusion.txt",
+    "Paper_Claim_Evidence_24.json"
+  ],
+  "existing_assets": {
+    "Waypoint": "Three-step native60 full work fits but ordinary FIFO already absorbs maintenance; conditional admission room0.55-0.61ms mean. Four-step generation alone exceeds budget. No adjacent grid.",
+    "Qwen_DSpark": "Useful-history pressure is real. Strong ordinary async already hides83.35-85.65percent H2D in the prior diagnostic. DSpark depends on target hidden states. Exact accepted-retirement had no speed gain. Do not count generic draft-window memory savings as our gain.",
+    "Lingbot": "Prior full-precision/four-step fast-motion qualification remains poor; compact timing is not causal local presentation. No precision/step rescue grid.",
+    "Matrix": "Existing cost/quality and real-overlap negatives preserved. No artificial padding or deeper ROB without independently ready work."
+  },
+  "candidates": [
+    {
+      "name": "AlayaWorld",
+      "decision": "Do not download for current5080",
+      "reason": "Published interactive deployment peaks about60GB loading on B200, optimized3.2s per32frame turn representing1.33s model time. Playback is paced slower than model time.",
+      "source": "https://github.com/AlayaLab/AlayaWorld/blob/main/reactor/README.md",
+      "scope": "Published deployment; no blanket impossibility claim for future ports."
+    },
+    {
+      "name": "EdenLive LightX2V FP8",
+      "decision": "Do not download for current5080",
+      "published_single_request_after_warmup": {
+        "GPU": "RTX5090",
+        "generation_FPS": 25.2811,
+        "inference_FPS": 25.1732,
+        "native_fps": 24,
+        "first_chunk_ms": 509.6956,
+        "P95_gap_ms": 511.9061,
+        "peak_allocated_GiB": 23.3308,
+        "peak_reserved_GiB": 24.9082
+      },
+      "reason": "Best inspected optimized setting exceeds16GiB and has only narrow compute margin even on5090. Public benchmark consumes proxy recording, so live input path still needs verification. CPU-offload and KV-offload are disabled.",
+      "source": "https://github.com/ModelTC/LightX2V/blob/main/scripts/edenlive/README.md",
+      "scope": "External one-request result, not our replication or a prediction of5080 performance. Larger GPU alone does not establish ROB opportunity."
+    },
+    {
+      "name": "ReWorld",
+      "decision": "Reject direct port of recommended configuration to16GiB",
+      "mechanism_match": "Natural pose-indexed history bank with pinned host tier; matches useful-history pressure.",
+      "single_branch_cache_GiB": 15.71044921875,
+      "reason": "Activity cache plus resident weights exceeds16GiB even after ordinary removal of unused negative cache. Entry point collects chunk controls and saves decoded rollout; a low-latency continuous presenter is not established.",
+      "documentation_conflicts": [
+        "Root README announces September release, inference guide still says unreleased; weight existence not independently certified.",
+        "Repository default is4 latent frames per chunk; paper timing description says16. Do not merge them into a claimed benchmark."
+      ],
+      "source": "https://github.com/zhifeichen097/ReWorld",
+      "calculation": "Workload_Opportunity_24_capacity_calculation.json"
+    },
+    {
+      "name": "minWM Wan1.3B",
+      "decision": "Unqualified; only remaining bounded source question selected",
+      "observed": "Public four-step AR-DMD config, output fps16, latent shape16x60x104. Small model size alone does not certify useful KV pressure, causal online controls or speed.",
+      "missing": "Whether generation loop can consume only current controls and exposes reusable history/maintenance on a streaming boundary; no comparable5080 ordinary timing.",
+      "source": "https://github.com/shengshu-ai/minWM",
+      "next": "Inspect actual AR loop and cache consumer once before considering any weights; no model download committed."
+    },
+    {
+      "name": "RELIC",
+      "decision": "No execution candidate selected",
+      "reason": "14B family; this screening did not locate a verified deployable checkpoint/runtime fitting current16GiB.",
+      "source": "https://relic-worldmodel.github.io/",
+      "scope": "Not a global claim that code is unavailable."
+    }
+  ],
+  "related_work_boundary": [
+    {
+      "name": "SpecStream",
+      "url": "https://arxiv.org/html/2609.33184v1",
+      "already_covered": "Commit-aware KV tiers, streaming verification, target-priority draft work during KV waits on shared GPU resources.",
+      "implication": "Independent draft plus CPU KV prefetch/commit tiers is not sufficient differentiation. Real-time wording alone is not novelty. Our potentially distinct question is partial-quality maintenance/version visibility under actual presentation deadlines; still requires application/Q evidence."
+    },
+    {
+      "name": "WorldPager",
+      "url": "https://arxiv.org/html/2610.35529v1",
+      "already_covered": "Consumer-GPU world-model KV capacity, GPU/DRAM/NVMe int4 tiers, pose-extrapolated nonblocking prefetch and async writeback.",
+      "timing_scope": "Paper reports about9.5 generationFPS versus16 playbackFPS and explicitly does not claim realtime. Long session exercises writes; separate round trips test readback.",
+      "implication": "Local world-model offload with no IO stalls is already covered. We must measure native-time deadline/quality benefit and preserve prohibition on predicting future inputs."
+    }
+  ],
+  "decision": "No new GPU experiment, weights, review pack or hardware rental is justified by this audit. Keep current positive execution/storage evidence; use one bounded minWM implementation audit as next independent task.",
+  "new_GPU_runs": 0,
+  "new_model_downloads": 0,
+  "new_media_transfers": 0,
+  "network": "Public source/docs and small remote status only; no large remote transfers. Wire total not measured.",
+  "full_goal_status": "active_not_complete",
+  "open_requirements": [
+    "review21 Q feedback",
+    "validated useful internal confidence/value",
+    "normal-time application improvement against strong ordinary path",
+    "actual intended local visible input response"
+  ]
+}
