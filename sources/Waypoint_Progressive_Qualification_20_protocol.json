@@ -1,0 +1,41 @@
+{
+  "status": "frozen_before_GPU_execution",
+  "question": "Does completed-group retirement preserve the same-visible-state reference, release private corrections, and correctly handle non-writing global layers and partial cancellation?",
+  "candidate": "waypoint_progressive_pool_20.py; inherited masked single-stream segments; four groups of six layers; retire group k at parent+k",
+  "fixed": {
+    "engine": "Pinned original BF16 Waypoint, quant=None, four denoise steps, 1024x512, native60 indices, ts_mult1",
+    "constructor_seed": 464,
+    "parent_snapshot19": "episode466_parent_state.pt",
+    "parent_snapshot_sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9",
+    "known_input": {"buttons": [], "mouse_dx": 12},
+    "snapshot_reuse": "Verify constructor conditioning fingerprints and all saved-state hashes. Restore parent160 after its provisional publication; generate common161..168 under ordinaryP4. Match firstfour outputs/noise/RNG against saved19 omitted mouse+12. No ledger rollback or fake task admission.",
+    "admission": "Capture genuine pre-maintenance states after generating parents164,165,168: latest=parent-1 and frame_ts=parent+1. Begin uses original pre-publication written flags. Common prefix uses nativeP4; parent165 is explicitly a lifetime stress case, not a different P4 policy."
+  },
+  "cases": [
+    {"parent":164,"kind":"P4_global_nonwrite","arms":["private_progressive","interleaved_progressive","atomic_interleaved","native_P4","interleaved_repeat"]},
+    {"parent":168,"kind":"P4_global_write","arms":["private_progressive","interleaved_progressive","atomic_interleaved","native_P4","interleaved_repeat"]},
+    {"parent":165,"kind":"nonwrite_parent_crosses_global168_stress","arms":["private_progressive","interleaved_progressive","private_cancel_after2","interleaved_cancel_after2"]}
+  ],
+  "chronology": [
+    "All arms reuse identical parent latent, decoder state, pre-maintenance cache, current inputs and RNG; no parent generation repeated inside arms.",
+    "Privateprogressive computes all four segments before parent provisional publication; interleaved computes one at parent,parent+1,parent+2,parent+3. Both retire group k after publication at parent+k, before the next reader.",
+    "Cancellation arms compute exactly two groups, private atparent or interleaved atparent,parent+1, then cancel after retiring the second. Published prefix remains visible; uncomputed suffix stays provisional.",
+    "Atomic interleaved computes the same four segments but commits all atparent+3. NativeP4 performs the original complete parentclean immediately. These are visibility/numerics contrasts, not exact-output equivalence claims.",
+    "Generate exactly four descendants perarm. Within parent..parent+3 only provisional descendant publication plus scheduled parent work; childparent+4 resumes ordinaryP4. No overlapping second task."
+  ],
+  "budget": {"engines":1,"common_generated_blocks":8,"arm_count":14,"descendant_blocks":56,"total_generated_blocks":64,"split_segments_in_arms":44,"extra_reset_guard_segments":1,"new_live_performance_runs":0,"new_review_packages":0,"new_downloads":0},
+  "required_checks": [
+    "Pinned source and asset hashes; CPU lifecycle audit passed without CUDA initialization; exact existing saved parent hash and runtime fingerprints",
+    "Firstfour common outputs match old19 omitted branch exactly; common states restored in place with stable canonical addresses; all descendant noise draws match across arms perparent",
+    "Private versus interleaved progressive: exact four RGB/latent/noise/RNG outputs, every correction tensor hash, visible events, owners and full final physical model/decoder/cache state; diagnostic counters may differ",
+    "Repeated interleaved main cases exact; cancellation reference and interleaved exact with two visible groups and drained remaining task",
+    "Every split advance preserves complete canonical model/cache/decoder/RNG state; every group retirement changes only its eligible parent ring slices and releases all six correction references",
+    "Parent165 at168 must retain old global ceil-slot backups for layers19,23 before their computation, then never overwrite current global168 when retiring a nonwrite parent",
+    "GPU incomplete, foreign lease, duplicate, wrong-boundary, missing-last-copy and superseded-last-owner rejections protect complete physical and task state. Separate partial-retirement reset invalidates the old lease.",
+    "CPU analyze all saved descendant tensors and pergroup evidence after GPU exit; preserve first failure, no retry or parameter grid"
+  ],
+  "memory_reporting": "Report exact private correction payload highwater and sampled owned/scratch ledgers. GPU allocated/reserved diagnostic peaks include shared compilation caches and checks, not independent deployment capacity. Expected one-group12MiB versus24-layer48MiB is a hypothesis until measured; do not add non-simultaneous highwaters into a peak.",
+  "interpretation": "Numerical differences from nativeP4/atomic have no Q direction. This is one saved scene/state qualification, not independent scene generalization, FPS improvement, compositeQ certification or actual local realtime. Cancellation stress is not claimed as the regular policy.",
+  "storage": "Reuse19 full snapshot on5080. Three derived pre-maintenance CPU states may live in RAM; store their signatures and derivation, not redundant multi-GB snapshots. Save56 descendant RGB/latent tensors and small reports remotely; only source/protocol/summary transfers.",
+  "stop": "Any source/runtime/replay/reference/state invariant failure stops promotion and retains first attempt. No auto regenerated history after a reuse failure; inspect cause. Passing permits performance/Q design, not automatic live60 runs when average work still exceeds budget."
+}

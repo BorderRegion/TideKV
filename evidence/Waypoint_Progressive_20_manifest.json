@@ -1,0 +1,440 @@
+{
+  "sources": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/LICENSE",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/pyproject.toml",
+      "bytes": 973,
+      "sha256": "eef207c5257c9f944a26d1e3c8462c43e957f7af43231fc3a29b85b27383460c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/__init__.py",
+      "bytes": 185,
+      "sha256": "1aeb0b53082c6f6c9e1e6c44705de9ae1abc1a93a71b9b76008675501bdff5fb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae.py",
+      "bytes": 7140,
+      "sha256": "0e8affd3ee1e06b854a168bd1d09ca24aca08fdb3328b490f30a33cf470afa4e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae_nn.py",
+      "bytes": 7327,
+      "sha256": "2e9da3cbef71db0ed9df330cc015dfafd9ed472ade548d96d3a6197c2f0cce45"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/__init__.py",
+      "bytes": 147,
+      "sha256": "52294836fbf58982de7bc055bb67ed130a636f5bbb0f878316a6aa79db8f07fb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py",
+      "bytes": 6127,
+      "sha256": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/base_model.py",
+      "bytes": 2085,
+      "sha256": "a5d01e8b2551fa79b54dd1724d5ad24b224b1cd9c6bf45a266c9bdfcf9d63261"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "bytes": 7603,
+      "sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/nn.py",
+      "bytes": 4012,
+      "sha256": "f10e0482ed7dd713df45bdc280925b9ce05930bed832673c7a0d320daa042477"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/world_model.py",
+      "bytes": 16763,
+      "sha256": "f5945cdb91ca5d0671bab7804a50b50bf1e9b2ef7d19103b0c9c7b97b033905a"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/patch_model.py",
+      "bytes": 8211,
+      "sha256": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/quantize.py",
+      "bytes": 10220,
+      "sha256": "314ee81a85f0e5f37e26f5b20b6bc0d60aeee2be5cd90965fa16ec7130d2f24f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/world_engine.py",
+      "bytes": 8200,
+      "sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/taehv.py",
+      "bytes": 21947,
+      "sha256": "9abeedb3a6ce4904cce5160d54b89809d36c2a4560eaddaf9dad7f7eacb9b2ab"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/LICENSE.taehv",
+      "bytes": 1073,
+      "sha256": "532f9e394518ffddecd294a517d5b41d79d3d3866c3fb95a6cb0e8bcc02370bf"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/pyproject.taehv.toml",
+      "bytes": 836,
+      "sha256": "5b83dbca3699258c5c0829202c6f029c32d06cf7752f7e3c7638597f329c3dcd"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_consumer_deferral_19.py",
+      "bytes": 23293,
+      "sha256": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_waypoint_consumer_deferral_19.py",
+      "bytes": 13256,
+      "sha256": "48de297226e1b2de25945d8e8b052098129213daa9960b2eb4e7ff6ae36abff4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/launch_waypoint_consumer_deferral_19.py",
+      "bytes": 3016,
+      "sha256": "ac5d708c40c3910bfb0862b7d1ed122514264a7ea5cefe234e6c9abd56b73756"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Consumer_Deferral_19_protocol.json",
+      "bytes": 4996,
+      "sha256": "06484902225f983c6d0efc4f8f9f8aeea1d9d6fcd35e351ce17bbeda3cccc9bc"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Research_Next_19_design.json",
+      "bytes": 4804,
+      "sha256": "7379758bc8257a3f81ab37485c66754659420878c1805c0f7a4502b48026f664"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py",
+      "bytes": 2124,
+      "sha256": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py",
+      "bytes": 10975,
+      "sha256": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_confirmation_08.py",
+      "bytes": 17671,
+      "sha256": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_masked_live_04.py",
+      "bytes": 10597,
+      "sha256": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_official_g0_01.py",
+      "bytes": 7355,
+      "sha256": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_02.py",
+      "bytes": 2301,
+      "sha256": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_08.py",
+      "bytes": 6266,
+      "sha256": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_lingbot_continuous_control_01.py",
+      "bytes": 15775,
+      "sha256": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/lingbot_continuous_control_01.py",
+      "bytes": 1235,
+      "sha256": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/dit/model.safetensors",
+      "bytes": 3721694304,
+      "sha256": "b872ad07968bae082a120a29072e61a13565086f042384ad7fdb79a7b0c50994"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/dit/config.yaml",
+      "bytes": 808,
+      "sha256": "5f335e4a0e12aa0c99691214ff509fac69449087ae12c5d2073272de96815feb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/codec/taehv1_5.pth",
+      "bytes": 22785107,
+      "sha256": "806f78a06266ba58bb982d8680add1a249aefcc96237e8a0aa60298617744682"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/crystal_desert_blade.jpg",
+      "bytes": 540177,
+      "sha256": "32923a2bf576b7d87f06f84a98553194945134cf8d999e48e17e759a1f4f9e02"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_confirmation_08/run3.json",
+      "bytes": 603193,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_confirmation_08/run9.json",
+      "bytes": 603101,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_progressive_pool_20.py",
+      "bytes": 3830,
+      "sha256": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/check_waypoint_progressive_pool_20.py",
+      "bytes": 7644,
+      "sha256": "9d62753086cfb502835e64907982f0188441c0943f9924aca92f40a0281aa494"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_progressive_20.py",
+      "bytes": 20942,
+      "sha256": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_waypoint_progressive_20.py",
+      "bytes": 8167,
+      "sha256": "54ecdda168a5945c082f98c0f0d979c92e8cb2270233686cf76b7edc45f613c7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/launch_waypoint_progressive_20.py",
+      "bytes": 2839,
+      "sha256": "968e30bc9c9e7989143f06838842622ffd2e3aa2591c23b71c03492b6922340b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Progressive_Qualification_20_protocol.json",
+      "bytes": 5854,
+      "sha256": "fa18aa502ed99d5cb21fbaf6b7453ab8d715694aac8900a69b2ded8e1d3c2924"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_consumer_deferral_19.py",
+      "bytes": 23293,
+      "sha256": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_waypoint_consumer_deferral_19.py",
+      "bytes": 13256,
+      "sha256": "48de297226e1b2de25945d8e8b052098129213daa9960b2eb4e7ff6ae36abff4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/launch_waypoint_consumer_deferral_19.py",
+      "bytes": 3016,
+      "sha256": "ac5d708c40c3910bfb0862b7d1ed122514264a7ea5cefe234e6c9abd56b73756"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Consumer_Deferral_19_protocol.json",
+      "bytes": 4996,
+      "sha256": "06484902225f983c6d0efc4f8f9f8aeea1d9d6fcd35e351ce17bbeda3cccc9bc"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Research_Next_19_design.json",
+      "bytes": 4804,
+      "sha256": "7379758bc8257a3f81ab37485c66754659420878c1805c0f7a4502b48026f664"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py",
+      "bytes": 2124,
+      "sha256": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py",
+      "bytes": 10975,
+      "sha256": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_confirmation_08.py",
+      "bytes": 17671,
+      "sha256": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_masked_live_04.py",
+      "bytes": 10597,
+      "sha256": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_official_g0_01.py",
+      "bytes": 7355,
+      "sha256": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_02.py",
+      "bytes": 2301,
+      "sha256": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_08.py",
+      "bytes": 6266,
+      "sha256": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_lingbot_continuous_control_01.py",
+      "bytes": 15775,
+      "sha256": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/lingbot_continuous_control_01.py",
+      "bytes": 1235,
+      "sha256": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    }
+  ],
+  "verified_artifacts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_private_progressive.pt",
+      "bytes": 76032839,
+      "sha256": "12f6415bb9c60d3b5ffc22518b3146fb6bcccd25b8c9a23860dbb430787efa35"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_private_progressive.json",
+      "bytes": 44219,
+      "sha256": "9fe468ca7cb549978f6ea25b4580975ed9514dc7812499e4bced8b7286c0f2ee"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_interleaved_progressive.pt",
+      "bytes": 76032991,
+      "sha256": "8065fd5f1d2572fdb7277428c9ddd001320061bdf53cbe9f59b83e8580ef7d74"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_interleaved_progressive.json",
+      "bytes": 44207,
+      "sha256": "1e08ceedbea262580217844e4ebc52de13ade55788c14d11b1db68fe5fb8e4e7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_atomic_interleaved.pt",
+      "bytes": 76032801,
+      "sha256": "2c73a012fcb2f7f26f1e251dfb1e38dc8c53c3e03dbc728a7a0e5d32e413c1b9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_atomic_interleaved.json",
+      "bytes": 42732,
+      "sha256": "76d12bc7ad83356a2d1395fd8596e8077a4c930174df854de0e8aee7e536811b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_native_P4.pt",
+      "bytes": 76032331,
+      "sha256": "6b329a8f1da3aad1af3f498c4c80d9a6710c35c4dbbb2ceb2e15b9f3b004fca6"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_native_P4.json",
+      "bytes": 39611,
+      "sha256": "a0d8cfd8b27a45c527e3217a62704ca818f9e9c78a58a5df4f89b885fa6edee8"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_interleaved_repeat.pt",
+      "bytes": 76032801,
+      "sha256": "c55c9ca0f08a01cb801cd8b7265a0b2b860ddf54ae8acfa73c424495162397bc"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent164_interleaved_repeat.json",
+      "bytes": 44197,
+      "sha256": "0c177661c908ec9a7cb21bf34679d24d376a749b9c52bc1248e69216aec05a45"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_private_progressive.pt",
+      "bytes": 76032839,
+      "sha256": "d329d39cfc9301cdf811fe30a56ca9f00200f78a4027ec1fd085c05847c42fa9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_private_progressive.json",
+      "bytes": 44286,
+      "sha256": "9bf2684ce0d7db0018e732cc31d4f5965a4703b59d66c38b54fc05dd3683b818"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_interleaved_progressive.pt",
+      "bytes": 76032991,
+      "sha256": "f11febf25d95588827bcb39c7ee3ea4ff077ace3f0132e9553ad4ca0de3077bf"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_interleaved_progressive.json",
+      "bytes": 44274,
+      "sha256": "709703c9bfdc1d3c760966f507d61f1229489d9cd09955365f1287b794382c82"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_atomic_interleaved.pt",
+      "bytes": 76032801,
+      "sha256": "c94c80a508c1800b6d9081203d4457bbca464ff06c842cfb89b4ff1866bda9e3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_atomic_interleaved.json",
+      "bytes": 42729,
+      "sha256": "99f0e9d1c1ecbbdc3bd58e149cd2b918a49439a96b16c059980848915da8bc0f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_native_P4.pt",
+      "bytes": 76032331,
+      "sha256": "e55ce7787acada062a2a9d5561e9f7d04f45c51f6b1e48607b1873d599513e7f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_native_P4.json",
+      "bytes": 39608,
+      "sha256": "c66d487671f9c35a01ffc85e76d7b3c1b60aab89398468a2c22b264fcd945a3e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_interleaved_repeat.pt",
+      "bytes": 76032801,
+      "sha256": "d4fd0641e68cb65930f6bf1d9d1c261fd8d0ee96eef71ce822637844c103079d"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent168_interleaved_repeat.json",
+      "bytes": 44264,
+      "sha256": "7af5c9fd4dc6eb9dbfd7e425047008c02dfccbcdec800266e95f902a12789a5b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_private_progressive.pt",
+      "bytes": 76032839,
+      "sha256": "692283e7322ee96241d7d5fe1c5ea2bf972b390f6937063e21c5540c7285bc60"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_private_progressive.json",
+      "bytes": 44240,
+      "sha256": "3e3fdb168a91920fb8ef41a5ae784a66a244f5ee05158ef422a269513d5a1c6b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_interleaved_progressive.pt",
+      "bytes": 76032991,
+      "sha256": "7ba34d0ebba85e979ad589c65f9d9f2d8f3e27f6d57b57b58fef95b4abf21a83"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_interleaved_progressive.json",
+      "bytes": 44502,
+      "sha256": "3a59da0b37005081010133aaf4e081b47c37a8966024626409c2dd4daaf140e3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_private_cancel_after2.pt",
+      "bytes": 50863511,
+      "sha256": "7d982d7087c1824fbc0c722e05952704feee27ab3d58235b88919a77b4a02a01"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_private_cancel_after2.json",
+      "bytes": 41153,
+      "sha256": "76e2078e8426acd96bb5f1cf832e69ad66ed1620565c1626e607f5ad2a957e71"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_interleaved_cancel_after2.pt",
+      "bytes": 50863679,
+      "sha256": "2f432cd2219f28f09f6c810fab780dad114f432c655b3f39e6eb720637d4a644"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/parent165_interleaved_cancel_after2.json",
+      "bytes": 41155,
+      "sha256": "9a62795462c31f44f55cc4b143ad3a4b76e557859946db41155170b0e9359cbe"
+    }
+  ],
+  "run_status": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_progressive_20/status.json",
+    "sha256": "349258f965a7404f898f6617d3daf275c000005235468eaebeea6f866246fc94"
+  }
+}

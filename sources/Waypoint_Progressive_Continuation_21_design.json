@@ -1,0 +1,41 @@
+{
+  "status": "design_only_not_GPU_frozen_or_launched",
+  "question": "Does repeatedly publishing completed correction groups retain acceptable quality and temporal behavior over the existing full control traces, while preserving the same-visible-state reference?",
+  "basis": "progressive20 passed exact execution/reference and lifetime checks; correction payload48to12MiB and sampled private ownership63.397to39.397MiB versus atomicROB; all8 short descendants closer numerically to nativeP4. Short numerical closeness is insufficient for continuous quality.",
+  "candidate_count": 1,
+  "fixed_candidate": "Existing ProgressiveVersionedPool, four6layergroups, P4, fixed completed-group boundaries, same24layerclean; no learned score or futureaction forecast",
+  "proposed_conditions": {
+    "source": "Existing confirmation08 episodes466/467 and first-round ROB actual admitted controls, source ordinals3/9, replayed as supplied inputs",
+    "model": "Same pinned BF16 Waypoint, original attention,1024x512,fourdenoise steps,native60 timeindices,ts_mult1",
+    "history": "Same-engine native136-block common history followed by full243-block existing controls per arm, genuine P4task creation and drainage",
+    "arms": ["native_P4", "atomic_interleaved_P4", "progressive_interleaved_P4", "private_progressive_P4"],
+    "tentative_budget": "Two existing episodes times fourarms:8 offline continuous rollouts, not live performance tests. Freeze exact warmup, order, counts and preservation before launch. No added scene/model download.",
+    "same_policy_control": "Privateprogressive and interleavedprogressive must agree on all RGB/latent/noise/RNG, publication events, ownership and final complete physical state over all243blocks; allmethods share prefix and provided controls."
+  },
+  "reuse_and_storage": [
+    "Inspect existing quality09 source and perframe hashes before generation. Baseline media can be reused only if current same-engine baseline replays match all original pixels/metadata needed for comparison; never assume crossprocess equality.",
+    "If existing media cannot be exactly reused, retain the current matched baselines and document the reason; no rerun solely to force agreement with archived clips.",
+    "Privateprogressive is an execution reference and needs hashes/finalstate, not duplicate reviewmedia. At most six unique final clips across twoepisodes and three visible policies, with existing exactduplicate media reused when possible.",
+    "All output and any reviewpackage stays5080. No FTP or large transfer solely because package exists; necessary later transfers preferIPv6."
+  ],
+  "quality": {
+    "scope": "Within the new batch, compare native versus progressive and atomic versus progressive; show allframes and supplied input timelines. Preserve motion-heavy regions, no selection of only favorable short windows.",
+    "axes": "Image quality, temporal consistency and input-response correctness: larger score means better. Acceptability is a separate explicit response including acceptable, unacceptable and cannot judge.",
+    "composite": "Weights remain adjustable and recorded; no silent merging of ratings from different batches or imputing unknown acceptability. Readiness and pixel proximity alone are not humanQ confidence.",
+    "user_feedback": "review04 remains received; review09 remains separately pending. Avoid asking for duplicate labels on proven-identical baseline media; new policy needs its own evidence."
+  },
+  "analysis": [
+    "First inspect repeated-policy reference equality and all ownership/drainage checks; retain first failure and stop promotion if they disagree.",
+    "Report correction and task-owned lifetime accounting over repeated tasks separately from allocator/board memory; no sum of non-simultaneous highwaters.",
+    "Report numerical trajectory differences descriptively and preserve every condition, then assess within-batch humanQ when available.",
+    "This generation includes diagnostic hashing/capture; do not infer steady FPS or tail-latency improvement from it. New-policy timing requires a separately frozen uninstrumented comparison after the semantic case is established."
+  ],
+  "stop_and_scope": [
+    "No group-size,period,depth,threshold orprecision search after an unfavorable result.",
+    "Unacceptable fastmotion or temporal behavior stops promotion rather than lowering the statedQ standard.",
+    "The known native60 average work deficit and native30 ordinary maintenance slack remain unchanged; do not start live ROB tests at these settings simply because this quality comparison passes.",
+    "Full KV+internalverification information+ROB+adjustableQ+normal-time localrealtime objective remains intact; this stage closes the continuous semantics/quality question only."
+  ],
+  "new_GPU_runs_so_far": 0,
+  "new_downloads_or_media_transfers": 0
+}
