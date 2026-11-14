@@ -1,0 +1,193 @@
+{
+  "status": "frozen_locally_before_GPU; remote_CPU_import_and_execution_pending",
+  "created_utc": "2026-11-14T19:32:58.163666+00:00",
+  "question": "Measure the complete runtime cost and host batch-gap effect of group-completion publication after continuous semantics qualification.",
+  "candidate": "Unchanged ProgressiveVersionedPool20 and maintain21. P4, four6layergroups, singleCUDAstream, full24layerclean per selected parent.",
+  "basis": {
+    "summary21_sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "manifest21_sha256": "b49978351049b244d2dbe8a3078ebaf72dc4b7611d6f1749bd6d9051c31a7fa3",
+    "known_evidence": "Continuous same-visible execution exact;24MiB lower sampled privateownership thanatomicROB; longtrajectory numerical direction mixed; humanreview21 pending."
+  },
+  "engine": {
+    "name": "Pinned original Waypoint",
+    "quant": null,
+    "dtype": "bfloat16",
+    "resolution": [
+      1024,
+      512
+    ],
+    "denoise_steps": 4,
+    "scheduler_sigmas": [
+      1,
+      0.9,
+      0.75,
+      0.3,
+      0
+    ],
+    "inference_fps": 60,
+    "ts_mult": 1,
+    "constructor_seed": 464,
+    "prompt_conditioning": null,
+    "runtime_conditioning_fingerprint_must_match21": true
+  },
+  "source_controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "input_scope": "Replay frozen actual admitted controls at original indices; not future action prediction, new live arrivals or response timing. Only button sets[]/[87] occur in the pinned source and both are prewarmed.",
+  "windows": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "native_P4"
+    },
+    {
+      "ordinal": 1,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "atomic_P4"
+    },
+    {
+      "ordinal": 2,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "private_progressive_P4"
+    },
+    {
+      "ordinal": 3,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "progressive_P4"
+    },
+    {
+      "ordinal": 4,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "progressive_P4"
+    },
+    {
+      "ordinal": 5,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "private_progressive_P4"
+    },
+    {
+      "ordinal": 6,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "atomic_P4"
+    },
+    {
+      "ordinal": 7,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "native_P4"
+    },
+    {
+      "ordinal": 8,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "progressive_P4"
+    },
+    {
+      "ordinal": 9,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "private_progressive_P4"
+    },
+    {
+      "ordinal": 10,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "atomic_P4"
+    },
+    {
+      "ordinal": 11,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "native_P4"
+    },
+    {
+      "ordinal": 12,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "native_P4"
+    },
+    {
+      "ordinal": 13,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "atomic_P4"
+    },
+    {
+      "ordinal": 14,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "private_progressive_P4"
+    },
+    {
+      "ordinal": 15,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "progressive_P4"
+    }
+  ],
+  "warmup": {
+    "order": [
+      "native_P4",
+      "atomic_P4",
+      "private_progressive_P4",
+      "progressive_P4"
+    ],
+    "generated_blocks_per_arm": 11,
+    "reset_and_seed_each_arm": 464,
+    "input": "At odd indices buttons[87],mouse_dx+1; at even indices buttons[],mouse_dx-1. Indices1..11; maintenance parents4/8 drain7/11. Exactly once perarm."
+  },
+  "prefix": "For each episode reset/newpool, seed itsRNG, append existingseed. Generate neutral nativeclean1..136 then supplied provisional137..139. Snapshot full mutablephysical/decoder/RNG/ownership state inCPU RAM and restore in place before everywindow. Verify complete restoration outside timing.",
+  "budget": {
+    "engines": 1,
+    "encoded_seed_blocks": 6,
+    "warmup_generated_blocks": 44,
+    "common_prefix_generated_blocks": 278,
+    "windows": 16,
+    "blocks_per_window": 64,
+    "timed_generated_blocks": 1024,
+    "total_generated_blocks": 1346,
+    "full_clean_equivalents_per_window": 16,
+    "maximum_unique_raw_output_files": 6,
+    "new_live_runs": 0,
+    "new_models_or_downloads": 0
+  },
+  "timing": {
+    "window": "140..203 inclusive, exactly16full P4tasks including last parent200 drained203. No work postponed beyond measurement.",
+    "start": "After fullrestore audit,gc,graphcount andCUDA sync. perf_counter_ns immediately beforeloop.",
+    "per_block": "Mark cudagraphstep; create actualrandomnoise andCtrlInput; prep; denoise/clone; streamingdecode; requiredblockingCPUrgbcopy; hostreadytimestamp; actualunchangedmaintenance; retainreferences andminimalrow.",
+    "end": "CUDA synchronize after all64blocks and finalmaintenance, then perf_counter_ns. Noextra perblock synchronize.",
+    "excluded": "All hashes,finite scans,fullstate signatures,JSON writes,encoding,CPU analysis andmodel warmup are outside timedwindow. No CUDAprofiler or perlayer event grid.",
+    "retained_diagnostics": "Each block keeps the alreadycreated noise andclean references until postwindowaudit; no additionalGPUcopy. For the fixedshape these sum16MiB perwindow, equalallarms. CPUrgb output is already required. Recordactualretainedbytes; allocatorpeaks are not minimumdeploymentVRAM.",
+    "statistics": "Completewindow elapsed/64,offline256frames/elapsed; firsthostlatency,63interiorhostgaps mean/median/P95/max,finalhost-to-drainedtime. Firsthostlatency is not a steadygap. All four matchedepisode/order comparisons for eachreference retained."
+  },
+  "correctness": [
+    "Pin all usedofficialsource/assets and unchangedpool/helperdependencies fromverified21manifest. Verify actualimportedofficialenginefile and initializedconditioning. No upstreamcodechange.",
+    "Allarms restored to the sameepisode fullstate and supplied inputlist. Postwindowhash every RGB,latent andnoise tensor; compare finalCPU/CUDARNG acrossarms and fullfinalstate/events for repeats/same-visible reference.",
+    "Privateprogressive andprogressive exactoutput/finalstate/eventequality perrepeat; samearmrepeatexact. 256samevisible blockcomparisons and512repeat blockcomparisons. No equality requirement between differentvisible policies.",
+    "Anynewgraph in timing, failedidentity,nonfiniteoutput,missingtask orbadorder preservesattempt andstopsqualification. Noautomaticretry.",
+    "Record equality to21 prefix136/fullstate,first3rows andtimedoutputrows. Crossprocessmismatch staysreported; noqualitybridge assumed and noextra reviewpackage generatedsolelytoforce one.",
+    "After terminalmodel/sampler, independentCPUanalyzer rehashes6unique rawfiles/384blocks, maps all1024timedrows tothose artifacts andverifies completecost accounting."
+  ],
+  "storage": "RawRGB/latent/noise are savedonce pertrajectory andvisiblepolicy aftertiming (6files maximum); repeats andsamevisiblepolicy shareonly afterexactcheck. No newreviewvideos. Partialfailure outputs retained. All large data stays5080.",
+  "interpretation": "Relative toatomicROB,measurewholeimplementation+visibilitychange. Privateprogressive provides same-visible executionplacement control. NativeP4 remainspracticalbaseline. NoexpectedlargeFPSclaim fromequalarithmeticwork. Read allorders,tailmetrics andcosts together.",
+  "stop": "One finite trial, no parametergrid ornegative-result rescue. Reflect afterresults beforefurtherGPUwork. PendinghumanQ doesnotpreventcostmeasurement; it preventsjointQ/performanceacceptance claims.",
+  "full_goal": "KVlifecycle/value+internalverificationinformation+ROB+adjustablecompositeQ+normal-time localrealtime+correctvisibleinputresponse andactualpresentation remainrequired.",
+  "live_entry_rule": "The measurednative60 meanworkdeficit andnative30 ordinarymaintenance slack remainvalid. This offlinebenchmark doesnotauthorize a newlive60trial justbyrenamingservice throughput.",
+  "traffic": "Existingremoteenvironment/modelonly; smallsource/protocol/report transfers. Necessarylarge transfer mustpreferIPv6."
+}

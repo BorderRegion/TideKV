@@ -1,0 +1,24 @@
+{
+  "status": "passed_cost22_CPU_contract",
+  "windows": 16,
+  "timed_blocks": 1024,
+  "tasks_per_window": 16,
+  "host_gaps_per_window": 63,
+  "injected_faults_rejected": [
+    "missing_terminal_sync",
+    "end_before_final_host",
+    "partial_window",
+    "new_compilation",
+    "omitted_clean_unit",
+    "undrained_task",
+    "bad_input_sequence",
+    "bad_noise_sequence",
+    "repeat_state_changed",
+    "same_visibility_changed",
+    "missing_publication",
+    "wrong_frozen_order"
+  ],
+  "schedule_source_sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+  "measurement_source_sha256": "875b0cd521d9dcf76cff2ab6bed16d01e3cb05ea9d47d8c0cff17937cfaf7f02",
+  "GPU_executed": false
+}

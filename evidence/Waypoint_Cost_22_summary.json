@@ -1,0 +1,700 @@
+{
+  "status": "completed_cost22_analysis",
+  "protocol_sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+  "checks": {
+    "timed_windows": 16,
+    "timed_blocks": 1024,
+    "common_prefix_blocks": 278,
+    "warmup_blocks": 44,
+    "total_generated_blocks": 1346,
+    "same_arm_repeat_block_comparisons": 512,
+    "same_visibility_block_comparisons": 256,
+    "unique_raw_output_blocks_verified": 384,
+    "all_tasks_drained": true,
+    "new_graphs": 0,
+    "CUDA_initialized": false
+  },
+  "metrics": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "native_P4",
+      "window_ms": 6656.708014,
+      "mean_complete_block_ms": 104.01106271875,
+      "offline_service_fps": 38.45744765454572,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.10251966666667,
+        "median": 98.623251,
+        "p95": 120.9623708,
+        "minimum": 97.651763,
+        "maximum": 121.134162
+      },
+      "first_host_latency_ms": 98.058691,
+      "final_host_to_drained_ms": 0.190584,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 1,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "atomic_P4",
+      "window_ms": 6691.429903,
+      "mean_complete_block_ms": 104.553592234375,
+      "offline_service_fps": 38.257891618236386,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.55060434920635,
+        "median": 104.613404,
+        "p95": 104.813824,
+        "minimum": 103.803876,
+        "maximum": 104.841039
+      },
+      "first_host_latency_ms": 98.095111,
+      "final_host_to_drained_ms": 6.646718,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 2,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "private_progressive_P4",
+      "window_ms": 6664.435869,
+      "mean_complete_block_ms": 104.131810453125,
+      "offline_service_fps": 38.412853695659145,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.22283971428571,
+        "median": 98.59653,
+        "p95": 122.5005942,
+        "minimum": 97.309308,
+        "maximum": 122.552104
+      },
+      "first_host_latency_ms": 98.140217,
+      "final_host_to_drained_ms": 0.25675,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 3,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "progressive_P4",
+      "window_ms": 6673.20189,
+      "mean_complete_block_ms": 104.26877953125,
+      "offline_service_fps": 38.36239397816271,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.26304053968254,
+        "median": 104.090425,
+        "p95": 104.80483659999999,
+        "minimum": 103.293631,
+        "maximum": 104.873572
+      },
+      "first_host_latency_ms": 98.102555,
+      "final_host_to_drained_ms": 6.527781,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 4,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "progressive_P4",
+      "window_ms": 6666.130571,
+      "mean_complete_block_ms": 104.158290171875,
+      "offline_service_fps": 38.40308815937233,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.14980753968254,
+        "median": 104.020691,
+        "p95": 104.8127408,
+        "minimum": 103.363274,
+        "maximum": 104.915853
+      },
+      "first_host_latency_ms": 98.154595,
+      "final_host_to_drained_ms": 6.538101,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 5,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "private_progressive_P4",
+      "window_ms": 6657.156041,
+      "mean_complete_block_ms": 104.018063140625,
+      "offline_service_fps": 38.454859466016835,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.10707423809524,
+        "median": 97.971634,
+        "p95": 122.43083519999999,
+        "minimum": 97.331731,
+        "maximum": 122.553086
+      },
+      "first_host_latency_ms": 98.149155,
+      "final_host_to_drained_ms": 0.261209,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 6,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "atomic_P4",
+      "window_ms": 6660.954213,
+      "mean_complete_block_ms": 104.077409578125,
+      "offline_service_fps": 38.43293195145703,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.06648153968254,
+        "median": 103.977127,
+        "p95": 104.7270329,
+        "minimum": 103.4661,
+        "maximum": 104.796374
+      },
+      "first_host_latency_ms": 98.120179,
+      "final_host_to_drained_ms": 6.645697,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 7,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "native_P4",
+      "window_ms": 6632.06675,
+      "mean_complete_block_ms": 103.62604296875,
+      "offline_service_fps": 38.60033525748214,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 103.70973387301588,
+        "median": 97.986463,
+        "p95": 120.82788479999999,
+        "minimum": 97.272238,
+        "maximum": 120.985428
+      },
+      "first_host_latency_ms": 98.164104,
+      "final_host_to_drained_ms": 0.189412,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 8,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "progressive_P4",
+      "window_ms": 6689.350848,
+      "mean_complete_block_ms": 104.521107,
+      "offline_service_fps": 38.26978219815448,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.51486984126984,
+        "median": 104.691423,
+        "p95": 104.85949000000001,
+        "minimum": 103.460439,
+        "maximum": 104.901014
+      },
+      "first_host_latency_ms": 98.204169,
+      "final_host_to_drained_ms": 6.709879,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 9,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "private_progressive_P4",
+      "window_ms": 6662.686205,
+      "mean_complete_block_ms": 104.104471953125,
+      "offline_service_fps": 38.4229411566592,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.19500076190477,
+        "median": 98.090502,
+        "p95": 122.4934548,
+        "minimum": 97.336781,
+        "maximum": 122.635914
+      },
+      "first_host_latency_ms": 98.141891,
+      "final_host_to_drained_ms": 0.259266,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 10,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "atomic_P4",
+      "window_ms": 6664.625543,
+      "mean_complete_block_ms": 104.134774109375,
+      "offline_service_fps": 38.411760473006964,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.12405496825397,
+        "median": 104.034748,
+        "p95": 104.7743347,
+        "minimum": 103.477172,
+        "maximum": 104.845177
+      },
+      "first_host_latency_ms": 98.156989,
+      "final_host_to_drained_ms": 6.653091,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 11,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "native_P4",
+      "window_ms": 6636.424942,
+      "mean_complete_block_ms": 103.69413971875,
+      "offline_service_fps": 38.57498611637278,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 103.77871960317461,
+        "median": 98.072608,
+        "p95": 120.8926637,
+        "minimum": 97.261838,
+        "maximum": 120.974146
+      },
+      "first_host_latency_ms": 98.175975,
+      "final_host_to_drained_ms": 0.189632,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 12,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "native_P4",
+      "window_ms": 6635.695938,
+      "mean_complete_block_ms": 103.68274903125,
+      "offline_service_fps": 38.57922400180959,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 103.76711119047619,
+        "median": 98.031178,
+        "p95": 120.8823807,
+        "minimum": 97.27348,
+        "maximum": 121.052306
+      },
+      "first_host_latency_ms": 98.176627,
+      "final_host_to_drained_ms": 0.191306,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 13,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "atomic_P4",
+      "window_ms": 6665.02673,
+      "mean_complete_block_ms": 104.14104265625,
+      "offline_service_fps": 38.40944835940665,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.13042523809524,
+        "median": 104.007175,
+        "p95": 104.7719754,
+        "minimum": 103.468976,
+        "maximum": 104.944096
+      },
+      "first_host_latency_ms": 98.145287,
+      "final_host_to_drained_ms": 6.664653,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 14,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "private_progressive_P4",
+      "window_ms": 6662.350272,
+      "mean_complete_block_ms": 104.099223,
+      "offline_service_fps": 38.42487854112033,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.18909247619048,
+        "median": 98.090252,
+        "p95": 122.4839632,
+        "minimum": 97.340017,
+        "maximum": 122.622578
+      },
+      "first_host_latency_ms": 98.174703,
+      "final_host_to_drained_ms": 0.262743,
+      "retained_diagnostic_GPU_bytes": 16777216
+    },
+    {
+      "ordinal": 15,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "progressive_P4",
+      "window_ms": 6664.260375,
+      "mean_complete_block_ms": 104.129068359375,
+      "offline_service_fps": 38.41386524457337,
+      "host_batch_gap_ms": {
+        "n": 63,
+        "mean": 104.12041292063492,
+        "median": 104.024638,
+        "p95": 104.7775302,
+        "minimum": 103.363895,
+        "maximum": 104.821622
+      },
+      "first_host_latency_ms": 98.157721,
+      "final_host_to_drained_ms": 6.51664,
+      "retained_diagnostic_GPU_bytes": 16777216
+    }
+  ],
+  "comparisons": [
+    {
+      "episode": 466,
+      "repeat": 0,
+      "reference": "native_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 0,
+      "candidate_ordinal": 3,
+      "offline_fps_gain_percent": -0.24716584739803427,
+      "mean_complete_block_ms_saved": -0.2577168125000071,
+      "host_gap_p95_reduction_percent": 13.357488029657583,
+      "host_gap_max_reduction_percent": 13.42362033263581
+    },
+    {
+      "episode": 466,
+      "repeat": 0,
+      "reference": "atomic_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 1,
+      "candidate_ordinal": 3,
+      "offline_fps_gain_percent": 0.27315242818166663,
+      "mean_complete_block_ms_saved": 0.28481270312499873,
+      "host_gap_p95_reduction_percent": 0.00857463229279043,
+      "host_gap_max_reduction_percent": -0.031030787476260535
+    },
+    {
+      "episode": 466,
+      "repeat": 0,
+      "reference": "private_progressive_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 2,
+      "candidate_ordinal": 3,
+      "offline_fps_gain_percent": -0.1313615434464288,
+      "mean_complete_block_ms_saved": -0.1369690781250057,
+      "host_gap_p95_reduction_percent": 14.445446338904377,
+      "host_gap_max_reduction_percent": 14.425319046338036
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "reference": "native_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 7,
+      "candidate_ordinal": 4,
+      "offline_fps_gain_percent": -0.5109984066047124,
+      "mean_complete_block_ms_saved": -0.5322472031249958,
+      "host_gap_p95_reduction_percent": 13.254509939083192,
+      "host_gap_max_reduction_percent": 13.28224007274661
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "reference": "atomic_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 6,
+      "candidate_ordinal": 4,
+      "offline_fps_gain_percent": -0.07765161430408618,
+      "mean_complete_block_ms_saved": -0.08088059374999546,
+      "host_gap_p95_reduction_percent": -0.08183932803849103,
+      "host_gap_max_reduction_percent": -0.11401062406988238
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "reference": "private_progressive_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 5,
+      "candidate_ordinal": 4,
+      "offline_fps_gain_percent": -0.13462877608551027,
+      "mean_complete_block_ms_saved": -0.14022703124999225,
+      "host_gap_p95_reduction_percent": 14.390242761326844,
+      "host_gap_max_reduction_percent": 14.391504592548564
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "reference": "native_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 11,
+      "candidate_ordinal": 8,
+      "offline_fps_gain_percent": -0.7911964434609398,
+      "mean_complete_block_ms_saved": -0.8269672812500062,
+      "host_gap_p95_reduction_percent": 13.262321475343574,
+      "host_gap_max_reduction_percent": 13.286419066764898
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "reference": "atomic_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 10,
+      "candidate_ordinal": 8,
+      "offline_fps_gain_percent": -0.36962188950505626,
+      "mean_complete_block_ms_saved": -0.386332890624999,
+      "host_gap_p95_reduction_percent": -0.0812749613193331,
+      "host_gap_max_reduction_percent": -0.053256622381403496
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "reference": "private_progressive_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 9,
+      "candidate_ordinal": 8,
+      "offline_fps_gain_percent": -0.3986133125006064,
+      "mean_complete_block_ms_saved": -0.4166350468750011,
+      "host_gap_p95_reduction_percent": 14.395842478924015,
+      "host_gap_max_reduction_percent": 14.461424407861468
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "reference": "native_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 12,
+      "candidate_ordinal": 15,
+      "offline_fps_gain_percent": -0.4286212631660624,
+      "mean_complete_block_ms_saved": -0.44631932812499997,
+      "host_gap_p95_reduction_percent": 13.322744312893898,
+      "host_gap_max_reduction_percent": 13.407992409496106
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "reference": "atomic_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 13,
+      "candidate_ordinal": 15,
+      "offline_fps_gain_percent": 0.011499475663856451,
+      "mean_complete_block_ms_saved": 0.011974296874996071,
+      "host_gap_p95_reduction_percent": -0.005301799435186716,
+      "host_gap_max_reduction_percent": 0.11670404021584257
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "reference": "private_progressive_P4",
+      "candidate": "progressive_P4",
+      "reference_ordinal": 14,
+      "candidate_ordinal": 15,
+      "offline_fps_gain_percent": -0.028661890330183848,
+      "mean_complete_block_ms_saved": -0.029845359375002545,
+      "host_gap_p95_reduction_percent": 14.456123509889828,
+      "host_gap_max_reduction_percent": 14.516866543125529
+    }
+  ],
+  "observed_directions": [
+    {
+      "reference": "native_P4",
+      "all_four_offline_fps_gains_positive": false,
+      "all_four_p95_gap_reductions_positive": true,
+      "all_four_max_gap_reductions_positive": true,
+      "independent_scenes": 1,
+      "control_RNG_trajectories": 2,
+      "technical_repeats_per_trajectory": 2
+    },
+    {
+      "reference": "atomic_P4",
+      "all_four_offline_fps_gains_positive": false,
+      "all_four_p95_gap_reductions_positive": false,
+      "all_four_max_gap_reductions_positive": false,
+      "independent_scenes": 1,
+      "control_RNG_trajectories": 2,
+      "technical_repeats_per_trajectory": 2
+    },
+    {
+      "reference": "private_progressive_P4",
+      "all_four_offline_fps_gains_positive": false,
+      "all_four_p95_gap_reductions_positive": true,
+      "all_four_max_gap_reductions_positive": true,
+      "independent_scenes": 1,
+      "control_RNG_trajectories": 2,
+      "technical_repeats_per_trajectory": 2
+    }
+  ],
+  "bridges21": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "arm": "native_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 64,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 1,
+      "episode": 466,
+      "arm": "atomic_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 4,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 2,
+      "episode": 466,
+      "arm": "private_progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 3,
+      "episode": 466,
+      "arm": "progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 4,
+      "episode": 466,
+      "arm": "progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 5,
+      "episode": 466,
+      "arm": "private_progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 6,
+      "episode": 466,
+      "arm": "atomic_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 4,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 7,
+      "episode": 466,
+      "arm": "native_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 64,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 8,
+      "episode": 467,
+      "arm": "progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 9,
+      "episode": 467,
+      "arm": "private_progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 10,
+      "episode": 467,
+      "arm": "atomic_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 4,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 11,
+      "episode": 467,
+      "arm": "native_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 64,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 12,
+      "episode": 467,
+      "arm": "native_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 64,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 13,
+      "episode": 467,
+      "arm": "atomic_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 4,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 14,
+      "episode": 467,
+      "arm": "private_progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    },
+    {
+      "ordinal": 15,
+      "episode": 467,
+      "arm": "progressive_P4",
+      "prefix": {
+        "prefix136_state_exact": true,
+        "first3_rows_exact": true
+      },
+      "matching_output_blocks": 2,
+      "output_blocks": 64
+    }
+  ],
+  "decision": "Reflect on all fixed comparisons; humanQ and actual local presentation remain open. No automatic live60 or parameter grid.",
+  "scope": [
+    "Unpaced complete-window service throughput and host batch gaps; not displayFPS or input-response latency.",
+    "All methods retain the same small noise/latent references for post-window audit; this is documented measurement storage, not production VRAM minimum.",
+    "First host latency and final maintenance drain are separate;63 interior host gaps per window. Terminal work is included in throughput.",
+    "Constructor compilation and CPU verification are outside timing; any new timed graph rejects the trial.",
+    "Human review21 is a separate batch; exact crossprocess bridge is reported, never assumed."
+  ]
+}

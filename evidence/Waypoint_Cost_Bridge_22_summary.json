@@ -1,0 +1,167 @@
+{
+  "status": "completed_existing_cost22_bridge_audit",
+  "new_GPU_runs": 0,
+  "compared_block_pairs": 384,
+  "raw_block_versions_hashchecked": 768,
+  "CUDA_initialized": false,
+  "conditions": [
+    {
+      "episode": 466,
+      "arm": "native_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 64,
+      "latent_exact_blocks": 64,
+      "first_RGB_difference": null,
+      "first_latent_difference": null,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      }
+    },
+    {
+      "episode": 466,
+      "arm": "atomic_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 4,
+      "latent_exact_blocks": 4,
+      "first_RGB_difference": 144,
+      "first_latent_difference": 144,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 1.6119720502756536,
+        "median": 1.2481498718261719,
+        "p95": 3.0116799235343925,
+        "minimum": 0.0,
+        "maximum": 3.1649258136749268
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.02947202866198495,
+        "median": 0.025029144249856472,
+        "p95": 0.05898690763860941,
+        "minimum": 0.0,
+        "maximum": 0.060280147939920425
+      }
+    },
+    {
+      "episode": 466,
+      "arm": "progressive_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 2,
+      "latent_exact_blocks": 2,
+      "first_RGB_difference": 142,
+      "first_latent_difference": 142,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 1.7598839621059597,
+        "median": 1.762281060218811,
+        "p95": 3.2104877471923823,
+        "minimum": 0.0,
+        "maximum": 3.3586413860321045
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.03140529859956587,
+        "median": 0.03399708867073059,
+        "p95": 0.0670309193432331,
+        "minimum": 0.0,
+        "maximum": 0.06976316124200821
+      }
+    },
+    {
+      "episode": 467,
+      "arm": "native_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 64,
+      "latent_exact_blocks": 64,
+      "first_RGB_difference": null,
+      "first_latent_difference": null,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      }
+    },
+    {
+      "episode": 467,
+      "arm": "atomic_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 4,
+      "latent_exact_blocks": 4,
+      "first_RGB_difference": 144,
+      "first_latent_difference": 144,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 0.9791190610267222,
+        "median": 0.7305052876472473,
+        "p95": 1.9431056916713711,
+        "minimum": 0.0,
+        "maximum": 2.1621131896972656
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.016184789972612634,
+        "median": 0.009523598477244377,
+        "p95": 0.03681832738220691,
+        "minimum": 0.0,
+        "maximum": 0.03925676271319389
+      }
+    },
+    {
+      "episode": 467,
+      "arm": "progressive_P4",
+      "blocks": 64,
+      "all_input_noise_exact": true,
+      "RGB_exact_blocks": 2,
+      "latent_exact_blocks": 2,
+      "first_RGB_difference": 142,
+      "first_latent_difference": 142,
+      "RGB_MAE": {
+        "n": 64,
+        "mean": 1.5680702878162265,
+        "median": 1.3248451352119446,
+        "p95": 3.2236249566078183,
+        "minimum": 0.0,
+        "maximum": 3.7018611431121826
+      },
+      "latent_relative_L2": {
+        "n": 64,
+        "mean": 0.030417800437135156,
+        "median": 0.02383452281355858,
+        "p95": 0.06841753385961052,
+        "minimum": 0.0,
+        "maximum": 0.07841726392507553
+      }
+    }
+  ],
+  "scope": "Numerical comparison of existing tensors; no humanQ, mechanism-cause or crossprocess bitidentity assumption.",
+  "next": "Keep22 cost and21 quality scopes explicit. Investigate the arithmetic origin only with a causal, separately frozen test if required; do not rerun to force hashes."
+}

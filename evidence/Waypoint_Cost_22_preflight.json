@@ -1,0 +1,38 @@
+{
+  "status": "passed_cost22_remote_CPU_import",
+  "protocol_sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+  "source_sha256": {
+    "probe_waypoint_cost_22.py": "a28d33b33cd96f375347d6cf9a25a3d9784eb97be90450130a44319332164c98",
+    "analyze_waypoint_cost_22.py": "49fcb22cc966759307c07e2753c04d699c6d3aea8d8a331178a8031a31ebaa72",
+    "launch_waypoint_cost_22.py": "c5447f6a03c0e4a798d61fbb42fa7afce10965aae15615b156322bfc26252f65",
+    "preflight_waypoint_cost_22.py": "8799cebe388c07621f83f71ea144b0bf310ad72b7daa0920761a6cee69aa8981",
+    "waypoint_cost_metrics_22.py": "875b0cd521d9dcf76cff2ab6bed16d01e3cb05ea9d47d8c0cff17937cfaf7f02",
+    "check_waypoint_cost_22.py": "ea3eb434911844bf4a739de4b415d7d5192e6e7f26caf68f150b4181ff8fce63",
+    "Waypoint_Cost_22_protocol.json": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e"
+  },
+  "contract": {
+    "status": "passed_cost22_CPU_contract",
+    "windows": 16,
+    "timed_blocks": 1024,
+    "tasks_per_window": 16,
+    "host_gaps_per_window": 63,
+    "injected_faults_rejected": [
+      "missing_terminal_sync",
+      "end_before_final_host",
+      "partial_window",
+      "new_compilation",
+      "omitted_clean_unit",
+      "undrained_task",
+      "bad_input_sequence",
+      "bad_noise_sequence",
+      "repeat_state_changed",
+      "same_visibility_changed",
+      "missing_publication",
+      "wrong_frozen_order"
+    ],
+    "schedule_source_sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "measurement_source_sha256": "875b0cd521d9dcf76cff2ab6bed16d01e3cb05ea9d47d8c0cff17937cfaf7f02",
+    "GPU_executed": false
+  },
+  "CUDA_initialized": false
+}

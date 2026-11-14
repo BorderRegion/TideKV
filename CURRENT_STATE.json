@@ -1,14 +1,14 @@
 {
-  "snapshot_utc": "2026-11-14T19:23:03.630411+00:00",
+  "snapshot_utc": "2026-11-14T19:53:54.063863+00:00",
   "goal_status": "active_not_complete",
-  "phase": "continuation21_completed_review21_ready_cost22_design_only",
+  "phase": "cost22_completed_analyzed_realtime_workpoint23_design_only",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "Successful terminal check 2026-11-14T19:06:44.241687+00:00 confirmed model, sampler and analyzer absent; new SSH reconnection unavailable at 2026-11-14T19:22:14.059051+00:00. Do not infer fresh remote process state.",
+  "last_job_check": "2026-11-14T19:53:54.063863+00:00: cost22model/sampler andindependentCPU analyzer exited; supplementalCPU bridge command completed exit0.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Synchronize pending Reflection21 after SSH recovery; inspect and freeze the finite cost22 benchmark before any GPU launch. No automatic rerun of21 or large transfer.",
+  "next_action": "Perform sourceaudit foronecommon three-stepFP8 native60workpoint perdesign23; freezefiniteordinaryqualifications onlyafterreviewingentryrules. Do notrepeatfixedfourstepROBgrids; review21pending.",
   "method_evidence": {
-    "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
+    "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
     "internal_signal": "Actual group completion controls visibility and releases references; no extra forward. Continuous exact same-visible execution established. Calibrated Q confidence or a lifetime predictor is not yet validated.",
     "Q": "review04 verbal feedback received. review21 is the new progressive-policy batch, remote-only and pending; review09 remains separate. Long numerical proximity direction mixed.",
@@ -292,6 +292,132 @@
       ],
       "continuous_numerical_direction": "mixed_across_two_episodes; not_human_Q",
       "new_policy_performance_measured": false
+    },
+    "cost22": {
+      "status": "completed_cost22_analysis",
+      "protocol": "Waypoint_Cost_22_protocol.json",
+      "protocol_sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+      "summary": "Waypoint_Cost_22_summary.json",
+      "manifest": "Waypoint_Cost_22_manifest.json",
+      "conclusion": "Waypoint_Cost_22_conclusion.txt",
+      "receipt": "Waypoint_Cost_22_receipt.json",
+      "bridge_audit": "Waypoint_Cost_Bridge_22_summary.json",
+      "interpretation": "Waypoint_Cost_22_interpretation.json",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_22",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Cost_22",
+      "remote_bridge": "/home/ws/work/kv_video_exp/reports/Waypoint_Cost_Bridge_22",
+      "checks": {
+        "timed_windows": 16,
+        "timed_blocks": 1024,
+        "common_prefix_blocks": 278,
+        "warmup_blocks": 44,
+        "total_generated_blocks": 1346,
+        "same_arm_repeat_block_comparisons": 512,
+        "same_visibility_block_comparisons": 256,
+        "unique_raw_output_blocks_verified": 384,
+        "all_tasks_drained": true,
+        "new_graphs": 0,
+        "CUDA_initialized": false
+      },
+      "paired_ranges": {
+        "native_P4": {
+          "offline_fps_gain_percent": [
+            -0.7911964434609398,
+            -0.24716584739803427
+          ],
+          "mean_complete_block_ms_saved": [
+            -0.8269672812500062,
+            -0.2577168125000071
+          ],
+          "host_gap_p95_reduction_percent": [
+            13.254509939083192,
+            13.357488029657583
+          ],
+          "host_gap_max_reduction_percent": [
+            13.28224007274661,
+            13.42362033263581
+          ]
+        },
+        "atomic_P4": {
+          "offline_fps_gain_percent": [
+            -0.36962188950505626,
+            0.27315242818166663
+          ],
+          "mean_complete_block_ms_saved": [
+            -0.386332890624999,
+            0.28481270312499873
+          ],
+          "host_gap_p95_reduction_percent": [
+            -0.08183932803849103,
+            0.00857463229279043
+          ],
+          "host_gap_max_reduction_percent": [
+            -0.11401062406988238,
+            0.11670404021584257
+          ]
+        },
+        "private_progressive_P4": {
+          "offline_fps_gain_percent": [
+            -0.3986133125006064,
+            -0.028661890330183848
+          ],
+          "mean_complete_block_ms_saved": [
+            -0.4166350468750011,
+            -0.029845359375002545
+          ],
+          "host_gap_p95_reduction_percent": [
+            14.390242761326844,
+            14.456123509889828
+          ],
+          "host_gap_max_reduction_percent": [
+            14.391504592548564,
+            14.516866543125529
+          ]
+        }
+      },
+      "conditional_scheduling_bound": [
+        {
+          "episode": 466,
+          "repeat": 0,
+          "mean_complete_block_ms": 104.26877953125,
+          "max_host_gap_ms": 104.873572,
+          "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.5766872027110792
+        },
+        {
+          "episode": 466,
+          "repeat": 1,
+          "mean_complete_block_ms": 104.158290171875,
+          "max_host_gap_ms": 104.915853,
+          "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.7220670722898337
+        },
+        {
+          "episode": 467,
+          "repeat": 0,
+          "mean_complete_block_ms": 104.521107,
+          "max_host_gap_ms": 104.901014,
+          "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.36215760507329886
+        },
+        {
+          "episode": 467,
+          "repeat": 1,
+          "mean_complete_block_ms": 104.129068359375,
+          "max_host_gap_ms": 104.821622,
+          "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.6606973135991012
+        }
+      ],
+      "all_processes_terminal": true,
+      "new_GPU_attempts": 1,
+      "new_live_runs": 0,
+      "new_Q_labels": 0,
+      "unique_raw_artifact_bytes": 2516938378,
+      "cross21_exact": {
+        "native_all64_per_episode": true,
+        "atomic_first4_per_episode": true,
+        "progressive_first2_per_episode": true,
+        "input_noise_all_exact": true,
+        "causal_arithmetic_origin": "unisolated"
+      },
+      "continuous21_quality_scores_not_transferred": true
     }
   },
   "review09": {
@@ -321,7 +447,7 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "cost22 is a finite offline implementation-cost comparison, not a new live60 qualification. FutureLIVE tests still require meanwork fit and exposed maintenance deadline cost; native60 fails andnative30 ordinaryfits at tested settings.",
+  "next_entry_rule": "design23 proposesonecommon three-stepFP8 policy underunchangedQrequirements,notastepgrid. Sourceaudit beforefreeze; native60meanmustfit andordinarymaintenancemustexpose deadlines beforeanyROBpromotion.",
   "full_goal_open_items": [
     "Acceptable adjustable compositeQ at the tested configuration",
     "Independent value of internal speculation/verification information",
@@ -348,28 +474,22 @@
   "source_of_truth": "Latest user instructions plus current measured remote artifacts. Repository is a dated memory snapshot, not proof a process is still running.",
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
   "remote_snapshot_sync": {
-    "status": "pending_remote_snapshot_only",
-    "updated_utc": "2026-11-14T19:23:03.630411+00:00",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_21",
-    "last_verified_remote_snapshot": "Research_Reflection_20",
-    "reason": "SSH TCP connects but the server sends banner \"Not allowed at this time\" and closes before key exchange/authentication. No new job or remote mutation was attempted after that denial.",
-    "new_experiments_started": 0,
-    "media_or_raw_tensor_transfer_bytes": 0,
-    "next": "Verify remote state and base file hashes before applying the prepared delta; do not overwrite existing evidence."
+    "status": "archived_verified",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_22",
+    "receipt": "evidence/Research_Reflection_22_receipt.json"
   },
   "remote_access": {
-    "status": "server_denied_before_key_exchange",
-    "last_attempt_utc": "2026-11-14T19:23:03.630411+00:00",
-    "attempts_this_checkpoint": 3,
-    "last_successful_stage21_terminal_check_utc": "2026-11-14T19:06:44.241687+00:00",
-    "observation": "SSH TCP connects but the server sends banner \"Not allowed at this time\" and closes before key exchange/authentication. No new job or remote mutation was attempted after that denial."
+    "status": "recovered_authenticated",
+    "last_check_utc": "2026-11-14T19:35:09.169918+00:00",
+    "observation": "Authenticated existingkey; verified21 model/sampler/analyzer absent andterminalsuccess; GPUidle; no22attempt exists.",
+    "consecutive_goal_turns_same_condition": 0
   },
   "next_existing_evidence_audit18": {
     "status": "completed",
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress: continuation21 completed and CPU-verified; review21 built remote-only; checkpoint and cost22 design prepared",
+  "last_turn_classification": "progress: implemented/froze/completed16costwindows; independentCPUandcross-batch audits passed; interpretedtailbenefit andconditionalremainingroom",
   "previous_goal_turn_classification": "progress: verified972old rawblocks and allmedia; implemented and checked equal-work schedule; froze and launched8continuousrollouts",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -541,5 +661,131 @@
     "UI_check": "Waypoint_Review_21_UI_check.json",
     "exported_labels_filename": "waypoint_continuation_review_21_labels.json",
     "quality_scope": "Within batch21 only; preserve review04 verbal feedback and separate review09."
+  },
+  "cost22": {
+    "status": "completed_cost22_analysis",
+    "protocol": "Waypoint_Cost_22_protocol.json",
+    "protocol_sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+    "summary": "Waypoint_Cost_22_summary.json",
+    "manifest": "Waypoint_Cost_22_manifest.json",
+    "conclusion": "Waypoint_Cost_22_conclusion.txt",
+    "receipt": "Waypoint_Cost_22_receipt.json",
+    "bridge_audit": "Waypoint_Cost_Bridge_22_summary.json",
+    "interpretation": "Waypoint_Cost_22_interpretation.json",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_22",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Cost_22",
+    "remote_bridge": "/home/ws/work/kv_video_exp/reports/Waypoint_Cost_Bridge_22",
+    "checks": {
+      "timed_windows": 16,
+      "timed_blocks": 1024,
+      "common_prefix_blocks": 278,
+      "warmup_blocks": 44,
+      "total_generated_blocks": 1346,
+      "same_arm_repeat_block_comparisons": 512,
+      "same_visibility_block_comparisons": 256,
+      "unique_raw_output_blocks_verified": 384,
+      "all_tasks_drained": true,
+      "new_graphs": 0,
+      "CUDA_initialized": false
+    },
+    "paired_ranges": {
+      "native_P4": {
+        "offline_fps_gain_percent": [
+          -0.7911964434609398,
+          -0.24716584739803427
+        ],
+        "mean_complete_block_ms_saved": [
+          -0.8269672812500062,
+          -0.2577168125000071
+        ],
+        "host_gap_p95_reduction_percent": [
+          13.254509939083192,
+          13.357488029657583
+        ],
+        "host_gap_max_reduction_percent": [
+          13.28224007274661,
+          13.42362033263581
+        ]
+      },
+      "atomic_P4": {
+        "offline_fps_gain_percent": [
+          -0.36962188950505626,
+          0.27315242818166663
+        ],
+        "mean_complete_block_ms_saved": [
+          -0.386332890624999,
+          0.28481270312499873
+        ],
+        "host_gap_p95_reduction_percent": [
+          -0.08183932803849103,
+          0.00857463229279043
+        ],
+        "host_gap_max_reduction_percent": [
+          -0.11401062406988238,
+          0.11670404021584257
+        ]
+      },
+      "private_progressive_P4": {
+        "offline_fps_gain_percent": [
+          -0.3986133125006064,
+          -0.028661890330183848
+        ],
+        "mean_complete_block_ms_saved": [
+          -0.4166350468750011,
+          -0.029845359375002545
+        ],
+        "host_gap_p95_reduction_percent": [
+          14.390242761326844,
+          14.456123509889828
+        ],
+        "host_gap_max_reduction_percent": [
+          14.391504592548564,
+          14.516866543125529
+        ]
+      }
+    },
+    "conditional_scheduling_bound": [
+      {
+        "episode": 466,
+        "repeat": 0,
+        "mean_complete_block_ms": 104.26877953125,
+        "max_host_gap_ms": 104.873572,
+        "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.5766872027110792
+      },
+      {
+        "episode": 466,
+        "repeat": 1,
+        "mean_complete_block_ms": 104.158290171875,
+        "max_host_gap_ms": 104.915853,
+        "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.7220670722898337
+      },
+      {
+        "episode": 467,
+        "repeat": 0,
+        "mean_complete_block_ms": 104.521107,
+        "max_host_gap_ms": 104.901014,
+        "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.36215760507329886
+      },
+      {
+        "episode": 467,
+        "repeat": 1,
+        "mean_complete_block_ms": 104.129068359375,
+        "max_host_gap_ms": 104.821622,
+        "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.6606973135991012
+      }
+    ],
+    "all_processes_terminal": true,
+    "new_GPU_attempts": 1,
+    "new_live_runs": 0,
+    "new_Q_labels": 0,
+    "unique_raw_artifact_bytes": 2516938378,
+    "cross21_exact": {
+      "native_all64_per_episode": true,
+      "atomic_first4_per_episode": true,
+      "progressive_first2_per_episode": true,
+      "input_noise_all_exact": true,
+      "causal_arithmetic_origin": "unisolated"
+    },
+    "continuous21_quality_scores_not_transferred": true
   }
 }

@@ -22,7 +22,9 @@
 
 | continuation21 | 2216块连续对照完成；486个同可见语义块精确一致；两条轨迹的私有持有量均比原子ROB减少24MiB/37.857% | 连续数值距离方向混合；9.364GB原始数据留5080；本轮诊断不测FPS | reports/Waypoint_Continuation_21；runs/waypoint_continuation_21 |
 | review21 | 两组三路盲评、六条972帧视频、完整输入提示、可调Q及独立接受性；归档完整性和表单检查通过 | 83,159,808字节，未传输，等待本批反馈；各批独立 | review_packages/Waypoint_Continuation_Review_21.zip；reports/Waypoint_Continuation_Review_21 |
-| cost22 | 设计：固定四臂、两条轨迹、两轮反序，测完整周期与主机出帧间隔 | 尚未冻结或运行；无参数搜索，不是实时60或实际显示证明 | NEXT_DESIGN.json |
+| cost22 | 16窗口/1024计时块：对普通P4尾间隔−13.3%，吞吐−0.25%至−0.79%；同输出调度尾间隔−14.4% | 相对旧原子ROB无稳定速度增益；完整复核通过；2.517GB原始数据留远端 | reports/Waypoint_Cost_22；runs/waypoint_cost_22 |
+| cost_bridge22 | 384对已有块核验，普通跨批精确，分组RGB平均差1.760/1.568（满量程255） | 无新GPU；不把数值差异直接当Q或已隔离的原因 | reports/Waypoint_Cost_Bridge_22 |
+| workpoint23 | 设计：一个共同三步FP8原生60策略，先审计源码与普通路径机会 | 未冻结/执行，Q要求不降低，所有通用增益共享给强基线 | NEXT_DESIGN.json |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 

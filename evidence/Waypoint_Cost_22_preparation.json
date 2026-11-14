@@ -1,0 +1,70 @@
+{
+  "status": "locally_prepared_frozen_CPU_contract_passed_remote_import_pending",
+  "created_utc": "2026-11-14T19:33:52.909220+00:00",
+  "protocol_sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+  "files": [
+    {
+      "name": "probe_waypoint_cost_22.py",
+      "bytes": 17141,
+      "sha256": "a28d33b33cd96f375347d6cf9a25a3d9784eb97be90450130a44319332164c98"
+    },
+    {
+      "name": "analyze_waypoint_cost_22.py",
+      "bytes": 6272,
+      "sha256": "49fcb22cc966759307c07e2753c04d699c6d3aea8d8a331178a8031a31ebaa72"
+    },
+    {
+      "name": "launch_waypoint_cost_22.py",
+      "bytes": 3169,
+      "sha256": "c5447f6a03c0e4a798d61fbb42fa7afce10965aae15615b156322bfc26252f65"
+    },
+    {
+      "name": "preflight_waypoint_cost_22.py",
+      "bytes": 1503,
+      "sha256": "8799cebe388c07621f83f71ea144b0bf310ad72b7daa0920761a6cee69aa8981"
+    },
+    {
+      "name": "waypoint_cost_metrics_22.py",
+      "bytes": 5736,
+      "sha256": "875b0cd521d9dcf76cff2ab6bed16d01e3cb05ea9d47d8c0cff17937cfaf7f02"
+    },
+    {
+      "name": "check_waypoint_cost_22.py",
+      "bytes": 4729,
+      "sha256": "ea3eb434911844bf4a739de4b415d7d5192e6e7f26caf68f150b4181ff8fce63"
+    },
+    {
+      "name": "Waypoint_Cost_22_protocol.json",
+      "bytes": 8328,
+      "sha256": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e"
+    }
+  ],
+  "CPU_check": {
+    "status": "passed_cost22_CPU_contract",
+    "windows": 16,
+    "timed_blocks": 1024,
+    "tasks_per_window": 16,
+    "host_gaps_per_window": 63,
+    "injected_faults_rejected": [
+      "missing_terminal_sync",
+      "end_before_final_host",
+      "partial_window",
+      "new_compilation",
+      "omitted_clean_unit",
+      "undrained_task",
+      "bad_input_sequence",
+      "bad_noise_sequence",
+      "repeat_state_changed",
+      "same_visibility_changed",
+      "missing_publication",
+      "wrong_frozen_order"
+    ],
+    "schedule_source_sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "measurement_source_sha256": "875b0cd521d9dcf76cff2ab6bed16d01e3cb05ea9d47d8c0cff17937cfaf7f02",
+    "GPU_executed": false
+  },
+  "remote_GPU_attempts": 0,
+  "remote_upload_bytes": 0,
+  "prior_stage21_checkpoint_remote_sync": "pending",
+  "next": "Recover authorizedSSH, inspect actualremote processes and files, syncpendingReflection21, uploadonlysmallbundle, runCUDA-disabledpreflight inexistingTorchPython, thenexact-oncelaunch. Neverrestart21."
+}

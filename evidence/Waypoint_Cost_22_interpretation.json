@@ -1,0 +1,93 @@
+{
+  "status": "posthoc_mechanistic_interpretation_not_new_trial",
+  "paired_ranges": {
+    "native_P4": {
+      "offline_fps_gain_percent": [
+        -0.7911964434609398,
+        -0.24716584739803427
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.8269672812500062,
+        -0.2577168125000071
+      ],
+      "host_gap_p95_reduction_percent": [
+        13.254509939083192,
+        13.357488029657583
+      ],
+      "host_gap_max_reduction_percent": [
+        13.28224007274661,
+        13.42362033263581
+      ]
+    },
+    "atomic_P4": {
+      "offline_fps_gain_percent": [
+        -0.36962188950505626,
+        0.27315242818166663
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.386332890624999,
+        0.28481270312499873
+      ],
+      "host_gap_p95_reduction_percent": [
+        -0.08183932803849103,
+        0.00857463229279043
+      ],
+      "host_gap_max_reduction_percent": [
+        -0.11401062406988238,
+        0.11670404021584257
+      ]
+    },
+    "private_progressive_P4": {
+      "offline_fps_gain_percent": [
+        -0.3986133125006064,
+        -0.028661890330183848
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.4166350468750011,
+        -0.029845359375002545
+      ],
+      "host_gap_p95_reduction_percent": [
+        14.390242761326844,
+        14.456123509889828
+      ],
+      "host_gap_max_reduction_percent": [
+        14.391504592548564,
+        14.516866543125529
+      ]
+    }
+  },
+  "conditional_scheduling_bound": [
+    {
+      "episode": 466,
+      "repeat": 0,
+      "mean_complete_block_ms": 104.26877953125,
+      "max_host_gap_ms": 104.873572,
+      "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.5766872027110792
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "mean_complete_block_ms": 104.158290171875,
+      "max_host_gap_ms": 104.915853,
+      "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.7220670722898337
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "mean_complete_block_ms": 104.521107,
+      "max_host_gap_ms": 104.901014,
+      "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.36215760507329886
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "mean_complete_block_ms": 104.129068359375,
+      "max_host_gap_ms": 104.821622,
+      "remaining_max_gap_reduction_if_mean_is_unchanged_percent": 0.6606973135991012
+    }
+  ],
+  "bound_assumptions": "Same complete meanwork/single stream/steady workload. It is an arithmetic floor for rescheduling only, not a universalhardware, FPS orcrossworkload upperbound. Finitefirst/last edges are separatelyreported.",
+  "unique_raw_artifact_bytes": 2516938378,
+  "unique_raw_artifacts": 6,
+  "new_GPU_runs": 0
+}

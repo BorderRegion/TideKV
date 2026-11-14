@@ -1,0 +1,22 @@
+{
+  "status": "design_only_source_audit_required_not_GPU_frozen_or_executed",
+  "question": "Can one quality-acceptable common generation policy enter the native60 mean budget while leaving maintenance deadlines exposed, so ROB can be evaluated at normal model time?",
+  "basis": "cost22 preserves13.3percent tail-gap reduction withless1percentthroughputcost, butfixedBF16fourstep workpoint runs38FPS. Its maxgap is alreadywithin0.36to0.72percent ofmeanwork. PriorFP8fourstep mean72.6to72.8ms alsoexceeds66.667ms; schedulerdepth cannotfixthis.",
+  "candidate_count": 1,
+  "candidate": "ExistingFP8 model/environment andoriginalattention; a fixedthreeEulerstep schedule [1.0,0.75,0.3,0.0] removesonlythe0.9evaluation. Keep originalcachednoise/condition tables containingallsigmas,weights,resolution,P4andnative60timeindices. Commonpolicy mustbeavailable toallbaselines.",
+  "why_this_one": "The dropped0.9point merges thetwoearly0.1/0.15intervals into0.25; largeststep0.45 isunchanged. cost14 identifiesdenoisingasdominantcost. Roughonequarterdenoise savingcouldmoveaveragework below66.667ms whilefullclean remainsbursty. Thisisahypothesis, notameasuredspeedorqualityclaim.",
+  "first_action": "Read pinnedEulerloop,compiledsigma/cache paths andexistingstep-relatednegativeevidence. Verify thefixedsubset is implementablewithoutreinitializingcachedconditioning,changingweights orleakingconfigurationacrossarms. Designexactstate/compile/correctnesschecks beforefreezing anyGPUprotocol.",
+  "finite_entry_plan": [
+    "After sourceaudit,freeze onlytwoordinarynativeP4 normal-time60qualifications onexistingepisodes466/467, withtheonecommoncandidate. Preservecompletepacing,allwaitsanddrain. NoROBtrial first.",
+    "Useoriginal66.667msfourframe budget. Recordmeanfullwork,fullclean cycles,actualnext-admission delay andhostready gaps; donotshifttargetFPS,injectload orchooseanewdeadline tocreatea win.",
+    "Ifmeanworkstilldoesnotfit,stopcandidate. Ifordinarymaintenancehasnoexposeddeadlinecost,stopROBpromotion atthisworkpoint. Noadjacentstep/precision/resolution/powersearch.",
+    "Ifanaturalopportunityexists,prepare matchedquality evidence usingtheactualwarmedcandidateimplementation anda same-inputfourstepFP8reference. Freezequality-generation/media budget separately; existingreviews do notsupply scores fornewthree-step outputs.",
+    "AnyfurtherROBincrement comparison mustshare thecandidatewithordinaryandprivate references,retaincurrentinputcausality,andseparate generationpolicygain fromROB scheduling/storagegain. HumanQfeedbackcanproceed independently; jointbenefit requiresactualacceptedQ."
+  ],
+  "quality": "Same user-adjustable compositeQ andexplicitacceptability; higherisbetter, noimputation orcrossbatchmerging. Do not lowerQstandard simplytofit60. AshorterEuler schedule is a quality-dependent commonpolicy, neveralreadyaccepted orautomaticallyaROBcontribution.",
+  "scope_change_explained": "Earlierfixed-fourstepnegativequalifications andtheban onprecision/steps/powergrids remainintact. Thisonecandidate reopenscommon generationcost after22 quantitativelyclosedthepure-reschedulingroom,under theuser'sexistingexplicitpermission forcompositeQ tradeoffs. Itdoesnotrewriteoldfourstepresults.",
+  "other_open_work": "review21pending; cross21/22split arithmeticorigin notcausallyisolated. Actualtargetlocalpresentationsession remainsunverified. None may be filledby timingor numericalproxies.",
+  "storage_network": "Existingremoteassets only. Largecompute/raw remain5080; no newdownload. Necessarylaterlarge transfer mustpreferIPv6. No review21/09 media copiedautomatically.",
+  "new_GPU_runs_so_far": 0,
+  "full_goal": "KVlifecycle/value + internalverification information + ROB + adjustablecompositeQ + normal-time localrealtime + correctvisibleinputresponse andactualpresentation."
+}

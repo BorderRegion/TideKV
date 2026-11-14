@@ -1,10 +1,7 @@
 {
-  "status": "pending_remote_snapshot_only",
-  "updated_utc": "2026-11-14T19:23:03.630411+00:00",
+  "status": "resolved",
+  "updated_utc": "2026-11-14T19:35:09.169918+00:00",
+  "receipt": "evidence/Research_Reflection_21_receipt.json",
   "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_21",
-  "last_verified_remote_snapshot": "Research_Reflection_20",
-  "reason": "SSH TCP connects but the server sends banner \"Not allowed at this time\" and closes before key exchange/authentication. No new job or remote mutation was attempted after that denial.",
-  "new_experiments_started": 0,
-  "media_or_raw_tensor_transfer_bytes": 0,
-  "next": "Verify remote state and base file hashes before applying the prepared delta; do not overwrite existing evidence."
+  "note": "Historicalfilename retained. Remote21snapshot applied afterauthenticatedSSH recovery; successfulGPU/CPUterminal state verified."
 }

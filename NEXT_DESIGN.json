@@ -1,41 +1,22 @@
 {
-  "status": "design_only_not_GPU_frozen_or_launched",
-  "question": "What runtime cost does completed-group publication add, and does it preserve the host batch-gap benefit of spreading the same maintenance work?",
-  "basis": "continuous21 established exact same-visible-state execution over486blocks and stable24MiB lower sampled privateownership versusatomicROB. HumanQ is pending; wholetrace proximity to native is mixed. Diagnostic21 timings cannot answer overhead.",
+  "status": "design_only_source_audit_required_not_GPU_frozen_or_executed",
+  "question": "Can one quality-acceptable common generation policy enter the native60 mean budget while leaving maintenance deadlines exposed, so ROB can be evaluated at normal model time?",
+  "basis": "cost22 preserves13.3percent tail-gap reduction withless1percentthroughputcost, butfixedBF16fourstep workpoint runs38FPS. Its maxgap is alreadywithin0.36to0.72percent ofmeanwork. PriorFP8fourstep mean72.6to72.8ms alsoexceeds66.667ms; schedulerdepth cannotfixthis.",
   "candidate_count": 1,
-  "candidate": "Unchanged ProgressiveVersionedPool and maintain21; fixedP4,four6layergroups,full24layerclean. No model/schedule/precision/group-size/period/depth search.",
-  "proposed_finite_budget": {
-    "episodes": [466,467],
-    "arms": ["native_P4","atomic_P4","private_progressive_P4","progressive_P4"],
-    "rounds": 2,
-    "order": "Forward then reverse per episode, with opposite initial direction for the second episode; freeze exact order before launch",
-    "timed_blocks_per_window": 64,
-    "timed_windows": 16,
-    "timed_generated_blocks": 1024,
-    "window": "Proposed140..203 inclusive: exactly16complete P4tasks, no drain outside the measured window",
-    "common_state": "Per episode, one common native136prefix plus provisional137..139 under the existing supplied controls; full mutable-state snapshot reused for everyarm/round",
-    "warmup": "Freeze bounded common warmup using existing11-block precedent for allarms, plus prefix construction. No expanding warmup/reruns to seek favorable results."
-  },
-  "timing_contract": [
-    "Original pinned BF16 model,1024x512,foursteps andnative60 indices remain fixed; this is unpaced offline service characterization, not proof of real-time60 or measured user response.",
-    "All methods pay input preparation, generation, decode, required CPUframecopy and their complete maintenance/publication/ownership work. Generic improvements shared.",
-    "No perblock hashing, finite-tensor scans, encoder, profiler, extra CUDAevent grid or quality calculation inside timed windows. The normal hostcopy supplies the readiness boundary; synchronize before timing and after final drained maintenance.",
-    "Capture minimal monotonic host-ready timestamps and retain required CPU outputs for post-window verification. Report mean complete blockcycle, offline serviceFPS and host batch-gap distribution, including maximum; do not relabel them visible-display or input-response latency.",
-    "Record dynamic compilation count outside windows. Any newgraph or failedstate/identity check invalidates that timing result and preserves it; inspect before deciding any further action, no automatic retry."
+  "candidate": "ExistingFP8 model/environment andoriginalattention; a fixedthreeEulerstep schedule [1.0,0.75,0.3,0.0] removesonlythe0.9evaluation. Keep originalcachednoise/condition tables containingallsigmas,weights,resolution,P4andnative60timeindices. Commonpolicy mustbeavailable toallbaselines.",
+  "why_this_one": "The dropped0.9point merges thetwoearly0.1/0.15intervals into0.25; largeststep0.45 isunchanged. cost14 identifiesdenoisingasdominantcost. Roughonequarterdenoise savingcouldmoveaveragework below66.667ms whilefullclean remainsbursty. Thisisahypothesis, notameasuredspeedorqualityclaim.",
+  "first_action": "Read pinnedEulerloop,compiledsigma/cache paths andexistingstep-relatednegativeevidence. Verify thefixedsubset is implementablewithoutreinitializingcachedconditioning,changingweights orleakingconfigurationacrossarms. Designexactstate/compile/correctnesschecks beforefreezing anyGPUprotocol.",
+  "finite_entry_plan": [
+    "After sourceaudit,freeze onlytwoordinarynativeP4 normal-time60qualifications onexistingepisodes466/467, withtheonecommoncandidate. Preservecompletepacing,allwaitsanddrain. NoROBtrial first.",
+    "Useoriginal66.667msfourframe budget. Recordmeanfullwork,fullclean cycles,actualnext-admission delay andhostready gaps; donotshifttargetFPS,injectload orchooseanewdeadline tocreatea win.",
+    "Ifmeanworkstilldoesnotfit,stopcandidate. Ifordinarymaintenancehasnoexposeddeadlinecost,stopROBpromotion atthisworkpoint. Noadjacentstep/precision/resolution/powersearch.",
+    "Ifanaturalopportunityexists,prepare matchedquality evidence usingtheactualwarmedcandidateimplementation anda same-inputfourstepFP8reference. Freezequality-generation/media budget separately; existingreviews do notsupply scores fornewthree-step outputs.",
+    "AnyfurtherROBincrement comparison mustshare thecandidatewithordinaryandprivate references,retaincurrentinputcausality,andseparate generationpolicygain fromROB scheduling/storagegain. HumanQfeedbackcanproceed independently; jointbenefit requiresactualacceptedQ."
   ],
-  "correctness_and_quality_scope": [
-    "Full commonstate restoration with fixedcacheaddresses; same suppliedcontrols andRNG for everywindow; original sources andassets pinned.",
-    "Check repeatRGB/RNG/fullstate and privateprogressive versus progressive after each window; all16tasks mustdrain. Hashing and verification occur outside timing.",
-    "Record whether outputs/prefix match continuous21; do not assume crossprocess pixel identity. Quality21 evidence stays in its tested scope if exact bridge is absent; no additional review package solely to force a match.",
-    "Humanreview21 can proceed separately. Timing qualification does not fill missing acceptability, calibrated confidence or compositeQ labels."
-  ],
-  "interpretation": [
-    "Progressive versus atomic isolates the full implementation/visibility change; privateprogressive versus progressive isolates execution placement at the same visible semantics; nativeP4 remains the practical baseline.",
-    "Same arithmetic work gives no prior reason for a large throughput gain. A reproducible smalloverhead or regression is still the required cost of the measured storage and publication mechanism; preserve all orders.",
-    "The current meanwork obstruction at native60 and slack at native30 are unchanged. This design does not authorize another live performance comparison at those settings solely by renaming an offline result."
-  ],
-  "stop": "No parameter grid, tail-metric reselection or negative-result rescue. Complete all frozeneligible windows once, preserve failure, reflect before furtherGPUwork.",
-  "storage_and_traffic": "Use existing remote model/environment. Large state and outputs remain5080; only small source/protocol/report traffic. Any necessary later large transfer must preferIPv6.",
+  "quality": "Same user-adjustable compositeQ andexplicitacceptability; higherisbetter, noimputation orcrossbatchmerging. Do not lowerQstandard simplytofit60. AshorterEuler schedule is a quality-dependent commonpolicy, neveralreadyaccepted orautomaticallyaROBcontribution.",
+  "scope_change_explained": "Earlierfixed-fourstepnegativequalifications andtheban onprecision/steps/powergrids remainintact. Thisonecandidate reopenscommon generationcost after22 quantitativelyclosedthepure-reschedulingroom,under theuser'sexistingexplicitpermission forcompositeQ tradeoffs. Itdoesnotrewriteoldfourstepresults.",
+  "other_open_work": "review21pending; cross21/22split arithmeticorigin notcausallyisolated. Actualtargetlocalpresentationsession remainsunverified. None may be filledby timingor numericalproxies.",
+  "storage_network": "Existingremoteassets only. Largecompute/raw remain5080; no newdownload. Necessarylaterlarge transfer mustpreferIPv6. No review21/09 media copiedautomatically.",
   "new_GPU_runs_so_far": 0,
-  "full_goal": "KV+internalverification information+ROB+adjustablecompositeQ+normal-time localrealtime and actual correct presentation remain required; this step measures implementation cost only."
+  "full_goal": "KVlifecycle/value + internalverification information + ROB + adjustablecompositeQ + normal-time localrealtime + correctvisibleinputresponse andactualpresentation."
 }
