@@ -1,12 +1,17 @@
 {
-  "snapshot_utc": "2026-11-14T17:00:52.073871+00:00",
+  "snapshot_utc": "2026-11-14T17:22:06.132569+00:00",
   "goal_status": "active_not_complete",
-  "phase": "attention16_CPU_verified_GPU_operator_pending_gateway_access",
-  "active_GPU_job_at_last_check": null,
-  "last_job_check": "kernel15 PID1887262 absent; completed_kernel15; sampler_pid null; GPU0percent15MiB at check. Recheck before launch.",
+  "phase": "attention17_actualmodel_qualification_running",
+  "active_GPU_job_at_last_check": {
+    "pid": 1889992,
+    "proc_start_ticks": "193497718",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_attention_model_17",
+    "remote_receipt": "/home/ws/work/kv_video_exp/runs/waypoint_attention_model_17.launch.json"
+  },
+  "last_job_check": "PID1889992 start193497718 live; prewarming_packed, frame144, packed_graph_capture. No timedwindow outcome yet. Check remote state again.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Restore/check5080SSH access; syncsmall pendingnotes andoperator16sources; inspect existingreceipts/processes and launch frozen sixcase operator qualification once. Do not rerun completedkernel15. Actualmodel/ROB followups remain conditional.",
+  "next_action": "Observe exactmodel17PID/start andfrozenstatus; preservefailures. Analyze allfourwindows onlyafterterminalprocess. Onlythen decide actualnative60livequalification; noROB fromoperatorchecks.",
   "method_evidence": {
     "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
     "KV_storage": "Sharedcanonicalhistory and visibility-based oldslotbackup reduce versionoverhead.",
@@ -58,7 +63,7 @@
       "denoise_attention_ms_per_block": 39.318357375
     },
     "attention16": {
-      "status": "adapter_implemented_CPU_index_checked_GPU_operator_pending",
+      "status": "completed_GPU_operator_qualification",
       "operator_protocol": "Waypoint_Attention_16_Operator_protocol.json",
       "operator_protocol_sha256": "bbc4ae8124541801e1b60422207bd076f30f32556b9c403cb1ee4273e6cea74a",
       "CPU_index_result": "Waypoint_Attention_16_CPU_Index.json",
@@ -66,11 +71,29 @@
       "native_dimension_masks_checked": 256,
       "rejected_counterexamples": 8,
       "preparation_manifest": "Waypoint_Attention_16_Preparation_manifest.json",
-      "conclusion": "Waypoint_Attention_16_Operator_preparation.txt",
-      "GPU_operator_executed": false,
+      "conclusion": "Waypoint_Attention_16_GPU_conclusion.txt",
+      "GPU_operator_executed": true,
       "model_runs": 0,
       "speedup_measured": false,
-      "remote_access": "SSH gateway returns Not allowed at this time before authentication; user asyncquestion pending."
+      "remote_access": "Recovered: SSH handshake/login succeeded; RTX5080idle/no computeprocess; officialsourceSHA verified.",
+      "operator_terminal": true,
+      "summary": "Waypoint_Attention_Operator_16_summary.json",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Attention_Operator_16",
+      "candidate_reference_relative_L2_range": [
+        0.00230165175,
+        0.00232543913
+      ],
+      "actual_FLASH_dispatch_verified": true,
+      "source_state_unchanged_all_cases": true
+    },
+    "attention17": {
+      "status": "running",
+      "protocol": "Waypoint_Attention_Model_17_protocol.json",
+      "protocol_sha256": "f2404c05f00bb61350a9891513c0a6f3c3b0a7e914465e342ff16434a16c89b8",
+      "timed_windows": 4,
+      "timed_blocks": 64,
+      "new_ROB_runs": 0,
+      "new_live_runs": 0
     }
   },
   "review09": {
@@ -126,17 +149,12 @@
   "source_of_truth": "Latest user instructions plus current measured remote artifacts. Repository is a dated memory snapshot, not proof a process is still running.",
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
   "remote_snapshot_sync": {
-    "status": "pending_ssh_transport_closed_before_remote_command",
-    "last_check_utc": "2026-11-14T16:39:01.583537+00:00",
-    "planned_remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_16",
-    "reason": "SSH control socket expired; fresh transport closed on port22333. No remote archive receipt exists.",
-    "next_action": "After connection returns, inspect destination, then sync only small reflection/state files and verify hashes. Do not rerun completedGPUwork.",
-    "pending_additional_stage": "attention16operator sources/protocol/results"
+    "status": "archived_verified",
+    "receipt": "Research_Reflection_16_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_16"
   },
   "remote_access": {
-    "status": "gateway_rejects_before_SSH_authentication",
-    "banner": "Not allowed at this time",
-    "user_question": "Pending async request to check instance/port access",
-    "task_classification": "progress: completed CPU checks and concrete operator implementation/preparation"
+    "status": "recovered_authenticated",
+    "last_check": "Verified targethost/RTX5080 and exactmodel17 process; previous gatewayblock is historical."
   }
 }

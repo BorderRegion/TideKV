@@ -1,0 +1,50 @@
+{
+  "status": "frozen_before_actualmodel_launch",
+  "purpose": "Measure total cost and numeric trajectory changes of the single qualified packedFLASH common attention path before any live realtime orROB comparison.",
+  "parent_operator_protocol_sha256": "bbc4ae8124541801e1b60422207bd076f30f32556b9c403cb1ee4273e6cea74a",
+  "parent_input_run_sha256": "0605e626f0b6e798531b2557ff95de99cf01b705b96f140faf12d06a99380edf",
+  "fixed": {
+    "model_and_assets": "Same pinnedWaypointFP8 as opportunity12/cost14; source68b316390d576dd9f671f552803526bbf8eb2ed5, model391f92827075edcf4a8b3c8a2ddae010698f8636",
+    "constructor_seed": 464,
+    "rollout_seed": 466,
+    "resolution": [1024, 512],
+    "steps": 4,
+    "native_model_fps": 60,
+    "ts_mult": 1,
+    "policy": "nativeP4 with canonicalBF16KV",
+    "prefix": "Original attention, native136blockclean prefix before every window",
+    "controls": "Actual first16 admitted controls of opportunity12run0, indices137..152, identical acrosswindows. Fixedinputdiagnostic, not interactivebenchmark."
+  },
+  "budget": {
+    "engines": 1,
+    "timed_order": ["native", "packed", "packed", "native"],
+    "blocks_per_window": 16,
+    "timed_blocks": 64,
+    "candidate_prewarm_blocks": 16,
+    "candidate_prewarm_prefix_blocks": 136,
+    "initial_native_prewarm_blocks": 11,
+    "new_ROB_runs": 0,
+    "new_live_input_runs": 0,
+    "profiler_windows": 0
+  },
+  "adapter": "Patch only runtime patch_model.flex_attention binding to a callable route; keep pinned files unchanged. Native prefix/arm explicitly delegates to originalflex. Packedarm consumes originalmaskindices and uses FLASH-only SDPA. Host phase uses current already-known frame; no futureuserinput.",
+  "timing": "Warm original andboth globalwrite phases beforetiming. Fullwindow includes phase selection,RNG/control prep,KVgathers,allfourdenoise steps,clone/finite check,decode,RGB.cpu,P4maintenance,synchronization andcommonjournaling. No perstage profiling. FullKVhashes,tensor comparisons andartifact writes aftertiming.",
+  "retained_diagnostic_state": "Both arms retain16existing clean latent clones inGPU duringtiming andRGB inhostmemory; reportbytes andmeasurepeaks withthisexplicit commoncost. Postwindow CPUcopies/hashes excluded. ReferenceRGB/latent tensors remainCPU; this is not deploymentminimalmemory.",
+  "checks": [
+    "Parent operatorterminal andactualFLASHdispatch passed; frozen source/asset/config fingerprints match",
+    "Exactlysame original136blockprefix RGB/RNG/fullKV acrossallfourwindows",
+    "Eacharm repeats16RGB/latent/RNG/finalfullKV exactly; crossbackend bit equality is not required",
+    "Actual controls/timeindices,RNG and finalnonKVcachemetadata/owners agree acrossarms; alloutputs andKV finite",
+    "No newcompiledgraph duringtimedwindow; no privateROBtasks; allmaintenance drained",
+    "Retain all64timingrows,complete disjointhost ledger andboth reverse-order comparisons",
+    "Report pairedRGB/latent differences descriptively; do not convert PSNR oroperator tolerance into humanQ"
+  ],
+  "decisions": {
+    "failure": "Preserve firstfailedattempt andpartialrows; no backend/grid restart",
+    "no_net_gain": "If packed is not faster in bothfixedorders, stop thisoptimization branch beforelive/ROB tests",
+    "mean_still_too_slow": "If bothpackedwindows exceed66.667ms/4frames, stopROB at thissetting; retain anycommon gain",
+    "mean_fits": "If bothpackedwindows are faster andmeanbudget fits, prepare theplanned twoordinarynative60 livequalifications. Record whether fullmaintenancecycles alreadyfit; no addedload/changeddeadline to forceROB.",
+    "quality": "Any newbackend/FP8 humanquality evidence staysseparate fromreview04/09; no newreview packageuntiltheperformanceworkpoint is worth testing."
+  },
+  "traffic": "Allcompute,RGB/latent tensors andrawlogs stay5080. Onlysmall code/protocol/summaries transferred; no newweights/dependencies/media. IPv6first foranyfuture necessarylarge transfer."
+}

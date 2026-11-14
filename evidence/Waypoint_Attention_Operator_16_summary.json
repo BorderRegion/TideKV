@@ -1,0 +1,205 @@
+{
+  "status": "completed_operator16_analysis",
+  "protocol_sha256": "bbc4ae8124541801e1b60422207bd076f30f32556b9c403cb1ee4273e6cea74a",
+  "cases": [
+    {
+      "ordinal": 0,
+      "name": "local_frozen137",
+      "history": 16,
+      "dilation": 1,
+      "frame": 137,
+      "frozen": true,
+      "selected_tokens": 8192,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 33554432,
+      "logical_gather_read_plus_write_bytes": 67108864,
+      "native_to_reference": {
+        "relative_L2": 0.002297554165124893,
+        "max_abs": 0.00024884194135665894,
+        "rms": 4.097528653801419e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.002304975176230073,
+        "max_abs": 0.00023943930864334106,
+        "rms": 4.1107636207016185e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.003084026277065277,
+        "max_abs": 0.00048828125,
+        "rms": 5.464041169034317e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 267706368
+    },
+    {
+      "ordinal": 1,
+      "name": "global_frozen137",
+      "history": 128,
+      "dilation": 8,
+      "frame": 137,
+      "frozen": true,
+      "selected_tokens": 8704,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 35651584,
+      "logical_gather_read_plus_write_bytes": 71303168,
+      "native_to_reference": {
+        "relative_L2": 0.002321468433365226,
+        "max_abs": 0.00025253742933273315,
+        "rms": 3.9731807191856205e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.0023213045205920935,
+        "max_abs": 0.00025253742933273315,
+        "rms": 3.972900231019594e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.0030848649330437183,
+        "max_abs": 0.00048828125,
+        "rms": 5.2833118388662115e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 901317632
+    },
+    {
+      "ordinal": 2,
+      "name": "global_frozen144",
+      "history": 128,
+      "dilation": 8,
+      "frame": 144,
+      "frozen": true,
+      "selected_tokens": 8192,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 33554432,
+      "logical_gather_read_plus_write_bytes": 67108864,
+      "native_to_reference": {
+        "relative_L2": 0.002318513812497258,
+        "max_abs": 0.0001999884843826294,
+        "rms": 4.116783384233713e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.0023127561435103416,
+        "max_abs": 0.0001999884843826294,
+        "rms": 4.106559936190024e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.003064976306632161,
+        "max_abs": 0.00048828125,
+        "rms": 5.483773202286102e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 1165569024
+    },
+    {
+      "ordinal": 3,
+      "name": "local_clean144",
+      "history": 16,
+      "dilation": 1,
+      "frame": 144,
+      "frozen": false,
+      "selected_tokens": 8192,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 33554432,
+      "logical_gather_read_plus_write_bytes": 67108864,
+      "native_to_reference": {
+        "relative_L2": 0.0022945839446038008,
+        "max_abs": 0.00019768625497817993,
+        "rms": 4.1228973714169115e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.0023016517516225576,
+        "max_abs": 0.00019843503832817078,
+        "rms": 4.135596827836707e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.003055451437830925,
+        "max_abs": 0.00048828125,
+        "rms": 5.488735041581094e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 593702912
+    },
+    {
+      "ordinal": 4,
+      "name": "global_clean145",
+      "history": 128,
+      "dilation": 8,
+      "frame": 145,
+      "frozen": false,
+      "selected_tokens": 8704,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 35651584,
+      "logical_gather_read_plus_write_bytes": 71303168,
+      "native_to_reference": {
+        "relative_L2": 0.00231567258015275,
+        "max_abs": 0.0002442598342895508,
+        "rms": 3.943151023122482e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.002325439127162099,
+        "max_abs": 0.0002442598342895508,
+        "rms": 3.959781679441221e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.0031020226888358593,
+        "max_abs": 0.00048828125,
+        "rms": 5.2885181503370404e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 1173965824
+    },
+    {
+      "ordinal": 5,
+      "name": "global_clean152",
+      "history": 128,
+      "dilation": 8,
+      "frame": 152,
+      "frozen": false,
+      "selected_tokens": 8192,
+      "cold_rejected": true,
+      "gather_output_payload_bytes": 33554432,
+      "logical_gather_read_plus_write_bytes": 67108864,
+      "native_to_reference": {
+        "relative_L2": 0.0022930707782506943,
+        "max_abs": 0.00028217583894729614,
+        "rms": 4.110030204174109e-05
+      },
+      "candidate_to_reference": {
+        "relative_L2": 0.0023061460815370083,
+        "max_abs": 0.0002334117889404297,
+        "rms": 4.1334660636493936e-05
+      },
+      "candidate_to_native": {
+        "relative_L2": 0.0030620109755545855,
+        "max_abs": 0.00048828125,
+        "rms": 5.490145122166723e-05
+      },
+      "repeat_exact": true,
+      "canonical_state_unchanged": true,
+      "diagnostic_peak_allocated_bytes": 1165569024
+    }
+  ],
+  "backend_flags": {
+    "flash": true,
+    "math": false,
+    "efficient": false,
+    "cudnn": false
+  },
+  "actual_flash_forward_names": [
+    "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, true, false, false>(pytorch_flash::Flash_fwd_params)"
+  ],
+  "candidate_reference_relative_L2_range": [
+    0.0023016517516225576,
+    0.002325439127162099
+  ],
+  "source_state_unchanged_all_cases": true,
+  "candidate_repeats_exact_all_cases": true,
+  "raw_trace_bytes": 22719,
+  "next": "Prepare one bounded actualmodel correctness/cost qualification; no speedup orhumanQclaim from thisoperator test.",
+  "actualmodel_runs": 0,
+  "speedup_measured": false
+}
