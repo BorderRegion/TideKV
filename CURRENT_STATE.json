@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-14T20:56:44.182877+00:00",
+  "snapshot_utc": "2026-11-14T21:16:54.161613+00:00",
   "goal_status": "active_not_complete",
-  "phase": "source_audit24_completed_one_minWM_source_question_next",
+  "phase": "minWM_source25_complete_existing_quality_and_scope_next",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-14T20:53:16.940844+00:00: GPU compute list empty; sourceaudit24 launched no model/analyzer.",
+  "last_job_check": "Sourceaudit25 started no GPU; independent synchronous remoteCPU replay completed successfully andmatchedlocalresult.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Research_Next_25_design.json: inspect minWM1.3B AR loop/current-control/cache consumption once. Await existingreview21 independently; no new labels package.",
+  "next_action": "Research_Next_26_design.json: integrateexistingreview21feedback and localrealtime scope; choose furthermechanism comparison only fromconcreteQtarget/opportunity. No newGPU/downloadselected.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
@@ -473,6 +473,18 @@
       "new_GPU_runs": 0,
       "new_model_downloads": 0,
       "new_media_transfers": 0
+    },
+    "minWM_source25": {
+      "status": "completed_bounded_source_and_CPU_audit_no_GPU_promotion",
+      "summary": "MinWM_Source_25_summary.json",
+      "conclusion": "MinWM_Source_25_conclusion.txt",
+      "CPU_result": "MinWM_Source_25_CPU_audit.json",
+      "source_manifest": "MinWM_Source_25_source_manifest.json",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_25",
+      "new_GPU_runs": 0,
+      "model_downloads": 0,
+      "media_transfers": 0,
+      "independent_remote_CPU_replay_exact": true
     }
   },
   "review09": {
@@ -507,7 +519,7 @@
     "Acceptable adjustable compositeQ at the tested configuration",
     "Independent value of internal speculation/verification information",
     "Normal-time realtime at a natural workpoint",
-    "Correct visible inputresponse and actual localpresentation",
+    "Causal input response with endpoint explicitly named; physical display test scope awaiting user clarification, host-ready is not actualvisible",
     "Independent scene/longtrace validation"
   ],
   "do_not_restart": [
@@ -530,7 +542,7 @@
   },
   "source_of_truth": "Latest user instructions plus current measured remote artifacts. Repository is a dated memory snapshot, not proof a process is still running.",
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
-  "remote_snapshot_sync": "Reflection24 archived_verified",
+  "remote_snapshot_sync": "Reflection25 archived_verified",
   "remote_access": {
     "status": "recovered_authenticated",
     "last_check_utc": "2026-11-14T20:53:16.940844+00:00",
@@ -542,8 +554,8 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress: rejected three unsupported5080 deployments using source/capacity evidence; distinguished direct adjacent work; no unnecessaryGPU/download",
-  "previous_goal_turn_classification": "completed_decisive_qualification_reflected_nounnecessary_ROB_grid",
+  "last_turn_classification": "progress: actualARloop CPUcontrol/lifetime audit andsourcecapacity completed; narrowedordinarybaseline fixes; sourcecandidate notpromoted",
+  "previous_goal_turn_classification": "progress: rejected three unsupported5080 deployments using source/capacity evidence; distinguished direct adjacent work; no unnecessaryGPU/download",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
     "protocol": "Waypoint_Consumer_Deferral_19_protocol.json",
@@ -907,5 +919,44 @@
     "next_design": "Research_Next_25_design.json",
     "receipt": "Research_Reflection_24_receipt.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_24"
+  },
+  "minWM_source25": {
+    "status": "completed_bounded_source_and_CPU_audit_no_GPU_promotion",
+    "summary": "MinWM_Source_25_summary.json",
+    "conclusion": "MinWM_Source_25_conclusion.txt",
+    "CPU_result": "MinWM_Source_25_CPU_audit.json",
+    "source_manifest": "MinWM_Source_25_source_manifest.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_25",
+    "new_GPU_runs": 0,
+    "model_downloads": 0,
+    "media_transfers": 0,
+    "independent_remote_CPU_replay_exact": true
+  },
+  "reflection25": {
+    "status": "archived_verified",
+    "conclusion": "MinWM_Source_25_conclusion.txt",
+    "next_design": "Research_Next_26_design.json",
+    "receipt": "Research_Reflection_25_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_25"
+  },
+  "presentation_scope25": {
+    "status": "optional_scope_question_sent_no_answer",
+    "working_interpretation": "Single5080normal-timegeneration andcausalresponse deadlines primary; physicaldisplay supplementary unlessuserrequires. Hostready andactualvisible timingremainseparate.",
+    "readiness": "No intendedwsgraphicalsession; greeter untouched.",
+    "evidence": "Presentation_Scope_25_status.json"
+  },
+  "latest_review_check": {
+    "checked_utc": "2026-11-14T21:13:32.559354+00:00",
+    "host": "ac6",
+    "root": "/home/ubuntu/ftp",
+    "transport": "IPv6SSH",
+    "scope": "Filename,size,mtime only; no video/archive transferred",
+    "new_review21_labels_found": false,
+    "recent_label_files_since_unix1794672000": 0
+  },
+  "blocking_condition_audit": {
+    "condition": "Existingreview21Qfeedback stillpending; no newGPUcandidate selected. Scopequestionoptional andnot a reason to inventphysicaldisplay requirement.",
+    "consecutive_goal_turns_with_no_meaningful_progress": 0,
+    "current_turn_progress": "minWM25sourcecontrol/capacity/ownership qualificationcompleted; independentremoteCPUreplayexact"
   }
 }

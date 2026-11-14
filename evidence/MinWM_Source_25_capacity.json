@@ -1,0 +1,38 @@
+{
+  "status": "source_derived_not_GPU_measurement",
+  "base_dimensions_source": "https://github.com/Wan-Video/Wan2.1/blob/main/wan/configs/wan_t2v_1_3B.py",
+  "checkpoint_dimensions_download_verified": false,
+  "layers": 30,
+  "dim": 1536,
+  "heads": 12,
+  "head_dim": 128,
+  "latent_shape": [
+    16,
+    60,
+    104
+  ],
+  "tokens_per_latent": 1560,
+  "cache_latent_window": 20,
+  "latent_frames_per_block": 4,
+  "bf16_bytes_per_element": 2,
+  "cache_families": [
+    "self_attention",
+    "PRoPE"
+  ],
+  "guidance_branches": 1,
+  "single_cache_GiB": 5.3558349609375,
+  "two_cache_GiB": 10.711669921875,
+  "rolled_clone_payload_GiB_per_full_window_new_block": 8.5693359375,
+  "new_block_two_cache_payload_GiB": 2.142333984375,
+  "steady_RGB_frames_per_block": 16,
+  "export_fps": 16,
+  "steady_block_model_time_seconds": 1,
+  "excluded": [
+    "weights",
+    "cross_attention_cache",
+    "activation",
+    "VAE",
+    "allocator_workspace"
+  ],
+  "note": "Clone payload is internal GPU copy size, not PCIe traffic or measured time saved; official base configuration used because no weights downloaded."
+}

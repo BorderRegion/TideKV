@@ -12,7 +12,7 @@
 4. `NEXT_DESIGN.json`：设计状态，不等于已实现、已批准科学结论或已执行。
 5. `RESULTS_INDEX.md` 与 `evidence/`：结果及适用范围。
 
-当前结论：cost22支持约13.3%的主机长间隔下降，吞吐代价不到0.8%；分组生命周期减少24MiB私有持有量。workpoint23普通播放已经零稳定重复/丢帧，停止该工作点的ROB扩展。最新audit24核查公开源码与部署，未把AlayaWorld、EdenLive或ReWorld晋升为5080实验；下一步仅检查minWM1.3B实际AR循环/当前输入/缓存消费。SpecStream与WorldPager的直接覆盖范围已记录，不能仅靠“本地实时”措辞主张差异。review21仍远端待反馈，无GPU任务。完整目标继续active。
+当前结论：cost22支持约13.3%的主机长间隔下降，吞吐代价不到0.8%；分组生命周期减少24MiB私有持有量。workpoint23普通播放已吸收维护波动。audit24/25完成限定的新模型筛选，尚无晋升到5080新GPU实验的候选。minWM实际外层循环的CPU检查复现解码时缓存引用残留；修复属于普通基线，未宣称GPU性能收益。停止本轮模型扩展，优先已有review21批内Q与接受性。单机生成/响应时限为当前核心理解，物理显示器是否必需已澄清询问，不新增未确认门槛。无GPU任务，完整目标active。
 
 大文件根目录：5080 的 `/home/ws/work/kv_video_exp`。源码与适配器在 `research/`，实验在 `runs/`，分析在 `reports/`，评审包在 `review_packages/`。本地工作区为 `/home/jiu/vedio_kv_exp`。SSH 使用本机已有别名和凭证配置，仓库不保存认证资料。
 

@@ -33,3 +33,6 @@
 
 
 负载审计24已完成：17份公开源文件哈希与配置核查，三个直接5080部署不晋升；ReWorld缓存计算与外部性能分别注明来源，非本机实测。相关工作边界见 `evidence/Workload_Opportunity_24_summary.json`。远端 `reports/Research_Reflection_24`；下一步 `NEXT_DESIGN.json` 限定minWM源码链。
+
+
+minWM审计25：11份功能源码哈希、30层双KV容量计算，真实generate控制流的5块/20前向/5刷新CPU观察器；独立5080 CPU重放完全相同。发现最后cache引用残留，属于普通修复。未晋升新GPU或下载。证据 `evidence/MinWM_Source_25_summary.json`；远端 `reports/Research_Reflection_25`（含冻结loop及上游LICENSE/NOTICE）；已有review21仍待批内反馈。

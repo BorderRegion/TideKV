@@ -1,0 +1,22 @@
+{
+  "status": "completed_bounded_minWM_source_and_CPU_audit",
+  "updated_utc": "2026-11-14T21:15:30.983244+00:00",
+  "source_manifest": "MinWM_Source_25_source_manifest.json",
+  "CPU_result": "MinWM_Source_25_CPU_audit.json",
+  "capacity": "MinWM_Source_25_capacity.json",
+  "conclusion": "MinWM_Source_25_conclusion.txt",
+  "next_design": "Research_Next_26_design.json",
+  "source_files": 11,
+  "causal_outer_loop_checks": 20,
+  "GPU_model_runs": 0,
+  "model_downloads": 0,
+  "media_transfers": 0,
+  "findings": [
+    "Per-block generation andcleanrefresh hooks exist; publicworkflow prebuilds trajectory anddecodes wholeclip afterwards.",
+    "Defaultuseful selfattention+PRoPEcache10.71167GiB beforeweights; strongbaseline mustaddressordinaryrollcopy/T5residency.",
+    "Originalgenerate retains lastcache atdecode throughlocalvariable; CPUdiagnosticclearingreference removesownership; noGPUmemoryclaim.",
+    "Published1.137s firstframe onA800 excludesVAE; cannot infer5080average budget orFPS."
+  ],
+  "decision": "Do not promote toGPU/download now; stop boundedcandidate expansion andprioritize existingQevidence.",
+  "full_goal_status": "active_not_complete"
+}

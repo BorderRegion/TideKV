@@ -1,0 +1,251 @@
+{
+  "status": "CPU_control_and_reference_lifetime_audit_completed",
+  "source_sha256": "924cbeb5c52c47035e4c47be9286fd1005f77c4b62dcda499d1a7a9fe6ed162e",
+  "source_url": "https://github.com/shengshu-ai/minWM/blob/main/minwm/engine/inference/loop.py",
+  "variants": [
+    {
+      "diagnostic_clear_local_cache": false,
+      "generated_blocks": 5,
+      "forward_calls": 20,
+      "refresh_calls": 5,
+      "current_chunk_read_checks": 20,
+      "live_cache_markers_at_decode": 1,
+      "live_cache_markers_after_return": 0,
+      "decode_called_after_blocks": 5,
+      "init_flags": [
+        {
+          "use_local_window": true,
+          "use_prope_cache": true,
+          "num_frames": 20,
+          "frame_seqlen": 1560
+        }
+      ],
+      "events": [
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "refresh",
+          0
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "refresh",
+          1
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "refresh",
+          2
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "refresh",
+          3
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "refresh",
+          4
+        ]
+      ]
+    },
+    {
+      "diagnostic_clear_local_cache": true,
+      "generated_blocks": 5,
+      "forward_calls": 20,
+      "refresh_calls": 5,
+      "current_chunk_read_checks": 20,
+      "live_cache_markers_at_decode": 0,
+      "live_cache_markers_after_return": 0,
+      "decode_called_after_blocks": 5,
+      "init_flags": [
+        {
+          "use_local_window": true,
+          "use_prope_cache": true,
+          "num_frames": 20,
+          "frame_seqlen": 1560
+        }
+      ],
+      "events": [
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "forward",
+          0
+        ],
+        [
+          "refresh",
+          0
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "forward",
+          1
+        ],
+        [
+          "refresh",
+          1
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "forward",
+          2
+        ],
+        [
+          "refresh",
+          2
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "forward",
+          3
+        ],
+        [
+          "refresh",
+          3
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "forward",
+          4
+        ],
+        [
+          "refresh",
+          4
+        ]
+      ]
+    }
+  ],
+  "inference": "At guidance1, branches=None alone leaves the last cache reachable through local cache until generate returns. Clearing that local removes the observed retention.",
+  "scope": "Actual generate control flow with spies. Denoiser, adapter tensor math, memory allocator and VAE replaced; not a GPU memory measurement, model causal proof, speed or quality result.",
+  "GPU_runs": 0,
+  "weights_downloaded": 0
+}
