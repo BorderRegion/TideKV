@@ -20,7 +20,9 @@
 | consumer_deferral19 | 64块同状态对照与CPU原始内容核验通过；晚校正只影响后续读取，首次后继仅部分接近立即轨迹 | 数值因果诊断，不是Q或FPS；5.20GB原始张量留5080 | reports/Waypoint_Consumer_Deferral_19；evidence/Waypoint_Consumer_Deferral_19_conclusion.txt |
 | progressive20 | 64块资格通过，同可见语义24块对比精确一致；对原子ROB私有持有量减少24MiB/37.857%；8个短后继数值更接近nativeP4 | 全部24层校正相同，差异来自发布时机；无新Q/FPS，原始1.014GB留5080 | reports/Waypoint_Progressive_Qualification_20；reports/Waypoint_Progressive_Attribution_20 |
 
-| continuation21 | 设计：两条已有完整轨迹、native/atomic/progressive/private四臂，验证重复策略质量与同语义参考 | 尚未冻结或运行；不扩大分组/周期/深度网格 | NEXT_DESIGN.json |
+| continuation21 | 2216块连续对照完成；486个同可见语义块精确一致；两条轨迹的私有持有量均比原子ROB减少24MiB/37.857% | 连续数值距离方向混合；9.364GB原始数据留5080；本轮诊断不测FPS | reports/Waypoint_Continuation_21；runs/waypoint_continuation_21 |
+| review21 | 两组三路盲评、六条972帧视频、完整输入提示、可调Q及独立接受性；归档完整性和表单检查通过 | 83,159,808字节，未传输，等待本批反馈；各批独立 | review_packages/Waypoint_Continuation_Review_21.zip；reports/Waypoint_Continuation_Review_21 |
+| cost22 | 设计：固定四臂、两条轨迹、两轮反序，测完整周期与主机出帧间隔 | 尚未冻结或运行；无参数搜索，不是实时60或实际显示证明 | NEXT_DESIGN.json |
 
 保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
 

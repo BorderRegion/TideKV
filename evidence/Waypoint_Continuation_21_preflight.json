@@ -1,0 +1,75 @@
+{
+  "status": "passed_continuation21_CPU_import",
+  "CUDA_initialized": false,
+  "files": [
+    {
+      "name": "waypoint_continuation_driver_21.py",
+      "bytes": 1666,
+      "sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829"
+    },
+    {
+      "name": "check_waypoint_continuation_driver_21.py",
+      "bytes": 3692,
+      "sha256": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5"
+    },
+    {
+      "name": "probe_waypoint_continuation_21.py",
+      "bytes": 18728,
+      "sha256": "124c5d635639cab7f46a6a2395e7d8639652503867aa9e982e3c794215c24828"
+    },
+    {
+      "name": "analyze_waypoint_continuation_21.py",
+      "bytes": 10752,
+      "sha256": "ec7ab18c6026c3ffaa6c97cfecbed0011838f47e4da19529f75da9b1f160cd25"
+    },
+    {
+      "name": "launch_waypoint_continuation_21.py",
+      "bytes": 2831,
+      "sha256": "5778b37eea2e603de8250ad1a5276c7140f9f14a77347aaee4f86516aa02e745"
+    },
+    {
+      "name": "Waypoint_Continuation_21_protocol.json",
+      "bytes": 5502,
+      "sha256": "25f2e3ca2409d5521ac6e3ee94740a6d82ff6ab79b2b2fac2f7696efcf961b46"
+    }
+  ],
+  "schedule": {
+    "status": "passed_continuation_schedule21",
+    "arms": [
+      {
+        "arm": "native_P4",
+        "blocks": 243,
+        "full_maintenance_equivalents": 60,
+        "clean_units": 240,
+        "events": 60,
+        "tasks_drained": true
+      },
+      {
+        "arm": "atomic_P4",
+        "blocks": 243,
+        "full_maintenance_equivalents": 60,
+        "clean_units": 240,
+        "events": 60,
+        "tasks_drained": true
+      },
+      {
+        "arm": "private_progressive_P4",
+        "blocks": 243,
+        "full_maintenance_equivalents": 60,
+        "clean_units": 240,
+        "events": 240,
+        "tasks_drained": true
+      },
+      {
+        "arm": "progressive_P4",
+        "blocks": 243,
+        "full_maintenance_equivalents": 60,
+        "clean_units": 240,
+        "events": 240,
+        "tasks_drained": true
+      }
+    ],
+    "source_sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "scope": "Scheduling only; GPU numerical and lifecycle evidence comes from20 and the frozen21 qualification."
+  }
+}

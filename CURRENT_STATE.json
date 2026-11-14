@@ -1,17 +1,17 @@
 {
-  "snapshot_utc": "2026-11-14T18:41:12.991666+00:00",
+  "snapshot_utc": "2026-11-14T19:23:03.630411+00:00",
   "goal_status": "active_not_complete",
-  "phase": "progressive20_completed_continuous21_design_only",
+  "phase": "continuation21_completed_review21_ready_cost22_design_only",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "GPU1894286,start193939862, sampler1894332 and CPU1894660 all absent; 14arms64generatedblocks and independentCPUanalysis completed.",
+  "last_job_check": "Successful terminal check 2026-11-14T19:06:44.241687+00:00 confirmed model, sampler and analyzer absent; new SSH reconnection unavailable at 2026-11-14T19:22:14.059051+00:00. Do not infer fresh remote process state.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Freeze finite continuous same-input qualification for existing episodes466/467 with nativeP4, atomicROB, progressiveROB and privateprogressive references. Inspect quality09 media/hash reuse first; no newlive60 performance run or parameter grid from short20 results.",
+  "next_action": "Synchronize pending Reflection21 after SSH recovery; inspect and freeze the finite cost22 benchmark before any GPU launch. No automatic rerun of21 or large transfer.",
   "method_evidence": {
     "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
-    "KV_storage": "Shared canonical history and masked backups retained; completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB in two short states.",
-    "internal_signal": "Actual completed group readiness controls visibility and reference release, at identical complete corrections; no learned lifetime predictor or calibrated humanQconfidence validated.",
-    "Q": "review04 verbal feedback received; no repeatedformat request; review09 separate pending.",
+    "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
+    "internal_signal": "Actual group completion controls visibility and releases references; no extra forward. Continuous exact same-visible execution established. Calibrated Q confidence or a lifetime predictor is not yet validated.",
+    "Q": "review04 verbal feedback received. review21 is the new progressive-policy batch, remote-only and pending; review09 remains separate. Long numerical proximity direction mixed.",
     "realtime": "Native30 ordinarymaintenance fits; native60FP8 meanwork too slow; actual intended localpresentation incomplete."
   },
   "latest_stages": {
@@ -230,6 +230,68 @@
       "eight_descendants_closer_numerically_to_native": true,
       "new_live_runs": 0,
       "new_quality_labels": 0
+    },
+    "continuation21": {
+      "status": "completed_continuation21_analysis",
+      "protocol": "Waypoint_Continuation_21_protocol.json",
+      "protocol_sha256": "25f2e3ca2409d5521ac6e3ee94740a6d82ff6ab79b2b2fac2f7696efcf961b46",
+      "implementation": "waypoint_continuation_driver_21.py",
+      "media_reuse_audit": "Waypoint_Continuation_21_Reuse_Audit_summary.json",
+      "CPU_preflight": "Waypoint_Continuation_21_preflight.json",
+      "launch_receipt": "Waypoint_Continuation_21_launch.json",
+      "summary": "Waypoint_Continuation_21_summary.json",
+      "manifest": "Waypoint_Continuation_21_manifest.json",
+      "receipt": "Waypoint_Continuation_21_receipt.json",
+      "conclusion": "Waypoint_Continuation_21_conclusion.txt",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Continuation_21",
+      "new_GPU_attempts": 1,
+      "completed_rollouts": 8,
+      "checks": {
+        "common_prefix_blocks": 272,
+        "arm_generated_blocks": 1944,
+        "total_generated_blocks": 2216,
+        "verified_visible_RGB_latent_blocks": 1458,
+        "exact_same_visibility_blocks": 486,
+        "correction_groups_checked": 1440,
+        "correction_tensor_hashes_checked": 8640,
+        "same_input_noise_all_arms": true,
+        "all_tasks_drained": true,
+        "CUDA_initialized": false
+      },
+      "new_live_runs": 0,
+      "new_quality_labels": 0,
+      "new_raw_tensor_bytes": 9364067046,
+      "reused_baseline_clips": 0,
+      "all_processes_terminal_at_last_successful_check": true,
+      "terminal_check_utc": "2026-11-14T19:06:44.241687+00:00",
+      "correction_payload_MiB": {
+        "atomic": 48,
+        "progressive": 12
+      },
+      "sampled_private_owned_MiB": {
+        "atomic": 63.39699363708496,
+        "progressive": 39.39699363708496
+      },
+      "private_owned_reduction_percent": 37.85668471503176,
+      "trajectory_proximity": [
+        {
+          "episode": 466,
+          "blocks": 243,
+          "progressive_closer_to_native_RGB_MAE": 59,
+          "progressive_closer_to_native_latent_L2": 63,
+          "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+        },
+        {
+          "episode": 467,
+          "blocks": 243,
+          "progressive_closer_to_native_RGB_MAE": 186,
+          "progressive_closer_to_native_latent_L2": 154,
+          "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+        }
+      ],
+      "continuous_numerical_direction": "mixed_across_two_episodes; not_human_Q",
+      "new_policy_performance_measured": false
     }
   },
   "review09": {
@@ -259,7 +321,7 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "For futureLIVEperformance comparisons only: meanfullwork+overhead must fitnativeframebudget andmaintenance mustexpose deadlines. Currentnative60 fails; native30ordinaryfits. Offline19 is a limitedcausaldiagnostic, not anexception claiming realtime.",
+  "next_entry_rule": "cost22 is a finite offline implementation-cost comparison, not a new live60 qualification. FutureLIVE tests still require meanwork fit and exposed maintenance deadline cost; native60 fails andnative30 ordinaryfits at tested settings.",
   "full_goal_open_items": [
     "Acceptable adjustable compositeQ at the tested configuration",
     "Independent value of internal speculation/verification information",
@@ -286,21 +348,29 @@
   "source_of_truth": "Latest user instructions plus current measured remote artifacts. Repository is a dated memory snapshot, not proof a process is still running.",
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
   "remote_snapshot_sync": {
-    "status": "archived_verified",
-    "receipt": "evidence/Research_Reflection_20_receipt.json",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_20"
+    "status": "pending_remote_snapshot_only",
+    "updated_utc": "2026-11-14T19:23:03.630411+00:00",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_21",
+    "last_verified_remote_snapshot": "Research_Reflection_20",
+    "reason": "SSH TCP connects but the server sends banner \"Not allowed at this time\" and closes before key exchange/authentication. No new job or remote mutation was attempted after that denial.",
+    "new_experiments_started": 0,
+    "media_or_raw_tensor_transfer_bytes": 0,
+    "next": "Verify remote state and base file hashes before applying the prepared delta; do not overwrite existing evidence."
   },
   "remote_access": {
-    "status": "recovered_authenticated",
-    "last_check": "2026-11-14T18:42:20.604854+00:00: progressive20 GPU and CPU processes terminal, authenticated remote archive verified."
+    "status": "server_denied_before_key_exchange",
+    "last_attempt_utc": "2026-11-14T19:23:03.630411+00:00",
+    "attempts_this_checkpoint": 3,
+    "last_successful_stage21_terminal_check_utc": "2026-11-14T19:06:44.241687+00:00",
+    "observation": "SSH TCP connects but the server sends banner \"Not allowed at this time\" and closes before key exchange/authentication. No new job or remote mutation was attempted after that denial."
   },
   "next_existing_evidence_audit18": {
     "status": "completed",
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress: implemented and qualified completed-group retirement; measured24MiB less sampled privateownership versusatomicROB and verified48exact parentcorrection tensors across two states",
-  "previous_goal_turn_classification": "progress: completed19 and synchronized private GitHub memory",
+  "last_turn_classification": "progress: continuation21 completed and CPU-verified; review21 built remote-only; checkpoint and cost22 design prepared",
+  "previous_goal_turn_classification": "progress: verified972old rawblocks and allmedia; implemented and checked equal-work schedule; froze and launched8continuousrollouts",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
     "protocol": "Waypoint_Consumer_Deferral_19_protocol.json",
@@ -383,8 +453,93 @@
     "new_quality_labels": 0
   },
   "progressive_continuation21": {
-    "status": "design_only_not_GPU_frozen_or_launched",
-    "design": "Waypoint_Progressive_Continuation_21_design.json",
-    "new_GPU_runs": 0
+    "status": "completed_continuation21_analysis",
+    "protocol": "Waypoint_Continuation_21_protocol.json",
+    "protocol_sha256": "25f2e3ca2409d5521ac6e3ee94740a6d82ff6ab79b2b2fac2f7696efcf961b46",
+    "implementation": "waypoint_continuation_driver_21.py",
+    "media_reuse_audit": "Waypoint_Continuation_21_Reuse_Audit_summary.json",
+    "CPU_preflight": "Waypoint_Continuation_21_preflight.json",
+    "launch_receipt": "Waypoint_Continuation_21_launch.json",
+    "summary": "Waypoint_Continuation_21_summary.json",
+    "manifest": "Waypoint_Continuation_21_manifest.json",
+    "receipt": "Waypoint_Continuation_21_receipt.json",
+    "conclusion": "Waypoint_Continuation_21_conclusion.txt",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Continuation_21",
+    "new_GPU_attempts": 1,
+    "completed_rollouts": 8,
+    "checks": {
+      "common_prefix_blocks": 272,
+      "arm_generated_blocks": 1944,
+      "total_generated_blocks": 2216,
+      "verified_visible_RGB_latent_blocks": 1458,
+      "exact_same_visibility_blocks": 486,
+      "correction_groups_checked": 1440,
+      "correction_tensor_hashes_checked": 8640,
+      "same_input_noise_all_arms": true,
+      "all_tasks_drained": true,
+      "CUDA_initialized": false
+    },
+    "new_live_runs": 0,
+    "new_quality_labels": 0,
+    "new_raw_tensor_bytes": 9364067046,
+    "reused_baseline_clips": 0,
+    "all_processes_terminal_at_last_successful_check": true,
+    "terminal_check_utc": "2026-11-14T19:06:44.241687+00:00",
+    "correction_payload_MiB": {
+      "atomic": 48,
+      "progressive": 12
+    },
+    "sampled_private_owned_MiB": {
+      "atomic": 63.39699363708496,
+      "progressive": 39.39699363708496
+    },
+    "private_owned_reduction_percent": 37.85668471503176,
+    "trajectory_proximity": [
+      {
+        "episode": 466,
+        "blocks": 243,
+        "progressive_closer_to_native_RGB_MAE": 59,
+        "progressive_closer_to_native_latent_L2": 63,
+        "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+      },
+      {
+        "episode": 467,
+        "blocks": 243,
+        "progressive_closer_to_native_RGB_MAE": 186,
+        "progressive_closer_to_native_latent_L2": 154,
+        "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+      }
+    ],
+    "continuous_numerical_direction": "mixed_across_two_episodes; not_human_Q",
+    "new_policy_performance_measured": false
+  },
+  "active_CPU_job_at_last_check": null,
+  "review21": {
+    "status": "built_continuation_review21",
+    "package_id": "4e10cdf147d2d8db882f9f5dd6b478913fabf295345342ae024b7f135c656359",
+    "cases": 2,
+    "unique_clips": 6,
+    "frames_per_clip": 972,
+    "fps": 60,
+    "archive": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21.zip",
+    "archive_bytes": 83159808,
+    "archive_sha256": "3034a72e6e7bda744bceec2bfa633f02ff76b0bc256a3e3aff665564c5a3d590",
+    "directory": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21",
+    "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21_private_mapping.json",
+    "transferred": false,
+    "human_feedback_received": false,
+    "batch": "21",
+    "checks": {
+      "archive_CRC": true,
+      "public_file_hashes": true,
+      "no_method_names_in_public": true,
+      "no_private_mapping_or_raw_tensors": true,
+      "existing_media_linked_without_copy": true
+    },
+    "summary": "Waypoint_Continuation_Review_21_summary.json",
+    "UI_check": "Waypoint_Review_21_UI_check.json",
+    "exported_labels_filename": "waypoint_continuation_review_21_labels.json",
+    "quality_scope": "Within batch21 only; preserve review04 verbal feedback and separate review09."
   }
 }

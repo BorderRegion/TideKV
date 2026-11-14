@@ -1,0 +1,40 @@
+{
+  "status": "frozen_before_GPU_execution",
+  "question": "Does continuous repeated progressive retirement preserve its exact same-visibility execution reference and remain suitable for matched human quality review?",
+  "candidate": "Unchanged waypoint_progressive_pool_20.py, P4, four groups of six layers, singleCUDAstream; every selected parent still computes all24clean layers",
+  "fixed": {
+    "engine": "Pinned original BF16 Waypoint, quant=None,1024x512,four denoise steps,inference_fps60,ts_mult1",
+    "constructor_seed": 464,
+    "source_controls": [{"episode":466,"ordinal":3,"sha256":"b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"},{"episode":467,"ordinal":9,"sha256":"0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"}],
+    "input_scope": "Replay each existing actual admitted control at its original block, identically across arms. Offline provided controls, not future action prediction or live response timing.",
+    "order466": ["native_P4","atomic_P4","private_progressive_P4","progressive_P4"],
+    "order467": ["progressive_P4","private_progressive_P4","atomic_P4","native_P4"],
+    "prefix": "For each episode, reset and seed episode RNG; append existing seed image then generate136nativeclean neutral blocks once. Snapshot complete mutable cache/model/decoder/RNG and ownership toCPU. Restore in place before each arm and verify all state; no task at the branch point.",
+    "window": "Blocks137..379 inclusive,243blocks/972RGB. First3blocks provisional, then60complete P4tasks at140..376, final task drained at379. No truncation or cancellation to hide the end."
+  },
+  "budget": {"engines":1,"encoded_seed_blocks":2,"warmup_generated_blocks":0,"common_prefix_generated_blocks":272,"arms":8,"blocks_per_arm":243,"arm_generated_blocks":1944,"total_generated_blocks":2216,"split_segments":1440,"native_full_clean_passes_in_arms":120,"new_live_performance_runs":0,"max_unique_review_clips":6,"new_downloads":0},
+  "references": {
+    "native_P4": "Original complete parentclean immediately, otherwise provisional publication",
+    "atomic_P4": "Existing maskedROB split calculation, completeparent publication atparent+3",
+    "private_progressive_P4": "All four segments privately computed atparent; groupk visible atparent+k",
+    "progressive_P4": "One segment computed and retired atparent+k; samevisiblehistory as privateprogressive"
+  },
+  "checks": [
+    "Pin official source/assets and unchanged candidate20; previous64block qualification and CPU schedule/media audits must pass",
+    "Verify constructor cached conditioning matches stage20; full commonprefix snapshot restored with identical canonical storage addresses before all eight arms",
+    "All arms have identical currentinput, timestamps and CPU/CUDA noise sequence; native/atomic/progressive outputs may differ, no false bitidentity claim",
+    "Privateprogressive versus progressive must match every RGB,latent,noise,RNG,all1440layer-correction hashes perrollout,publicationevents,owners and complete final physical state",
+    "Every split stage records completed correction hashes before release; same private correction payload and owned/scratch accounting as20, with continuous task drainage",
+    "All raw visible-policy RGB/latent artifacts are CPU hashchecked after GPU exit; every reviewvideo includes972frames atnative60 and records its input timeline",
+    "Baseline raw/video reuse is conditional on all379old row RGB/control/timestamp/RNG fields matching and finalKV matching. Otherwise keep the newly generated matched baseline without rerunning to force old equality."
+  ],
+  "storage": {
+    "existing_media_audit": "reports/Waypoint_Continuation_21_Reuse_Audit/summary.json, localhash49c55ffdc3a28b3267824e73b192144b7b48bcb017c9e2c16baa6ff3fb62a6a3",
+    "new_primary_data": "Save visible-policy latents separately; save RGB/video only when not reusing an exact old baseline. Privateprogressive retains hashes/finalstate and no duplicate media. All data stays5080; prefix snapshots stayCPU RAM and can be reconstructed from saved source/control/prefix hashes.",
+    "failure": "Preserve firstfailedattempt, trace and completed/partial CPU outputs. No automatic retry or settings search."
+  },
+  "analysis": "Independent CPU verification first. Then report fulltrace numerical departures from nativeP4 and atomic, their time distribution and maintenance-memory accounting, without assigning a Q direction. The old nativeP4 monolithic/split floating differences remain distinct from publication semantics.",
+  "review": "If qualification passes, prepare at most two blind three-way cases (six unique clips), allframes with shared controls, larger1..5 score means better, acceptability separate including borderline and cannot judge. Adjustable compositeQ weights are explicit and no missing score is imputed; preserve batch separation. Keep package remote, no automatic large transfer.",
+  "scope": "One existing scene and two control/RNG trajectories; continuous semantics and quality preparation only. Diagnostic hashing/capture invalidates throughput/tail timing claims. No new FPS or normal-time localrealtime claim and no live60 trial from this pass.",
+  "stop": "Mismatch in same-visibility reference or state ownership stops promotion and preserves evidence. No group-size/period/depth/precision/Q-threshold grid. Human review pending cannot be filled from pixel distance; old review04 remains valid in its own scope and review09 remains separate."
+}

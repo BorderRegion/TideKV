@@ -1,0 +1,39 @@
+{
+  "status": "passed_continuation_schedule21",
+  "arms": [
+    {
+      "arm": "native_P4",
+      "blocks": 243,
+      "full_maintenance_equivalents": 60,
+      "clean_units": 240,
+      "events": 60,
+      "tasks_drained": true
+    },
+    {
+      "arm": "atomic_P4",
+      "blocks": 243,
+      "full_maintenance_equivalents": 60,
+      "clean_units": 240,
+      "events": 60,
+      "tasks_drained": true
+    },
+    {
+      "arm": "private_progressive_P4",
+      "blocks": 243,
+      "full_maintenance_equivalents": 60,
+      "clean_units": 240,
+      "events": 240,
+      "tasks_drained": true
+    },
+    {
+      "arm": "progressive_P4",
+      "blocks": 243,
+      "full_maintenance_equivalents": 60,
+      "clean_units": 240,
+      "events": 240,
+      "tasks_drained": true
+    }
+  ],
+  "source_sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+  "scope": "Scheduling only; GPU numerical and lifecycle evidence comes from20 and the frozen21 qualification."
+}

@@ -1,0 +1,387 @@
+{
+  "status": "completed_continuation21_analysis",
+  "protocol_sha256": "25f2e3ca2409d5521ac6e3ee94740a6d82ff6ab79b2b2fac2f7696efcf961b46",
+  "checks": {
+    "common_prefix_blocks": 272,
+    "arm_generated_blocks": 1944,
+    "total_generated_blocks": 2216,
+    "verified_visible_RGB_latent_blocks": 1458,
+    "exact_same_visibility_blocks": 486,
+    "correction_groups_checked": 1440,
+    "correction_tensor_hashes_checked": 8640,
+    "same_input_noise_all_arms": true,
+    "all_tasks_drained": true,
+    "CUDA_initialized": false
+  },
+  "memory": [
+    {
+      "episode": 466,
+      "arm": "native_P4",
+      "max_correction_payload_bytes": 0,
+      "sampled_owned_highwater_bytes": 0,
+      "sampled_scratch_highwater_bytes": 0,
+      "max_old_slots": 0,
+      "diagnostic_allocated_peak_bytes": 4926415872,
+      "diagnostic_reserved_peak_bytes": 5844762624
+    },
+    {
+      "episode": 466,
+      "arm": "atomic_P4",
+      "max_correction_payload_bytes": 50331648,
+      "sampled_owned_highwater_bytes": 66476566,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_old_slots": 18,
+      "diagnostic_allocated_peak_bytes": 5330685952,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 466,
+      "arm": "private_progressive_P4",
+      "max_correction_payload_bytes": 50331648,
+      "sampled_owned_highwater_bytes": 50332182,
+      "sampled_scratch_highwater_bytes": 12916736,
+      "max_old_slots": 0,
+      "diagnostic_allocated_peak_bytes": 4964172288,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 466,
+      "arm": "progressive_P4",
+      "max_correction_payload_bytes": 12582912,
+      "sampled_owned_highwater_bytes": 41310742,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_old_slots": 18,
+      "diagnostic_allocated_peak_bytes": 4948859392,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 467,
+      "arm": "native_P4",
+      "max_correction_payload_bytes": 0,
+      "sampled_owned_highwater_bytes": 0,
+      "sampled_scratch_highwater_bytes": 0,
+      "max_old_slots": 0,
+      "diagnostic_allocated_peak_bytes": 4926420992,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 467,
+      "arm": "atomic_P4",
+      "max_correction_payload_bytes": 50331648,
+      "sampled_owned_highwater_bytes": 66476566,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_old_slots": 18,
+      "diagnostic_allocated_peak_bytes": 4984401408,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 467,
+      "arm": "private_progressive_P4",
+      "max_correction_payload_bytes": 50331648,
+      "sampled_owned_highwater_bytes": 50332182,
+      "sampled_scratch_highwater_bytes": 12916736,
+      "max_old_slots": 0,
+      "diagnostic_allocated_peak_bytes": 4964172288,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    },
+    {
+      "episode": 467,
+      "arm": "progressive_P4",
+      "max_correction_payload_bytes": 12582912,
+      "sampled_owned_highwater_bytes": 41310742,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_old_slots": 18,
+      "diagnostic_allocated_peak_bytes": 4948859392,
+      "diagnostic_reserved_peak_bytes": 5848956928
+    }
+  ],
+  "numerical_contrasts": [
+    {
+      "episode": 466,
+      "candidate": "progressive_P4",
+      "reference": "native_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 20.923894081341388,
+        "median": 22.161523818969727,
+        "p95": 29.14140396118164,
+        "minimum": 0.0,
+        "maximum": 29.69016456604004
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.5397125704083668,
+        "median": 0.5599150657653809,
+        "p95": 0.7474779605865478,
+        "minimum": 0.0,
+        "maximum": 0.8193916082382202
+      }
+    },
+    {
+      "episode": 466,
+      "candidate": "atomic_P4",
+      "reference": "native_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 19.80682015517121,
+        "median": 21.356971740722656,
+        "p95": 25.09290924072266,
+        "minimum": 0.0,
+        "maximum": 27.20328712463379
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.5108746681209086,
+        "median": 0.5581603050231934,
+        "p95": 0.6545922398567199,
+        "minimum": 0.0,
+        "maximum": 0.7727621793746948
+      }
+    },
+    {
+      "episode": 466,
+      "candidate": "progressive_P4",
+      "reference": "atomic_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 15.362341821561625,
+        "median": 15.799049377441406,
+        "p95": 21.33809471130371,
+        "minimum": 0.0,
+        "maximum": 22.22115135192871
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.40420525381916467,
+        "median": 0.4107140302658081,
+        "p95": 0.5665770649909972,
+        "minimum": 0.0,
+        "maximum": 0.6083995699882507
+      }
+    },
+    {
+      "episode": 467,
+      "candidate": "progressive_P4",
+      "reference": "native_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 33.340991296885925,
+        "median": 37.95381164550781,
+        "p95": 42.6600040435791,
+        "minimum": 0.0,
+        "maximum": 47.339691162109375
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.8239654910543727,
+        "median": 0.9339503645896912,
+        "p95": 1.0327435851097106,
+        "minimum": 0.0,
+        "maximum": 1.1064146757125854
+      }
+    },
+    {
+      "episode": 467,
+      "candidate": "atomic_P4",
+      "reference": "native_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 34.510242010585564,
+        "median": 37.19388961791992,
+        "p95": 43.6790225982666,
+        "minimum": 0.0,
+        "maximum": 44.572967529296875
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.8424593194506664,
+        "median": 0.9182939529418945,
+        "p95": 1.0637227892875671,
+        "minimum": 0.0,
+        "maximum": 1.0850132703781128
+      }
+    },
+    {
+      "episode": 467,
+      "candidate": "progressive_P4",
+      "reference": "atomic_P4",
+      "RGB_MAE": {
+        "n": 243,
+        "mean": 16.93752972358539,
+        "median": 16.29106330871582,
+        "p95": 24.78571262359619,
+        "minimum": 0.0,
+        "maximum": 24.887048721313477
+      },
+      "latent_relative_L2": {
+        "n": 243,
+        "mean": 0.42811493216458046,
+        "median": 0.42717885971069336,
+        "p95": 0.6001268923282623,
+        "minimum": 0.0,
+        "maximum": 0.6151846051216125
+      }
+    }
+  ],
+  "trajectory_proximity": [
+    {
+      "episode": 466,
+      "blocks": 243,
+      "progressive_closer_to_native_RGB_MAE": 59,
+      "progressive_closer_to_native_latent_L2": 63,
+      "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+    },
+    {
+      "episode": 467,
+      "blocks": 243,
+      "progressive_closer_to_native_RGB_MAE": 186,
+      "progressive_closer_to_native_latent_L2": 154,
+      "interpretation": "Descriptive trajectory proximity; not a quality preference, acceptability label or independent-sample success rate."
+    }
+  ],
+  "media": [
+    {
+      "episode": 466,
+      "arm": "native_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_native_P4_native60fps.mp4",
+        "bytes": 14459256,
+        "sha256": "75e9b3c2be9a07bf8fd808d3e7e822d565738daa1642ce96855bcc9c68c43d9b"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_native_P4_frames.pt",
+        "bytes": 1528825540,
+        "sha256": "10678daaea9a553589c70997e28afa0d7ee47083c2b5f1d83cd6dc4587080873"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_native_P4_latents.pt",
+        "bytes": 31852235,
+        "sha256": "4f99ea0f18dbbbdbdee0ca6675122d195520835b603a7d494be697384d892262"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 379
+    },
+    {
+      "episode": 466,
+      "arm": "atomic_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_atomic_P4_native60fps.mp4",
+        "bytes": 15113479,
+        "sha256": "9977ca100a11f22814ac477fc311e7357f781a9cdfdcd8b63aa65f9727eefa89"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_atomic_P4_frames.pt",
+        "bytes": 1528825540,
+        "sha256": "646dcab225393b341d3864349a2aa5abeccfe8604ece49b9ad76c28754c82501"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_atomic_P4_latents.pt",
+        "bytes": 31852235,
+        "sha256": "acab237991c05aeb9667b80acfc904f98af92ce024f341b206ff0dafe85f2329"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 379
+    },
+    {
+      "episode": 466,
+      "arm": "progressive_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_progressive_P4_native60fps.mp4",
+        "bytes": 14486577,
+        "sha256": "15f3797d4ac5ed2c0d6c9f6beca3e84f2bf86eb6840222fc205b1ed1bf32b3c0"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_progressive_P4_frames.pt",
+        "bytes": 1528825639,
+        "sha256": "7d133de46fd0d53abeddd4bab57ff7eb0709b90bd2e35a3ba81dcff7304ba3c6"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_progressive_P4_latents.pt",
+        "bytes": 31852334,
+        "sha256": "f685ad5e881caebca42e9dae613e2f13fa79292392b965b94ea2a39ff52bbeec"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 0
+    },
+    {
+      "episode": 467,
+      "arm": "native_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_native_P4_native60fps.mp4",
+        "bytes": 13602160,
+        "sha256": "2cdfcd071e8d1f4d1ce4607fa27ecc30fd0fb1e0a6a4b26270c5eee8efad904e"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_native_P4_frames.pt",
+        "bytes": 1528825540,
+        "sha256": "5a78b256574c23afecfd89042f170037adf44504c3e73634fc8fec8055f5da8e"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_native_P4_latents.pt",
+        "bytes": 31852235,
+        "sha256": "8235a991b20976adb102b0e7a41a1f0d9a75dca0bca48ed201e4a47d33a45bff"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 379
+    },
+    {
+      "episode": 467,
+      "arm": "atomic_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_atomic_P4_native60fps.mp4",
+        "bytes": 12894429,
+        "sha256": "ffac45608c14514451c1def2400fc393639bba16409c2b82f08443be3ff09061"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_atomic_P4_frames.pt",
+        "bytes": 1528825540,
+        "sha256": "715b2ec3d0a807e447e964b36301702340914fece78c8a06c240782c4081338f"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_atomic_P4_latents.pt",
+        "bytes": 31852235,
+        "sha256": "a5a373bb689fb008c1bc8efa4a273ce94d766499dc80aa7fac77f174b0b55880"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 379
+    },
+    {
+      "episode": 467,
+      "arm": "progressive_P4",
+      "frames": 972,
+      "fps": 60,
+      "video": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_progressive_P4_native60fps.mp4",
+        "bytes": 12595808,
+        "sha256": "e12d7c823d54971c02ec29215aeb382bea12955b640eae2e2c94a1c24480c083"
+      },
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_progressive_P4_frames.pt",
+        "bytes": 1528825639,
+        "sha256": "dded395c31f6747df50cee0bb1eca94829d313f2f0479a6fec1d854f6b350b25"
+      },
+      "latents": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_progressive_P4_latents.pt",
+        "bytes": 31852334,
+        "sha256": "3a09f7ccc16f5a19bb6520630fcfd517a2e66169a4755ea46cbe0b12328eb1b4"
+      },
+      "reused_baseline_media": false,
+      "old_row_mismatch_count": 0
+    }
+  ],
+  "new_raw_tensor_bytes": 9364067046,
+  "reused_baseline_clips": 0,
+  "human_Q_status": "pending_new_batch; no numerical score substituted",
+  "timing_scope": "Offline capture and hashing, no serviceFPS, deadline-tail or intended-local-presentation claim.",
+  "review_ready": true
+}

@@ -1,41 +1,41 @@
 {
   "status": "design_only_not_GPU_frozen_or_launched",
-  "question": "Does repeatedly publishing completed correction groups retain acceptable quality and temporal behavior over the existing full control traces, while preserving the same-visible-state reference?",
-  "basis": "progressive20 passed exact execution/reference and lifetime checks; correction payload48to12MiB and sampled private ownership63.397to39.397MiB versus atomicROB; all8 short descendants closer numerically to nativeP4. Short numerical closeness is insufficient for continuous quality.",
+  "question": "What runtime cost does completed-group publication add, and does it preserve the host batch-gap benefit of spreading the same maintenance work?",
+  "basis": "continuous21 established exact same-visible-state execution over486blocks and stable24MiB lower sampled privateownership versusatomicROB. HumanQ is pending; wholetrace proximity to native is mixed. Diagnostic21 timings cannot answer overhead.",
   "candidate_count": 1,
-  "fixed_candidate": "Existing ProgressiveVersionedPool, four6layergroups, P4, fixed completed-group boundaries, same24layerclean; no learned score or futureaction forecast",
-  "proposed_conditions": {
-    "source": "Existing confirmation08 episodes466/467 and first-round ROB actual admitted controls, source ordinals3/9, replayed as supplied inputs",
-    "model": "Same pinned BF16 Waypoint, original attention,1024x512,fourdenoise steps,native60 timeindices,ts_mult1",
-    "history": "Same-engine native136-block common history followed by full243-block existing controls per arm, genuine P4task creation and drainage",
-    "arms": ["native_P4", "atomic_interleaved_P4", "progressive_interleaved_P4", "private_progressive_P4"],
-    "tentative_budget": "Two existing episodes times fourarms:8 offline continuous rollouts, not live performance tests. Freeze exact warmup, order, counts and preservation before launch. No added scene/model download.",
-    "same_policy_control": "Privateprogressive and interleavedprogressive must agree on all RGB/latent/noise/RNG, publication events, ownership and final complete physical state over all243blocks; allmethods share prefix and provided controls."
+  "candidate": "Unchanged ProgressiveVersionedPool and maintain21; fixedP4,four6layergroups,full24layerclean. No model/schedule/precision/group-size/period/depth search.",
+  "proposed_finite_budget": {
+    "episodes": [466,467],
+    "arms": ["native_P4","atomic_P4","private_progressive_P4","progressive_P4"],
+    "rounds": 2,
+    "order": "Forward then reverse per episode, with opposite initial direction for the second episode; freeze exact order before launch",
+    "timed_blocks_per_window": 64,
+    "timed_windows": 16,
+    "timed_generated_blocks": 1024,
+    "window": "Proposed140..203 inclusive: exactly16complete P4tasks, no drain outside the measured window",
+    "common_state": "Per episode, one common native136prefix plus provisional137..139 under the existing supplied controls; full mutable-state snapshot reused for everyarm/round",
+    "warmup": "Freeze bounded common warmup using existing11-block precedent for allarms, plus prefix construction. No expanding warmup/reruns to seek favorable results."
   },
-  "reuse_and_storage": [
-    "Inspect existing quality09 source and perframe hashes before generation. Baseline media can be reused only if current same-engine baseline replays match all original pixels/metadata needed for comparison; never assume crossprocess equality.",
-    "If existing media cannot be exactly reused, retain the current matched baselines and document the reason; no rerun solely to force agreement with archived clips.",
-    "Privateprogressive is an execution reference and needs hashes/finalstate, not duplicate reviewmedia. At most six unique final clips across twoepisodes and three visible policies, with existing exactduplicate media reused when possible.",
-    "All output and any reviewpackage stays5080. No FTP or large transfer solely because package exists; necessary later transfers preferIPv6."
+  "timing_contract": [
+    "Original pinned BF16 model,1024x512,foursteps andnative60 indices remain fixed; this is unpaced offline service characterization, not proof of real-time60 or measured user response.",
+    "All methods pay input preparation, generation, decode, required CPUframecopy and their complete maintenance/publication/ownership work. Generic improvements shared.",
+    "No perblock hashing, finite-tensor scans, encoder, profiler, extra CUDAevent grid or quality calculation inside timed windows. The normal hostcopy supplies the readiness boundary; synchronize before timing and after final drained maintenance.",
+    "Capture minimal monotonic host-ready timestamps and retain required CPU outputs for post-window verification. Report mean complete blockcycle, offline serviceFPS and host batch-gap distribution, including maximum; do not relabel them visible-display or input-response latency.",
+    "Record dynamic compilation count outside windows. Any newgraph or failedstate/identity check invalidates that timing result and preserves it; inspect before deciding any further action, no automatic retry."
   ],
-  "quality": {
-    "scope": "Within the new batch, compare native versus progressive and atomic versus progressive; show allframes and supplied input timelines. Preserve motion-heavy regions, no selection of only favorable short windows.",
-    "axes": "Image quality, temporal consistency and input-response correctness: larger score means better. Acceptability is a separate explicit response including acceptable, unacceptable and cannot judge.",
-    "composite": "Weights remain adjustable and recorded; no silent merging of ratings from different batches or imputing unknown acceptability. Readiness and pixel proximity alone are not humanQ confidence.",
-    "user_feedback": "review04 remains received; review09 remains separately pending. Avoid asking for duplicate labels on proven-identical baseline media; new policy needs its own evidence."
-  },
-  "analysis": [
-    "First inspect repeated-policy reference equality and all ownership/drainage checks; retain first failure and stop promotion if they disagree.",
-    "Report correction and task-owned lifetime accounting over repeated tasks separately from allocator/board memory; no sum of non-simultaneous highwaters.",
-    "Report numerical trajectory differences descriptively and preserve every condition, then assess within-batch humanQ when available.",
-    "This generation includes diagnostic hashing/capture; do not infer steady FPS or tail-latency improvement from it. New-policy timing requires a separately frozen uninstrumented comparison after the semantic case is established."
+  "correctness_and_quality_scope": [
+    "Full commonstate restoration with fixedcacheaddresses; same suppliedcontrols andRNG for everywindow; original sources andassets pinned.",
+    "Check repeatRGB/RNG/fullstate and privateprogressive versus progressive after each window; all16tasks mustdrain. Hashing and verification occur outside timing.",
+    "Record whether outputs/prefix match continuous21; do not assume crossprocess pixel identity. Quality21 evidence stays in its tested scope if exact bridge is absent; no additional review package solely to force a match.",
+    "Humanreview21 can proceed separately. Timing qualification does not fill missing acceptability, calibrated confidence or compositeQ labels."
   ],
-  "stop_and_scope": [
-    "No group-size,period,depth,threshold orprecision search after an unfavorable result.",
-    "Unacceptable fastmotion or temporal behavior stops promotion rather than lowering the statedQ standard.",
-    "The known native60 average work deficit and native30 ordinary maintenance slack remain unchanged; do not start live ROB tests at these settings simply because this quality comparison passes.",
-    "Full KV+internalverification information+ROB+adjustableQ+normal-time localrealtime objective remains intact; this stage closes the continuous semantics/quality question only."
+  "interpretation": [
+    "Progressive versus atomic isolates the full implementation/visibility change; privateprogressive versus progressive isolates execution placement at the same visible semantics; nativeP4 remains the practical baseline.",
+    "Same arithmetic work gives no prior reason for a large throughput gain. A reproducible smalloverhead or regression is still the required cost of the measured storage and publication mechanism; preserve all orders.",
+    "The current meanwork obstruction at native60 and slack at native30 are unchanged. This design does not authorize another live performance comparison at those settings solely by renaming an offline result."
   ],
+  "stop": "No parameter grid, tail-metric reselection or negative-result rescue. Complete all frozeneligible windows once, preserve failure, reflect before furtherGPUwork.",
+  "storage_and_traffic": "Use existing remote model/environment. Large state and outputs remain5080; only small source/protocol/report traffic. Any necessary later large transfer must preferIPv6.",
   "new_GPU_runs_so_far": 0,
-  "new_downloads_or_media_transfers": 0
+  "full_goal": "KV+internalverification information+ROB+adjustablecompositeQ+normal-time localrealtime and actual correct presentation remain required; this step measures implementation cost only."
 }
