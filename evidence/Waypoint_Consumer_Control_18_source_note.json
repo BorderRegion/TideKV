@@ -1,0 +1,16 @@
+{
+  "status": "static_source_dependency_inference_not_new_GPU_measurement",
+  "remote_source_root": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01",
+  "source_sha256": {
+    "world_engine/model/world_model.py": "f5945cdb91ca5d0671bab7804a50b50bf1e9b2ef7d19103b0c9c7b97b033905a",
+    "world_engine/patch_model.py": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1",
+    "world_engine/world_engine.py": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6"
+  },
+  "local_layout_note": "Local source mirrors are under Waypoint_Official_Source_01/src; remote package layout is world_engine. Match hashes, not guessed layout.",
+  "resolved_config_path": "/home/ws/work/kv_video_exp/runs/waypoint_fp8_opportunity_12/resolved_config.json",
+  "resolved_config_sha256": "48f91f9d5ce34b27e84238c57b5b8a4cafed592bfe683da9caff9f3777fcaef0",
+  "ctrl_conditioning_period": 3,
+  "dependency_order": ["patchify initialnoise", "layer0 causalattention", "layer0 controllerfusion", "layer0 MLP", "layer1 causalattention"],
+  "inference": "For the first denoise pass with fixed initialnoise, history, timestamp andsigma, layer0Q is independentofcurrentcontrol; layer1Q can be control-dependent. Later denoisesteps already inherit control-dependent x.",
+  "scope": "Information availability point only; no numerical quality, signalcost or prediction value claimed."
+}

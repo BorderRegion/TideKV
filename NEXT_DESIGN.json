@@ -1,40 +1,61 @@
 {
-  "status": "planned_readonly_existing_evidence_audit_no_new_GPU_protocol",
-  "question": "Do existing matched maintenance branches establish decision-relevant downstream maintenance-value variation beyond period, age and already-arrived controls?",
-  "reason": "The one common packedFLASH candidate failed both actualmodel timing orders; native60 meanwork opportunity remains closed. Return to the method's unresolved information-value question before adding experiments.",
-  "closed_stage": "Waypoint_Attention_Model_17_conclusion.txt",
-  "scope": [
-    "Read existing source manifests and summaries for same-engine native repeats, matched child branches and rollback checks",
-    "Distinguish paired intervention effects from cross-process numeric differences and signal correlations",
-    "Inventory available parent states, controls, RNG, descendants, maintenance ages and human labels; retain missingness",
-    "Report whether branch evidence supports heterogeneous useful maintenance value; numeric output difference alone is not improvement or acceptableQ",
-    "State one concrete remaining question and minimal evidence needed; do not automatically launch it"
+  "status": "design_only_not_a_frozen_GPU_protocol",
+  "question": "At the same realistic P4 parent state, how do an already-arrived consumer input and correction publication time affect the descendant trajectory?",
+  "motivation": "Audit18 found all8 old parent-control matched pairs change childinput, all16 cases have age1 and onechild under P1history, with no branch-specific Qlabels. Fix the intervention unit before proposing another internal score.",
+  "planned_contexts": {
+    "parent_states": 2,
+    "source": "Existing confirmation08 episodes466 and467, fixed actual admitted controls from original first-round ROB rows, replayed as known offline inputs",
+    "parent_index": 160,
+    "history": "Same pinned BF16 original attention, 136nativeclean prefix, then ordinary nativeP4 with provisional publication between clean passes. This explicitly tests P4 history; it is not claimed to reproduce every delayedROB ancestor state.",
+    "structural_control": "Parent160 writes both local andglobal history in both episodes, so publication-layer geometry is held fixed.",
+    "consumer_controls": [
+      {"button": [], "mouse": [0, 0]},
+      {"button": [], "mouse": [12, 0]}
+    ],
+    "control_semantics": "Two offline interventions on a supplied current control, not predictions of future userinput. Within each intervention all branches receive the same prespecified successor sequence. No online signal may read future controls."
+  },
+  "planned_arms": [
+    "Parent correction visible before child161",
+    "Parent correction visible after child163, the existing parent+3 boundary; child164 is first postcommit reader",
+    "Parent correction not committed within the fourchild diagnostic window",
+    "Repeat immediate arm after other arms to check exact restoration"
   ],
-  "initial_sources": [
-    "Waypoint_Signal_Numerics_01_summary.json",
-    "Waypoint_Signal_Holdout_01_summary.json",
-    "Waypoint_Signal_03_conclusion.txt",
-    "Waypoint_Verified_Prefix_04_conclusion.txt",
-    "Waypoint_Control_Guard_05_conclusion.txt",
-    "Waypoint_Confirmation_08_summary.json"
+  "planned_budget": {
+    "engines": 1,
+    "episodes": 2,
+    "parent_states_per_episode": 1,
+    "current_control_interventions_per_parent": 2,
+    "arms_including_restore_reference": 4,
+    "descendant_blocks_per_arm": 4,
+    "descendant_blocks_total": 64,
+    "live_input_runs": 0,
+    "performance_or_Q_claim_runs": 0,
+    "new_scenes_models_downloads_or_review_packages": 0
+  },
+  "required_before_launch": [
+    "Freeze exact source and parent control-row fingerprints and actual state restoration implementation",
+    "Define chronological parentpublication, childgeneration and childmaintenance operations without implicitly repairing previouslygenerated childKV",
+    "Parentclean correction is computed offline; do not treat that computation or restoration as free online information",
+    "Preserve same noise, decoder memory, canonicalhistory, owners and frameindices across arms; exact repeated reference and full restoredstate checks",
+    "Verify no incomplete correction is published and no superseded owner overwritten",
+    "Freeze the single diagnostic and preserve alloutcomes; no threshold,layer or control-amplitude sweep"
   ],
-  "new_GPU_runs": 0,
-  "new_downloads": 0,
-  "new_review_packages": 0,
-  "no_restart": [
-    "packedFLASH backend sweep",
-    "denoise-scalar thresholds",
-    "early-layerKVnorm thresholds",
-    "current-actionclean grid",
-    "deeperROB without meanwork headroom",
-    "capacity, precision, steps or power grids"
+  "measurements": [
+    "Per-child RGB/latent differences as trajectory sensitivity, with no sign of quality improvement inferred",
+    "Effect of same-state consumercontrol on the maintenance contrast",
+    "Effect before andafter parent+3 commit, and comparison to omitted correction",
+    "Exact restoration and metadata/ownership correctness",
+    "Inventory what further quality orresponse evidence would make a maintenance-value target meaningful"
   ],
-  "full_goal_open": [
-    "Matched acceptable adjustable compositeQ",
-    "Independent contribution of internal speculation or verification information",
-    "Normal-time realtime feasibility at a natural workpoint",
-    "Correct visible response and actual local presentation",
-    "Independent scene and longer control traces"
+  "signal_timing_constraint": "Pinned source injects ctrl_mlpfusion after layer0attention, period3. Firstdenoise-step layer0Q withfixednoise/history is independentofcurrentcontrol; layer1 can depend onit. Subsequentdenoisesteps differ. A laterconsumer-sensitive signal must name its causal availabilitypoint and include extraction/replaycost.",
+  "decisions": [
+    "If state restoration fails, preserve the failedattempt and diagnose before new inference",
+    "If the contrasts do not support the intended consumer/deferral distinction, stop before proposing a signal",
+    "Numerical differences alone do not promote any policy; obtain a meaningful quality/response direction before online control",
+    "Do not infer realtimegain: originalnative60 meanwork remains too slow, and currentnative30 ordinarymaintenancefits",
+    "No automatic followup feature sweep, backend rescue or deeperROB from a positive diagnostic"
   ],
-  "requirements": "No future user-action prediction. Strongbaselines share common optimizations. Human review04 remains received; review09 separate pending. Largecompute/data stay5080 and necessary large transfers prioritizeIPv6."
+  "prior_stops_preserved": ["denoise scalars", "earlyKVnorm", "current-actionclean guard", "packedFLASH common backend"],
+  "full_goal_preserved": "KV lifecycle/maintenance management, internal speculation/verification information, ROB and adjustable compositeQ under normal-time local realtime with correct visible response.",
+  "traffic": "Allmodelcompute,rawtensors andmedia stay5080. Onlysmall protocol/source/summary traffic; necessarylarge transfers prioritizeIPv6."
 }

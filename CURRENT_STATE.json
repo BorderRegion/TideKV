@@ -1,16 +1,16 @@
 {
-  "snapshot_utc": "2026-11-14T17:29:09.875357+00:00",
+  "snapshot_utc": "2026-11-14T17:45:14.304027+00:00",
   "goal_status": "active_not_complete",
-  "phase": "attention17_completed_candidate_stopped_next_existing_branch_audit",
+  "phase": "branch_value18_completed_consumer_deferral19_design_not_frozen",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "Model17PID1889992/start193497718 andsampler1890029 bothabsent; completed_attention_model17; sampler_pidnull; frozenanalyzercompleted. NoactiveGPUjob.",
+  "last_job_check": "Confirmed model17terminal and bothPIDsabsent; nvidia-smi computeprocesslist empty. No newGPUtasks.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Read Research_Next_18_design.json and existing pairedbranch summaries/manifests; do not rerun operator16/model17 or launch conditionalnative60runs. Preserve allfailedsignalbranches and existingreviewfeedback.",
+  "next_action": "Read Research_Next_19_design.json; implementandfreeze a bounded same-P4-state/currentconsumer/commit-time diagnostic after checking source andrestore mechanics. NoGPUstartedthisturn. Keep meanwork gate forliveperformance, not as a reason to claim diagnostics completefullgoal.",
   "method_evidence": {
     "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
     "KV_storage": "Sharedcanonicalhistory and visibility-based oldslotbackup reduce versionoverhead.",
-    "internal_signal": "Existing two denoise scalars and earlyKVerror norm failed; incrementalvalue remains open.",
+    "internal_signal": "Two denoise scalars andearlyKVnorm failedoldparent-time screens; audit18 shows pairconditioning doesnot controlchildinput. Consumer-conditioned information andvalue remainopen; no predictor promoted.",
     "Q": "review04 verbal feedback received; no repeatedformat request; review09 separate pending.",
     "realtime": "Native30 ordinarymaintenance fits; native60FP8 meanwork too slow; actual intended localpresentation incomplete."
   },
@@ -121,6 +121,34 @@
       "live_process": false,
       "sampler_closed": true,
       "followup_native60_runs_launched": 0
+    },
+    "branch_value18": {
+      "status": "completed_existing_branch_value_audit18",
+      "summary": "Waypoint_Branch_Value_18_summary.json",
+      "conclusion": "Waypoint_Branch_Value_18_conclusion.txt",
+      "manifest": "Waypoint_Branch_Value_18_manifest.json",
+      "receipt": "Waypoint_Branch_Value_18_receipt.json",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Branch_Value_18",
+      "coverage": {
+        "cases": 16,
+        "independent_rollouts": 2,
+        "initial_scenes": 1,
+        "parent_age_blocks": [
+          1
+        ],
+        "descendant_horizons_blocks": [
+          1
+        ],
+        "same_parent_state_with_multiple_child_controls": 0,
+        "P4_history_intervention_cases": 0,
+        "delay_or_commit_boundary_intervention_cases": 0,
+        "branch_specific_human_Q_labels": 0,
+        "raw_GPU_parent_states_retained_by_these_writers": 0
+      },
+      "old_parent_pairs_with_different_child_controls": 8,
+      "new_GPU_runs": 0,
+      "new_predictor_fitted": false,
+      "source_timing_note": "Waypoint_Consumer_Control_18_source_note.json"
     }
   },
   "review09": {
@@ -150,7 +178,7 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "Only compare ROB if meanfullwork+overhead fits66.667ms/4frames and concentratedmaintenance creates real lateness. Stop if meanworktoo slow or ordinaryfullcyclealreadyfits.",
+  "next_entry_rule": "For futureLIVEperformance comparisons only: meanfullwork+overhead must fitnativeframebudget andmaintenance mustexpose deadlines. Currentnative60 fails; native30ordinaryfits. Offline19 is a limitedcausaldiagnostic, not anexception claiming realtime.",
   "full_goal_open_items": [
     "Acceptable adjustable compositeQ at the tested configuration",
     "Independent value of internal speculation/verification information",
@@ -178,16 +206,24 @@
   "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory",
   "remote_snapshot_sync": {
     "status": "archived_verified",
-    "receipt": "evidence/Research_Reflection_17_receipt.json",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_17"
+    "receipt": "evidence/Research_Reflection_18_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_18"
   },
   "remote_access": {
     "status": "recovered_authenticated",
     "last_check": "Verified exactterminalmodel17 andsamplerprocesses absent; no currentaccessblock."
   },
   "next_existing_evidence_audit18": {
-    "status": "planned_readonly",
+    "status": "completed",
     "design": "Research_Next_18_design.json",
+    "new_GPU_runs": 0
+  },
+  "last_turn_classification": "progress: audited16rawcases, verifiedsameenginehistory and identified8of8consumercontrolmismatches plus missinglifetimecoverage",
+  "previous_goal_turn_classification": "progress: completedmodel17 analysis and stoppednegativecandidate; privatecheckpointverified",
+  "consumer_deferral19": {
+    "status": "design_only_not_frozen_or_executed",
+    "design": "Research_Next_19_design.json",
+    "planned_descendant_blocks": 64,
     "new_GPU_runs": 0
   }
 }

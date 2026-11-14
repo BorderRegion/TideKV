@@ -1,0 +1,2184 @@
+{
+  "status": "completed_existing_branch_value_audit18",
+  "created_utc": "2026-11-14T17:33:13.328928+00:00",
+  "verified_prior_manifest_file_entries": 14,
+  "datasets": [
+    {
+      "dataset": "original_seed464",
+      "cases": [
+        {
+          "dataset": "original_seed464",
+          "parent": 136,
+          "child": 137,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "child_latent_relative_L2": 0.08338263348203837,
+          "child_RGB_MAE_255": 2.224991798400879,
+          "child_RGB_PSNR_dB": 33.44815625466137,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent136_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 140,
+          "child": 141,
+          "parent_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.09188403175337166,
+          "child_RGB_MAE_255": 3.817983627319336,
+          "child_RGB_PSNR_dB": 30.67151075498165,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent140_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 148,
+          "child": 149,
+          "parent_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.12406993091918406,
+          "child_RGB_MAE_255": 5.808776378631592,
+          "child_RGB_PSNR_dB": 28.21578481176498,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent148_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 154,
+          "child": 155,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.1392227655091758,
+          "child_RGB_MAE_255": 4.187012672424316,
+          "child_RGB_PSNR_dB": 30.382787027948027,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent154_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 160,
+          "child": 161,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "child_latent_relative_L2": 0.3243293393636251,
+          "child_RGB_MAE_255": 8.68237590789795,
+          "child_RGB_PSNR_dB": 24.20375546729137,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent160_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 166,
+          "child": 167,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.19185200672040092,
+          "child_RGB_MAE_255": 6.766269683837891,
+          "child_RGB_PSNR_dB": 26.339333003117503,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent166_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 172,
+          "child": 173,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.2277579447256459,
+          "child_RGB_MAE_255": 9.46311092376709,
+          "child_RGB_PSNR_dB": 23.923344988714774,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent172_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "original_seed464",
+          "parent": 178,
+          "child": 179,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.21894335375030038,
+          "child_RGB_MAE_255": 7.81830358505249,
+          "child_RGB_PSNR_dB": 25.390946664811857,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_numerics_01/audit02/parent178_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        }
+      ],
+      "canonical184_RGB_RNG_fullKV_reverified": true,
+      "matched_parent_control_pairs": [
+        {
+          "parents": [
+            136,
+            154
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.08338263348203837,
+            0.1392227655091758
+          ],
+          "child_RGB_MAE_255": [
+            2.224991798400879,
+            4.187012672424316
+          ]
+        },
+        {
+          "parents": [
+            140,
+            148
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.09188403175337166,
+            0.12406993091918406
+          ],
+          "child_RGB_MAE_255": [
+            3.817983627319336,
+            5.808776378631592
+          ]
+        },
+        {
+          "parents": [
+            160,
+            166
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.3243293393636251,
+            0.19185200672040092
+          ],
+          "child_RGB_MAE_255": [
+            8.68237590789795,
+            6.766269683837891
+          ]
+        },
+        {
+          "parents": [
+            172,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.2277579447256459,
+            0.21894335375030038
+          ],
+          "child_RGB_MAE_255": [
+            9.46311092376709,
+            7.81830358505249
+          ]
+        }
+      ],
+      "parent_pairs_with_different_child_control": 4,
+      "child_control_pairs": [
+        {
+          "parents": [
+            136,
+            140
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.08338263348203837,
+            0.09188403175337166
+          ],
+          "child_RGB_MAE_255": [
+            2.224991798400879,
+            3.817983627319336
+          ]
+        },
+        {
+          "parents": [
+            148,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.12406993091918406,
+            0.21894335375030038
+          ],
+          "child_RGB_MAE_255": [
+            5.808776378631592,
+            7.81830358505249
+          ]
+        },
+        {
+          "parents": [
+            154,
+            160
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.1392227655091758,
+            0.3243293393636251
+          ],
+          "child_RGB_MAE_255": [
+            4.187012672424316,
+            8.68237590789795
+          ]
+        },
+        {
+          "parents": [
+            166,
+            172
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.19185200672040092,
+            0.2277579447256459
+          ],
+          "child_RGB_MAE_255": [
+            6.766269683837891,
+            9.46311092376709
+          ]
+        }
+      ],
+      "child_control_and_written_layer_pairs": [
+        {
+          "parents": [
+            148,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.12406993091918406,
+            0.21894335375030038
+          ],
+          "child_RGB_MAE_255": [
+            5.808776378631592,
+            7.81830358505249
+          ]
+        },
+        {
+          "parents": [
+            166,
+            172
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.19185200672040092,
+            0.2277579447256459
+          ],
+          "child_RGB_MAE_255": [
+            6.766269683837891,
+            9.46311092376709
+          ]
+        }
+      ],
+      "child_control_changed_cases": 5,
+      "latent_effect_spread": {
+        "min": 0.08338263348203837,
+        "max": 0.3243293393636251,
+        "max_min_ratio": 3.889650947921783
+      },
+      "RGB_effect_spread": {
+        "min": 2.224991798400879,
+        "max": 9.46311092376709,
+        "max_min_ratio": 4.2530992386436255
+      },
+      "saved_PT_files": [
+        {
+          "name": "frame136_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame136_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame140_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame140_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame148_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame148_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame154_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame154_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame160_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame160_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame166_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame166_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame172_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame172_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame178_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame178_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame1_native.pt",
+          "bytes": 6424469
+        },
+        {
+          "name": "frame1_observer.pt",
+          "bytes": 6424549
+        },
+        {
+          "name": "parent136_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent140_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent148_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent154_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent160_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent166_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent172_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent178_branches.pt",
+          "bytes": 19270809
+        }
+      ]
+    },
+    {
+      "dataset": "prospective_seed465_reordered",
+      "cases": [
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 136,
+          "child": 137,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "child_latent_relative_L2": 0.09434191235073142,
+          "child_RGB_MAE_255": 2.984541654586792,
+          "child_RGB_PSNR_dB": 33.33369327772487,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent136_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 140,
+          "child": 141,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.10478963979898274,
+          "child_RGB_MAE_255": 3.773153066635132,
+          "child_RGB_PSNR_dB": 31.107482384099722,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent140_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 148,
+          "child": 149,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.11808498852296506,
+          "child_RGB_MAE_255": 4.863890647888184,
+          "child_RGB_PSNR_dB": 29.47095796608487,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent148_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 154,
+          "child": 155,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.030225335742124732,
+          "child_RGB_MAE_255": 1.160243034362793,
+          "child_RGB_PSNR_dB": 42.94470142136083,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent154_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 160,
+          "child": 161,
+          "parent_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "child_latent_relative_L2": 0.1727986714664955,
+          "child_RGB_MAE_255": 7.0273613929748535,
+          "child_RGB_PSNR_dB": 26.568768930542667,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent160_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 166,
+          "child": 167,
+          "parent_control": {
+            "button": [
+              87
+            ],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.14363872518850157,
+          "child_RGB_MAE_255": 5.059037208557129,
+          "child_RGB_PSNR_dB": 29.255587563434304,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent166_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 172,
+          "child": 173,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "control_changed": false,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.15523473016831257,
+          "child_RGB_MAE_255": 5.608928203582764,
+          "child_RGB_PSNR_dB": 27.800880837174198,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent172_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        },
+        {
+          "dataset": "prospective_seed465_reordered",
+          "parent": 178,
+          "child": 179,
+          "parent_control": {
+            "button": [],
+            "mouse": [
+              -12,
+              0
+            ]
+          },
+          "child_control": {
+            "button": [],
+            "mouse": [
+              0,
+              0
+            ]
+          },
+          "control_changed": true,
+          "parent_age_blocks": 1,
+          "written_layers": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22
+          ],
+          "child_latent_relative_L2": 0.13040656869661757,
+          "child_RGB_MAE_255": 4.537899017333984,
+          "child_RGB_PSNR_dB": 29.442117001320934,
+          "descendant_blocks_measured": 1,
+          "canonical_other_history": "native clean at every preceding block",
+          "human_Q_or_acceptance_label": null,
+          "retained_branch_output": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_signal_holdout_01/parent178_branches.pt",
+            "bytes": 19270809,
+            "content_from_frozen_writer": "teacher/provisional/restored_teacher child latent and RGB only; no parentKV/Q matrices",
+            "raw_tensor_contents_reread_this_audit": false
+          }
+        }
+      ],
+      "canonical184_RGB_RNG_fullKV_reverified": true,
+      "matched_parent_control_pairs": [
+        {
+          "parents": [
+            136,
+            154
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.09434191235073142,
+            0.030225335742124732
+          ],
+          "child_RGB_MAE_255": [
+            2.984541654586792,
+            1.160243034362793
+          ]
+        },
+        {
+          "parents": [
+            140,
+            148
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.10478963979898274,
+            0.11808498852296506
+          ],
+          "child_RGB_MAE_255": [
+            3.773153066635132,
+            4.863890647888184
+          ]
+        },
+        {
+          "parents": [
+            160,
+            166
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.1727986714664955,
+            0.14363872518850157
+          ],
+          "child_RGB_MAE_255": [
+            7.0273613929748535,
+            5.059037208557129
+          ]
+        },
+        {
+          "parents": [
+            172,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": false,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.15523473016831257,
+            0.13040656869661757
+          ],
+          "child_RGB_MAE_255": [
+            5.608928203582764,
+            4.537899017333984
+          ]
+        }
+      ],
+      "parent_pairs_with_different_child_control": 4,
+      "child_control_pairs": [
+        {
+          "parents": [
+            136,
+            140
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.09434191235073142,
+            0.10478963979898274
+          ],
+          "child_RGB_MAE_255": [
+            2.984541654586792,
+            3.773153066635132
+          ]
+        },
+        {
+          "parents": [
+            148,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.11808498852296506,
+            0.13040656869661757
+          ],
+          "child_RGB_MAE_255": [
+            4.863890647888184,
+            4.537899017333984
+          ]
+        },
+        {
+          "parents": [
+            154,
+            160
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": false,
+          "child_latent_relative_L2": [
+            0.030225335742124732,
+            0.1727986714664955
+          ],
+          "child_RGB_MAE_255": [
+            1.160243034362793,
+            7.0273613929748535
+          ]
+        },
+        {
+          "parents": [
+            166,
+            172
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.14363872518850157,
+            0.15523473016831257
+          ],
+          "child_RGB_MAE_255": [
+            5.059037208557129,
+            5.608928203582764
+          ]
+        }
+      ],
+      "child_control_and_written_layer_pairs": [
+        {
+          "parents": [
+            148,
+            178
+          ],
+          "parent_controls": [
+            {
+              "button": [],
+              "mouse": [
+                12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                0,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.11808498852296506,
+            0.13040656869661757
+          ],
+          "child_RGB_MAE_255": [
+            4.863890647888184,
+            4.537899017333984
+          ]
+        },
+        {
+          "parents": [
+            166,
+            172
+          ],
+          "parent_controls": [
+            {
+              "button": [
+                87
+              ],
+              "mouse": [
+                0,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "child_controls": [
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            },
+            {
+              "button": [],
+              "mouse": [
+                -12,
+                0
+              ]
+            }
+          ],
+          "same_child_control": true,
+          "same_written_layers": true,
+          "child_latent_relative_L2": [
+            0.14363872518850157,
+            0.15523473016831257
+          ],
+          "child_RGB_MAE_255": [
+            5.059037208557129,
+            5.608928203582764
+          ]
+        }
+      ],
+      "child_control_changed_cases": 5,
+      "latent_effect_spread": {
+        "min": 0.030225335742124732,
+        "max": 0.1727986714664955,
+        "max_min_ratio": 5.7170141281728695
+      },
+      "RGB_effect_spread": {
+        "min": 1.160243034362793,
+        "max": 7.0273613929748535,
+        "max_min_ratio": 6.056801191514405
+      },
+      "saved_PT_files": [
+        {
+          "name": "frame136_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame136_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame140_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame140_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame148_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame148_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame154_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame154_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame160_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame160_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame166_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame166_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame172_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame172_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame178_native.pt",
+          "bytes": 6424485
+        },
+        {
+          "name": "frame178_observer.pt",
+          "bytes": 6424565
+        },
+        {
+          "name": "frame1_native.pt",
+          "bytes": 6424469
+        },
+        {
+          "name": "frame1_observer.pt",
+          "bytes": 6424549
+        },
+        {
+          "name": "parent136_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent140_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent148_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent154_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent160_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent166_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent172_branches.pt",
+          "bytes": 19270809
+        },
+        {
+          "name": "parent178_branches.pt",
+          "bytes": 19270809
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "cases": 16,
+    "independent_rollouts": 2,
+    "initial_scenes": 1,
+    "parent_age_blocks": [
+      1
+    ],
+    "descendant_horizons_blocks": [
+      1
+    ],
+    "same_parent_state_with_multiple_child_controls": 0,
+    "P4_history_intervention_cases": 0,
+    "delay_or_commit_boundary_intervention_cases": 0,
+    "branch_specific_human_Q_labels": 0,
+    "raw_GPU_parent_states_retained_by_these_writers": 0
+  },
+  "findings": [
+    "All eight old matched-parent-control pairs have different actual child controls. They do not condition out consumer input.",
+    "Each individual teacher/provisional intervention still holds child noise, input, decoder and other native history fixed; rollback checks remain valid.",
+    "The causal effect on the one child varies, but direction of quality benefit is unlabelled and canonical histories are P1, not the deployed P4/ROB history.",
+    "Every probed parent has age one and only one descendant horizon; these data cannot identify a lifetime or safe deferral boundary.",
+    "Parent-time risk depends on future as-yet-unarrived consumer input. A causal consumer-time test may use the input after arrival; no action prediction is required.",
+    "Retain old feature screen failures without extending them to all internal information. No new feature, threshold or score sign is fitted here."
+  ],
+  "next_question": "At the same realistic P4 parent state, how does changing only an already-arrived consumer control affect the consequence of parentKV correction? Test before selecting a consumer-sensitive internal signal.",
+  "limitations": [
+    "Read-only retrospective coverage audit; not new model, Q, FPS or real-time evidence.",
+    "PT files were inventoried, not loaded; payload description comes from the verified frozen writer.",
+    "Exact canonical equality is independently rechecked from saved RGB/RNG/fullKV hashes; raw fullKV tensors are not retained in these runs.",
+    "No pooling of human review04 or09 with these unlabelled isolated branches."
+  ],
+  "new_GPU_runs": 0,
+  "new_model_or_media_transfers": 0
+}
