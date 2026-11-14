@@ -1,0 +1,154 @@
+{
+  "status": "frozen_plan_not_executed",
+  "purpose": "Test whether the existing quality-reviewed versioned maintenance policy reproducibly reduces the pre-existing 200ms input-to-host misses, before spending on heavier loads or new prediction signals. This remains an interim endpoint within the full local-correct-presentation objective.",
+  "prerequisites": {
+    "received_human_evidence": "Waypoint_Review_04_Verbal_01_receipt.json; current ROB workpoint retained; no request to re-enter the same review in JSON",
+    "runtime": "Pinned official Waypoint BF16 fullgraph, existing checkpoint/codec/seed image; no download or upstream source edit",
+    "pool": "Qualified MaskedVersionedPool, 24 layers / four segments of six, P4 parents, parent+3 publication, single CUDA stream, one pending maintenance task",
+    "preflight": "Verify source fingerprints, no other GPU task, no new graph after warmup, common native prefill hashes within each paired episode, correct input aggregation and monotonic clocks. Record native time scale explicitly."
+  },
+  "frozen_model_settings": {
+    "constructor_seed": 464,
+    "resolution": [
+      1024,
+      512
+    ],
+    "denoise_steps": 4,
+    "native_inference_fps": 60,
+    "base_fps": 15,
+    "temporal_compression": 4,
+    "native_prefill_blocks": 136,
+    "scene": "existing crystal_desert_blade.jpg",
+    "playback_target_fps": 30,
+    "time_contract": "Preserve current model configuration to test the mechanism; record logical frame timestamps and wall time. This is not a 60FPS or calibrated 1x simulation claim. A future application time-base change is a separately qualified common baseline, never a hidden ROB optimization."
+  },
+  "arms": [
+    {
+      "name": "native_P4",
+      "purpose": "Strong ordinary periodic maintenance, native monolithic clean"
+    },
+    {
+      "name": "split_P4",
+      "purpose": "Same split implementation, immediate correction visibility; common MaskedVersionedPool"
+    },
+    {
+      "name": "private_P4",
+      "purpose": "Compute all parts immediately, hold privately until parent+3; common MaskedVersionedPool"
+    },
+    {
+      "name": "maskedROB_P4",
+      "purpose": "One part after each generation, same parent+3 visibility and clean budget"
+    }
+  ],
+  "episode_contract": {
+    "new_rollout_seeds": [
+      466,
+      467
+    ],
+    "arrival_hz": 120,
+    "duration_seconds": 24,
+    "producer_seconds": 25,
+    "measurement_window_seconds": [
+      1,
+      24
+    ],
+    "input_source": "Independent monotonic-clock injector. Runtime sees only arrived events; no knowledge of future controls. Three repetitions of each declared eight-second pattern; repeated cycles are not independent episodes.",
+    "trace_466": {
+      "repeat_period_seconds": 8,
+      "W_down_interval_seconds": [
+        0.75,
+        1.75
+      ],
+      "mouse_plus120px_per_second_interval": [
+        2.25,
+        3.75
+      ],
+      "mouse_minus120px_per_second_interval": [
+        4.25,
+        5.75
+      ]
+    },
+    "trace_467": {
+      "repeat_period_seconds": 8,
+      "W_down_interval_seconds": [
+        3.0,
+        4.0
+      ],
+      "mouse_minus120px_per_second_interval": [
+        1.0,
+        2.5
+      ],
+      "mouse_plus120px_per_second_interval": [
+        4.5,
+        6.0
+      ]
+    },
+    "input_notes": "Both have the same held-key duration and total absolute mouse motion. Long key holds avoid silently swallowing a press/release within one model admission. Journal every edge/delta/stop; report raw deltas and effective admitted context separately. consumed_ids alone cannot prove visible action preservation."
+  },
+  "run_budget": {
+    "live_runs": 16,
+    "construction": "2 declared episodes x 4 arms x 2 technical repeats; one persistent engine, one common warmup",
+    "order_seed466_round1": [
+      "native_P4",
+      "split_P4",
+      "private_P4",
+      "maskedROB_P4"
+    ],
+    "order_seed466_round2": [
+      "maskedROB_P4",
+      "private_P4",
+      "split_P4",
+      "native_P4"
+    ],
+    "order_seed467_round1": [
+      "private_P4",
+      "maskedROB_P4",
+      "native_P4",
+      "split_P4"
+    ],
+    "order_seed467_round2": [
+      "split_P4",
+      "native_P4",
+      "maskedROB_P4",
+      "private_P4"
+    ],
+    "paired_control_reference": "After timing, replay the first-round ROB admitted controls under its same-engine private reference and compare RGB/RNG/finalKV for each episode. These two correctness replays are additional to the16 live runs and are not timing trials. Stop rather than add arbitrary cases if a correctness mismatch appears.",
+    "no_extensions": "No phase, seed, threshold, pool-depth, model, precision, segment-size or target-FPS sweep. Do not rerun until results become favorable."
+  },
+  "endpoints": {
+    "primary_interim": "All scheduled mouse_delta and keyboard_change arrival-to-first-consuming-batch HOST release >200ms fraction. Preserve per-run counts and the whole paired episode; label it input propagation, not correct visible response.",
+    "companion_deadlines_ms": [
+      100,
+      150,
+      250
+    ],
+    "secondary": [
+      "per-run P50/P95/max host latency",
+      "mean latency",
+      "host production gap distribution",
+      "service/cadence FPS",
+      "wait ledger",
+      "allocated/reserved/whole-device sampled memory",
+      "all-input journaling and stop/edge coverage",
+      "full-cost final drain"
+    ],
+    "playout": "Fixed FIFO4 and existing phases0,1/60 at30Hz; all repeats/drops/frame age included. No new smaller-FIFO search. Four-frame simultaneous publication remains unchanged.",
+    "new_edge_reporting": "Also report mouse stops and predefined macro transitions separately. Do not silently change the legacy endpoint denominator or treat an unassessable transition as success.",
+    "statistics": "Only two new trajectory/seed episodes, two technical repeats each, same initial scene. Report each episode and each repeat. No event-independent confidence intervals or claim of final cross-scene confirmation.",
+    "window_scope": "Primary input propagation covers all scheduled eligible updates during0..24s, followed until consumed/released. The1..24s steady window applies to producer gaps/service/driver telemetry. Report full warmup/drain separately; do not silently filter early or late inputs."
+  },
+  "decision_rules": {
+    "correctness": "Any future-input leak, lost authoritative input, inconsistent same-policy RGB/KV, graph contamination or uncounted drain blocks performance qualification; retain failed logs.",
+    "continue_current_workpoint": "Within each of the two episodes, aggregated across its two technical repeats, maskedROB has fewer200ms host misses than both nativeP4 and privateP4, without increasing FIFO4 repeated-slot counts. Show all run directions and all companion endpoints; this is a bounded continuation rule, not a statistical proof.",
+    "if_mixed_or_negative": "Record lack of independently repeated deadline benefit. Do not switch the primary endpoint to whichever statistic improved or retune the rejected scalar/guard. A production-gap contribution may remain, but broader realtime claims need another justified mechanism/operating point.",
+    "quality_followup": "Only if continuation is supported, prepare at most one matched-control nativeP4/ROB review pair per new episode, using actual admitted controls identically replayed and all intended frames. Same-quality evidence cannot come from comparing independently admitted live trajectories. No automatic FTP transfer or request to rescore old review04.",
+    "final_claim": "Actual correct-visible-response and intended local presentation callbacks/clock calibration, application time-base compliance, broader independent scenes and full joint policy remain required by the original/revised objective. This screen cannot close them."
+  },
+  "later_gates": {
+    "heavier_workpoint": "Not scheduled now. Only one baseline-justified natural configuration if an identified mechanism remains unexposed. Keep common quality/history/precision,30Hz target and200ms deadline. No artificial memory padding, busy work, forced delay or slower baseline. Qualify native cadence/time semantics and quality first.",
+    "internal_signal": "First show that moving maintenance at fixed total budget has heterogeneous useful quality/deadline effects. Only then test one cheap consumer-sensitive verification signal against fixed/age/current-control/slack controls. Charge extraction/verification/recovery. No action prediction; no revival of failed error-norm threshold searches.",
+    "larger_ROB": "Only if actual eligible tasks are shown to be blocked by the one-pending-task capacity; configuration slot count is not evidence."
+  },
+  "traffic": "All compute, raw states, videos and event logs remain5080. Small source/JSON only; no model/dependency download in this plan. Future necessary large transfer must preferIPv6. Retain RGB only for necessary audits/review pairs, not every timing repeat.",
+  "frozen_utc": "2026-11-14T14:03:19.091143+00:00"
+}

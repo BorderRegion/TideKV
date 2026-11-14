@@ -1,0 +1,27 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "purpose": "One kernel attribution trace after cost14 measured63.5ms withinDiT; decide whether repeatedKVmask preparation can remove meaningful critical work before changing code.",
+  "evidence": "cost14sixwindows exact; read-onlygenerated graph shows repeatedmask construction but tail-onlyKV writes. Static call counts are not latency evidence.",
+  "settings": "Identical pinnedFP8WorldEngine/weights/foursteps/1024x512/native60/P4; constructor464,rollout466,136nativeprefix,actualfirst16controls fromopportunity12run0.",
+  "parent_run_sha256": "0605e626f0b6e798531b2557ff95de99cf01b705b96f140faf12d06a99380edf",
+  "budget": {
+    "windows": [
+      "observed_before",
+      "profiled",
+      "observed_after"
+    ],
+    "blocks_per_window": 16,
+    "total_blocks": 48,
+    "profiler_traces": 1,
+    "new_ROB_runs": 0
+  },
+  "profile": "Existing Torch profiler CPU+CUDA,record_shapes=False,with_stack=False,profile_memory=False. Capture only one16block window, afterwarmup/prefill and beforeposthashing. No new kernel capture/compilation allowed. Keep rawCUPTItrace remote.",
+  "checks": [
+    "Same-engine nativeprefix/RGB/finalRNG/fullKV equality across3windows",
+    "ActualCUDAkernel events required;CPUonlytrace is not attribution evidence",
+    "Unprofiled before/after windows quantify perturbation;profiler timings not treated as normalFPS",
+    "Report namedkernel durations, GPUinterval union/overlap and graph IDs separately;not sum them into criticalpath speedup",
+    "No automatic kernel rewrite or backend/grid after tracing;choose one candidate only frommeasuredcost"
+  ],
+  "traffic": "No model/dependency/media transfer. Sources andsmallJSONonly; any later necessarylarge transferIPv6first."
+}

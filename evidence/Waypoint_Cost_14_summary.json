@@ -1,0 +1,488 @@
+{
+  "status": "completed_cost14_analysis",
+  "protocol_sha256": "842dc454f8b8c560fb3e3fe440184f15a8070da3b19e9a8792e6869112a79e59",
+  "runs": [
+    {
+      "ordinal": 0,
+      "round": 1,
+      "mode": "lean",
+      "blocks": 16,
+      "window_ms": 1159.080148,
+      "full_window_fps": 55.21619890603113,
+      "full_window_ms_per_block": 72.44250925,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.303211625,
+        "min": 67.806004,
+        "max": 68.598268
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.19494991666666667,
+          "min": 0.180084,
+          "max": 0.253735
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.96544,
+          "min": 15.88448,
+          "max": 16.079233
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.000264375,
+        "min": 0.00018,
+        "max": 0.000832
+      },
+      "gap_total_ms": 0.019536,
+      "window_edges_ms": 0.003837,
+      "allocated_GiB": 3.468998908996582,
+      "reserved_GiB": 3.8046875
+    },
+    {
+      "ordinal": 1,
+      "round": 1,
+      "mode": "observed",
+      "blocks": 16,
+      "window_ms": 1161.230337,
+      "full_window_fps": 55.11395798127516,
+      "full_window_ms_per_block": 72.5768960625,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.4292355625,
+        "min": 67.83467,
+        "max": 68.807668
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.20044558333333334,
+          "min": 0.179954,
+          "max": 0.258264
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.963769,
+          "min": 15.840195,
+          "max": 16.109249
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.004945625,
+        "min": 0.003827,
+        "max": 0.008195
+      },
+      "gap_total_ms": 0.019588,
+      "window_edges_ms": 0.003427,
+      "allocated_GiB": 3.4690370559692383,
+      "reserved_GiB": 3.8046875
+    },
+    {
+      "ordinal": 2,
+      "round": 1,
+      "mode": "staged",
+      "blocks": 16,
+      "window_ms": 1163.60834,
+      "full_window_fps": 55.00132458658727,
+      "full_window_ms_per_block": 72.72552125,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.589367,
+        "min": 68.082583,
+        "max": 68.791277
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.18481733333333333,
+          "min": 0.174443,
+          "max": 0.224258
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.96500675,
+          "min": 15.806,
+          "max": 16.10423
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.00454425,
+        "min": 0.003807,
+        "max": 0.007485
+      },
+      "gap_total_ms": 0.02508,
+      "window_edges_ms": 0.002845,
+      "allocated_GiB": 3.4690370559692383,
+      "reserved_GiB": 3.8046875,
+      "stream_stage_ms": {
+        "prepare": {
+          "count": 16,
+          "mean": 0.18366400059312582,
+          "min": 0.14287999272346497,
+          "max": 0.4281280040740967
+        },
+        "denoise": {
+          "count": 16,
+          "mean": 63.53751850128174,
+          "min": 62.91215896606445,
+          "max": 64.02912139892578
+        },
+        "finite": {
+          "count": 16,
+          "mean": 0.013363999896682799,
+          "min": 0.012128000147640705,
+          "max": 0.017503999173641205
+        },
+        "decode": {
+          "count": 16,
+          "mean": 3.853706017136574,
+          "min": 3.8407039642333984,
+          "max": 3.86627197265625
+        },
+        "host_copy": {
+          "count": 16,
+          "mean": 0.9970119949430227,
+          "min": 0.37299200892448425,
+          "max": 1.1594239473342896
+        },
+        "maintenance": {
+          "count": 16,
+          "mean": 4.119650033302605,
+          "min": 0.16521599888801575,
+          "max": 16.094816207885742
+        }
+      },
+      "stream_maintenance_by_parts_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.17430666709939638,
+          "min": 0.16521599888801575,
+          "max": 0.20022399723529816
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.955680131912231,
+          "min": 15.796928405761719,
+          "max": 16.094816207885742
+        }
+      },
+      "host_boundary_ms": {
+        "prepare": {
+          "count": 16,
+          "mean": 0.1920745625,
+          "min": 0.149826,
+          "max": 0.457193
+        },
+        "denoise": {
+          "count": 16,
+          "mean": 0.439464625,
+          "min": 0.263083,
+          "max": 1.101295
+        },
+        "finite": {
+          "count": 16,
+          "mean": 0.04511425,
+          "min": 0.037611,
+          "max": 0.104149
+        },
+        "decode": {
+          "count": 16,
+          "mean": 1.2021795,
+          "min": 1.140459,
+          "max": 1.67497
+        },
+        "host_copy": {
+          "count": 16,
+          "mean": 66.7105340625,
+          "min": 65.404266,
+          "max": 67.166212
+        },
+        "maintenance": {
+          "count": 16,
+          "mean": 0.3078934375,
+          "min": 0.162019,
+          "max": 0.843221
+        },
+        "final_sync": {
+          "count": 16,
+          "mean": 3.82197125,
+          "min": 0.009959,
+          "max": 15.304101
+        },
+        "post_journal": {
+          "count": 16,
+          "mean": 0.00454425,
+          "min": 0.003807,
+          "max": 0.007485
+        }
+      },
+      "stream_span_ms": {
+        "count": 16,
+        "mean": 72.70491409301758,
+        "min": 68.33763122558594,
+        "max": 84.83817291259766
+      }
+    },
+    {
+      "ordinal": 3,
+      "round": 2,
+      "mode": "staged",
+      "blocks": 16,
+      "window_ms": 1163.88051,
+      "full_window_fps": 54.988462690212074,
+      "full_window_ms_per_block": 72.742531875,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.6408531875,
+        "min": 68.129993,
+        "max": 68.841854
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.18340208333333333,
+          "min": 0.174283,
+          "max": 0.230761
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.82675725,
+          "min": 15.553487,
+          "max": 16.14089
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.0044385625,
+        "min": 0.003587,
+        "max": 0.007404
+      },
+      "gap_total_ms": 0.023512,
+      "window_edges_ms": 0.024476,
+      "allocated_GiB": 3.4690370559692383,
+      "reserved_GiB": 3.8046875,
+      "stream_stage_ms": {
+        "prepare": {
+          "count": 16,
+          "mean": 0.17807799950242043,
+          "min": 0.1388159990310669,
+          "max": 0.4429439902305603
+        },
+        "denoise": {
+          "count": 16,
+          "mean": 63.60029220581055,
+          "min": 62.997825622558594,
+          "max": 64.11698913574219
+        },
+        "finite": {
+          "count": 16,
+          "mean": 0.013324000174179673,
+          "min": 0.012032000347971916,
+          "max": 0.017632000148296356
+        },
+        "decode": {
+          "count": 16,
+          "mean": 3.857727974653244,
+          "min": 3.8447680473327637,
+          "max": 3.865247964859009
+        },
+        "host_copy": {
+          "count": 16,
+          "mean": 0.9873119853436947,
+          "min": 0.38499200344085693,
+          "max": 1.1505600214004517
+        },
+        "maintenance": {
+          "count": 16,
+          "mean": 4.083975954912603,
+          "min": 0.1656000018119812,
+          "max": 16.130943298339844
+        }
+      },
+      "stream_maintenance_by_parts_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.1728746679921945,
+          "min": 0.1656000018119812,
+          "max": 0.20640000700950623
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.817279815673828,
+          "min": 15.544095993041992,
+          "max": 16.130943298339844
+        }
+      },
+      "host_boundary_ms": {
+        "prepare": {
+          "count": 16,
+          "mean": 0.1864306875,
+          "min": 0.145448,
+          "max": 0.472373
+        },
+        "denoise": {
+          "count": 16,
+          "mean": 0.4068655,
+          "min": 0.263263,
+          "max": 1.146981
+        },
+        "finite": {
+          "count": 16,
+          "mean": 0.0456278125,
+          "min": 0.03679,
+          "max": 0.104901
+        },
+        "decode": {
+          "count": 16,
+          "mean": 1.193653125,
+          "min": 1.144376,
+          "max": 1.636977
+        },
+        "host_copy": {
+          "count": 16,
+          "mean": 66.8082760625,
+          "min": 65.480622,
+          "max": 67.152507
+        },
+        "maintenance": {
+          "count": 16,
+          "mean": 0.264747125,
+          "min": 0.162721,
+          "max": 0.801822
+        },
+        "final_sync": {
+          "count": 16,
+          "mean": 3.82949375,
+          "min": 0.008256,
+          "max": 15.340561
+        },
+        "post_journal": {
+          "count": 16,
+          "mean": 0.0044385625,
+          "min": 0.003587,
+          "max": 0.007404
+        }
+      },
+      "stream_span_ms": {
+        "count": 16,
+        "mean": 72.72071027755737,
+        "min": 68.48274993896484,
+        "max": 84.92940521240234
+      }
+    },
+    {
+      "ordinal": 4,
+      "round": 2,
+      "mode": "observed",
+      "blocks": 16,
+      "window_ms": 1165.453495,
+      "full_window_fps": 54.91424606350338,
+      "full_window_ms_per_block": 72.8408434375,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.68696875,
+        "min": 68.145063,
+        "max": 69.023702
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.19561366666666666,
+          "min": 0.181457,
+          "max": 0.249737
+        },
+        "4": {
+          "count": 4,
+          "mean": 16.00432875,
+          "min": 15.847098,
+          "max": 16.162381
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.0046634375,
+        "min": 0.003827,
+        "max": 0.007334
+      },
+      "gap_total_ms": 0.020127,
+      "window_edges_ms": 0.002574,
+      "allocated_GiB": 3.4690370559692383,
+      "reserved_GiB": 3.8046875
+    },
+    {
+      "ordinal": 5,
+      "round": 2,
+      "mode": "lean",
+      "blocks": 16,
+      "window_ms": 1164.59779,
+      "full_window_fps": 54.95459509673292,
+      "full_window_ms_per_block": 72.787361875,
+      "host_generation_ms": {
+        "count": 16,
+        "mean": 68.6431706875,
+        "min": 68.109675,
+        "max": 68.950301
+      },
+      "host_maintenance_ms": {
+        "0": {
+          "count": 12,
+          "mean": 0.19416925,
+          "min": 0.179884,
+          "max": 0.247252
+        },
+        "4": {
+          "count": 4,
+          "mean": 15.987567,
+          "min": 15.825698,
+          "max": 16.159285
+        }
+      },
+      "host_post_journal_ms": {
+        "count": 16,
+        "mean": 0.0002240625,
+        "min": 0.00019,
+        "max": 0.00029
+      },
+      "gap_total_ms": 0.02032,
+      "window_edges_ms": 0.002855,
+      "allocated_GiB": 3.468998908996582,
+      "reserved_GiB": 3.8046875
+    }
+  ],
+  "comparisons": [
+    {
+      "round": 1,
+      "observation_full_window_ms_per_block": 0.13438681249999718,
+      "observation_percent": 0.18550822423368807,
+      "stages_full_window_ms_per_block": 0.1486251875000022,
+      "stages_percent": 0.20478305847084766
+    },
+    {
+      "round": 2,
+      "observation_full_window_ms_per_block": 0.05348156249999647,
+      "observation_percent": 0.07347644030819556,
+      "stages_full_window_ms_per_block": -0.09831156250000106,
+      "stages_percent": -0.1349676333503136
+    }
+  ],
+  "exact_replayed_RGB_blocks": 96,
+  "same_engine_prefix_finalKV_RNG_equal": true,
+  "parent_cross_process_RGB_observed_equal": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "scope": [
+    "Short fixed-input component diagnostic; not live input-response or presentation measurement.",
+    "CPU boundaries and CUDA-stream elapsed are separate overlapping clocks, not additive costs.",
+    "Stream elapsed includes possible launch/host idle and is not pure GPU kernel busy time.",
+    "Six reverse-order windows measure instrumentation perturbation; no claimed independent workload replication."
+  ]
+}

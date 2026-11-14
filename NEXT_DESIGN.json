@@ -1,0 +1,40 @@
+{
+  "status": "design_only_not_executed_not_frozen_GPU_protocol",
+  "question": "Can one semantically matched common attention path close the native60 mean-work gap and reveal a real maintenance deadline opportunity?",
+  "evidence": {
+    "cost14": "Denoise63.54-63.60ms per4RGBframes; observation overhead0.05-0.13ms.",
+    "kernel15": "One perturbed trace: denoise attention39.318ms per4RGBframes,62.3percent of denoise graph kernel sum. Not removable time or measured acceleration.",
+    "required_mean_work_reduction_ms": [5.958, 6.091]
+  },
+  "candidate_count": 1,
+  "candidate": "Stable valid-KV packing/view followed by the installed Torch FLASH_ATTENTION SDPA path with native GQA. Preserve every token allowed by the original block mask. Canonical cache allocation and version semantics remain unchanged.",
+  "common_optimization": true,
+  "method_specific_gain": false,
+  "fixed": ["pinned model and source", "native60 timestamps", "FP8 linear path with BF16 KV", "four denoise steps", "1024x512", "all effective history", "P4 maintenance budget", "original quality objective"],
+  "preflight": [
+    "CPU index/visibility equivalence against original mask including startup,local/global wrap,global nonwrite step,reset and frozen/unfrozen state",
+    "Verify actual installed backend support with no silent math/backend fallback",
+    "Freeze numerical controls and timing order before GPU qualification; same-state comparisons avoid old cross-process confounding",
+    "Account valid-slot gathering/packing, temporary buffers and any full-history copies; no free packing assumption",
+    "Keep upstream pinned files unchanged and record adapter/config/source hashes"
+  ],
+  "numerics": "Identical effective Q/K/V sets and attention definition are required. Backend reduction differences are measured separately from state/visibility errors. Operator agreement does not certify full-sequence human Q. A changed backend requires later matched quality evidence if performance qualifies.",
+  "initial_native60_ordinary_runs_after_preflight": 2,
+  "initial_ROB_runs": 0,
+  "enter_ROB_comparison_only_if": [
+    "Measured average full work plus estimated version overhead fits66.667ms per4frames with positive slack",
+    "Concentrated full maintenance causes actual deadline exposure under the same time contract",
+    "No online compilation or unaccounted work/drain; independent input source fully accounted",
+    "Candidate correctness/quality qualification is separately recorded"
+  ],
+  "stops": [
+    "Backend unavailable: preserve failure; no automatic installation/backend sweep",
+    "Mean work still exceeds budget: no ROB comparison",
+    "Ordinary full cycle already meets budget: no artificial added load to force ROB advantage",
+    "Packing, numerical or resource cost defeats the candidate: preserve result and reconsider before new work"
+  ],
+  "next_full_method_question": "At matched acceptable compositeQ and resources, does bounded versioned maintenance expand normal-time local realtime feasibility?",
+  "internal_information_followup": "First establish heterogeneous downstream value of maintenance from existing canonical branches; only then test one cheap consumer-sensitive signal against fixed period,age,current arrived control and deadline slack. No future-input prediction.",
+  "source": "https://docs.pytorch.org/docs/2.12/generated/torch.nn.functional.scaled_dot_product_attention.html",
+  "traffic": "Existing environment and assets. No model,dependency,media or raw-trace transfer planned. Any necessary future large transfer prioritizesIPv6."
+}

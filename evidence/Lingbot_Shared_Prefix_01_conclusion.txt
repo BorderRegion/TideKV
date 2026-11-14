@@ -1,0 +1,22 @@
+轻量ROB / 共享连续历史KV：性能与显存结果
+
+实现：每一历史版本只推进一次窗口；生成与维护共享17块连续attention前缀，尾槽作为工作区。单独保存待提交的全层新尾KV和一个逐出历史块，全部层完成后统一提交。单流、一个待提交任务。
+
+正确性：两轮warm、两种策略均逐位一致，覆盖34块输出、完整canonicalKV、RNG、取消与再使用、旧lease和未完成提交拒绝。cold记录和首个接口错误尝试均保留。
+
+指标（服务FPS来自完整四块周期；输入年龄来自30Hz时间戳回放）：
+old_immediate: service 32.343 FPS; peak 8.301 GiB; worst gap 165.042 ms; age 128.628 ms; player phase_fifo; zero repeated slots.
+old_interleaved: service 30.992 FPS; peak 13.293 GiB; worst gap 131.697 ms; age 118.651 ms; player fifo4; zero repeated slots.
+shared_immediate: service 38.002 FPS; peak 8.301 GiB; worst gap 162.773 ms; age 114.518 ms; player phase_fifo; zero repeated slots.
+shared_interleaved: service 37.825 FPS; peak 8.741 GiB; worst gap 115.769 ms; age 100.992 ms; player fifo4; zero repeated slots.
+
+原ROB→轻量ROB：吞吐提高22.05%，峰值少4.552GiB。
+相对同样优化后的强基线：吞吐变化-0.47%，输入年龄降低11.81%，最长产出间隔降低28.88%。
+ROB额外峰值从4.992降至0.440GiB，降低91.19%。
+原ROB每周期生成阶段减少48.575ms，维护阶段减少44.655ms。前者包含避免反复历史窗口推进的收益；后者包含去掉恢复及整bank历史复制的收益。未逐GPU操作拆分，不能给各内核虚构独立占比。
+ROB相对立即维护的净周期额外时间从21.572ms降到1.971ms。
+
+归因：共享历史是两侧都采用的实现优化；ROB的增量作用仍是把维护拆开并延后完整提交，使较浅播放队列能够零重复地工作。没有投机预测器收益、没有多流乱序吞吐收益。
+边界：这里只证明保留原策略的实现改进。两侧原有运动画质问题没有被本轮修复；不改变当前人工评测包，也不合并跨批次标签。播放器只比较之前固定的规则，未证明对所有可能播放策略最优。
+反思：原先约5GiB额外显存和大部分吞吐损失来自整份历史复制及滚动恢复实现，不是单待提交ROB的必需代价。低成本版本隔离现已可用；下一步先解决运动质量/维护时效问题，再验证内部投机信息能否优于固定维护。
+流量：本轮只传小代码和汇总JSON，没有模型下载、视频导出或媒体复制。完整运行记录留在5080。

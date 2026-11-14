@@ -1,0 +1,67 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "design_sha256": "be8e72fcf08c1c1871f87af1507917316ed8ebec1c26f1e53cf56b86b1e9af5d",
+  "settings": {
+    "model_revision": "391f92827075edcf4a8b3c8a2ddae010698f8636",
+    "source_commit": "68b316390d576dd9f671f552803526bbf8eb2ed5",
+    "candidate_quant_argument": "fp8w8a8",
+    "source_entry": "WorldEngine.__init__ -> quantize_model -> FP8W8A8Linear",
+    "KV_precision": "Preserve existing BF16 cache unless source audit proves otherwise; no KV quantization claim",
+    "inference_fps": 60,
+    "ts_mult": 1,
+    "resolution": [
+      1024,
+      512
+    ],
+    "denoise_steps": 4,
+    "clean_policy": "nativeP4",
+    "native_prefill_blocks": 136,
+    "constructor_seed": 464,
+    "rollout_seed": 466,
+    "input": "Existing24s trace466, independent ProcessControls10 with actual send/receipt/admission accounting",
+    "admission_target": "Absolute origin+0.5ms+n*(4/60)s; preserve all work/history and actual late admissions; no resets or discarded input",
+    "producer_seconds": 25,
+    "steady_window_seconds": [
+      1,
+      24
+    ],
+    "batch_budget_ms": 66.66666666666667
+  },
+  "budget": {
+    "timed_ordinary_runs": 2,
+    "new_ROB_runs": 0,
+    "new_model_downloads": 0,
+    "automatic_precision_resolution_step_power_grid": false,
+    "new_review_pack_before_opportunity_decision": false
+  },
+  "decision": {
+    "opportunity": "Measured ordinary generation fits66.667ms, full maintenance exposes lateness, and measured average required work leaves positive headroom for real version/slicing overhead. This is necessary, not sufficient, for a ROB followup.",
+    "too_slow": "If generation itself cannot meet native60 or sustained average work exceeds the budget, stop ROB comparisons at this configuration; no fake1x time, workload reduction or favorable-outcome rerun.",
+    "already_fits": "If ordinary full maintenance already meets the actual deadline and common output path, retain that stronger baseline and do not add load solely to force a ROB gain.",
+    "conditional_followup": "Only after opportunity qualification, freeze the minimal nativeP4/privateP4/maskedROB comparisons under the same FP8 runtime. Account actual slicing/version cost, quality, native-time progress and all deadline/queue outcomes.",
+    "quality": "Prior BF16 review scores do not certify FP8. Any necessary new review is a distinct batch with full controls, no invented acceptance scores.",
+    "attribution": "FP8-vs-BF16 speed belongs to the common runtime. Method benefit is only measured ROB-vs-strong-baseline at identical precision, time contract, quality criterion and resource budget.",
+    "presentation": "Prepare one common bounded presentation policy and keep actual local callback/clock/visible-response validation distinct from trace replay. No phase selection, hidden buffer or headless substitution."
+  },
+  "traffic": "Compute and raw data remain5080. Reuse existing weights/environment first. No media transfer planned. Any necessary later large download/transfer prioritizesIPv6.",
+  "execution": {
+    "root": "/home/ws/work/kv_video_exp/runs/waypoint_fp8_opportunity_12",
+    "warmup": "One shared engine, fixed11block warmup plus136neutral native prefills per run",
+    "minimum_measured_blocks": 375,
+    "maximum_measured_blocks": 405,
+    "maximum_wall_seconds_per_measured_run": 90,
+    "overload": "Finish the375scheduled blocks even if late. Never skip history or reset origin. Preserve all lateness and final drain. If source still pending, allow at most405blocks/90s, then preserve an incomplete failure. No repeated favorable-outcome attempts.",
+    "finite_check": "One asynchronous clean-latent finite reduction per measured block, charged inside generation time; read flags after timed window. Prefill/weight/cache finite checks outside timing. Qualification instrumentation is not claimed free.",
+    "correctness": "Same-engine native-prefill RGB/RNG/fullKV fingerprints across both runs; actual quantized layer inventory and BF16 KV sizes checked. Timed actual controls and timestamps audited. Final fullKV finite/fingerprints captured after allocator peaks.",
+    "media": "Keep RGB/RNG hashes for every block. No new review or media transfer in this qualification.",
+    "playback": "Trace-only FIFO4 at native60Hz, predeclared phases0 and1/120;1380steady slots in[1,24)s. No phase selection.",
+    "all_costs": "Actual send/receive/admit, pacing, host publication, full native maintenance, tail drain, sampled GPU/device memory and allocator peaks. No codec-network-display latency claim."
+  },
+  "opportunity_rule": {
+    "generation": "Every steady measured generation-to-host cycle<=66.666667ms",
+    "maintenance": "At least one full-maintenance cycle ends after the next scheduled admission in each run",
+    "amortized": "Steady mean active work<66.666667ms in each run. Report actual headroom, not an assumed zero-overhead ROB.",
+    "order": "If generation or average work fails:too_slow. Else if maintenance never delays next target:ordinary_already_fits. Else:potential_ROB_window_only. Require both runs to agree before preparing followup.",
+    "time": "Report nominal model/wall rate and every deadline/queue endpoint regardless of decision.1%nominal-rate tolerance remains a separate qualification, not a way to erase overload."
+  }
+}

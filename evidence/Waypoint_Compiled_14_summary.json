@@ -1,0 +1,992 @@
+{
+  "status": "completed_compiled14_read_only_census",
+  "new_GPU_runs": 0,
+  "graphs": [
+    {
+      "kind": "denoise_four_steps",
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/cs/ccs374x6tg5n4pv3lj4f633xq5763mlz5dzg2kprgpgto2xtbwmo.py",
+      "bytes": 2434300,
+      "sha256": "abee20716ea60c7cc3a8783bf7f0e1d3157c65ebc86044187ee4094b5b7eab64",
+      "partition": "partition_0",
+      "static_callsite_count": 2992,
+      "calls": {
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_0.run": 10,
+        "triton_tem_fused_convolution_view_1.run": 4,
+        "triton_red_fused__fused_rms_norm_permute_view_2.run": 4,
+        "triton_per_fused__fused_rms_norm_permute_view_3.run": 4,
+        "triton_poi_fused__fused_rms_norm__to_copy_add_ge_index_mul_permute_unbind_unsqueeze_view_where_4.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_5.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_6.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_clamp_min_ge_index_mul_permute_unbind_unsqueeze_view_where_7.run": 132,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_permute_unbind_unsqueeze_view_where_8.run": 4,
+        "extern_kernels._scaled_mm": 448,
+        "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10.run": 96,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11.run": 96,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12.run": 72,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13.run": 72,
+        "triton_per_fused_any_view_14.run": 72,
+        "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15.run": 72,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_16.run": 4,
+        "triton_poi_fused_zeros_17.run": 96,
+        "triton_poi_fused_zeros_18.run": 72,
+        "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_19.run": 72,
+        "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_20.run": 96,
+        "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_21.run": 96,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_22.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_amax_clamp_min_mul_view_23.run": 220,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_clamp_min_div_mul_view_24.run": 32,
+        "triton_red_fused_cat_mm_t_view_25.run": 4,
+        "triton_red_fused__unsafe_view_mm_silu_t_view_26.run": 4,
+        "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_27.run": 32,
+        "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_28.run": 32,
+        "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_29.run": 32,
+        "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_30.run": 32,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_31.run": 32,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_unbind_unsqueeze_view_where_32.run": 188,
+        "triton_red_fused_abs_amax_silu_view_33.run": 96,
+        "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_34.run": 96,
+        "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_35.run": 96,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_36.run": 32,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_37.run": 68,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_38.run": 64,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_39.run": 60,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_40.run": 24,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_41.run": 24,
+        "triton_per_fused_any_view_42.run": 23,
+        "torch.ops.aten.sort.stable": 24,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_43.run": 24,
+        "triton_per_fused_expand_sum_unsqueeze_44.run": 24,
+        "triton_poi_fused_zeros_45.run": 24,
+        "triton_poi_fused__to_copy_46.run": 24,
+        "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_47.run": 24,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_48.run": 4,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_49.run": 28,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_50.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_51.run": 10,
+        "triton_red_fused__fused_rms_norm__to_copy__unsafe_view_add_expand_ge_index_mm_mul_silu_split_unbind_unsqueeze_view_where_52.run": 4,
+        "extern_kernels.addmm": 4,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_53.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_54.run": 4,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_55.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_56.run": 10,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_57.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_58.run": 4,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_59.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_60.run": 10,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_61.run": 1,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_62.run": 4,
+        "triton_per_fused_any_copy__view_63.run": 1,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_64.run": 1,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_65.run": 1,
+        "triton_poi_fused_copy_copy__expand_select_66.run": 1,
+        "triton_poi_fused_copy__67.run": 18,
+        "triton_poi_fused_copy__68.run": 5
+      },
+      "kernel_definitions": [
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_0",
+          "static_calls": 10,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused_convolution_view_1",
+          "static_calls": 4,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm_permute_view_2",
+          "static_calls": 4,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm_permute_view_3",
+          "static_calls": 4,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__to_copy_add_ge_index_mul_permute_unbind_unsqueeze_view_where_4",
+          "static_calls": 4,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_5",
+          "static_calls": 4,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_6",
+          "static_calls": 4,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_clamp_min_ge_index_mul_permute_unbind_unsqueeze_view_where_7",
+          "static_calls": 132,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_permute_unbind_unsqueeze_view_where_8",
+          "static_calls": 4,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9",
+          "static_calls": 4,
+          "explicit_xnumel": 32,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10",
+          "static_calls": 96,
+          "explicit_xnumel": 16384,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11",
+          "static_calls": 96,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12",
+          "static_calls": 72,
+          "explicit_xnumel": 8704,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13",
+          "static_calls": 72,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_any_view_14",
+          "static_calls": 72,
+          "explicit_xnumel": 68,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15",
+          "static_calls": 72,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_16",
+          "static_calls": 4,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_17",
+          "static_calls": 96,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_18",
+          "static_calls": 72,
+          "explicit_xnumel": 272,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_19",
+          "static_calls": 72,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_20",
+          "static_calls": 96,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_21",
+          "static_calls": 96,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_22",
+          "static_calls": 4,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_amax_clamp_min_mul_view_23",
+          "static_calls": 220,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_clamp_min_div_mul_view_24",
+          "static_calls": 32,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused_cat_mm_t_view_25",
+          "static_calls": 4,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__unsafe_view_mm_silu_t_view_26",
+          "static_calls": 4,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_27",
+          "static_calls": 32,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_28",
+          "static_calls": 32,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_29",
+          "static_calls": 32,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_30",
+          "static_calls": 32,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_31",
+          "static_calls": 32,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_unbind_unsqueeze_view_where_32",
+          "static_calls": 188,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused_abs_amax_silu_view_33",
+          "static_calls": 96,
+          "explicit_xnumel": 256,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_34",
+          "static_calls": 96,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_35",
+          "static_calls": 96,
+          "explicit_xnumel": 4194304,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_36",
+          "static_calls": 32,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_37",
+          "static_calls": 68,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_38",
+          "static_calls": 64,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_39",
+          "static_calls": 60,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_40",
+          "static_calls": 24,
+          "explicit_xnumel": 66048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_41",
+          "static_calls": 24,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_any_view_42",
+          "static_calls": 23,
+          "explicit_xnumel": 516,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_43",
+          "static_calls": 24,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_expand_sum_unsqueeze_44",
+          "static_calls": 24,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_45",
+          "static_calls": 24,
+          "explicit_xnumel": 2064,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_46",
+          "static_calls": 24,
+          "explicit_xnumel": 2064,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_47",
+          "static_calls": 24,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_48",
+          "static_calls": 4,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_49",
+          "static_calls": 28,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_50",
+          "static_calls": 1,
+          "explicit_xnumel": 4096,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_51",
+          "static_calls": 10,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy__unsafe_view_add_expand_ge_index_mm_mul_silu_split_unbind_unsqueeze_view_where_52",
+          "static_calls": 4,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_53",
+          "static_calls": 1,
+          "explicit_xnumel": 65536,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_54",
+          "static_calls": 4,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_55",
+          "static_calls": 1,
+          "explicit_xnumel": 4096,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_56",
+          "static_calls": 10,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_57",
+          "static_calls": 1,
+          "explicit_xnumel": 65536,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_58",
+          "static_calls": 4,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_59",
+          "static_calls": 1,
+          "explicit_xnumel": 4096,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_60",
+          "static_calls": 10,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_61",
+          "static_calls": 1,
+          "explicit_xnumel": 65536,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_62",
+          "static_calls": 4,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_any_copy__view_63",
+          "static_calls": 1,
+          "explicit_xnumel": 516,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_64",
+          "static_calls": 1,
+          "explicit_xnumel": 4096,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_65",
+          "static_calls": 1,
+          "explicit_xnumel": 65536,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy_copy__expand_select_66",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy__67",
+          "static_calls": 18,
+          "explicit_xnumel": 8704,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy__68",
+          "static_calls": 5,
+          "explicit_xnumel": 66048,
+          "contains_dot": false
+        }
+      ]
+    },
+    {
+      "kind": "full_clean",
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/wh/cwhjvyqowkup4k5euarondnh456yrvfy7prjt36nohfesnmoh2yu.py",
+      "bytes": 1280275,
+      "sha256": "45be52e7fe767adb9b5ec4053a9b7e82f40e69f8815e94bf342e7bd7b825559d",
+      "partition": "partition_0",
+      "static_callsite_count": 807,
+      "calls": {
+        "triton_tem_fused_convolution_view_0.run": 1,
+        "triton_red_fused__fused_rms_norm_permute_view_1.run": 1,
+        "triton_per_fused__fused_rms_norm_permute_view_2.run": 1,
+        "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_3.run": 4,
+        "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_4.run": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_5.run": 1,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_6.run": 2,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_7.run": 33,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_8.run": 1,
+        "extern_kernels._scaled_mm": 109,
+        "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9.run": 1,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10.run": 23,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11.run": 24,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12.run": 18,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13.run": 18,
+        "triton_per_fused_any_view_14.run": 18,
+        "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15.run": 18,
+        "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_16.run": 18,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_17.run": 1,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_18.run": 1,
+        "triton_poi_fused_zeros_19.run": 23,
+        "triton_poi_fused_zeros_20.run": 18,
+        "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_21.run": 18,
+        "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_22.run": 23,
+        "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_23.run": 23,
+        "triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_24.run": 1,
+        "triton_per_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_25.run": 1,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_26.run": 1,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_27.run": 1,
+        "triton_red_fused_cat_mm_t_view_28.run": 1,
+        "triton_red_fused__unsafe_view_mm_silu_t_view_29.run": 1,
+        "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_30.run": 8,
+        "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_31.run": 8,
+        "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_32.run": 8,
+        "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_33.run": 8,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_34.run": 1,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_35.run": 53,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_36.run": 23,
+        "triton_red_fused_abs_amax_silu_view_37.run": 23,
+        "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_38.run": 23,
+        "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_39.run": 23,
+        "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_40.run": 10,
+        "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_41.run": 10,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_42.run": 1,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_43.run": 22,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_44.run": 17,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_45.run": 17,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_46.run": 15,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_47.run": 14,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_48.run": 6,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_49.run": 6,
+        "triton_per_fused_any_view_50.run": 5,
+        "torch.ops.aten.sort.stable": 5,
+        "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_51.run": 6,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_52.run": 6,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_53.run": 6,
+        "triton_per_fused_expand_sum_unsqueeze_54.run": 5,
+        "triton_poi_fused_zeros_55.run": 5,
+        "triton_poi_fused__to_copy_56.run": 5,
+        "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_57.run": 5,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_58.run": 7,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_59.run": 7,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_60.run": 7,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_61.run": 7,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_62.run": 1,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_63.run": 1,
+        "triton_poi_fused_copy_copy__expand_select_64.run": 1,
+        "triton_poi_fused_copy__65.run": 18,
+        "triton_poi_fused_copy__66.run": 6
+      },
+      "kernel_definitions": [
+        {
+          "name": "triton_tem_fused_convolution_view_0",
+          "static_calls": 1,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm_permute_view_1",
+          "static_calls": 1,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm_permute_view_2",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_3",
+          "static_calls": 4,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_4",
+          "static_calls": 4,
+          "explicit_xnumel": 12288,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_5",
+          "static_calls": 1,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_6",
+          "static_calls": 2,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_7",
+          "static_calls": 33,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_8",
+          "static_calls": 1,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9",
+          "static_calls": 1,
+          "explicit_xnumel": 32,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10",
+          "static_calls": 23,
+          "explicit_xnumel": 16384,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11",
+          "static_calls": 24,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12",
+          "static_calls": 18,
+          "explicit_xnumel": 8704,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13",
+          "static_calls": 18,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_any_view_14",
+          "static_calls": 18,
+          "explicit_xnumel": 68,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15",
+          "static_calls": 18,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_16",
+          "static_calls": 18,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_17",
+          "static_calls": 1,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_18",
+          "static_calls": 1,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_19",
+          "static_calls": 23,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_20",
+          "static_calls": 18,
+          "explicit_xnumel": 272,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_21",
+          "static_calls": 18,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_22",
+          "static_calls": 23,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_23",
+          "static_calls": 23,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_24",
+          "static_calls": 1,
+          "explicit_xnumel": 16,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_25",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_26",
+          "static_calls": 1,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_27",
+          "static_calls": 1,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused_cat_mm_t_view_28",
+          "static_calls": 1,
+          "explicit_xnumel": 8192,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__unsafe_view_mm_silu_t_view_29",
+          "static_calls": 1,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_30",
+          "static_calls": 8,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_31",
+          "static_calls": 8,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_32",
+          "static_calls": 8,
+          "explicit_xnumel": 128,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_33",
+          "static_calls": 8,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_34",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_35",
+          "static_calls": 53,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_36",
+          "static_calls": 23,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused_abs_amax_silu_view_37",
+          "static_calls": 23,
+          "explicit_xnumel": 256,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_38",
+          "static_calls": 23,
+          "explicit_xnumel": 1,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_39",
+          "static_calls": 23,
+          "explicit_xnumel": 4194304,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_40",
+          "static_calls": 10,
+          "explicit_xnumel": 2048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_41",
+          "static_calls": 10,
+          "explicit_xnumel": 12288,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_42",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_43",
+          "static_calls": 22,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_44",
+          "static_calls": 17,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_45",
+          "static_calls": 17,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_46",
+          "static_calls": 15,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_47",
+          "static_calls": 14,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_48",
+          "static_calls": 6,
+          "explicit_xnumel": 66048,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_49",
+          "static_calls": 6,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_any_view_50",
+          "static_calls": 5,
+          "explicit_xnumel": 516,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_51",
+          "static_calls": 6,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_52",
+          "static_calls": 6,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_53",
+          "static_calls": 6,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_per_fused_expand_sum_unsqueeze_54",
+          "static_calls": 5,
+          "explicit_xnumel": 4,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_zeros_55",
+          "static_calls": 5,
+          "explicit_xnumel": 2064,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__to_copy_56",
+          "static_calls": 5,
+          "explicit_xnumel": 2064,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_57",
+          "static_calls": 5,
+          "explicit_xnumel": null,
+          "contains_dot": true
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_58",
+          "static_calls": 7,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_59",
+          "static_calls": 7,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_60",
+          "static_calls": 7,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_61",
+          "static_calls": 7,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_62",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_63",
+          "static_calls": 1,
+          "explicit_xnumel": 1048576,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy_copy__expand_select_64",
+          "static_calls": 1,
+          "explicit_xnumel": 512,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy__65",
+          "static_calls": 18,
+          "explicit_xnumel": 8704,
+          "contains_dot": false
+        },
+        {
+          "name": "triton_poi_fused_copy__66",
+          "static_calls": 6,
+          "explicit_xnumel": 66048,
+          "contains_dot": false
+        }
+      ]
+    }
+  ],
+  "scope": [
+    "Static generated callsites, not measured kernel count or timing.",
+    "Mask preparation still appears across denoising steps. Timing is required before claiming a useful reuse opportunity.",
+    "Inspected local/global KV index_copy tail kernels write1048576elements, not an entire ring; do not infer full-history copy traffic from the operation name."
+  ]
+}

@@ -1,0 +1,1333 @@
+{
+  "status": "completed_kernel15_attribution",
+  "protocol_sha256": "808e8bfb816d1c7e4a4faa7e0e8100aa036d6351b292968e1ac8f948bf2d156e",
+  "windows": [
+    {
+      "mode": "observed_before",
+      "wall_ms": 1159.129405,
+      "ms_per_block": 72.4455878125,
+      "diagnostic_window_fps": 55.21385250337947
+    },
+    {
+      "mode": "profiled",
+      "wall_ms": 1198.589136,
+      "ms_per_block": 74.911821,
+      "diagnostic_window_fps": 53.39611221038132
+    },
+    {
+      "mode": "observed_after",
+      "wall_ms": 1178.537114,
+      "ms_per_block": 73.658569625,
+      "diagnostic_window_fps": 54.30461140318403
+    }
+  ],
+  "trace_sha256": "9ac301978fe34c09a539c1ebfa43619977ee64a2a59c4c4867caa97ef44fe96a",
+  "trace_bytes": 76721872,
+  "exact_same_engine_blocks": 48,
+  "kernel_count": 58529,
+  "all_GPU_events": 58926,
+  "all_GPU_intervals": {
+    "sum_ns": 1146311770,
+    "union_ns": 1146308730,
+    "overlap_ns": 3040,
+    "span_ns": 1197404475
+  },
+  "kernel_intervals": {
+    "sum_ns": 1134545296,
+    "union_ns": 1134542256,
+    "overlap_ns": 3040,
+    "span_ns": 1197404475
+  },
+  "graphs": [
+    {
+      "graph_id": "0",
+      "events": 5749,
+      "intervals": {
+        "sum_ns": 63467671,
+        "union_ns": 63467671,
+        "overlap_ns": 0,
+        "span_ns": 1179516809
+      },
+      "names": {
+        "void at::native::(anonymous namespace)::distribution_elementwise_grid_stride_kernel<float, 4, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::(anonymous namespace)::distribution_nullary_kernel<c10::BFloat16, float, float4, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2} const&, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(int, float)#1}>(long, at::PhiloxCudaState, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::(anonymous namespace)::distribution_nullary_kernel<c10::BFloat16, float, float4, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2} const&, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(int, float)#1})": 16,
+        "triton_poi_fused_zero_0": 16,
+        "triton_poi_fused_copy_select_1": 11,
+        "triton_poi_fused_copy__2": 11,
+        "triton_poi_fused_copy_copy__select_3": 11,
+        "triton_poi_fused_add_copy__mul_4": 11,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AbsFunctor<c10::BFloat16>, std::array<char*, 2ul> >(int, at::native::AbsFunctor<c10::BFloat16>, std::array<char*, 2ul>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul>)": 16,
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)": 32,
+        "void cudnn::engines_precompiled::nchwToNhwcKernel<__nv_bfloat16, __nv_bfloat16, float, false, true, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nchw2nhwc_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)": 1472,
+        "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_32x10_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_32x10_nhwc_align8::Params)": 432,
+        "void cudnn::engines_precompiled::nhwcToNchwKernel<__nv_bfloat16, __nv_bfloat16, float, true, false, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nhwc2nchw_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)": 768,
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1})": 656,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#9}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#9}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)": 736,
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 2, 128, 1, 16, 8>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)": 192,
+        "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x128_64x3_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x128_64x3_nhwc_align8::Params)": 48,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul>)": 192,
+        "void at::native::(anonymous namespace)::upsample_nearest2d_out_frame<c10::BFloat16, &at::native::nearest_neighbor_compute_source_index>(c10::BFloat16 const*, c10::BFloat16*, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, float, float)": 64,
+        "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_nn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_nn_align8::Params)": 32,
+        "sm80_xmma_fprop_implicit_gemm_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize64x128x32_stage5_warpsize2x2x1_g1_tensor16x8x16_execute_kernel__5x_cudnn": 160,
+        "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x1_nn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x1_nn_align8::Params)": 32,
+        "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8::Params)": 64,
+        "void tensorTransformGeneric<__nv_bfloat16, __nv_bfloat16, float, true, false, false, (cudnnKernelDataType_t)0>(cudnnTensorTransformStruct, tensorTransformParams, int, unsigned long, __nv_bfloat16 const*, __nv_bfloat16*, float, float)": 64,
+        "sm80_xmma_fprop_implicit_gemm_indexed_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize256x32x32_stage4_warpsize4x1x1_g1_tensor16x8x16_execute_kernel__5x_cudnn": 64,
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})": 280,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::round_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::round_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)": 16,
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#1}::operator()() const::{lambda(unsigned char)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#1}::operator()() const::{lambda(unsigned char)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)": 16,
+        "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)": 216,
+        "triton_poi_fused_index_put_lift_fresh_zero_1": 5,
+        "triton_poi_fused_copy_select_2": 5,
+        "triton_poi_fused_copy__3": 5,
+        "triton_poi_fused_copy_copy__select_4": 5,
+        "triton_poi_fused_add_copy__mul_5": 5
+      }
+    },
+    {
+      "graph_id": "5",
+      "events": 49472,
+      "intervals": {
+        "sum_ns": 1009929908,
+        "union_ns": 1009926868,
+        "overlap_ns": 3040,
+        "span_ns": 1171532513
+      },
+      "names": {
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_0": 160,
+        "triton_tem_fused_convolution_view_1": 64,
+        "triton_red_fused__fused_rms_norm_permute_view_2": 64,
+        "triton_per_fused__fused_rms_norm_permute_view_3": 64,
+        "triton_poi_fused__fused_rms_norm__to_copy_add_ge_index_mul_permute_unbind_unsqueeze_view_where_4": 64,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_5": 64,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_6": 64,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_clamp_min_ge_index_mul_permute_unbind_unsqueeze_view_where_7": 2112,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_permute_unbind_unsqueeze_view_where_8": 64,
+        "nvjet_sm120_qqhsh_mma_128x128x64_6_64x64x64_tmaAB_alignCD4_bz_TNNN": 1536,
+        "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9": 64,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10": 1536,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11": 1536,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12": 1152,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13": 1152,
+        "triton_per_fused_any_view_14": 1152,
+        "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15": 1152,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_16": 64,
+        "triton_poi_fused_zeros_17": 1536,
+        "triton_poi_fused_zeros_18": 1152,
+        "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_19": 1152,
+        "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_20": 1536,
+        "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_21": 1536,
+        "nvjet_sm120_qqhsh_mma_128x64x64_8_64x32x64_tmaAB_alignCD4_bz_TNNN": 4096,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_22": 64,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_amax_clamp_min_mul_view_23": 3520,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_clamp_min_div_mul_view_24": 512,
+        "triton_red_fused_cat_mm_t_view_25": 64,
+        "triton_red_fused__unsafe_view_mm_silu_t_view_26": 64,
+        "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_27": 512,
+        "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_28": 512,
+        "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_29": 512,
+        "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_30": 512,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_31": 512,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_unbind_unsqueeze_view_where_32": 3008,
+        "triton_red_fused_abs_amax_silu_view_33": 1536,
+        "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_34": 1536,
+        "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_35": 1536,
+        "nvjet_sm120_qqhsh_mma_64x256x64_4_64x64x64_tmaAB_alignCD4_bz_TNNN": 1536,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_36": 512,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_37": 1088,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_38": 1024,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_39": 960,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_40": 384,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_41": 384,
+        "triton_per_fused_any_view_42": 368,
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1})": 768,
+        "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>::result_type*)": 384,
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1})": 384,
+        "void at::native::radixSortKVInPlace<2, -1, 32, 32, bool, long, unsigned int>(at::cuda::detail::TensorInfo<bool, unsigned int>, unsigned int, unsigned int, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, bool)": 384,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_43": 384,
+        "triton_per_fused_expand_sum_unsqueeze_44": 384,
+        "triton_poi_fused_zeros_45": 384,
+        "triton_poi_fused__to_copy_46": 384,
+        "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_47": 384,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_48": 64,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_49": 448,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_50": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_51": 160,
+        "triton_red_fused__fused_rms_norm__to_copy__unsafe_view_add_expand_ge_index_mm_mul_silu_split_unbind_unsqueeze_view_where_52": 64,
+        "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params)": 64,
+        "void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, true, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)": 64,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_53": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_54": 64,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_55": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_56": 160,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_57": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_58": 64,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_59": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_60": 160,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_61": 16,
+        "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_62": 64,
+        "triton_per_fused_any_copy__view_63": 16,
+        "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_64": 16,
+        "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_65": 16,
+        "triton_poi_fused_copy_copy__expand_select_66": 16,
+        "triton_poi_fused_copy__67": 288,
+        "triton_poi_fused_copy__68": 80
+      }
+    },
+    {
+      "graph_id": "8",
+      "events": 3308,
+      "intervals": {
+        "sum_ns": 61147717,
+        "union_ns": 61147717,
+        "overlap_ns": 0,
+        "span_ns": 913188927
+      },
+      "names": {
+        "triton_tem_fused_convolution_view_0": 4,
+        "triton_red_fused__fused_rms_norm_permute_view_1": 4,
+        "triton_per_fused__fused_rms_norm_permute_view_2": 4,
+        "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_3": 16,
+        "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_4": 16,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_5": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_6": 8,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_7": 132,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_8": 4,
+        "nvjet_sm120_qqhsh_mma_128x128x64_6_64x64x64_tmaAB_alignCD4_bz_TNNN": 96,
+        "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10": 92,
+        "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11": 96,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12": 72,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13": 72,
+        "triton_per_fused_any_view_14": 72,
+        "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15": 72,
+        "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_16": 72,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_17": 4,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_18": 4,
+        "triton_poi_fused_zeros_19": 92,
+        "triton_poi_fused_zeros_20": 72,
+        "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_21": 72,
+        "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_22": 92,
+        "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_23": 92,
+        "nvjet_sm120_qqhsh_mma_128x64x64_8_64x32x64_tmaAB_alignCD4_bz_TNNN": 248,
+        "triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_24": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_25": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_26": 4,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_27": 4,
+        "triton_red_fused_cat_mm_t_view_28": 4,
+        "triton_red_fused__unsafe_view_mm_silu_t_view_29": 4,
+        "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_30": 32,
+        "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_31": 32,
+        "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_32": 32,
+        "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_33": 32,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_34": 4,
+        "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_35": 212,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_36": 92,
+        "triton_red_fused_abs_amax_silu_view_37": 92,
+        "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_38": 92,
+        "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_39": 92,
+        "nvjet_sm120_qqhsh_mma_64x256x64_4_64x64x64_tmaAB_alignCD4_bz_TNNN": 92,
+        "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_40": 40,
+        "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_41": 40,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_42": 4,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_43": 88,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_44": 68,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_45": 68,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_46": 60,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_47": 56,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_48": 24,
+        "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_49": 24,
+        "triton_per_fused_any_view_50": 20,
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1})": 40,
+        "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>::result_type*)": 20,
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1})": 20,
+        "void at::native::radixSortKVInPlace<2, -1, 32, 32, bool, long, unsigned int>(at::cuda::detail::TensorInfo<bool, unsigned int>, unsigned int, unsigned int, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, bool)": 20,
+        "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_51": 24,
+        "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_52": 24,
+        "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_53": 24,
+        "triton_per_fused_expand_sum_unsqueeze_54": 20,
+        "triton_poi_fused_zeros_55": 20,
+        "triton_poi_fused__to_copy_56": 20,
+        "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_57": 20,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_58": 28,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_59": 28,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_60": 28,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_61": 28,
+        "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_62": 4,
+        "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_63": 4,
+        "triton_poi_fused_copy_copy__expand_select_64": 4,
+        "triton_poi_fused_copy__65": 72,
+        "triton_poi_fused_copy__66": 24
+      }
+    }
+  ],
+  "kernel_names": [
+    {
+      "name": "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_19",
+      "count": 1152,
+      "sum_ms": 465.476196,
+      "mean_us": 404.0591979166667
+    },
+    {
+      "name": "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_47",
+      "count": 384,
+      "sum_ms": 163.617522,
+      "mean_us": 426.087296875
+    },
+    {
+      "name": "nvjet_sm120_qqhsh_mma_128x64x64_8_64x32x64_tmaAB_alignCD4_bz_TNNN",
+      "count": 4344,
+      "sum_ms": 140.109597,
+      "mean_us": 32.25359046961326
+    },
+    {
+      "name": "nvjet_sm120_qqhsh_mma_64x256x64_4_64x64x64_tmaAB_alignCD4_bz_TNNN",
+      "count": 1628,
+      "sum_ms": 111.126349,
+      "mean_us": 68.25942813267814
+    },
+    {
+      "name": "nvjet_sm120_qqhsh_mma_128x128x64_6_64x64x64_tmaAB_alignCD4_bz_TNNN",
+      "count": 1632,
+      "sum_ms": 44.929939,
+      "mean_us": 27.530599877450978
+    },
+    {
+      "name": "triton_tem_fused__to_copy_expand_flex_attention_sort_unbind_unsqueeze_zeros_21",
+      "count": 72,
+      "sum_ms": 29.129358,
+      "mean_us": 404.5744166666667
+    },
+    {
+      "name": "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_32x10_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x64_32x10_nhwc_align8::Params)",
+      "count": 432,
+      "sum_ms": 17.193481,
+      "mean_us": 39.79972453703704
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_10",
+      "count": 1628,
+      "sum_ms": 13.123024,
+      "mean_us": 8.060825552825554
+    },
+    {
+      "name": "triton_red_fused_abs_amax_silu_view_33",
+      "count": 1536,
+      "sum_ms": 10.289539,
+      "mean_us": 6.698918619791667
+    },
+    {
+      "name": "void cudnn::engines_precompiled::nchwToNhwcKernel<__nv_bfloat16, __nv_bfloat16, float, false, true, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nchw2nhwc_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)",
+      "count": 1472,
+      "sum_ms": 8.781815,
+      "mean_us": 5.965906929347826
+    },
+    {
+      "name": "triton_tem_fused__to_copy_flex_attention_unbind_unsqueeze_zeros_57",
+      "count": 20,
+      "sum_ms": 8.34382,
+      "mean_us": 417.191
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_35",
+      "count": 1536,
+      "sum_ms": 7.602535,
+      "mean_us": 4.949567057291667
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_add_cat_cos_mul_sin_split_with_sizes_sub_transpose_unbind_unfold_unsqueeze_view_11",
+      "count": 1632,
+      "sum_ms": 7.443881,
+      "mean_us": 4.561201593137255
+    },
+    {
+      "name": "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_128x64_32x6_nhwc_align8::Params)",
+      "count": 64,
+      "sum_ms": 7.029277,
+      "mean_us": 109.832453125
+    },
+    {
+      "name": "sm80_xmma_fprop_implicit_gemm_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize64x128x32_stage5_warpsize2x2x1_g1_tensor16x8x16_execute_kernel__5x_cudnn",
+      "count": 160,
+      "sum_ms": 6.51254,
+      "mean_us": 40.703375
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_unbind_unsqueeze_view_where_32",
+      "count": 3008,
+      "sum_ms": 5.390061,
+      "mean_us": 1.7919085771276595
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_38",
+      "count": 1024,
+      "sum_ms": 4.18256,
+      "mean_us": 4.08453125
+    },
+    {
+      "name": "sm80_xmma_fprop_implicit_gemm_indexed_bf16bf16_bf16f32_f32_nhwckrsc_nhwc_tilesize256x32x32_stage4_warpsize4x1x1_g1_tensor16x8x16_execute_kernel__5x_cudnn",
+      "count": 64,
+      "sum_ms": 3.923372,
+      "mean_us": 61.3026875
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_39",
+      "count": 960,
+      "sum_ms": 3.921754,
+      "mean_us": 4.085160416666667
+    },
+    {
+      "name": "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_28",
+      "count": 512,
+      "sum_ms": 3.69286,
+      "mean_us": 7.2126171875
+    },
+    {
+      "name": "void cudnn::engines_precompiled::nhwcToNchwKernel<__nv_bfloat16, __nv_bfloat16, float, true, false, (cudnnKernelDataType_t)0>(cudnn::engines_precompiled::nhwc2nchw_params_t<float>, __nv_bfloat16 const*, __nv_bfloat16*)",
+      "count": 768,
+      "sum_ms": 3.59521,
+      "mean_us": 4.681263020833333
+    },
+    {
+      "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1})",
+      "count": 656,
+      "sum_ms": 3.278201,
+      "mean_us": 4.99725762195122
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_amax_clamp_min_mul_view_23",
+      "count": 3520,
+      "sum_ms": 3.137952,
+      "mean_us": 0.8914636363636363
+    },
+    {
+      "name": "triton_per_fused__to_copy_expand_sort_sum_unsqueeze_15",
+      "count": 1224,
+      "sum_ms": 2.752639,
+      "mean_us": 2.2488880718954247
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_37",
+      "count": 1088,
+      "sum_ms": 2.741147,
+      "mean_us": 2.519436580882353
+    },
+    {
+      "name": "void cutlass__5x_cudnn::Kernel<cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x128_64x3_nhwc_align8>(cutlass_tensorop_bf16_s16816fprop_optimized_bf16_64x128_64x3_nhwc_align8::Params)",
+      "count": 48,
+      "sum_ms": 2.641425,
+      "mean_us": 55.0296875
+    },
+    {
+      "name": "triton_red_fused__unsafe_view_mm_silu_t_view_26",
+      "count": 64,
+      "sum_ms": 2.522885,
+      "mean_us": 39.420078125
+    },
+    {
+      "name": "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_20",
+      "count": 1536,
+      "sum_ms": 2.462939,
+      "mean_us": 1.6034759114583332
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_21",
+      "count": 1536,
+      "sum_ms": 2.289221,
+      "mean_us": 1.4903782552083333
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_36",
+      "count": 512,
+      "sum_ms": 2.288569,
+      "mean_us": 4.469861328125
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#9}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#9}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)",
+      "count": 736,
+      "sum_ms": 2.13778,
+      "mean_us": 2.904592391304348
+    },
+    {
+      "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+      "count": 280,
+      "sum_ms": 1.939233,
+      "mean_us": 6.925832142857143
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_clamp_min_ge_index_mul_permute_unbind_unsqueeze_view_where_7",
+      "count": 2112,
+      "sum_ms": 1.786072,
+      "mean_us": 0.8456780303030302
+    },
+    {
+      "name": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x1_nn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_64x1_nn_align8::Params)",
+      "count": 32,
+      "sum_ms": 1.741499,
+      "mean_us": 54.42184375
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_31",
+      "count": 512,
+      "sum_ms": 1.719736,
+      "mean_us": 3.358859375
+    },
+    {
+      "name": "void at::native::radixSortKVInPlace<2, -1, 32, 32, bool, long, unsigned int>(at::cuda::detail::TensorInfo<bool, unsigned int>, unsigned int, unsigned int, unsigned int, at::cuda::detail::TensorInfo<long, unsigned int>, unsigned int, bool)",
+      "count": 404,
+      "sum_ms": 1.671685,
+      "mean_us": 4.137834158415841
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_unbind_unsqueeze_view_where_49",
+      "count": 448,
+      "sum_ms": 1.442165,
+      "mean_us": 3.2191183035714284
+    },
+    {
+      "name": "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_34",
+      "count": 1536,
+      "sum_ms": 1.418823,
+      "mean_us": 0.923712890625
+    },
+    {
+      "name": "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_29",
+      "count": 512,
+      "sum_ms": 1.415965,
+      "mean_us": 2.765556640625
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_13",
+      "count": 1224,
+      "sum_ms": 1.306478,
+      "mean_us": 1.0673839869281045
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_30",
+      "count": 512,
+      "sum_ms": 1.232339,
+      "mean_us": 2.406912109375
+    },
+    {
+      "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#11}::operator()() const::{lambda(bool)#1} const&)::{lambda(int)#1})",
+      "count": 808,
+      "sum_ms": 1.228845,
+      "mean_us": 1.5208477722772278
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_12",
+      "count": 1224,
+      "sum_ms": 1.118483,
+      "mean_us": 0.9137933006535948
+    },
+    {
+      "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 2, 128, 1, 16, 8>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+      "count": 192,
+      "sum_ms": 1.102969,
+      "mean_us": 5.744630208333333
+    },
+    {
+      "name": "triton_tem_fused_convolution_view_1",
+      "count": 64,
+      "sum_ms": 1.077045,
+      "mean_us": 16.828828125
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_43",
+      "count": 384,
+      "sum_ms": 1.001072,
+      "mean_us": 2.6069583333333335
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_clamp_min_div_mul_view_24",
+      "count": 512,
+      "sum_ms": 0.961816,
+      "mean_us": 1.878546875
+    },
+    {
+      "name": "triton_per_fused_any_view_14",
+      "count": 1224,
+      "sum_ms": 0.960854,
+      "mean_us": 0.7850114379084968
+    },
+    {
+      "name": "void at::native::(anonymous namespace)::upsample_nearest2d_out_frame<c10::BFloat16, &at::native::nearest_neighbor_compute_source_index>(c10::BFloat16 const*, c10::BFloat16*, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, float, float)",
+      "count": 64,
+      "sum_ms": 0.880657,
+      "mean_us": 13.760265625
+    },
+    {
+      "name": "triton_poi_fused_zeros_17",
+      "count": 1536,
+      "sum_ms": 0.845754,
+      "mean_us": 0.55062109375
+    },
+    {
+      "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_nn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_nn_align8::Params)",
+      "count": 32,
+      "sum_ms": 0.812813,
+      "mean_us": 25.40040625
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_27",
+      "count": 512,
+      "sum_ms": 0.752114,
+      "mean_us": 1.46897265625
+    },
+    {
+      "name": "triton_poi_fused_zeros_18",
+      "count": 1152,
+      "sum_ms": 0.655917,
+      "mean_us": 0.5693723958333333
+    },
+    {
+      "name": "triton_red_fused_abs_amax_silu_view_37",
+      "count": 92,
+      "sum_ms": 0.61899,
+      "mean_us": 6.728152173913043
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_22",
+      "count": 64,
+      "sum_ms": 0.512648,
+      "mean_us": 8.010125
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul>)",
+      "count": 192,
+      "sum_ms": 0.458349,
+      "mean_us": 2.387234375
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy_clamp_min_div_mul_silu_view_39",
+      "count": 92,
+      "sum_ms": 0.457032,
+      "mean_us": 4.967739130434783
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_41",
+      "count": 384,
+      "sum_ms": 0.452844,
+      "mean_us": 1.17928125
+    },
+    {
+      "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1} const&)::{lambda(int)#1})",
+      "count": 404,
+      "sum_ms": 0.44225,
+      "mean_us": 1.0946782178217822
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_5",
+      "count": 64,
+      "sum_ms": 0.421859,
+      "mean_us": 6.591546875
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy__unsafe_view_add_expand_ge_index_mm_mul_silu_split_unbind_unsqueeze_view_where_52",
+      "count": 64,
+      "sum_ms": 0.41457,
+      "mean_us": 6.47765625
+    },
+    {
+      "name": "triton_red_fused_cat_mm_t_view_25",
+      "count": 64,
+      "sum_ms": 0.401991,
+      "mean_us": 6.281109375
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_40",
+      "count": 384,
+      "sum_ms": 0.398727,
+      "mean_us": 1.0383515625
+    },
+    {
+      "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_59",
+      "count": 16,
+      "sum_ms": 0.359207,
+      "mean_us": 22.4504375
+    },
+    {
+      "name": "void tensorTransformGeneric<__nv_bfloat16, __nv_bfloat16, float, true, false, false, (cudnnKernelDataType_t)0>(cudnnTensorTransformStruct, tensorTransformParams, int, unsigned long, __nv_bfloat16 const*, __nv_bfloat16*, float, float)",
+      "count": 64,
+      "sum_ms": 0.343462,
+      "mean_us": 5.36659375
+    },
+    {
+      "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_50",
+      "count": 16,
+      "sum_ms": 0.342178,
+      "mean_us": 21.386125
+    },
+    {
+      "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_64",
+      "count": 16,
+      "sum_ms": 0.338826,
+      "mean_us": 21.176625
+    },
+    {
+      "name": "triton_red_fused__to_copy_bitwise_and_fill_ge_index_mm_select_silu_t_view_where_55",
+      "count": 16,
+      "sum_ms": 0.336775,
+      "mean_us": 21.0484375
+    },
+    {
+      "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#1}::operator()() const::{lambda(unsigned char)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#1}::operator()() const::{lambda(unsigned char)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+      "count": 16,
+      "sum_ms": 0.32394,
+      "mean_us": 20.24625
+    },
+    {
+      "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params)",
+      "count": 64,
+      "sum_ms": 0.30887,
+      "mean_us": 4.82609375
+    },
+    {
+      "name": "triton_per_fused_expand_sum_unsqueeze_44",
+      "count": 384,
+      "sum_ms": 0.298406,
+      "mean_us": 0.7770989583333334
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_56",
+      "count": 160,
+      "sum_ms": 0.292712,
+      "mean_us": 1.82945
+    },
+    {
+      "name": "triton_per_fused_any_view_42",
+      "count": 368,
+      "sum_ms": 0.292549,
+      "mean_us": 0.7949701086956521
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_47",
+      "count": 56,
+      "sum_ms": 0.282436,
+      "mean_us": 5.0435
+    },
+    {
+      "name": "triton_poi_fused__to_copy_46",
+      "count": 384,
+      "sum_ms": 0.276092,
+      "mean_us": 0.7189895833333334
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_60",
+      "count": 160,
+      "sum_ms": 0.275364,
+      "mean_us": 1.721025
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_51",
+      "count": 160,
+      "sum_ms": 0.266347,
+      "mean_us": 1.6646687500000001
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_0",
+      "count": 160,
+      "sum_ms": 0.255845,
+      "mean_us": 1.59903125
+    },
+    {
+      "name": "triton_poi_fused_copy__67",
+      "count": 288,
+      "sum_ms": 0.255166,
+      "mean_us": 0.8859930555555555
+    },
+    {
+      "name": "triton_tem_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_clamp_min_div_mm_mul_view_31",
+      "count": 32,
+      "sum_ms": 0.254339,
+      "mean_us": 7.94809375
+    },
+    {
+      "name": "void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}>::result_type*)",
+      "count": 404,
+      "sum_ms": 0.233834,
+      "mean_us": 0.5787970297029703
+    },
+    {
+      "name": "triton_poi_fused_zeros_45",
+      "count": 384,
+      "sum_ms": 0.221032,
+      "mean_us": 0.5756041666666666
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_46",
+      "count": 60,
+      "sum_ms": 0.214568,
+      "mean_us": 3.5761333333333334
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_43",
+      "count": 88,
+      "sum_ms": 0.201669,
+      "mean_us": 2.291693181818182
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_35",
+      "count": 212,
+      "sum_ms": 0.189702,
+      "mean_us": 0.8948207547169811
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+      "count": 32,
+      "sum_ms": 0.178081,
+      "mean_us": 5.56503125
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)",
+      "count": 216,
+      "sum_ms": 0.177341,
+      "mean_us": 0.8210231481481481
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_44",
+      "count": 68,
+      "sum_ms": 0.176644,
+      "mean_us": 2.597705882352941
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_36",
+      "count": 92,
+      "sum_ms": 0.166052,
+      "mean_us": 1.8049130434782608
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_61",
+      "count": 28,
+      "sum_ms": 0.159906,
+      "mean_us": 5.710928571428571
+    },
+    {
+      "name": "triton_red_fused__unsafe_view_mm_silu_t_view_29",
+      "count": 4,
+      "sum_ms": 0.158018,
+      "mean_us": 39.5045
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_16",
+      "count": 64,
+      "sum_ms": 0.152,
+      "mean_us": 2.375
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_45",
+      "count": 68,
+      "sum_ms": 0.148256,
+      "mean_us": 2.180235294117647
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__to_copy_add_ge_index_mul_permute_unbind_unsqueeze_view_where_4",
+      "count": 64,
+      "sum_ms": 0.148006,
+      "mean_us": 2.31259375
+    },
+    {
+      "name": "triton_red_fused__unsafe_view_abs_amax_clone_transpose_view_22",
+      "count": 92,
+      "sum_ms": 0.147684,
+      "mean_us": 1.6052608695652175
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy__unsafe_view_clamp_min_clone_div_mul_transpose_view_23",
+      "count": 92,
+      "sum_ms": 0.14042,
+      "mean_us": 1.526304347826087
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_cat_copy_div_expand_mul_select_sub_unsqueeze_9",
+      "count": 68,
+      "sum_ms": 0.130818,
+      "mean_us": 1.9237941176470588
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_clamp_min_div_ge_index_mul_permute_unbind_unsqueeze_view_where_8",
+      "count": 64,
+      "sum_ms": 0.121732,
+      "mean_us": 1.9020625
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_60",
+      "count": 28,
+      "sum_ms": 0.118849,
+      "mean_us": 4.244607142857143
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::round_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::round_kernel_cuda(at::TensorIteratorBase&)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)",
+      "count": 16,
+      "sum_ms": 0.118115,
+      "mean_us": 7.3821875
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_clamp_min_ge_index_mul_permute_select_unbind_unsqueeze_view_where_7",
+      "count": 132,
+      "sum_ms": 0.113958,
+      "mean_us": 0.8633181818181819
+    },
+    {
+      "name": "void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, true, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+      "count": 64,
+      "sum_ms": 0.107011,
+      "mean_us": 1.672046875
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_54",
+      "count": 64,
+      "sum_ms": 0.09699,
+      "mean_us": 1.51546875
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_62",
+      "count": 64,
+      "sum_ms": 0.096451,
+      "mean_us": 1.507046875
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_52",
+      "count": 24,
+      "sum_ms": 0.09552,
+      "mean_us": 3.98
+    },
+    {
+      "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+      "count": 16,
+      "sum_ms": 0.095203,
+      "mean_us": 5.9501875
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm_permute_view_2",
+      "count": 64,
+      "sum_ms": 0.095044,
+      "mean_us": 1.4850625
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_48",
+      "count": 64,
+      "sum_ms": 0.095012,
+      "mean_us": 1.4845625
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_fill_ge_index_select_view_where_58",
+      "count": 64,
+      "sum_ms": 0.094081,
+      "mean_us": 1.470015625
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_40",
+      "count": 40,
+      "sum_ms": 0.090979,
+      "mean_us": 2.274475
+    },
+    {
+      "name": "triton_red_fused__to_copy_abs_add_amax_silu_unsqueeze_view_32",
+      "count": 32,
+      "sum_ms": 0.089121,
+      "mean_us": 2.78503125
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_58",
+      "count": 28,
+      "sum_ms": 0.084035,
+      "mean_us": 3.00125
+    },
+    {
+      "name": "triton_per_fused__to_copy_abs_amax_clamp_min_mul_silu_view_38",
+      "count": 92,
+      "sum_ms": 0.082592,
+      "mean_us": 0.8977391304347826
+    },
+    {
+      "name": "triton_poi_fused_copy__68",
+      "count": 80,
+      "sum_ms": 0.079937,
+      "mean_us": 0.9992125
+    },
+    {
+      "name": "triton_poi_fused__scaled_mm__to_copy_add_clamp_min_div_mul_silu_unsqueeze_view_33",
+      "count": 32,
+      "sum_ms": 0.06912,
+      "mean_us": 2.16
+    },
+    {
+      "name": "triton_tem_fused_convolution_view_0",
+      "count": 4,
+      "sum_ms": 0.068353,
+      "mean_us": 17.08825
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_41",
+      "count": 40,
+      "sum_ms": 0.065153,
+      "mean_us": 1.628825
+    },
+    {
+      "name": "triton_poi_fused_copy__65",
+      "count": 72,
+      "sum_ms": 0.063553,
+      "mean_us": 0.8826805555555556
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_26",
+      "count": 4,
+      "sum_ms": 0.06333,
+      "mean_us": 15.8325
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_59",
+      "count": 28,
+      "sum_ms": 0.05872,
+      "mean_us": 2.0971428571428574
+    },
+    {
+      "name": "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_16",
+      "count": 72,
+      "sum_ms": 0.057955,
+      "mean_us": 0.8049305555555556
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_ge_index_mul_permute_unbind_unsqueeze_view_where_6",
+      "count": 64,
+      "sum_ms": 0.056644,
+      "mean_us": 0.8850625
+    },
+    {
+      "name": "triton_poi_fused_zeros_19",
+      "count": 92,
+      "sum_ms": 0.055422,
+      "mean_us": 0.6024130434782609
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_53",
+      "count": 24,
+      "sum_ms": 0.052416,
+      "mean_us": 2.184
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm_permute_view_3",
+      "count": 64,
+      "sum_ms": 0.050335,
+      "mean_us": 0.786484375
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__scaled_mm__to_copy__unsafe_view_abs_amax_clamp_min_div_mm_mul_view_30",
+      "count": 32,
+      "sum_ms": 0.047202,
+      "mean_us": 1.4750625
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_34",
+      "count": 4,
+      "sum_ms": 0.039904,
+      "mean_us": 9.976
+    },
+    {
+      "name": "triton_poi_fused_zeros_20",
+      "count": 72,
+      "sum_ms": 0.039271,
+      "mean_us": 0.5454305555555555
+    },
+    {
+      "name": "void at::native::(anonymous namespace)::distribution_elementwise_grid_stride_kernel<float, 4, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::(anonymous namespace)::distribution_nullary_kernel<c10::BFloat16, float, float4, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2} const&, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(int, float)#1}>(long, at::PhiloxCudaState, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::(anonymous namespace)::distribution_nullary_kernel<c10::BFloat16, float, float4, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2}, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_and_transform<c10::BFloat16, float, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::CUDAGeneratorImpl*, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(curandStatePhilox4_32_10*)#2} const&, at::native::templates::cuda::normal_kernel<at::CUDAGeneratorImpl*>(at::TensorBase const&, double, double, at::CUDAGeneratorImpl*)::{lambda()#1}::operator()() const::{lambda()#4}::operator()() const::{lambda(float)#1})::{lambda(int, float)#1})",
+      "count": 16,
+      "sum_ms": 0.033567,
+      "mean_us": 2.0979375
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_bitwise_and_ge_index_select_unbind_unsqueeze_view_where_3",
+      "count": 16,
+      "sum_ms": 0.030271,
+      "mean_us": 1.8919375
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_42",
+      "count": 4,
+      "sum_ms": 0.029153,
+      "mean_us": 7.28825
+    },
+    {
+      "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_65",
+      "count": 16,
+      "sum_ms": 0.027743,
+      "mean_us": 1.7339375
+    },
+    {
+      "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_mul_permute_select_slice_sub_view_57",
+      "count": 16,
+      "sum_ms": 0.027456,
+      "mean_us": 1.716
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_49",
+      "count": 24,
+      "sum_ms": 0.02653,
+      "mean_us": 1.1054166666666667
+    },
+    {
+      "name": "triton_poi_fused_add_eq_expand_floor_divide_index_put_lift_fresh_mul_remainder_select_unsqueeze_where_51",
+      "count": 24,
+      "sum_ms": 0.025889,
+      "mean_us": 1.0787083333333332
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_62",
+      "count": 4,
+      "sum_ms": 0.025152,
+      "mean_us": 6.288
+    },
+    {
+      "name": "triton_red_fused_cat_mm_t_view_28",
+      "count": 4,
+      "sum_ms": 0.025089,
+      "mean_us": 6.27225
+    },
+    {
+      "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_61",
+      "count": 16,
+      "sum_ms": 0.024448,
+      "mean_us": 1.528
+    },
+    {
+      "name": "triton_poi_fused__to_copy_bitwise_and_ge_index_select_view_where_4",
+      "count": 16,
+      "sum_ms": 0.023329,
+      "mean_us": 1.4580625
+    },
+    {
+      "name": "triton_poi_fused_add_bitwise_and_bitwise_not_eq_expand_floor_divide_index_index_put_mul_remainder_select_unsqueeze_48",
+      "count": 24,
+      "sum_ms": 0.023166,
+      "mean_us": 0.96525
+    },
+    {
+      "name": "triton_poi_fused_copy__66",
+      "count": 24,
+      "sum_ms": 0.022974,
+      "mean_us": 0.95725
+    },
+    {
+      "name": "triton_poi_fused__to_copy__unsafe_view_add_clone_convolution_mul_permute_select_slice_sub_view_53",
+      "count": 16,
+      "sum_ms": 0.022592,
+      "mean_us": 1.412
+    },
+    {
+      "name": "triton_per_fused_expand_sum_unsqueeze_54",
+      "count": 20,
+      "sum_ms": 0.015556,
+      "mean_us": 0.7777999999999999
+    },
+    {
+      "name": "triton_per_fused_any_view_50",
+      "count": 20,
+      "sum_ms": 0.015136,
+      "mean_us": 0.7567999999999999
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)",
+      "count": 16,
+      "sum_ms": 0.014465,
+      "mean_us": 0.9040625
+    },
+    {
+      "name": "triton_poi_fused__to_copy_56",
+      "count": 20,
+      "sum_ms": 0.014337,
+      "mean_us": 0.71685
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 3ul>)",
+      "count": 16,
+      "sum_ms": 0.014048,
+      "mean_us": 0.878
+    },
+    {
+      "name": "triton_per_fused_any_copy__view_63",
+      "count": 16,
+      "sum_ms": 0.013951,
+      "mean_us": 0.8719375
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul>)",
+      "count": 16,
+      "sum_ms": 0.013791,
+      "mean_us": 0.8619375
+    },
+    {
+      "name": "triton_poi_fused_copy_copy__expand_select_66",
+      "count": 16,
+      "sum_ms": 0.013697,
+      "mean_us": 0.8560625
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::BFloat16> >, std::array<char*, 2ul>)",
+      "count": 16,
+      "sum_ms": 0.013697,
+      "mean_us": 0.8560625
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AbsFunctor<c10::BFloat16>, std::array<char*, 2ul> >(int, at::native::AbsFunctor<c10::BFloat16>, std::array<char*, 2ul>)",
+      "count": 16,
+      "sum_ms": 0.013504,
+      "mean_us": 0.844
+    },
+    {
+      "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+      "count": 16,
+      "sum_ms": 0.013473,
+      "mean_us": 0.8420625
+    },
+    {
+      "name": "triton_poi_fused_copy_select_1",
+      "count": 11,
+      "sum_ms": 0.0128,
+      "mean_us": 1.1636363636363638
+    },
+    {
+      "name": "triton_poi_fused_copy_copy__select_3",
+      "count": 11,
+      "sum_ms": 0.012671,
+      "mean_us": 1.151909090909091
+    },
+    {
+      "name": "triton_poi_fused_add_copy__mul_4",
+      "count": 11,
+      "sum_ms": 0.012479,
+      "mean_us": 1.1344545454545456
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm_permute_view_1",
+      "count": 4,
+      "sum_ms": 0.011648,
+      "mean_us": 2.912
+    },
+    {
+      "name": "triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_24",
+      "count": 4,
+      "sum_ms": 0.011456,
+      "mean_us": 2.864
+    },
+    {
+      "name": "triton_poi_fused_zero_0",
+      "count": 16,
+      "sum_ms": 0.011165,
+      "mean_us": 0.6978125
+    },
+    {
+      "name": "triton_poi_fused_zeros_55",
+      "count": 20,
+      "sum_ms": 0.010848,
+      "mean_us": 0.5424
+    },
+    {
+      "name": "triton_poi_fused__to_copy_index_copy_lerp_split_with_sizes_stack_transpose_view_17",
+      "count": 4,
+      "sum_ms": 0.010112,
+      "mean_us": 2.528
+    },
+    {
+      "name": "triton_poi_fused__to_copy_add_eq_expand_floor_divide_index_copy_lerp_mul_remainder_select_split_with_sizes_stack_transpose_unsqueeze_view_where_18",
+      "count": 4,
+      "sum_ms": 0.009985,
+      "mean_us": 2.49625
+    },
+    {
+      "name": "triton_poi_fused_copy__2",
+      "count": 11,
+      "sum_ms": 0.009952,
+      "mean_us": 0.9047272727272727
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_27",
+      "count": 4,
+      "sum_ms": 0.009952,
+      "mean_us": 2.488
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_permute_select_unbind_unsqueeze_view_where_8",
+      "count": 4,
+      "sum_ms": 0.009856,
+      "mean_us": 2.464
+    },
+    {
+      "name": "triton_poi_fused__fused_rms_norm__scaled_mm__to_copy_add_bitwise_and_clamp_min_div_ge_index_mul_select_unbind_unsqueeze_view_where_63",
+      "count": 4,
+      "sum_ms": 0.008832,
+      "mean_us": 2.208
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_5",
+      "count": 4,
+      "sum_ms": 0.008321,
+      "mean_us": 2.08025
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_abs_add_amax_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_6",
+      "count": 8,
+      "sum_ms": 0.007073,
+      "mean_us": 0.884125
+    },
+    {
+      "name": "triton_poi_fused_index_put_lift_fresh_zero_1",
+      "count": 5,
+      "sum_ms": 0.005824,
+      "mean_us": 1.1648
+    },
+    {
+      "name": "triton_poi_fused_copy_copy__select_4",
+      "count": 5,
+      "sum_ms": 0.005824,
+      "mean_us": 1.1648
+    },
+    {
+      "name": "triton_poi_fused_copy_select_2",
+      "count": 5,
+      "sum_ms": 0.005664,
+      "mean_us": 1.1328
+    },
+    {
+      "name": "triton_poi_fused_add_copy__mul_5",
+      "count": 5,
+      "sum_ms": 0.0056,
+      "mean_us": 1.12
+    },
+    {
+      "name": "triton_poi_fused_copy__3",
+      "count": 5,
+      "sum_ms": 0.004384,
+      "mean_us": 0.8767999999999999
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm_permute_view_2",
+      "count": 4,
+      "sum_ms": 0.003872,
+      "mean_us": 0.968
+    },
+    {
+      "name": "triton_poi_fused_copy_copy__expand_select_64",
+      "count": 4,
+      "sum_ms": 0.003489,
+      "mean_us": 0.87225
+    },
+    {
+      "name": "triton_per_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_permute_select_unbind_unsqueeze_view_where_25",
+      "count": 4,
+      "sum_ms": 0.00288,
+      "mean_us": 0.72
+    }
+  ],
+  "scope": [
+    "One instrumented16block replay, not unbiased kernel timings or a measuredoptimization.",
+    "SummedGPU durations and intervalunion are descriptive, not predicted removablecriticalpath time.",
+    "Three same-input windows verify model state and show profilerperturbation; no backend/schedulecomparison.",
+    "Kernel names may combine multipleoperations; classification requiresgeneratedsource, not substring speedupclaims."
+  ]
+}

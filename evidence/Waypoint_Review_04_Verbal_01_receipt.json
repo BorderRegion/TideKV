@@ -1,0 +1,121 @@
+{
+  "status": "received_user_verbal_review",
+  "protocol": "waypoint_rob_quality_review_04",
+  "package_id": "3cf0b7e68ab899777ba6063cc9c6afe14dac4ddd4d680434ab6958d104dbce95",
+  "source": "User chat message immediately following identification of the three-pair review04 archive",
+  "user_message_verbatim": "我检查了，但是除了第二组的a组有一个UI出现，和B不一样，剩下各个评分都是很好的5分，也都一致。我很难看出其余大的差距",
+  "batch_policy": "Same review04 batch only; do not pool earlier Matrix/Lingbot batches or count a later JSON export as an independent review.",
+  "formal_browser_export_received": false,
+  "raw_export_created_by_assistant": false,
+  "interpretation_rule": "Interpret the user's overall 5/5 statement for the five side appearances other than pair02 A. Preserve the entire pair02 A numeric rating as unspecified rather than guessing which axes the UI exception affects.",
+  "case_observations": [
+    {
+      "pair_id": "pair01",
+      "reference": "native_P4",
+      "candidate": "split_P4",
+      "sides": {
+        "A": {
+          "arm": "split_P4",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "score_provenance": "Transcribed from the user's global statement, not individual browser selections.",
+          "explicit_acceptability": null
+        },
+        "B": {
+          "arm": "native_P4",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "score_provenance": "Transcribed from the user's global statement, not individual browser selections.",
+          "explicit_acceptability": null
+        }
+      },
+      "qualitative_comparison": "User reports matching high ratings and difficulty seeing other large differences",
+      "pair_preference_choice": null,
+      "motion_magnitude_choice": null
+    },
+    {
+      "pair_id": "pair02",
+      "reference": "native_P1",
+      "candidate": "native_P4",
+      "sides": {
+        "A": {
+          "arm": "native_P1",
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "note": "UI appeared, unlike B; exact score and whether this harms usability were not specified.",
+          "explicit_acceptability": null
+        },
+        "B": {
+          "arm": "native_P4",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "score_provenance": "Transcribed from the user's global statement, not individual browser selections.",
+          "explicit_acceptability": null
+        }
+      },
+      "qualitative_comparison": "UI difference on A",
+      "pair_preference_choice": null,
+      "motion_magnitude_choice": null
+    },
+    {
+      "pair_id": "pair03",
+      "reference": "split_P4",
+      "candidate": "ROB_P4",
+      "sides": {
+        "A": {
+          "arm": "split_P4",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "score_provenance": "Transcribed from the user's global statement, not individual browser selections.",
+          "explicit_acceptability": null
+        },
+        "B": {
+          "arm": "ROB_P4",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "score_provenance": "Transcribed from the user's global statement, not individual browser selections.",
+          "explicit_acceptability": null
+        }
+      },
+      "qualitative_comparison": "User reports matching high ratings and difficulty seeing other large differences",
+      "pair_preference_choice": null,
+      "motion_magnitude_choice": null
+    }
+  ],
+  "independent_units": {
+    "reviewers": 1,
+    "control_replays": 1,
+    "unique_clips": 4,
+    "pairs": 3,
+    "side_appearances": 6
+  },
+  "limits": [
+    "This is user-supplied qualitative/ordinal review evidence, not a browser export or calibrated per-frame Q.",
+    "No acceptability dropdown, UI penalty, exact movement equality, quality probability or performance result is invented.",
+    "The reported lack of visible large differences is not a universal perceptual-equivalence claim."
+  ],
+  "recorded_utc": "2026-11-14T13:23:18.328803+00:00",
+  "source_identity_hashes": {
+    "private_mapping_sha256": "3c5cd1f1312b1ef48a9b631b56c0962497516f49b0cc542e6d7230242d77469e",
+    "public_manifest_sha256": "b3e18ca06f89c1f331d6df1d6cce32ab2af7ed53f65577cdd4dc401f7038ec41",
+    "archive_sha256": "de31bd4ae166af509911331207ae89e9ea02823ade127dc5331e57ca2ee9b1c1"
+  }
+}

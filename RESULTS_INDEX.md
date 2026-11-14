@@ -1,0 +1,20 @@
+# 证据索引
+
+当前事实优先于历史设计中的未来时态。下表所有路径均位于5080 `/home/ws/work/kv_video_exp`。
+
+| 证据 | 已回答的问题 | 范围/下一步 | 远端位置 |
+|---|---|---|---|
+| confirmation08 | 两条新输入轨迹、四臂、两次技术重复，ROB减少200ms主机迟到；同可见边界对照分离调度作用 | 同初始场景；旧模型时间比约0.64，不是正常时间本地实时证明 | reports/Waypoint_Confirmation_08；runs/waypoint_confirmation_08 |
+| masked_pool04 / live04 | 共享历史、可见性决定备份；状态审计通过；额外存储降低 | allocated下降不等于整卡容量释放 | reports/Waypoint_Masked_Live_04；runs/waypoint_masked_pool_04 |
+| review04 | 用户主要对比高分、未见明显差异；UI例属于nativeP1 | 已收到口头评审，无需重交；不能替新精度/新配置背书 | research/Waypoint_Review_04_Verbal_01_conclusion.txt |
+| review09 | 两对原生60播放的同输入质量视频已准备 | 尚待本批反馈；57,182,740字节，媒体留5080 | review_packages/Waypoint_Confirmation_Review_09.zip |
+| timebase11 | 原生30正常时间普通路径周期全部放入133.3ms预算 | 当前维护不挡下一准入；不追加ROB | reports/Waypoint_Timebase_11 |
+| opportunity12 | 原生60 FP8约55FPS，平均工作72.6–72.8ms | 生成本身超66.7ms；没有ROB比较 | reports/Waypoint_FP8_Opportunity_12 |
+| presentation13 | FIFO5加一帧启动等待可以消除现有轨迹重复 | 延迟与画面年龄增加；不是ROB收益，也非真实呈现 | reports/Waypoint_Presentation_13 |
+| cost14 | 96块同引擎检查；去噪63.5ms，日志只差0.05–0.13ms | 短回放成本诊断 | reports/Waypoint_Cost_14 |
+| compiled14 / kernel15 | 48块检查；注意力占去噪图内核时间约62.3% | 原始追踪76.7MB留远端；候选加速尚未执行 | reports/Waypoint_Compiled_14；reports/Waypoint_Kernel_15 |
+| reflection16 / attention16 | 下一步只设计有效KV视图+既有融合SDPA共同路径 | 先核对语义/开销，再判断实时机会 | research/Research_Reflection_16.txt；research/Waypoint_Attention_16_design.json |
+
+保留的负面分支：去噪标量和早期KV误差范数没有稳定增量信息；当前动作触发clean规则没有稳定质量救援；global物理压缩没有完成有效资格；Qwen普通异步已隐藏大部分换入，额外ROB无稳定优势；Lingbot对强基线是尾部收益但快速运动质量仍差。不要因只读当前正面摘要而重启这些网格。
+
+实际目标本地呈现仍未闭合。最后一次只读检查为5080无目标用户图形会话、显示接口断开；这是带时间的观测，开展呈现前应重新核查，不能把无头输出称为本地显示完成。

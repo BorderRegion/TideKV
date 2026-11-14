@@ -1,0 +1,47 @@
+{
+  "status": "frozen_qualification_not_executed",
+  "purpose": "Qualify a common native30fps model time configuration before any further ROB performance claim. This is baseline qualification, not a new method comparison or deadline-retuning exercise.",
+  "evidence": "Waypoint_Time_Contract_10_summary.json: existing60fps-config nominal model/wall rate0.635..0.643. Pinned source accepts inference_fps30 with ts_mult2;40 fails its integral timestamp requirement. Existing60-config full cycles fit133.333ms, suggesting ordinary maintenance may already fit a30fps budget; this is not yet a measurement of30fps model computation.",
+  "settings": {
+    "model": "Existing pinned Waypoint-1.5-1B, official BF16 fullgraph",
+    "checkpoint_revision": "391f92827075edcf4a8b3c8a2ddae010698f8636",
+    "config_yaml_sha256": "5f335e4a0e12aa0c99691214ff509fac69449087ae12c5d2073272de96815feb",
+    "new_common_override": {"inference_fps": 30},
+    "existing_overrides": {"auto_aspect_ratio": false, "ae_uri": "existing local codec"},
+    "base_fps": 15,
+    "temporal_compression": 4,
+    "ts_mult": 2,
+    "resolution": [1024, 512],
+    "denoise_steps": 4,
+    "clean_policy": "nativeP4, unchanged full maintenance everyfour blocks",
+    "native_prefill_blocks": 136,
+    "constructor_seed": 464,
+    "rollout_seed": 466,
+    "scene": "existing crystal_desert_blade.jpg"
+  },
+  "budget": {
+    "warmup": "One engine and common unscored graph warmup; no private maintenance task or signal extraction. Reuse the qualified common provisional publisher.",
+    "timed_runs": 2,
+    "pattern": "Existing24s trace466; independent process emission, actual receipt/admission logging",
+    "producer_seconds": 25,
+    "steady_window_seconds": [1, 24],
+    "pacing": "Absolute admission targets origin+0.5ms+n*(4/30)s; preserve the previous ordinary pacing phase. Admit only already received events. Record lateness, never reset origin to hide it. Skip no generation/history or input. Final work fully drains.",
+    "forbidden_extensions": "No ROB comparison, new seed/scene, FPS/phase/step/resolution search, rerun until favorable, new model download or review package in this qualification. Do not change the60fps configuration or logs ofconfirmation08."
+  },
+  "checks": [
+    "Full resolved model config and pinned source/weight/config fingerprints are captured; source files remain unchanged",
+    "Actual frame_idx increments1 and frame_timestamp increments2; native prefix RGB/RNG matches across thetwo runs",
+    "No graph compilation in timed window; independent input process has a different PID and only received events reach model controls",
+    "Complete ordered input consumption, send/receipt/admission timestamps, no collapsed key edges or opposite mouse contexts",
+    "Measure full wall cadence, nominal model/wall ratio, active generation/maintenance costs, scheduler waits/lateness, board/allocator memory and full drain",
+    "FIFO4 trace replay at unchanged30Hz phases0 and1/60; report all repeats, drops and100/150/200/250ms host/proxy deadlines, without calling them correct-visible response"
+  ],
+  "decision": {
+    "time_qualified": "No input/compile/state failure and steady nominal time advance within1% ofwall time in both runs. This checks nominal model timing, not physical-world motion calibration or image quality.",
+    "ordinary_budget_headroom": "Report whether every observed steady full active cycle fits133.333ms, plus worst scheduling lateness and all tails. If ordinary work fits, do not launch a ROB comparison solely to reproduce theold60fps-config gain at30fps; first identify an actually exposed critical cost.",
+    "if_late": "Retain full lateness/overload evidence; no retuning or automatic extra runs. Diagnose the measured common path before scheduling any targeted follow-up.",
+    "quality": "A changed temporal RoPE coordinate may change quality. Oldreview04 and newreview09 do not certify this30fps model configuration. Do not infer scores from timing or request more labels before thisqualification is judged useful.",
+    "presentation": "Local callbacks/clock calibration and correct visual response remain open. Current5080session is greeter/SSH with no connected display; do not claim headless or remote-desktop timing as intended local presentation."
+  },
+  "traffic": "All compute and raw traces remain5080; small sources/JSON only. No model/dependency/media download or FTP transfer. Necessary future large transfer usesIPv6 first."
+}

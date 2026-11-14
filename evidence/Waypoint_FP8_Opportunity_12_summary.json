@@ -1,0 +1,581 @@
+{
+  "status": "completed_fp8_opportunity12_analysis",
+  "protocol_sha256": "d411188203489312b4c4126f7aa164e950a154faae67effec3bedd84cd04f537",
+  "runs": [
+    {
+      "ordinal": 0,
+      "method": "native_P4",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "nominal_model_time_per_wall_second": 0.9176775145671972,
+      "nominal_time_within1percent": false,
+      "nominal_interval_seconds": 21.066666666666666,
+      "wall_interval_seconds": 22.956503055,
+      "full_nominal_seconds": 25.0,
+      "full_wall_seconds": 27.235610951,
+      "full_wall_fps": 55.07495325508477,
+      "service_fps": 55.077701568773236,
+      "admission_cadence_fps": 55.07075325209001,
+      "active_cycle_ms": {
+        "count": 317,
+        "min": 68.601714,
+        "mean": 72.62467180126183,
+        "p50": 68.93468,
+        "p95": 84.4070202,
+        "max": 84.455767
+      },
+      "generation_host_ms": {
+        "count": 317,
+        "min": 67.832785,
+        "mean": 68.59861385804416,
+        "p50": 68.726312,
+        "p95": 68.7957734,
+        "max": 68.941544
+      },
+      "maintenance_ms": {
+        "count": 317,
+        "min": 0.179373,
+        "mean": 4.0260579432176655,
+        "p50": 0.186606,
+        "p95": 15.659060199999999,
+        "max": 15.908387
+      },
+      "maintenance_by_parts": {
+        "0": {
+          "count": 238,
+          "min": 0.179373,
+          "mean": 0.1851240630252101,
+          "p50": 0.185324,
+          "p95": 0.19059584999999998,
+          "max": 0.206124
+        },
+        "4": {
+          "count": 79,
+          "min": 15.453698,
+          "mean": 15.597479,
+          "p50": 15.605879,
+          "p95": 15.7198382,
+          "max": 15.908387
+        }
+      },
+      "scheduler_wait_ms": {
+        "count": 317,
+        "min": 0.00022,
+        "mean": 0.00030128391167192427,
+        "p50": 0.0003,
+        "p95": 0.000341,
+        "max": 0.000672
+      },
+      "admission_lateness_ms": {
+        "count": 317,
+        "min": 72.762766,
+        "mean": 1007.7513511135646,
+        "p50": 997.711206,
+        "p95": 1865.5520107999998,
+        "max": 1962.34543
+      },
+      "host_gap_ms": {
+        "count": 317,
+        "min": 68.028138,
+        "mean": 72.63471925236593,
+        "p50": 68.941063,
+        "p95": 84.40170739999999,
+        "max": 84.659467
+      },
+      "all_observed_active_cycles_fit66ms": false,
+      "minimum_active_cycle_headroom_ms": -17.789100333333323,
+      "eligible": {
+        "count": 1086,
+        "host_ms": {
+          "count": 1086,
+          "min": 68.634347,
+          "mean": 105.43868486095764,
+          "p50": 105.42245199999999,
+          "p95": 138.94954725000002,
+          "max": 152.598554
+        },
+        "over_deadline": {
+          "100": 618,
+          "150": 10,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "mouse_stops": {
+        "count": 6,
+        "host_ms": {
+          "count": 6,
+          "min": 72.741397,
+          "mean": 105.2818255,
+          "p50": 106.2922205,
+          "p95": 131.48407825,
+          "max": 135.184809
+        },
+        "over_deadline": {
+          "100": 4,
+          "150": 0,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "macro_transitions": {
+        "count": 18,
+        "host_ms": {
+          "count": 18,
+          "min": 70.088707,
+          "mean": 102.54470488888889,
+          "p50": 104.046578,
+          "p95": 135.73060725,
+          "max": 138.823464
+        },
+        "over_deadline": {
+          "100": 10,
+          "150": 0,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "input_wait_means": {
+        "prior_generation_ms": 32.469636372007365,
+        "prior_maintenance_ms": 4.350132225598527,
+        "prior_pacing_ms": 0.0003018885819521179,
+        "other_wait_ms": 0.009740997237569061,
+        "current_generation_ms": 68.60887337753223,
+        "IPC_receipt_ms": 0.030472569981583795
+      },
+      "dispatch_jitter_ms": {
+        "count": 1094,
+        "min": 0.022773,
+        "mean": 0.061873986288848264,
+        "p50": 0.0618235,
+        "p95": 0.06270135,
+        "max": 0.080939
+      },
+      "IPC_receipt_ms": {
+        "count": 1094,
+        "min": 0.018846,
+        "mean": 0.030502808043875687,
+        "p50": 0.029521,
+        "p95": 0.0330765,
+        "max": 0.211865
+      },
+      "send_call_ms": {
+        "count": 1094,
+        "min": 0.00549,
+        "mean": 0.015533280621572212,
+        "p50": 0.015049,
+        "p95": 0.018606,
+        "max": 0.042261
+      },
+      "peak_allocated_GiB": 3.995297431945801,
+      "peak_reserved_GiB": 4.64453125,
+      "gpu": {
+        "active": {
+          "count": 23,
+          "min": 97.0,
+          "mean": 98.1304347826087,
+          "p50": 98.0,
+          "p95": 99.0,
+          "max": 99.0
+        },
+        "board_MiB": {
+          "count": 23,
+          "min": 5759.0,
+          "mean": 5759.0,
+          "p50": 5759.0,
+          "p95": 5759.0,
+          "max": 5759.0
+        },
+        "watts": {
+          "count": 23,
+          "min": 275.98,
+          "mean": 277.1726086956522,
+          "p50": 276.97,
+          "p95": 278.19,
+          "max": 278.63
+        },
+        "sm_MHz": {
+          "count": 23,
+          "min": 2812.0,
+          "mean": 2820.4347826086955,
+          "p50": 2820.0,
+          "p95": 2827.0,
+          "max": 2827.0
+        }
+      },
+      "drain_after_producer_ms": 2235.610951,
+      "blocks": 375,
+      "playback": [
+        {
+          "phase": 0,
+          "slots": 1380,
+          "repeated_slots": 113,
+          "dropped_frames": 0,
+          "peak_queue": 4,
+          "arrival_to_first_carrying_batch_ms": {
+            "count": 1086,
+            "min": 74.935167,
+            "mean": 113.70421146500921,
+            "p50": 116.604722,
+            "p95": 149.93832600000002,
+            "max": 166.605475
+          },
+          "over_deadline": {
+            "100": 681,
+            "150": 26,
+            "200": 0,
+            "250": 0
+          },
+          "not_presented": 0,
+          "frame_age_from_admission_ms": {
+            "count": 1380,
+            "min": 68.585397,
+            "mean": 105.03933128623189,
+            "p50": 104.7107015,
+            "p95": 137.81994185,
+            "max": 152.410864
+          },
+          "all_trace_repeated_slots": 139,
+          "all_trace_dropped_frames": 0
+        },
+        {
+          "phase": 0.008333333333333333,
+          "slots": 1380,
+          "repeated_slots": 114,
+          "dropped_frames": 0,
+          "peak_queue": 4,
+          "arrival_to_first_carrying_batch_ms": {
+            "count": 1086,
+            "min": 74.932989,
+            "mean": 113.62747727808471,
+            "p50": 116.6039995,
+            "p95": 149.9379765,
+            "max": 166.605976
+          },
+          "over_deadline": {
+            "100": 681,
+            "150": 26,
+            "200": 0,
+            "250": 0
+          },
+          "not_presented": 0,
+          "frame_age_from_admission_ms": {
+            "count": 1380,
+            "min": 68.422439,
+            "mean": 105.25945225,
+            "p50": 104.871735,
+            "p95": 138.0590459,
+            "max": 152.281497
+          },
+          "all_trace_repeated_slots": 138,
+          "all_trace_dropped_frames": 0
+        }
+      ],
+      "opportunity": {
+        "decision": "too_slow",
+        "generation_fits": false,
+        "mean_active_fits": false,
+        "full_maintenance_blocked_next_targets": 79,
+        "minimum_margin_before_next_target_ms": -1964.619876,
+        "mean_active_headroom_ms": -5.958005134595155,
+        "final_admission_lateness_ms": 2232.812299,
+        "all_measured_generation_max_ms": 69.04465
+      }
+    },
+    {
+      "ordinal": 1,
+      "method": "native_P4",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "nominal_model_time_per_wall_second": 0.9159983362404673,
+      "nominal_time_within1percent": false,
+      "nominal_interval_seconds": 21.0,
+      "wall_interval_seconds": 22.925805833,
+      "full_nominal_seconds": 25.0,
+      "full_wall_seconds": 27.279222119,
+      "full_wall_fps": 54.9869051784746,
+      "service_fps": 54.976653231037645,
+      "admission_cadence_fps": 54.96902449872169,
+      "active_cycle_ms": {
+        "count": 316,
+        "min": 68.898132,
+        "mean": 72.75815759810126,
+        "p50": 68.9723985,
+        "p95": 84.46585175,
+        "max": 84.805616
+      },
+      "generation_host_ms": {
+        "count": 316,
+        "min": 68.135745,
+        "mean": 68.71163296835444,
+        "p50": 68.768749,
+        "p95": 68.8717685,
+        "max": 69.378049
+      },
+      "maintenance_ms": {
+        "count": 316,
+        "min": 0.179734,
+        "mean": 4.046524629746836,
+        "p50": 0.18734299999999998,
+        "p95": 15.67780225,
+        "max": 15.883568
+      },
+      "maintenance_by_parts": {
+        "0": {
+          "count": 237,
+          "min": 0.179734,
+          "mean": 0.18605877215189873,
+          "p50": 0.185184,
+          "p95": 0.191534,
+          "max": 0.266569
+        },
+        "4": {
+          "count": 79,
+          "min": 15.515795,
+          "mean": 15.627922202531646,
+          "p50": 15.649661,
+          "p95": 15.7978295,
+          "max": 15.883568
+        }
+      },
+      "scheduler_wait_ms": {
+        "count": 316,
+        "min": 0.00023,
+        "mean": 0.00030325,
+        "p50": 0.000301,
+        "p95": 0.000341,
+        "max": 0.000892
+      },
+      "admission_lateness_ms": {
+        "count": 316,
+        "min": 76.092028,
+        "mean": 1038.1261469873418,
+        "p50": 1035.0496214999998,
+        "p95": 1905.299183,
+        "max": 2001.912188
+      },
+      "host_gap_ms": {
+        "count": 316,
+        "min": 68.327512,
+        "mean": 72.76829376898735,
+        "p50": 68.98177150000001,
+        "p95": 84.48409649999999,
+        "max": 84.78196
+      },
+      "all_observed_active_cycles_fit66ms": false,
+      "minimum_active_cycle_headroom_ms": -18.13894933333333,
+      "eligible": {
+        "count": 1086,
+        "host_ms": {
+          "count": 1086,
+          "min": 68.250083,
+          "mean": 105.50358783517495,
+          "p50": 105.374867,
+          "p95": 138.92330925,
+          "max": 152.597093
+        },
+        "over_deadline": {
+          "100": 621,
+          "150": 7,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "mouse_stops": {
+        "count": 6,
+        "host_ms": {
+          "count": 6,
+          "min": 72.844592,
+          "mean": 116.20651716666667,
+          "p50": 111.10761500000001,
+          "p95": 150.1858455,
+          "max": 151.469919
+        },
+        "over_deadline": {
+          "100": 5,
+          "150": 1,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "macro_transitions": {
+        "count": 18,
+        "host_ms": {
+          "count": 18,
+          "min": 72.844592,
+          "mean": 113.34614416666668,
+          "p50": 112.8230975,
+          "p95": 148.8741601,
+          "max": 151.469919
+        },
+        "over_deadline": {
+          "100": 14,
+          "150": 1,
+          "200": 0,
+          "250": 0
+        }
+      },
+      "input_wait_means": {
+        "prior_generation_ms": 32.546757244014735,
+        "prior_maintenance_ms": 4.212351168508287,
+        "prior_pacing_ms": 0.00030852486187845306,
+        "other_wait_ms": 0.009932306629834254,
+        "current_generation_ms": 68.73423859116022,
+        "IPC_receipt_ms": 0.028876238489871087
+      },
+      "dispatch_jitter_ms": {
+        "count": 1094,
+        "min": 0.023966,
+        "mean": 0.06193327970749543,
+        "p50": 0.0619735,
+        "p95": 0.06272505,
+        "max": 0.08231
+      },
+      "IPC_receipt_ms": {
+        "count": 1094,
+        "min": 0.014448,
+        "mean": 0.028880562157221207,
+        "p50": 0.028584,
+        "p95": 0.031370499999999996,
+        "max": 0.21947
+      },
+      "send_call_ms": {
+        "count": 1094,
+        "min": 0.013075,
+        "mean": 0.014739499085923218,
+        "p50": 0.013987,
+        "p95": 0.0161645,
+        "max": 0.039887
+      },
+      "peak_allocated_GiB": 3.995297431945801,
+      "peak_reserved_GiB": 4.64453125,
+      "gpu": {
+        "active": {
+          "count": 23,
+          "min": 97.0,
+          "mean": 97.95652173913044,
+          "p50": 98.0,
+          "p95": 99.0,
+          "max": 99.0
+        },
+        "board_MiB": {
+          "count": 23,
+          "min": 5759.0,
+          "mean": 5759.0,
+          "p50": 5759.0,
+          "p95": 5759.0,
+          "max": 5759.0
+        },
+        "watts": {
+          "count": 23,
+          "min": 272.88,
+          "mean": 280.10347826086957,
+          "p50": 280.49,
+          "p95": 281.552,
+          "max": 281.56
+        },
+        "sm_MHz": {
+          "count": 23,
+          "min": 2812.0,
+          "mean": 2813.7391304347825,
+          "p50": 2812.0,
+          "p95": 2820.0,
+          "max": 2820.0
+        }
+      },
+      "drain_after_producer_ms": 2279.222119,
+      "blocks": 375,
+      "playback": [
+        {
+          "phase": 0,
+          "slots": 1380,
+          "repeated_slots": 116,
+          "dropped_frames": 0,
+          "peak_queue": 4,
+          "arrival_to_first_carrying_batch_ms": {
+            "count": 1086,
+            "min": 74.937223,
+            "mean": 113.70412106537754,
+            "p50": 116.6041015,
+            "p95": 149.9379175,
+            "max": 166.605095
+          },
+          "over_deadline": {
+            "100": 682,
+            "150": 23,
+            "200": 0,
+            "250": 0
+          },
+          "not_presented": 0,
+          "frame_age_from_admission_ms": {
+            "count": 1380,
+            "min": 68.726726,
+            "mean": 105.22183380652174,
+            "p50": 104.87972400000001,
+            "p95": 137.709859,
+            "max": 153.069243
+          },
+          "all_trace_repeated_slots": 141,
+          "all_trace_dropped_frames": 0
+        },
+        {
+          "phase": 0.008333333333333333,
+          "slots": 1380,
+          "repeated_slots": 115,
+          "dropped_frames": 0,
+          "peak_queue": 4,
+          "arrival_to_first_carrying_batch_ms": {
+            "count": 1086,
+            "min": 74.937296,
+            "mean": 113.78085528268876,
+            "p50": 116.6043875,
+            "p95": 149.938086,
+            "max": 166.605284
+          },
+          "over_deadline": {
+            "100": 683,
+            "150": 23,
+            "200": 0,
+            "250": 0
+          },
+          "not_presented": 0,
+          "frame_age_from_admission_ms": {
+            "count": 1380,
+            "min": 68.657351,
+            "mean": 105.2553225094203,
+            "p50": 104.9048225,
+            "p95": 137.62083445000002,
+            "max": 153.098931
+          },
+          "all_trace_repeated_slots": 141,
+          "all_trace_dropped_frames": 0
+        }
+      ],
+      "opportunity": {
+        "decision": "too_slow",
+        "generation_fits": false,
+        "mean_active_fits": false,
+        "full_maintenance_blocked_next_targets": 79,
+        "minimum_margin_before_next_target_ms": -2004.202977,
+        "mean_active_headroom_ms": -6.091490931434592,
+        "final_admission_lateness_ms": 2276.441992,
+        "all_measured_generation_max_ms": 69.378049
+      }
+    }
+  ],
+  "time_qualified": false,
+  "ordinary_active_work_fits_frame_budget": false,
+  "extra_ROB_runs": 0,
+  "potential_ROB_window": false,
+  "opportunity_decisions": [
+    "too_slow",
+    "too_slow"
+  ],
+  "exact_input_accounting_checks": 2188,
+  "scope": [
+    "Two ordinary FP8 baseline qualifications at native60; not a ROB performance comparison or BF16-matched speedup experiment.",
+    "Nominal timestamps/wallclock do not prove physical-motion speed or image quality.",
+    "Playback is trace reconstruction, not correct-visible local presentation.",
+    "Pacing, IPC and full drain are charged; no future action prediction, extra load or deadline change."
+  ]
+}

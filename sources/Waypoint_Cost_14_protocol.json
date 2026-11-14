@@ -1,0 +1,58 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "design_sha256": "6ed08bc3540302fcf338dba65773a54410db01b7f2eb5cb4077fc3d5a57ec5ca",
+  "parent_run": "/home/ws/work/kv_video_exp/runs/waypoint_fp8_opportunity_12/run0.json",
+  "parent_run_sha256": "0605e626f0b6e798531b2557ff95de99cf01b705b96f140faf12d06a99380edf",
+  "model": "Pinned officialWaypoint FP8W8A8, identical weights/config/source toopportunity12; foursteps,1024x512,native60/ts1,24BF16KV layers,ordinaryP4",
+  "workload": {
+    "constructor_seed": 464,
+    "rollout_seed": 466,
+    "native_prefill_blocks": 136,
+    "timed_indices": [
+      137,
+      152
+    ],
+    "controls": "Exact first16actualadmitted controls fromparent run0, including elevenneutral andfiveW blocks. Fixed-input cost diagnostic, not a live interactive trace.",
+    "warmup_blocks": 11
+  },
+  "modes": {
+    "lean": "No perblock RNG journaling/context clones/finite reduction; identical model/controls/RGB delivery/maintenance. Capture finalRNG/RGB/fullKV after timing. Necessary diagnostic host timing and output retention remain.",
+    "observed": "Same perblock RNG journal, four context clones and asynchronous latent finite reduction asopportunity12; complete postpublication journaling included in full-window time.",
+    "staged": "Observed plus seven precreated CUDA events perblock and host boundary times; no added perstage synchronize. Existing blockingRGBcpu delivery and postmaintenance CUDA synchronization remain."
+  },
+  "budget": {
+    "round1": [
+      "lean",
+      "observed",
+      "staged"
+    ],
+    "round2": [
+      "staged",
+      "observed",
+      "lean"
+    ],
+    "timed_windows": 6,
+    "blocks_per_window": 16,
+    "total_measured_blocks": 96,
+    "new_ROB_runs": 0,
+    "new_precision_or_step_variants": 0
+  },
+  "stages": [
+    "prepare",
+    "denoise",
+    "finite",
+    "decode",
+    "host_copy",
+    "maintenance"
+  ],
+  "measurement": [
+    "Record CPU submission/boundary intervals separately from CUDA stream elapsed intervals. CUDA event intervals can include launch/CPU idle; do not label them pure kernel busy time or add CPU and GPU elapsed together.",
+    "Report generation-host, full block including journals, complete16block window including interblock gaps, maintenance/nonmaintenance cycles and allocator peaks.",
+    "CUDA event handles are created and first recorded outside timing. Extract their elapsed values after full window drain.",
+    "Six identical nativeprefills and same-engine RGB/finalRNG/fullKV output equality required. Preserve parent crossprocess equality as observation only.",
+    "Record totalnewgraphs0, full task drain and finite validation in observed/staged. Keep failures and original logs; no favorable timing reruns.",
+    "Compare observed-vslean and staged-vsobserved within each reverse-order technical round. This estimates instrumentation cost on a short fixed replay, not an input-to-display speedup or robusttail result."
+  ],
+  "decision": "Locate the measured gap ofabout6ms; choose at mostone common optimization only after evidence identifies avoidable critical work. If DiT dominates, do not claim that moving maintenance or addingbuffer canrepair sustainednative60 overload. No automatic precision/grid/model change.",
+  "traffic": "All rawtimelines/compute remain5080; existing assets/environment, no download or media transfer. Any later necessarylarge transfer prioritizesIPv6."
+}

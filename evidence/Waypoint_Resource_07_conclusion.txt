@@ -1,0 +1,29 @@
+2026-11-14：用已有 live04 日志补齐整卡显存与频率核算
+
+结果：所有组稳态整卡占用约 5.93GiB，Waypoint 当前不是显存容量受限工作点。masked ROB 的 allocated 峰值相对旧 ROB 少 14.097MiB；但两者 reserved 峰值相同，整卡一秒采样范围也相同。真实降低的是活跃张量分配压力，本批没有测到更多对外可用显存或更大模型装载能力。
+
+方法                           allocated峰值MiB  reserved峰值MiB  整卡稳态采样MiB
+nativeP4                       4698.329          5574             6071
+privateP4同边界延迟公布          4746.331          5574             6071
+旧ROB                          4767.720          5576             6071–6073
+masked ROB                     4753.623          5576             6071–6073
+
+相对 nativeP4，优化 ROB 的 allocated 峰值增加 55.294MiB，reserved 增加 2MiB，整卡采样最大值增加 2MiB。不同量测不可相加；allocated/reserved 是每项运行含 prefill 的峰值，整卡范围是原先固定的七秒稳态窗。不能相减推导精确的 CUDA context 或 graph 分项大小。
+
+这次恢复了 56 个已有整卡采样，九个原始输入文件与旧分析 manifest 的大小/哈希一致；GPU 活动率、内存活动率和功耗三项在八次运行中均与原报告逐项重合。主机 wallclock/monotonic anchor 的跨运行差异仅 0.000291ms；它只是同主机日志对齐的一致性检查，不是浏览器呈现时钟校准。
+
+全部稳态样本的 SM clock 为 2827MHz，没有在这些采样点发现组间降频。GPU 活动率约 98%–99%，内存活动率约 30%–31%；前者不等同 SM 占用率，后者不等同 HBM 带宽利用率。不能由这些数值断言计算或带宽已达硬件上限。
+
+每次运行只有七个一秒间隔样本，整卡采样最大值低于或等于真正瞬时峰值；未观测到差异不证明物理效果严格为零。共同预热进程保留四臂图，因而表格描述当前实际实验进程，不声称单独部署每个方法的最小显存。全日志最大样本 7541MiB 发生于涵盖加载/预热/各次运行的记录中，不能归给任一在线组。
+
+研究含义：版本池减内存的贡献应分别标注内部占用、allocator保留与整卡容量。当前模型上的主要正面仍是 ROB 减少长生产间隔；要主张显存压力下的容量/搬运收益，需要真正的相应负载，不能凭本批低占用结果外推。既有 Qwen 负载强普通异步搬运已经覆盖主要开销，不因本次核算重新启动旧网格。
+
+本次没有模型运行、重新采样、下载或视频传输。报告与可复跑分析器在 5080：
+/home/ws/work/kv_video_exp/reports/Waypoint_Resource_07
+/home/ws/work/kv_video_exp/research/analyze_waypoint_resource_07.py
+
+运行命令（输出目录已存在时拒绝覆盖）：
+cd /home/ws/work/kv_video_exp/research
+/home/ws/work/kv_video_exp/.venv/bin/python3.12 analyze_waypoint_resource_07.py
+
+如需复算，导入模块后将 O 指向新的空报告目录再调用 main()，保持原始输入不变。

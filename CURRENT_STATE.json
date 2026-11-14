@@ -1,0 +1,113 @@
+{
+  "snapshot_utc": "2026-11-14T16:35:18.543830+00:00",
+  "goal_status": "active_not_complete",
+  "phase": "reflection16_complete_attention16_design_only",
+  "active_GPU_job_at_last_check": null,
+  "last_job_check": "kernel15 PID1887262 absent; completed_kernel15; sampler_pid null; GPU0percent15MiB at check. Recheck before launch.",
+  "current_decision": "CURRENT_DECISION.txt",
+  "next_design": "NEXT_DESIGN.json",
+  "next_action": "One common validKV+TorchFLASH SDPA candidate: first CPUvisibility/backend/numerical protocol preparation, then bounded qualification. Design is not a frozen execution protocol. Existing user authorization persists; do not ask again for in-scope reversible work.",
+  "method_evidence": {
+    "ROB": "Repeated reduction in200ms host-late events andworst batchgap; no meanFPS gain.",
+    "KV_storage": "Sharedcanonicalhistory and visibility-based oldslotbackup reduce versionoverhead.",
+    "internal_signal": "Existing two denoise scalars and earlyKVerror norm failed; incrementalvalue remains open.",
+    "Q": "review04 verbal feedback received; no repeatedformat request; review09 separate pending.",
+    "realtime": "Native30 ordinarymaintenance fits; native60FP8 meanwork too slow; actual intended localpresentation incomplete."
+  },
+  "latest_stages": {
+    "fp8_opportunity12": {
+      "status": "completed_analyzed_too_slow",
+      "summary": "Waypoint_FP8_Opportunity_12_summary.json",
+      "conclusion": "Waypoint_FP8_Opportunity_12_conclusion.txt",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_FP8_Opportunity_12",
+      "service_fps": [
+        55.077701568773236,
+        54.976653231037645
+      ],
+      "generation_ms": [
+        68.59861385804416,
+        68.71163296835444
+      ],
+      "mean_active_ms": [
+        72.62467180126183,
+        72.75815759810126
+      ],
+      "decision": [
+        "too_slow",
+        "too_slow"
+      ]
+    },
+    "presentation13": {
+      "status": "completed_trace_only_tradeoff",
+      "summary": "Waypoint_Presentation_13_summary.json",
+      "conclusion": "Waypoint_Presentation_13_conclusion.txt",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Presentation_13"
+    },
+    "cost14": {
+      "status": "completed_analyzed",
+      "summary": "Waypoint_Cost_14_summary.json",
+      "conclusion": "Waypoint_Cost_14_conclusion.txt"
+    },
+    "kernel15": {
+      "status": "completed_analyzed",
+      "summary": "Waypoint_Kernel_15_summary.json",
+      "conclusion": "Waypoint_Kernel_15_conclusion.txt",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Kernel_15",
+      "same_engine48blocks_exact": true,
+      "trace_bytes": 76721872,
+      "denoise_attention_ms_per_block": 39.318357375
+    }
+  },
+  "review09": {
+    "status": "built_confirmation_review09",
+    "package_id": "b0a0edd3a6e9d759c88f56cad4a3b39e288ff0e90591d695042539149206ea95",
+    "pairs": 2,
+    "unique_clips": 4,
+    "archive": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Confirmation_Review_09.zip",
+    "archive_bytes": 57182740,
+    "archive_sha256": "c73cd77a22b09d3219b005aa184177c3aada51c7817086a1ab9f6dbc0db37263",
+    "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Confirmation_Review_09_private_mapping.json",
+    "transferred": false,
+    "receipt": "Waypoint_Confirmation_09_receipt.json",
+    "human_feedback_received": false,
+    "frames_per_clip": 972,
+    "fps": 60,
+    "relative_to_old_review": "Keep this60fps batch separate from prior30fps ratings; only within-pair comparisons",
+    "archive_checks": {
+      "CRC": true,
+      "public_file_hashes": true,
+      "clips": 4,
+      "no_private_mapping": true,
+      "no_raw_tensors": true,
+      "no_method_names_in_public_HTML": true
+    },
+    "quality_generation_runs": 4,
+    "same_process_controls_RNG_prefix_verified": true,
+    "no_new_quality_score_inferred": true
+  },
+  "next_entry_rule": "Only compare ROB if meanfullwork+overhead fits66.667ms/4frames and concentratedmaintenance creates real lateness. Stop if meanworktoo slow or ordinaryfullcyclealreadyfits.",
+  "full_goal_open_items": [
+    "Acceptable adjustable compositeQ at the tested configuration",
+    "Independent value of internal speculation/verification information",
+    "Normal-time realtime at a natural workpoint",
+    "Correct visible inputresponse and actual localpresentation",
+    "Independent scene/longtrace validation"
+  ],
+  "do_not_restart": [
+    "old denoise-scalar thresholds",
+    "earlyKVnorm thresholds",
+    "current-actionclean grid",
+    "deeperROB withoutblocked usefulwork",
+    "globalcapacity/precision/steps/power grids",
+    "QwenextraROB withoutnew exposedcost",
+    "Lingbotfastmotion qualification grid"
+  ],
+  "storage": {
+    "remote_root": "/home/ws/work/kv_video_exp",
+    "local_workspace": "/home/jiu/vedio_kv_exp",
+    "large_files_stay_remote": true,
+    "IPv6_first_for_large_transfer": true
+  },
+  "source_of_truth": "Latest user instructions plus current measured remote artifacts. Repository is a dated memory snapshot, not proof a process is still running.",
+  "repository_url": "https://github.com/BorderRegion/kv-rob-research-memory"
+}

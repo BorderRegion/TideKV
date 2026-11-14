@@ -1,0 +1,362 @@
+{
+  "status": "completed_presentation13_trace_analysis",
+  "new_GPU_runs": 0,
+  "protocol": {
+    "status": "declared_before_trace_replay",
+    "scope": "CPU-only common presentation contract using completed timebase11 traces; not a GPU experiment or display measurement",
+    "inputs": "Both frozen native30 ordinary runs, all frames/inputs, unchanged steady window[1,24)s",
+    "baseline": "Original FIFO4 immediate consumption at fixed30Hz, phases0 and1/60",
+    "candidate": "FIFO5, with initial consumption allowed only one display-frame interval after the first actual batch arrives; same original display-clock ticks. No later clock reset or selective phase.",
+    "causality": "Policy sees only already-arrived chunks. Startup deadline uses the first actual arrival, never future release information. Display-only overflow drops oldest queued frame; no model history is skipped.",
+    "budget": "Exactly one candidate and both original phases/runs. No candidate tuning after outcomes.",
+    "accounting": "Queue occupancy<=5 with eviction before append; held display frame adds1. Current producer batch, codec and rendering storage are separate common costs, not hidden inside a six-frame whole-system claim. Extra queue capacity is one RGB frame1572864bytes. Charge startup delay and all frame ages; retain full-run and steady repeats/drops, all original deadlines.",
+    "decision": "Determine whether phase-sensitive repeats can be removed by a common causal buffer at an explicit delay/memory cost. A smoother but older result is a tradeoff, not dominance or a ROB contribution. Keep overload counterexample: a buffer cannot create sustained missing generation capacity. Actual display integration remains separate."
+  },
+  "source_files": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_timebase_11/run0.json",
+      "sha256": "669a9adb2b7fb613e2ee1fe7620ea8f1595b26e813e7a0daaed7a8a15afc138f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_timebase_11/run1.json",
+      "sha256": "08385236da3afa08291ea56b96fee040a8917bf2aa90c489b4c4586c1ff139db"
+    }
+  ],
+  "runs": [
+    {
+      "ordinal": 0,
+      "policy": "fifo4",
+      "phase": 0,
+      "steady_slots": 690,
+      "repeated_slots": 28,
+      "dropped_frames": 28,
+      "all_trace_repeats": 34,
+      "all_trace_drops": 30,
+      "first_new_frame_after_origin_ms": 100.0,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 98.899567,
+        "mean": 164.68385114492753,
+        "p50": 165.73458499999998,
+        "p95": 232.39837595,
+        "max": 232.780413
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 99.558834,
+        "mean": 165.39728711418047,
+        "p50": 166.616864,
+        "p95": 224.93950175,
+        "max": 266.148027
+      },
+      "deadline_misses": {
+        "100": 1030,
+        "150": 629,
+        "200": 231,
+        "250": 11
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 4,
+        "peak_retained_including_display_frame": 5
+      }
+    },
+    {
+      "ordinal": 0,
+      "policy": "fifo5_oneframe_startup",
+      "phase": 0,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 133.333333,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 132.108997,
+        "mean": 182.64533004927537,
+        "p50": 198.80134850000002,
+        "p95": 232.73385165,
+        "max": 232.780413
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 132.849939,
+        "mean": 196.7662251252302,
+        "p50": 199.94943949999998,
+        "p95": 258.27201825,
+        "max": 266.183151
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 882,
+        "200": 483,
+        "250": 84
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 5,
+        "peak_retained_including_display_frame": 6,
+        "arrived_frames": 752,
+        "consumed_frames": 752,
+        "queued_at_end": 0,
+        "dropped_frames": 0,
+        "first_allowed_ns": 1928842775666859,
+        "unprocessed_future_chunk": false
+      }
+    },
+    {
+      "ordinal": 0,
+      "policy": "fifo4",
+      "phase": 0.016666666666666666,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 116.666667,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 115.442331,
+        "mean": 165.88204148985508,
+        "p50": 165.77803799999998,
+        "p95": 216.06718519999998,
+        "max": 216.113746
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 116.183273,
+        "mean": 180.09955848158378,
+        "p50": 183.28277300000002,
+        "p95": 241.60535125,
+        "max": 249.516484
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 750,
+        "200": 351,
+        "250": 0
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 4,
+        "peak_retained_including_display_frame": 5
+      }
+    },
+    {
+      "ordinal": 0,
+      "policy": "fifo5_oneframe_startup",
+      "phase": 0.016666666666666666,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 150.0,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 148.775664,
+        "mean": 199.31199671594203,
+        "p50": 215.46801549999998,
+        "p95": 249.4005182,
+        "max": 249.447079
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 149.516606,
+        "mean": 213.4328917688766,
+        "p50": 216.6161065,
+        "p95": 274.93868425,
+        "max": 282.849817
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 1026,
+        "200": 615,
+        "250": 219
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 5,
+        "peak_retained_including_display_frame": 6,
+        "arrived_frames": 752,
+        "consumed_frames": 752,
+        "queued_at_end": 0,
+        "dropped_frames": 0,
+        "first_allowed_ns": 1928842775666859,
+        "unprocessed_future_chunk": false
+      }
+    },
+    {
+      "ordinal": 1,
+      "policy": "fifo4",
+      "phase": 0,
+      "steady_slots": 690,
+      "repeated_slots": 27,
+      "dropped_frames": 27,
+      "all_trace_repeats": 32,
+      "all_trace_drops": 28,
+      "first_new_frame_after_origin_ms": 100.0,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 98.98098,
+        "mean": 175.67029547246378,
+        "p50": 166.065944,
+        "p95": 232.72939549999998,
+        "max": 232.80772
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 99.576938,
+        "mean": 184.966637427256,
+        "p50": 183.2837455,
+        "p95": 256.15758525,
+        "max": 266.184074
+      },
+      "deadline_misses": {
+        "100": 1064,
+        "150": 787,
+        "200": 388,
+        "250": 55
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 4,
+        "peak_retained_including_display_frame": 5
+      }
+    },
+    {
+      "ordinal": 1,
+      "policy": "fifo5_oneframe_startup",
+      "phase": 0,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 133.333333,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 131.726883,
+        "mean": 182.62560988115942,
+        "p50": 198.5879215,
+        "p95": 232.7326251,
+        "max": 232.80772
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 132.88719,
+        "mean": 196.38468531399633,
+        "p50": 199.9376095,
+        "p95": 258.2688275,
+        "max": 266.249707
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 879,
+        "200": 480,
+        "250": 81
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 5,
+        "peak_retained_including_display_frame": 6,
+        "arrived_frames": 752,
+        "consumed_frames": 752,
+        "queued_at_end": 0,
+        "dropped_frames": 0,
+        "first_allowed_ns": 1928886495335824,
+        "unprocessed_future_chunk": false
+      }
+    },
+    {
+      "ordinal": 1,
+      "policy": "fifo4",
+      "phase": 0.016666666666666666,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 116.666667,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 115.060216,
+        "mean": 165.86232581594203,
+        "p50": 165.600635,
+        "p95": 216.0659591,
+        "max": 216.141053
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 116.220523,
+        "mean": 179.71801867127073,
+        "p50": 183.2709435,
+        "p95": 241.60216075,
+        "max": 249.583041
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 747,
+        "200": 348,
+        "250": 0
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 4,
+        "peak_retained_including_display_frame": 5
+      }
+    },
+    {
+      "ordinal": 1,
+      "policy": "fifo5_oneframe_startup",
+      "phase": 0.016666666666666666,
+      "steady_slots": 690,
+      "repeated_slots": 0,
+      "dropped_frames": 0,
+      "all_trace_repeats": 4,
+      "all_trace_drops": 0,
+      "first_new_frame_after_origin_ms": 150.0,
+      "frame_age_from_admission_ms": {
+        "count": 690,
+        "min": 148.39355,
+        "mean": 199.29227654782608,
+        "p50": 215.2545875,
+        "p95": 249.3992921,
+        "max": 249.474387
+      },
+      "arrival_to_first_carrying_batch_ms": {
+        "count": 1086,
+        "min": 149.553856,
+        "mean": 213.05135195948435,
+        "p50": 216.6042765,
+        "p95": 274.9354945,
+        "max": 282.916374
+      },
+      "deadline_misses": {
+        "100": 1086,
+        "150": 1023,
+        "200": 612,
+        "250": 216
+      },
+      "not_presented": 0,
+      "buffer_accounting": {
+        "peak_queued_frames": 5,
+        "peak_retained_including_display_frame": 6,
+        "arrived_frames": 752,
+        "consumed_frames": 752,
+        "queued_at_end": 0,
+        "dropped_frames": 0,
+        "first_allowed_ns": 1928886495335824,
+        "unprocessed_future_chunk": false
+      }
+    }
+  ],
+  "scope": [
+    "Causal trace reconstruction, not an implemented display backend or measured visual response.",
+    "One declared ordinary buffer alternative, shared by future methods; no ROB-specific gain.",
+    "Queue5 plus held1 counts receiver retention only. Producer RGB batch, codec and renderer allocations remain separate common costs.",
+    "Extra one uint8 RGB frame is1572864bytes at1024x512; no overall memory saving claimed.",
+    "Startup latency, all repeats/drops, endpoint age and both fixed phases retained."
+  ]
+}
