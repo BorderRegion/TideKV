@@ -1,5 +1,5 @@
 {
-  "status": "repeat52_prepared_CPU_qualified_review50_pending",
+  "status": "repeat52_ready_blocked_pending_review50",
   "decision_document": "Research_Reflection_44.txt",
   "current_GPU_job": null,
   "current_external_dependency": "review50_new_FP8_acceptability",
@@ -61,5 +61,9 @@
     "Review50 acceptability before investing in preparedreplication",
     "Exactlyone fixedconfiguration52timing replication ifqualitysupports workpoint",
     "Final scoped conclusions; do not convert conditionaloracles or preparations into measuredperformance"
-  ]
+  ],
+  "goal_service_status": "blocked",
+  "blocking_condition": "review50_human_acceptability_pending",
+  "blocked_audit": "Waypoint_Review_50_Wait_Audit.json",
+  "resume_rule": "Actual review50 feedback reopens scientific branch; preserve all prior results, do not reuse32labels. If user explicitly resumes without resolving feedback, start a fresh blocked audit rather than reusing count3."
 }

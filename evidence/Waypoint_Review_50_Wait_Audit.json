@@ -1,0 +1,77 @@
+{
+  "condition_id": "review50_human_acceptability_pending",
+  "consecutive_goal_turns_with_no_meaningful_progress": 3,
+  "previous_goal_turn_classification": "no_progress_pending_review50",
+  "current_turn_progress": false,
+  "current_turn_classification": "no_progress_pending_review50",
+  "blocked_threshold_met": true,
+  "goal_service_status": "blocked",
+  "review32_resolved": true,
+  "pending_review": "50",
+  "feedback_check": {
+    "checked_utc": "2026-11-15T11:22:00.897573+00:00",
+    "review50_feedback_candidates": [],
+    "archive_exists": true
+  },
+  "remote_state_check": {
+    "checked_utc": "2026-11-15T11:22:00.703606+00:00",
+    "previous49_status": "completed_freshness49",
+    "previous49_live": false,
+    "GPU_pids": "",
+    "repeat52_launched": false,
+    "review50_resolved": false,
+    "root_state_sha256": "30093dcb355adaa44996e8aeea593010bcf6da7ae333f50bdf481f8a481677b5"
+  },
+  "remaining_dependency": "Review50 acceptance determines whether fixed-workpoint replication52 is scientifically justified; no acceptance inferred from old labels or silence.",
+  "checks_history": [
+    {
+      "feedback": {
+        "checked_utc": "2026-11-15T11:19:30.573930+00:00",
+        "review50_feedback_candidates": [],
+        "archive_exists": true
+      },
+      "remote": {
+        "checked_utc": "2026-11-15T11:19:30.371820+00:00",
+        "previous49_status": "completed_freshness49",
+        "previous49_live": false,
+        "GPU_pids": "",
+        "repeat52_launched": false,
+        "review50_resolved": false,
+        "root_state_sha256": "e81b4c876dcd20364ed6b69820dce13b853393a65d0b530ff7fd90d51c4fd60e"
+      }
+    },
+    {
+      "feedback": {
+        "checked_utc": "2026-11-15T11:20:55.071418+00:00",
+        "review50_feedback_candidates": [],
+        "archive_exists": true
+      },
+      "remote": {
+        "checked_utc": "2026-11-15T11:20:54.533579+00:00",
+        "previous49_status": "completed_freshness49",
+        "previous49_live": false,
+        "GPU_pids": "",
+        "repeat52_launched": false,
+        "review50_resolved": false,
+        "root_state_sha256": "491e6524a0c19dfa861648fdfbfa232b974d3c415da11718539b6c9997aaf4c3"
+      }
+    },
+    {
+      "feedback": {
+        "checked_utc": "2026-11-15T11:22:00.897573+00:00",
+        "review50_feedback_candidates": [],
+        "archive_exists": true
+      },
+      "remote": {
+        "checked_utc": "2026-11-15T11:22:00.703606+00:00",
+        "previous49_status": "completed_freshness49",
+        "previous49_live": false,
+        "GPU_pids": "",
+        "repeat52_launched": false,
+        "review50_resolved": false,
+        "root_state_sha256": "30093dcb355adaa44996e8aeea593010bcf6da7ae333f50bdf481f8a481677b5"
+      }
+    }
+  ],
+  "goal_service_record": "Goal_Service_Block_Review50_01.json"
+}
