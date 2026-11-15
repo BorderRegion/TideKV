@@ -1,4 +1,4 @@
-# 研究上下文恢复
+# TideKV 研究上下文恢复
 
 先读 README.md、CURRENT_STATE.json、REQUIREMENTS.md、CURRENT_DECISION.txt、NEXT_DESIGN.json。只在定位证据时读取历史记录。用户后续指令优先于本仓库记录。
 
@@ -13,3 +13,5 @@
 - 阶段结束更新当前状态、决策、证据索引和小型摘要；新提交不得包含秘密。
 
 - 汇报整个项目、评估paper立足点或选择下一实验前，必须读取BEST_EVIDENCE_LEDGER.txt，并与CURRENT_STATE的最新支线合看。不得用近期FP8失败覆盖review21/31等历史已接受配置，不得把不同基线收益混为一项。
+
+- 项目正式名称为TideKV（朝汐），GitHub私人仓库BorderRegion/TideKV。实验历史文件名与模型名保留；当前结果表见CURRENT_RESULTS.txt和CURRENT_RESULTS.json。
