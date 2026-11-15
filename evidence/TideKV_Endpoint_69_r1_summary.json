@@ -1,0 +1,381 @@
+{
+  "schema": "tidekv_endpoint69_correction/v1",
+  "status": "completed",
+  "checked_utc": "2026-11-15T20:31:55.110437+00:00",
+  "protocol_sha256": "d678b00ed6bdcd146ce43cf029b1749a9ce4e125b39217d2a300a6b34e94ebc9",
+  "runs": [
+    {
+      "run_id": "online_two_step_refresh_racing_baseline_pilot_01",
+      "raw_sha256": "e3aa7e8d42ce30d5d0fee9e35bdc68f9b4f1c9a1313faf996302382af1e4f402",
+      "actual_control_messages": 362,
+      "corrected_conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.5,
+          "send_to_conditioned_callback_ms": 312.7000000476837,
+          "first_condition_frame": 571,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "actual_controls": [
+            1,
+            1
+          ],
+          "injection_to_send_ms": 0.20000004768371582,
+          "send_to_conditioned_callback_ms": 311.7999999523163,
+          "first_condition_frame": 1534,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 279.0,
+          "first_condition_frame": 1773,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "actual_controls": [
+            1,
+            -1
+          ],
+          "injection_to_send_ms": 0.20000004768371582,
+          "send_to_conditioned_callback_ms": 277.5,
+          "first_condition_frame": 2253,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 277.40000009536743,
+          "first_condition_frame": 2493,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "actual_controls": [
+            0,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 260.10000014305115,
+          "first_condition_frame": 3451,
+          "semantic_image_status": "unresolved"
+        }
+      ]
+    },
+    {
+      "run_id": "online_two_step_refresh_racing_period4_pilot_01",
+      "raw_sha256": "b40147f898d9cfd9e72e143ff77216bdd110bf2052aaf884b788ebf7757f4bc7",
+      "actual_control_messages": 362,
+      "corrected_conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.2999999523162842,
+          "send_to_conditioned_callback_ms": 240.09999990463257,
+          "first_condition_frame": 654,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "actual_controls": [
+            1,
+            1
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 239.70000004768372,
+          "first_condition_frame": 1812,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.40000009536743164,
+          "send_to_conditioned_callback_ms": 225.70000004768372,
+          "first_condition_frame": 2101,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "actual_controls": [
+            1,
+            -1
+          ],
+          "injection_to_send_ms": 0.10000014305114746,
+          "send_to_conditioned_callback_ms": 214.89999985694885,
+          "first_condition_frame": 2666,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.0,
+          "send_to_conditioned_callback_ms": 222.59999990463257,
+          "first_condition_frame": 2954,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "actual_controls": [
+            0,
+            0
+          ],
+          "injection_to_send_ms": 0.0,
+          "send_to_conditioned_callback_ms": 188.0,
+          "first_condition_frame": 4100,
+          "semantic_image_status": "unresolved"
+        }
+      ]
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_baseline_pilot_01",
+      "raw_sha256": "197a14f7e2efa3b01222ffca391cf5af4fe81d35d8bd31b32e5280a2167224a5",
+      "actual_control_messages": 362,
+      "corrected_conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.20000004768371582,
+          "send_to_conditioned_callback_ms": 194.20000004768372,
+          "first_condition_frame": 564,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "actual_controls": [
+            1,
+            1
+          ],
+          "injection_to_send_ms": 0.19999980926513672,
+          "send_to_conditioned_callback_ms": 179.80000019073486,
+          "first_condition_frame": 1535,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.20000004768371582,
+          "send_to_conditioned_callback_ms": 211.70000004768372,
+          "first_condition_frame": 1778,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "actual_controls": [
+            1,
+            -1
+          ],
+          "injection_to_send_ms": 0.10000014305114746,
+          "send_to_conditioned_callback_ms": 192.59999990463257,
+          "first_condition_frame": 2261,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.0,
+          "send_to_conditioned_callback_ms": 197.09999990463257,
+          "first_condition_frame": 2503,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "actual_controls": [
+            0,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 204.20000004768372,
+          "first_condition_frame": 3470,
+          "semantic_image_status": "unresolved"
+        }
+      ]
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_period4_pilot_01",
+      "raw_sha256": "fd3e6f2d01ccc55657cb05e89511c21711714371f1641b869e8810b94be3806b",
+      "actual_control_messages": 362,
+      "corrected_conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.40000009536743164,
+          "send_to_conditioned_callback_ms": 195.39999985694885,
+          "first_condition_frame": 662,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "actual_controls": [
+            1,
+            1
+          ],
+          "injection_to_send_ms": 0.20000004768371582,
+          "send_to_conditioned_callback_ms": 145.29999995231628,
+          "first_condition_frame": 1849,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 147.0,
+          "first_condition_frame": 2144,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "actual_controls": [
+            1,
+            -1
+          ],
+          "injection_to_send_ms": 0.10000014305114746,
+          "send_to_conditioned_callback_ms": 160.79999995231628,
+          "first_condition_frame": 2738,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "actual_controls": [
+            1,
+            0
+          ],
+          "injection_to_send_ms": 0.09999990463256836,
+          "send_to_conditioned_callback_ms": 142.59999990463257,
+          "first_condition_frame": 3031,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "actual_controls": [
+            0,
+            0
+          ],
+          "injection_to_send_ms": 0.0,
+          "send_to_conditioned_callback_ms": 179.0,
+          "first_condition_frame": 4204,
+          "semantic_image_status": "unresolved"
+        }
+      ]
+    }
+  ],
+  "correction": "Only derived input association in69 was erroneous; original messages omit type, which upstream adds later. Corrected sequence and game.frame lookup; preserve original69.",
+  "unaffected": [
+    "Actual native/browser runtime",
+    "Clock intersection results",
+    "No newest-method measurements in old runs",
+    "No correct-image response labels"
+  ],
+  "new_GPU_runs": 0,
+  "new_Q_labels": 0
+}

@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "pid": 1941478,
+  "start_ticks": "203211793",
+  "started_utc": "2026-11-15T20:14:54.157629+00:00",
+  "completed": [],
+  "active": "v0_wavefront",
+  "server_pid": 1941482,
+  "browser_pid": 1941483,
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/run_matrix_browser_71.py\", line 58, in main\n    validation=analyze(t);save(root/'validation.json',validation)\n               ^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/analyze_matrix_browser_71.py\", line 43, in analyze\n    send=next(x for x in sends if x['browser_ms']>=event['browser_ms'])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nStopIteration\n"
+}

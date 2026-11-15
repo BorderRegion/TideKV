@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-15T19:41:07.562369+00:00",
+  "updated_utc": "2026-11-15T20:37:38.780967+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -285,6 +285,33 @@
         "Matrix_Transfer_67_attribution.json",
         "TideKV_Reflection_12.txt"
       ]
+    },
+    {
+      "id": "matrix_immediate70",
+      "topic": "当前RGB即时发布",
+      "model": "Matrix",
+      "baseline": "原生逐位参考；旧双待定输出驱动",
+      "result": "12回放/1164块/6恢复精确；在线1798次发布先于clean完成、零退休槽等待",
+      "quality": "精确资格与软件回调；accept-all、无新Q",
+      "scope": "70两场景离线资格＋71一场景实际本机运行",
+      "sources": [
+        "Matrix_Immediate_70_summary.json",
+        "Matrix_Browser_71_r1_summary.json"
+      ]
+    },
+    {
+      "id": "matrix_native71",
+      "topic": "真实原生60端点",
+      "model": "Matrix",
+      "baseline": "强普通整栈准备并行",
+      "result": "纯波前服务+1.27%；带保护−0.44%/−0.07%；保护回调P95间隔+59.38%/+63.34%",
+      "quality": "全路径约48FPS、仿真约0.80倍；此工作点NO_GO；无图像级响应标签",
+      "scope": "两visit描述结果，不替代67配对确认；主机/接收/回调各端点分别报告",
+      "sources": [
+        "Matrix_Browser_71_r1_summary.json",
+        "Matrix_Browser_71_r1_resources.json",
+        "TideKV_Reflection_15.txt"
+      ]
     }
   ],
   "sources_sha256": {
@@ -308,33 +335,178 @@
     "Matrix_Borrowed_Tail_58_attribution.json": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
     "Matrix_Paired_KV_Budget_Selection_Decision_01.json": "7b3896139d8030105a8ce49120c6623749fcfdc0ec7a9fcc2e83b0e9c8d7fa8a",
     "Matrix_Consumer_Query_59_r1_summary.json": "fec55c4045770e0dd31fca67b334f0c3d9c1ecaac52e02fa9b888cc43fe49b6f",
-    "Matrix_Consumer_Value_61_summary.json": "fdf981ff19e7bbf18fcc8e7de202fd720fa42922f6569bb6041c5762535905b3"
+    "Matrix_Consumer_Value_61_summary.json": "fdf981ff19e7bbf18fcc8e7de202fd720fa42922f6569bb6041c5762535905b3",
+    "Matrix_Immediate_70_summary.json": "a6bae4d80464e8c171de7719fa68281c88d8ccdbe91109760568ba0a3ed4d337",
+    "Matrix_Browser_71_r1_summary.json": "356615e1e2da8d3e1f9fd7eed9fa7897a78fc43b36a1db039de6c4210e327fd3",
+    "Matrix_Browser_71_r1_resources.json": "5f4390352eb88e6fc1b0e466930f8152f89713fda34fcd36a2ab5beaac891624",
+    "TideKV_Reflection_15.txt": "aaeeb074ad2a254829c8c717cea0a358210ef93ea7037313ddacb7529361e3a2"
   },
-  "scientific_status": "已接受版本存储、维护尾部、Matrix精确执行与有限重复强基线吞吐正收益均保留；联合原生实时/Q/应用增量及独立内部信息价值未补齐。",
+  "scientific_status": "当前系列完成，NARROW_GO：版本生命周期/恢复/独立轨迹成本贡献成立；71原生60保护路径无净加速且容量不达标；图像正确响应INCONCLUSIVE。",
   "new_experiments": {
-    "status": "completed_independent_audit",
-    "protocol": "Matrix_Transfer_67_protocol.json",
-    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
-    "summary": "Matrix_Transfer_67_summary.json",
-    "analysis": "Matrix_Transfer_67_analysis.json",
-    "attribution": "Matrix_Transfer_67_attribution.json",
-    "reflection": "TideKV_Reflection_12.txt",
-    "fresh_episodes": 6,
-    "rollouts": 108,
-    "timed_rollouts": 72,
-    "forced_recoveries": 18,
-    "generated_blocks": 10512,
-    "outputs_and_complete_recorded_states_exact": true,
-    "net_gain_percent": 1.027041752215819,
-    "net_positive_episodes": 6,
-    "old_journal_gain_percent": 0.4351842271684077,
-    "owned_log_saved_bytes": 298598400,
-    "owned_log_saved_percent": 36.97996918335902,
-    "primary_gate_passed": true,
-    "new_human_Q": false,
-    "new_live_endpoint": false,
-    "all_processes_terminal": true,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Transfer_67"
+    "schema": "tidekv_experiment_closure/v1",
+    "created_utc": "2026-11-15T20:37:38.780967+00:00",
+    "verdict": "NARROW_GO",
+    "current_finite_experiment_series": "completed",
+    "supported_paper_center": "Exact version lifetime, cheaper rollback, and dependency-aware maintenance; contribution separated from shared ordinary scheduling.",
+    "primary_evidence": {
+      "fresh67_episodes": 6,
+      "net_service_gain_percent": 1.027041752215819,
+      "old_journal_gain_percent": 0.4351842271684077,
+      "private_journal_saved_percent": 36.97996918335902,
+      "private_journal_saved_bytes": 298598400,
+      "immediate70_rollouts": 12,
+      "immediate70_published_chunks": 1164,
+      "immediate70_recoveries": 6
+    },
+    "native71": {
+      "unique_GPU_trials": 6,
+      "reused_trial_count": 1,
+      "repeat_due_to_parser_failure": 0,
+      "rows": [
+        {
+          "id": "v0_wavefront",
+          "arm": "wavefront",
+          "visit": 0,
+          "host_fps": 48.76838852962413,
+          "received_fps": 48.775411462257836,
+          "callback_rate": 26.96,
+          "callback_p95_ms": 66.79999995231628,
+          "native_progress": 0.8137866709695935,
+          "gpu_util_percent": 100.0,
+          "whole_GPU_memory_MiB": 14028.0,
+          "private_journal_bytes": 0
+        },
+        {
+          "id": "v0_ordinary",
+          "arm": "ordinary",
+          "visit": 0,
+          "host_fps": 48.156232498224675,
+          "received_fps": 48.1577368566442,
+          "callback_rate": 28.533333333333335,
+          "callback_p95_ms": 50.5,
+          "native_progress": 0.8030236922000638,
+          "gpu_util_percent": 100.0,
+          "whole_GPU_memory_MiB": 13518.0,
+          "private_journal_bytes": 0
+        },
+        {
+          "id": "v0_borrowed",
+          "arm": "borrowed",
+          "visit": 0,
+          "host_fps": 47.94420174399456,
+          "received_fps": 47.89305685826324,
+          "callback_rate": 28.2,
+          "callback_p95_ms": 80.48500002622595,
+          "native_progress": 0.7996740816640943,
+          "gpu_util_percent": 100.0,
+          "whole_GPU_memory_MiB": 14740.0,
+          "private_journal_bytes": 508861440
+        },
+        {
+          "id": "v1_borrowed",
+          "arm": "borrowed",
+          "visit": 1,
+          "host_fps": 47.95314196575292,
+          "received_fps": 47.94996337534072,
+          "callback_rate": 27.026666666666667,
+          "callback_p95_ms": 82.97500002384186,
+          "native_progress": 0.7997570943418044,
+          "gpu_util_percent": 98.66666666666667,
+          "whole_GPU_memory_MiB": 14740.0,
+          "private_journal_bytes": 508861440
+        },
+        {
+          "id": "v1_wavefront",
+          "arm": "wavefront",
+          "visit": 1,
+          "host_fps": 48.59922960027529,
+          "received_fps": 48.59557964012784,
+          "callback_rate": 30.24,
+          "callback_p95_ms": 50.5,
+          "native_progress": 0.8105987622867733,
+          "gpu_util_percent": 100.0,
+          "whole_GPU_memory_MiB": 14028.0,
+          "private_journal_bytes": 0
+        },
+        {
+          "id": "v1_ordinary",
+          "arm": "ordinary",
+          "visit": 1,
+          "host_fps": 47.98666838478351,
+          "received_fps": 48.00240012003694,
+          "callback_rate": 28.906666666666666,
+          "callback_p95_ms": 50.799999952316284,
+          "native_progress": 0.799874724847415,
+          "gpu_util_percent": 100.0,
+          "whole_GPU_memory_MiB": 13518.0,
+          "private_journal_bytes": 0
+        }
+      ],
+      "contrasts": [
+        {
+          "visit": 0,
+          "arm": "wavefront",
+          "host_fps_change_percent": 1.2711875486148605,
+          "rtc_received_fps_change_percent": 1.2826072110745823,
+          "callback_rate_change_percent": -5.5140186915887845,
+          "callback_p95_gap_change_percent": 32.27722762834908
+        },
+        {
+          "visit": 0,
+          "arm": "borrowed",
+          "host_fps_change_percent": -0.440297637980569,
+          "rtc_received_fps_change_percent": -0.5496105416432973,
+          "callback_rate_change_percent": -1.1682242990654235,
+          "callback_p95_gap_change_percent": 59.37623767569495
+        },
+        {
+          "visit": 1,
+          "arm": "wavefront",
+          "host_fps_change_percent": 1.2765237431778376,
+          "rtc_received_fps_change_percent": 1.2357288773219066,
+          "callback_rate_change_percent": 4.612546125461248,
+          "callback_p95_gap_change_percent": -0.5905510877911024
+        },
+        {
+          "visit": 1,
+          "arm": "borrowed",
+          "host_fps_change_percent": -0.06986611106601925,
+          "rtc_received_fps_change_percent": -0.1092377559561375,
+          "callback_rate_change_percent": -6.503690036900367,
+          "callback_p95_gap_change_percent": 63.33661437347799
+        }
+      ],
+      "publication_before_clean_in_measured_borrowed": 1798,
+      "wait_for_retirement_slot_count": 0,
+      "all_control_edges_associated": 36,
+      "all_callback_metadata_matched": true,
+      "correct_image_response": "INCONCLUSIVE: no image-level timing labels; sequence association is a conditioned-frame proxy",
+      "native60_joint_workpoint": "NO_GO for the tested full two-step deployment: sustained service and simulation advance are below native60 requirements; no net protected throughput or callback-tail benefit",
+      "inference_scope": "Two visits in one scene, unpaired actual native trajectories; descriptive endpoint qualification, not a new stable efficacy population claim"
+    },
+    "stopped_branches": [
+      "Three specific internal-value signals137/61/64 did not beat strong simple controls; no new tuning grid.",
+      "Increasing finite ROB depth cannot close persistent native60 mean-capacity deficit; do not repeat this operating point hoping for realtime attainment.",
+      "No confidence/Q-gated joint-performance claim without an effective validated selector. Existing quality cohorts remain separate."
+    ],
+    "open_scientific_claims_not_promised_implementation": [
+      "Native-time acceptedQ and final correct-visible-response improvement in the same strong-baseline comparison.",
+      "Independent useful prediction/signal contribution beyond simple policies.",
+      "Broad model/scene generalization or arbitrary deep ROB gains."
+    ],
+    "completion_basis": "Original plan permits narrow GO/NO-GO/INCONCLUSIVE and asks for evidence-backed continue/stop decisions, not a guaranteed-positive full product. Current finite authorized experiments and necessary endpoint implementation are completed; unavailable semantic labels are explicitly inconclusive.",
+    "main_package": "/home/ws/work/kv_video_exp/deliverables/TideKV_Evidence_68",
+    "addendum": "/home/ws/work/kv_video_exp/deliverables/TideKV_Closure_72_r1",
+    "active_GPU_jobs": [],
+    "new_model_download_bytes": 0,
+    "raw_media_network_bytes": 0,
+    "evidence_sha256": {
+      "Matrix_Transfer_67_attribution.json": "a833ff224834b1d7c12767e1c217270dd8746100613164081ab37d07e2dcfb49",
+      "Matrix_Immediate_70_summary.json": "a6bae4d80464e8c171de7719fa68281c88d8ccdbe91109760568ba0a3ed4d337",
+      "Matrix_Browser_71_r1_summary.json": "356615e1e2da8d3e1f9fd7eed9fa7897a78fc43b36a1db039de6c4210e327fd3",
+      "Matrix_Browser_71_r1_resources.json": "5f4390352eb88e6fc1b0e466930f8152f89713fda34fcd36a2ab5beaac891624",
+      "TideKV_Endpoint_69_r1_summary.json": "53cc649e497ed61e6c00abd55d03801af05fb361b38d6d1c78fcba94c6cf3ea2"
+    },
+    "supersedes_document_package": "TideKV_Closure_72"
   }
 }

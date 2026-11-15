@@ -136,3 +136,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | evidence68 | 当前证据包与独立原始记录/整数时间核验 | 115文件、108运行、24对比、4图；原端点缺口明确保留 | evidence/TideKV_Evidence_68_receipt.json；TideKV_Reflection_13.txt |
 
 | endpoint69/immediate70 | 旧实际回调覆盖与新即时发布资格 | 12回放/1164块/6恢复精确；390正常发布先于clean完成；71运行中 | evidence/Matrix_Immediate_70_summary.json；TideKV_Reflection_14.txt |
+
+| browser71/closure72 | 实际原生60软件回调与当前系列停止裁决 | 六轮完成；纯波前+1.27%，保护无净在线加速；NARROW_GO机制主线 | evidence/Matrix_Browser_71_r1_summary.json；TideKV_Reflection_15.txt |
