@@ -1,0 +1,112 @@
+{
+  "status": "verified_exact_output_bridge_to_existing_human_reviews",
+  "utc": "2026-11-09T18:22:50.074020+00:00",
+  "goal_complete": false,
+  "raw_output_bridge": [
+    {
+      "scene": "ancient-egypt",
+      "old_source": "/home/ws/work/kv_video_exp/runs/kv_policy_v3_confirm_ancient-egypt_01/ancient-egypt_e08/full_reference/outputs.jsonl",
+      "old_outputs_sha256": "1e689ad19e39a64624eb8b6768ba84273314fe21ae0d5b156d5e59ee6e32a3b4",
+      "new_reference": "/home/ws/work/kv_video_exp/runs/matrix_wavefront_timed_01/ancient-egypt/r-1_f0_native/outputs.json",
+      "new_outputs_sha256": "bc248303d3727921b538f7ef9e4bf9e67cb3cac0cc66bd27532d1011ac8d16e3",
+      "chunks": 97,
+      "all_latent_and_raw_rgb_identical": true,
+      "different_indices": []
+    },
+    {
+      "scene": "racing",
+      "old_source": "/home/ws/work/kv_video_exp/runs/kv_policy_v3_confirm_racing_01/racing_e08/full_reference/outputs.jsonl",
+      "old_outputs_sha256": "71343908108d3d363f27f9781872528353cdaf6d12136ad562af471d597c27e2",
+      "new_reference": "/home/ws/work/kv_video_exp/runs/matrix_wavefront_timed_01/racing/r-1_f0_native/outputs.json",
+      "new_outputs_sha256": "7be803a91edb31f8b6c928115b046fb1bdda93225ee16bf435b23c76600d2ec6",
+      "chunks": 97,
+      "all_latent_and_raw_rgb_identical": true,
+      "different_indices": []
+    }
+  ],
+  "reviews": [
+    {
+      "scene": "ancient-egypt",
+      "episode_id": "ancient-egypt_e08",
+      "task_id": "d44840230d35423cb704aa691322b685",
+      "start_seconds": 3.125,
+      "end_seconds": 6.375,
+      "review_fps": 40,
+      "components": {
+        "A": 4,
+        "T": 3,
+        "S": 3,
+        "V": 3
+      },
+      "acceptable": "borderline",
+      "notes": "",
+      "reviewed_at": "2026-11-07T12:51:43.010Z",
+      "rubric_version": "composite_q_v2"
+    },
+    {
+      "scene": "ancient-egypt",
+      "episode_id": "ancient-egypt_e08",
+      "task_id": "29c4f9d1f8834feca28ee43ecae2276c",
+      "start_seconds": 6.375,
+      "end_seconds": 9.625,
+      "review_fps": 40,
+      "components": {
+        "A": 4,
+        "T": 3,
+        "S": 2,
+        "V": 3
+      },
+      "acceptable": "no",
+      "notes": "",
+      "reviewed_at": "2026-11-07T12:56:12.232Z",
+      "rubric_version": "composite_q_v2"
+    },
+    {
+      "scene": "racing",
+      "episode_id": "racing_e08",
+      "task_id": "69a9a9d79e9e4191b64825993db4dd37",
+      "start_seconds": 3.125,
+      "end_seconds": 6.375,
+      "review_fps": 40,
+      "components": {
+        "A": 4,
+        "T": 3,
+        "S": 3,
+        "V": 4
+      },
+      "acceptable": "yes",
+      "notes": "",
+      "reviewed_at": "2026-11-07T13:04:15.517Z",
+      "rubric_version": "composite_q_v2"
+    },
+    {
+      "scene": "racing",
+      "episode_id": "racing_e08",
+      "task_id": "95b85ce17d7c42e6b4bc4a8180c84b9c",
+      "start_seconds": 6.375,
+      "end_seconds": 9.625,
+      "review_fps": 40,
+      "components": {
+        "A": 4,
+        "T": 3,
+        "S": 3,
+        "V": 3
+      },
+      "acceptable": "yes",
+      "notes": "",
+      "reviewed_at": "2026-11-07T12:55:25.839Z",
+      "rubric_version": "composite_q_v2"
+    }
+  ],
+  "source_sha256": {
+    "Matrix_Existing_Review_Output_Bridge_Raw_01.json": "d30f50aa36d2ba96bace4711b9d9f1b456755a59e6d61ac2ae4c5c240365519e",
+    "RTX5080_Composite_Q_Confirm_V3_Received_01/private_mapping.json": "c216058293073b9fc7ef5687ed522746aef003c415ab1d5cee06e2aec2985314",
+    "RTX5080_Composite_Q_Confirm_V3_Received_01/composite_q_policy_v3_confirmation_labels.csv": "b4ad08180114dee16cfe43a452e04bbdd7c8c528d482df093b9555e6bd4e150b"
+  },
+  "scope": [
+    "Existing full_reference e08 reviews apply to identical generated sequences viewed at their original40FPS, through exact rawRGB/latent equality; no need to ask user to rate those exact sequences again.",
+    "This is four existing clip ratings by one reviewer, not new ratings, independent quality calibration, per-frame certified lower bounds or an automatically qualified FPS.",
+    "AncientEgypt fullreference itself has borderline/no ratings; exact equality cannot upgrade it to acceptable. Racing ratings preserved without dropping Egypt failures.",
+    "Accelerated60FPS arrivals and live publication timing do not inherit temporal/interaction quality from an offline40FPS review. Lingbot output labels cannot be inferred from Matrix ratings."
+  ]
+}

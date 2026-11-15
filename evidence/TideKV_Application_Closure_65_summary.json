@@ -1,0 +1,366 @@
+{
+  "schema": "tidekv_application_closure65/v1",
+  "status": "completed_CPU_provenance_and_application_gate_audit",
+  "checked_utc": "2026-11-15T18:48:28.283892+00:00",
+  "protocol_sha256": "8dbe4837116fed0bb9945160e4fee4127ba9c7758332cb140b8ad91b75b75986",
+  "auditor_sha256": "d7d35199b9b2d0c19921a876a2515ecdf1185cc186cdf16ece47cae795a41ed4",
+  "scenes": [
+    {
+      "scene": "ancient-egypt",
+      "old_quality": [
+        {
+          "scene": "ancient-egypt",
+          "episode_id": "ancient-egypt_e08",
+          "task_id": "d44840230d35423cb704aa691322b685",
+          "start_seconds": 3.125,
+          "end_seconds": 6.375,
+          "review_fps": 40,
+          "components": {
+            "A": 4,
+            "T": 3,
+            "S": 3,
+            "V": 3
+          },
+          "acceptable": "borderline",
+          "notes": "",
+          "reviewed_at": "2026-11-07T12:51:43.010Z",
+          "rubric_version": "composite_q_v2"
+        },
+        {
+          "scene": "ancient-egypt",
+          "episode_id": "ancient-egypt_e08",
+          "task_id": "29c4f9d1f8834feca28ee43ecae2276c",
+          "start_seconds": 6.375,
+          "end_seconds": 9.625,
+          "review_fps": 40,
+          "components": {
+            "A": 4,
+            "T": 3,
+            "S": 2,
+            "V": 3
+          },
+          "acceptable": "no",
+          "notes": "",
+          "reviewed_at": "2026-11-07T12:56:12.232Z",
+          "rubric_version": "composite_q_v2"
+        }
+      ],
+      "raw_output_hash_bridge97": true,
+      "borrowed58_identical_output_runs": 24,
+      "bridge_scope": "Only the original reviewed clip frames at40FPS inherit those existing labels. This does not rate live presentation or all97blocks.",
+      "native40_delay_pairs": [
+        {
+          "repeat": 0,
+          "delay_median_change_ms": 0.19013400000000047
+        },
+        {
+          "repeat": 1,
+          "delay_median_change_ms": -0.45009999999999906
+        },
+        {
+          "repeat": 2,
+          "delay_median_change_ms": -0.29314999999999714
+        }
+      ],
+      "native40_rows": [
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 0,
+          "delay_median_ms": 58.090469,
+          "delay_max_ms": 58.481326,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 0,
+          "delay_median_ms": 58.114605,
+          "delay_max_ms": 58.565649,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 0,
+          "delay_median_ms": 58.280603,
+          "delay_max_ms": 58.521753,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 1,
+          "delay_median_ms": 57.952295,
+          "delay_max_ms": 58.479193,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 1,
+          "delay_median_ms": 58.402395,
+          "delay_max_ms": 58.581668,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 1,
+          "delay_median_ms": 58.374032,
+          "delay_max_ms": 58.677732,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 2,
+          "delay_median_ms": 58.165073,
+          "delay_max_ms": 63.157727,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 2,
+          "delay_median_ms": 58.131188,
+          "delay_max_ms": 58.521203,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 2,
+          "delay_median_ms": 58.424338,
+          "delay_max_ms": 58.631594,
+          "deadline100_misses": 0
+        }
+      ],
+      "borrowed58_cycle_ms": {
+        "min": 79.91646090769231,
+        "median": 79.93849289230769,
+        "max": 79.97431290769231
+      },
+      "native40_block_budget_ms": 100,
+      "native60_block_budget_ms": 66.66666666666667,
+      "same_work_60_shortfall_percent": 19.90773933846153,
+      "native60_transfer_scope": "58is40FPSfixture service cost. Arithmetic only; not a measurement on new60FPSengine inputs.",
+      "full60_given_same_work_feasible": false
+    },
+    {
+      "scene": "racing",
+      "old_quality": [
+        {
+          "scene": "racing",
+          "episode_id": "racing_e08",
+          "task_id": "69a9a9d79e9e4191b64825993db4dd37",
+          "start_seconds": 3.125,
+          "end_seconds": 6.375,
+          "review_fps": 40,
+          "components": {
+            "A": 4,
+            "T": 3,
+            "S": 3,
+            "V": 4
+          },
+          "acceptable": "yes",
+          "notes": "",
+          "reviewed_at": "2026-11-07T13:04:15.517Z",
+          "rubric_version": "composite_q_v2"
+        },
+        {
+          "scene": "racing",
+          "episode_id": "racing_e08",
+          "task_id": "95b85ce17d7c42e6b4bc4a8180c84b9c",
+          "start_seconds": 6.375,
+          "end_seconds": 9.625,
+          "review_fps": 40,
+          "components": {
+            "A": 4,
+            "T": 3,
+            "S": 3,
+            "V": 3
+          },
+          "acceptable": "yes",
+          "notes": "",
+          "reviewed_at": "2026-11-07T12:55:25.839Z",
+          "rubric_version": "composite_q_v2"
+        }
+      ],
+      "raw_output_hash_bridge97": true,
+      "borrowed58_identical_output_runs": 24,
+      "bridge_scope": "Only the original reviewed clip frames at40FPS inherit those existing labels. This does not rate live presentation or all97blocks.",
+      "native40_delay_pairs": [
+        {
+          "repeat": 0,
+          "delay_median_change_ms": -0.10933900000000563
+        },
+        {
+          "repeat": 1,
+          "delay_median_change_ms": -0.3291189999999986
+        },
+        {
+          "repeat": 2,
+          "delay_median_change_ms": 0.1209610000000012
+        }
+      ],
+      "native40_rows": [
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 0,
+          "delay_median_ms": 58.394651,
+          "delay_max_ms": 58.585467,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 0,
+          "delay_median_ms": 58.380974,
+          "delay_max_ms": 58.531222,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 0,
+          "delay_median_ms": 58.285312,
+          "delay_max_ms": 58.521243,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 1,
+          "delay_median_ms": 58.090199,
+          "delay_max_ms": 58.6186,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 1,
+          "delay_median_ms": 58.419318,
+          "delay_max_ms": 58.566841,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 1,
+          "delay_median_ms": 58.365064,
+          "delay_max_ms": 58.514771,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "native",
+          "repeat": 2,
+          "delay_median_ms": 58.175613,
+          "delay_max_ms": 58.580737,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "wavefront",
+          "repeat": 2,
+          "delay_median_ms": 58.308937,
+          "delay_max_ms": 58.533686,
+          "deadline100_misses": 0
+        },
+        {
+          "method": "whole_stack_parallel_prepare",
+          "repeat": 2,
+          "delay_median_ms": 58.187976,
+          "delay_max_ms": 59.120479,
+          "deadline100_misses": 0
+        }
+      ],
+      "borrowed58_cycle_ms": {
+        "min": 79.92962115384616,
+        "median": 79.97801398461539,
+        "max": 79.9923073076923
+      },
+      "native40_block_budget_ms": 100,
+      "native60_block_budget_ms": 66.66666666666667,
+      "same_work_60_shortfall_percent": 19.967020976923067,
+      "native60_transfer_scope": "58is40FPSfixture service cost. Arithmetic only; not a measurement on new60FPSengine inputs.",
+      "full60_given_same_work_feasible": false
+    }
+  ],
+  "linked_borrowed58_runs": 48,
+  "existing_human_labels_rechecked": 4,
+  "raw40_host_runs_recomputed": 18,
+  "existing_native60_two_step_pilot": [
+    {
+      "run_id": "online_two_step_refresh_racing_baseline_pilot_01",
+      "scene": "racing",
+      "policy": "baseline",
+      "online_fps": 48.01391856557658,
+      "model_fps": 47.93805909872905,
+      "actual_raw_steps": [
+        1000,
+        500
+      ],
+      "simulation_progress_per_browser_second": [
+        0.8040689004661823,
+        0.7998300222137558,
+        0.7979090662044219
+      ],
+      "scope": "Native engine, independent browser wall-clock key injection, official model push and WebRTC output. Lifecycle-only integration pilot. No action prediction, no ROB, no Q qualification. Native engine seed not controlled; same input schedule does not prove identical trajectories. One run per scene/policy, no paired-efficacy claim."
+    },
+    {
+      "run_id": "online_two_step_refresh_racing_period4_pilot_01",
+      "scene": "racing",
+      "policy": "period4",
+      "online_fps": 57.390420442850974,
+      "model_fps": 57.121410093536646,
+      "actual_raw_steps": [
+        1000,
+        500
+      ],
+      "simulation_progress_per_browser_second": [
+        0.9604687755792312,
+        0.9549934980288707,
+        0.955579718363993
+      ],
+      "scope": "Native engine, independent browser wall-clock key injection, official model push and WebRTC output. Lifecycle-only integration pilot. No action prediction, no ROB, no Q qualification. Native engine seed not controlled; same input schedule does not prove identical trajectories. One run per scene/policy, no paired-efficacy claim."
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_baseline_pilot_01",
+      "scene": "ancient-egypt",
+      "policy": "baseline",
+      "online_fps": 48.401572292614794,
+      "model_fps": 48.29242099760429,
+      "actual_raw_steps": [
+        1000,
+        500
+      ],
+      "simulation_progress_per_browser_second": [
+        0.8111818718321548,
+        0.8063627951026183,
+        0.804524938893381
+      ],
+      "scope": "Native engine, independent browser wall-clock key injection, official model push and WebRTC output. Lifecycle-only integration pilot. No action prediction, no ROB, no Q qualification. Native engine seed not controlled; same input schedule does not prove identical trajectories. One run per scene/policy, no paired-efficacy claim."
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_period4_pilot_01",
+      "scene": "ancient-egypt",
+      "policy": "period4",
+      "online_fps": 58.78327291749711,
+      "model_fps": 60.35181204852438,
+      "actual_raw_steps": [
+        1000,
+        500
+      ],
+      "simulation_progress_per_browser_second": [
+        0.9861933453164475,
+        0.981171357113413,
+        0.9705985863843792
+      ],
+      "scope": "Native engine, independent browser wall-clock key injection, official model push and WebRTC output. Lifecycle-only integration pilot. No action prediction, no ROB, no Q qualification. Native engine seed not controlled; same input schedule does not prove identical trajectories. One run per scene/policy, no paired-efficacy claim."
+    }
+  ],
+  "decisions": [
+    "Restore limited40FPSracing acceptability provenance to exact58outputs; retain Egypt borderline/no.",
+    "Do not launch another40FPSdeadline run: prior paired differences are small and mixed, all100msdeadlines already met.",
+    "Do not launch full-maintenance two-step native60qualification merely because engine supports60: actual older native60pilot already shows insufficient average capacity; new58same-work service remainsabout50FPS.",
+    "Rendering at another supported cadence creates new inputs and quality scope, not a free relabeling of40FPSaccepted clips.",
+    "Close evaluated137/61/64signals as negative results, not as a demand for a guaranteed positive predictor before research can finish.",
+    "Next complete the requirement-to-evidence deliverable audit and reproducible mechanism report; identify genuine missing execution separately from negative scientific outcomes."
+  ],
+  "new_GPU_runs": 0,
+  "new_human_labels": 0,
+  "model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0,
+  "limitations": [
+    "No new application-performance or quality measurement.",
+    "Exact rawRGB hashes connect old clip judgments to same frames only; no unconditional acceptance certification.",
+    "No gate is a theorem about allmodels or workloads.",
+    "Native live60pilot is one run per scene/policy with unpaired engine trajectories, not causal method efficacy."
+  ]
+}

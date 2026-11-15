@@ -124,3 +124,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | producer_boundary63 | 真实父KV前缀的精确性与成本 | 新增完整路径约0.07ms，固定省略仍约6.1ms；选择价值待验证 | evidence/Matrix_Producer_Boundary_63_summary.json；TideKV_Reflection_08.txt |
 
 | direct_change64 | 真实KV更新的采样输出变化信息筛查 | 精确兼容61，冻结分数未过门槛，停止 | evidence/Matrix_Direct_Change_64_summary.json；TideKV_Reflection_09.txt |
+
+| application_closure65 | 旧Matrix人评到58精确输出及原生40/60资格审计 | racing旧两段接受性恢复；40延迟无稳定增益、60平均工作仍不足，不重跑 | evidence/TideKV_Application_Closure_65_summary.json；TideKV_Reflection_10.txt |

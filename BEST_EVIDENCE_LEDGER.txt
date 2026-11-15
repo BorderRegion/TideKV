@@ -37,3 +37,5 @@ TideKV（朝汐）长期证据账本
 14. Producer-boundary63：两个固定父子对的30计时对/58总对，32原始张量独立核验。利用保留父前缀得到layer20真实cleanK/V，逐位匹配原生；完整/省略续算和事件依赖均通过。新增producer相对query-only完整路径中位+0.067/+0.068ms，全部信息完整分支相对强波前+0.931/+1.015ms，固定省略仍省6.117/6.065ms（六对均正）。是信息可获得性/成本资格，未验证选择价值、安全省略率、Q或新FPS。来源：Matrix_Producer_Boundary_63_summary.json、TideKV_Reflection_08.txt。
 
 15. Direct-change64：四父/16条件重建180前缀与32首后继，完整fork及首后继状态、query/key均精确匹配61，复用其已审计24块误差。36原始文件/168张量重核。冻结真实父K/V替换后的采样softmax输出RMS，在同预算下参考偏差0.081913，最佳简单0.063765，相对+28.46%，1/4组胜出，未过门槛并关闭。是回顾性局部信息筛查，不是Q或FPS。63取得成本资格和既有ROB/版本收益保持。来源：Matrix_Direct_Change_64_summary.json、TideKV_Reflection_09.txt。
+
+16. Application-closure65恢复旧Matrix质量链：独立核对旧CSV/映射四标签、两场景97块哈希桥及58全部48运行输出。racing两段原40FPS视频均明确接受，Egypt对应两段borderline/no；标签仅适用于原同帧片段与原观看方式，不是新Q、全片或实时呈现认证。18份原40主机记录重算，强普通对波前六配对中位延迟变化-0.450至+0.190ms、方向混合，100ms均无违约。旧真实两步原生60在线完整维护约48FPS；58同工作服务约50FPS，不能靠有限ROB抹平约20%平均预算缺口。不启动重复40/60筛查。来源：TideKV_Application_Closure_65_summary.json、TideKV_Reflection_10.txt。

@@ -1,0 +1,70 @@
+{
+  "schema": "tidekv_claim_evidence/v4",
+  "updated_utc": "2026-11-15T18:51:14.876302+00:00",
+  "claims": [
+    {
+      "claim": "Preserve delayed consumers with minimal live versions",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Last_Reader_55_summary.json"
+      ],
+      "status": "supported_in_scoped_schedules"
+    },
+    {
+      "claim": "Existing canonical versions can replace redundant private rollback snapshots",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_CPU_audit.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "status": "supported_full21_ring_two_pending"
+    },
+    {
+      "claim": "Lower snapshot cost yields net generation benefit",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_attribution.json"
+      ],
+      "status": "six_accept_pairs_positive_two_fixed_episodes",
+      "magnitude": "old ROB +0.386–0.442%; strong ordinary +0.997–1.051%"
+    },
+    {
+      "claim": "Maintenance placement reduces long output gaps",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Cost_P8_33_summary.json"
+      ],
+      "status": "supported_host_output_endpoint"
+    },
+    {
+      "claim": "Actual internal selection beats shared simple rules",
+      "evidence": [
+        "Matrix_Paired_KV_Budget_Selection_Decision_01.json",
+        "Waypoint_Review_29_Verbal_01_summary.json",
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json"
+      ],
+      "status": "not_established; three specific candidates tested and stopped, not an unfinished request for a guaranteed positive result"
+    },
+    {
+      "claim": "Native-time realtime, accepted Q and strong ordinary application net benefit in same configuration",
+      "evidence": [
+        "BEST_EVIDENCE_LEDGER.txt"
+      ],
+      "status": "joint_workpoint_open"
+    },
+    {
+      "claim": "Previously accepted content is preserved by exact borrowed-history recovery on reviewed racing40clips",
+      "status": "supported_for_two_original_clips_only",
+      "evidence": [
+        "Matrix_Existing_Review_Bridge_01.json",
+        "TideKV_Application_Closure_65_summary.json"
+      ],
+      "limits": "Egypt same clips borderline/no; no new quality or live-presentation ratings."
+    }
+  ],
+  "distinctions": [
+    "Source ring copy is upstream; TideKV changes safe ownership and recovery.",
+    "Wavefront concurrency, rollback infrastructure, signal policy and quality acceptance are separately attributed.",
+    "No learned predictor or future-user-input prediction required or claimed."
+  ]
+}

@@ -1,11 +1,11 @@
 {
-  "status": "direct_change64_complete_information_branch_stopped",
-  "decision_document": "TideKV_Reflection_09.txt",
+  "status": "application_closure65_audit_complete",
+  "decision_document": "TideKV_Reflection_10.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "decision": "真实KV变化取得便宜，但首层采样输出变化仍未超过简单规则。研究主线回到已成立的版本生命周期和执行调度；信息收益不作已有贡献。",
-  "next_action": "整合版本生命周期/维护执行主线的已验证强基线贡献与实时应用缺口；先确定最小联合确认是否值得运行。停止137/61/64三个具体信号，不自动追加层号/阈值/采样搜索。当前无GPU任务或新标签需求。",
+  "decision": "恢复racing旧接受性到58相同帧的证据链；既有原生40延迟无稳定新增收益，完整两步原生60仍受平均产能约束，不重复筛查。",
+  "next_action": "逐项核对原实验文档及用户后续修订，建立需求—证据—复跑—缺口验收表并整理必要结果交付；区分已完成负结果与真正未实现/未测端点。当前不重开40/60节拍或137/61/64信号网格。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -128,27 +128,25 @@
     "dependency_summary": "TideKV_Dependency_02_summary.json"
   },
   "immediate_task": {
-    "status": "completed_independent_audit_direct_change_score_stopped",
-    "summary": "Matrix_Direct_Change_64_summary.json",
-    "analysis": "Matrix_Direct_Change_64_analysis.json",
-    "reflection": "TideKV_Reflection_09.txt",
-    "protocol": "Matrix_Direct_Change_64_protocol.json",
-    "conditions": 16,
-    "parents": 4,
-    "prefix_blocks": 180,
-    "first_child_blocks": 32,
-    "raw_artifacts_checked": 36,
-    "raw_tensors_checked": 168,
-    "complete_compatibility61": true,
-    "direct_change_mean_rgb_deviation": 0.08191284060269949,
-    "best_simple_mean_rgb_deviation": 0.06376468196846155,
-    "direct_change_vs_simple_percent": 28.461145063366168,
-    "better_groups": 1,
-    "retrospective_screen_passed": false,
-    "human_Q_evaluated": false,
-    "online_selector": false,
-    "end_to_end_FPS_measured": false,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
+    "status": "completed_CPU_provenance_and_application_gate_audit",
+    "summary": "TideKV_Application_Closure_65_summary.json",
+    "protocol": "TideKV_Application_Closure_65_protocol.json",
+    "reflection": "TideKV_Reflection_10.txt",
+    "existing_quality_labels": 4,
+    "exact_output_bridge_to58_runs": 48,
+    "native40_host_runs_recomputed": 18,
+    "new_GPU_runs": 0,
+    "new_human_labels": 0,
+    "racing_original40_clip_acceptance": [
+      "yes",
+      "yes"
+    ],
+    "egypt_original40_clip_acceptance": [
+      "borderline",
+      "no"
+    ],
+    "native40_stable_latency_gain": false,
+    "new_native60_run_justified": false
   },
   "end_to_end_entry_conditions": [
     "natural task and fixed native model time",
@@ -158,7 +156,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T18:39:32.613381+00:00",
+  "updated_utc": "2026-11-15T18:51:14.876302+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -185,17 +183,17 @@
     "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   },
   "next_minimal_task": {
-    "status": "claim_consolidation_and_minimum_application_gap_audit",
-    "question": "Which already-supported version-lifetime/scheduling claim needs one decisive joint native-time application confirmation?",
-    "requirements": [
-      "Retain accepted21/31quality separately from later rejectedFP8 branch.",
-      "Strong ordinary baseline shares maintenance frequency, generic memory and preparation improvements.",
-      "Same quality target and native input time; report average service cost, tail interval and age separately.",
-      "No newGPUrun until its exact claim gap and residual opportunity are identified."
+    "status": "requirements_and_deliverables_audit66_preparation",
+    "question": "What requested work is actually still unfinished after separating stopped hypotheses from missing execution?",
+    "actions": [
+      "Read original E0–E7/H0–H8 and explicit deliverables, apply later user overrides including no action prediction and adjustableQ.",
+      "For every remaining requirement identify and inspect actual evidence and rerun entrypoint; missing proof stays incomplete.",
+      "Check required figures/statistics/sources and prepare a reproducible final experiment package without raw media transfer.",
+      "Do not assert complete or silently narrow real local presentation/native-time requirements."
     ],
     "stops": [
-      "No more137/61/64signal retuning on inspected outcomes.",
-      "Do not require a learned/speculative selector or a guaranteed positive speedup to finish the evidence audit."
+      "Do not treat positive predictor gain or universally positive FPS as a mandatory scientific outcome.",
+      "Do not reopen finite failed signals or already-answered working points without a specific changed premise."
     ]
   },
   "consumer_query59": {
@@ -340,5 +338,26 @@
     "online_selector": false,
     "end_to_end_FPS_measured": false,
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
+  },
+  "application_closure65": {
+    "status": "completed_CPU_provenance_and_application_gate_audit",
+    "summary": "TideKV_Application_Closure_65_summary.json",
+    "protocol": "TideKV_Application_Closure_65_protocol.json",
+    "reflection": "TideKV_Reflection_10.txt",
+    "existing_quality_labels": 4,
+    "exact_output_bridge_to58_runs": 48,
+    "native40_host_runs_recomputed": 18,
+    "new_GPU_runs": 0,
+    "new_human_labels": 0,
+    "racing_original40_clip_acceptance": [
+      "yes",
+      "yes"
+    ],
+    "egypt_original40_clip_acceptance": [
+      "borderline",
+      "no"
+    ],
+    "native40_stable_latency_gain": false,
+    "new_native60_run_justified": false
   }
 }
