@@ -1,0 +1,79 @@
+{
+  "schema": "tidekv_next_design/v15",
+  "status": "transfer67_running",
+  "updated_utc": "2026-11-15T19:08:40.363368+00:00",
+  "decision_document": "TideKV_Transfer_67_launch_note.txt",
+  "previous_design": "TideKV_Next_Design_14.json",
+  "immediate_task": {
+    "status": "running_native_capture_then_six_GPU_workers",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "launch": "Matrix_Transfer_67_launch.json",
+    "preflight": "Matrix_Transfer_67_preflight.json",
+    "pid": 1939639,
+    "start_ticks": "202797816",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "fresh_episodes": 6,
+    "planned_rollouts": 108,
+    "planned_timed_rollouts": 72,
+    "planned_fixed_recoveries": 18,
+    "planned_generated_blocks": 10512,
+    "monitor_interval_seconds": 1800,
+    "new_human_labels_required": false,
+    "new_model_download_bytes": 0,
+    "raw_network_transfer_bytes": 0
+  },
+  "next_action": "约半小时后核对67协调器/子PID及自动CPU审计结果；若提前完成直接导入。结果按六个新episode归并，反思后生成当前可复现证据包。不补有利种子、不重扫信号。",
+  "current_GPU_job": {
+    "status": "running_native_capture_then_six_GPU_workers",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "launch": "Matrix_Transfer_67_launch.json",
+    "preflight": "Matrix_Transfer_67_preflight.json",
+    "pid": 1939639,
+    "start_ticks": "202797816",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "fresh_episodes": 6,
+    "planned_rollouts": 108,
+    "planned_timed_rollouts": 72,
+    "planned_fixed_recoveries": 18,
+    "planned_generated_blocks": 10512,
+    "monitor_interval_seconds": 1800,
+    "new_human_labels_required": false,
+    "new_model_download_bytes": 0,
+    "raw_network_transfer_bytes": 0
+  },
+  "current_CPU_job": null,
+  "full_goal_complete": false,
+  "next_minimal_task": {
+    "question": "Does frozen58 exact benefit survive fresh independent input/noise episodes?",
+    "scene_count": 2,
+    "new_episodes_per_scene": 3,
+    "episode_indices": [
+      10,
+      11,
+      12
+    ],
+    "planned_cells": [
+      "ordinary_prepare_plain",
+      "wavefront_plain",
+      "wavefront_private_accept",
+      "wavefront_borrowed_accept"
+    ],
+    "fixed_recovery_qualification": true,
+    "online_Q_policy": false,
+    "new_human_review": false,
+    "raw_data_stays_on5080": true
+  },
+  "remaining_scope": [
+    "Joint native realtime/acceptedQ/strong ordinary benefit not established; not a guaranteed-positive completion gate.",
+    "Actual intended local presentation/semantic response not established; original callback not photons.",
+    "Assembled current scoped evidence package still required."
+  ],
+  "stops": [
+    "No future action prediction.",
+    "No post-result seed expansion, favorable repeats or parameter sweep.",
+    "No reopening137/61/64 scores.",
+    "No new model download."
+  ]
+}

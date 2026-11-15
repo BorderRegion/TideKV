@@ -1,0 +1,262 @@
+{
+  "schema": "matrix_transfer67_protocol/v1",
+  "status": "frozen_before_native_capture_and_GPU",
+  "created_utc": "2026-11-15T19:05:33.979263+00:00",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "parent58_protocol_sha256": "04fb7f60bd0e47f85607793859e0b77d4092746942b5edb01fa50a6f78d7d6b5",
+  "episode_selection": "Six fresh native logical-control captures, independent command/model/noise seeds, selected before new outputs. e09 excluded from fresh claim because used in prior signal work.",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episodes": [
+    {
+      "id": "ancient-egypt_tidekv67_e10",
+      "scene": "ancient-egypt",
+      "index": 10,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267001110,
+      "engine_seed": 267201130,
+      "model_seed": 267101070,
+      "noise_seed_base": 2671100000,
+      "order_seed": 267301090,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "racing_tidekv67_e10",
+      "scene": "racing",
+      "index": 10,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267002110,
+      "engine_seed": null,
+      "model_seed": 267102070,
+      "noise_seed_base": 2672100000,
+      "order_seed": 267302090,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "ancient-egypt_tidekv67_e11",
+      "scene": "ancient-egypt",
+      "index": 11,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267001211,
+      "engine_seed": 267201233,
+      "model_seed": 267101177,
+      "noise_seed_base": 2671110000,
+      "order_seed": 267301199,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "racing_tidekv67_e11",
+      "scene": "racing",
+      "index": 11,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267002211,
+      "engine_seed": null,
+      "model_seed": 267102177,
+      "noise_seed_base": 2672110000,
+      "order_seed": 267302199,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "ancient-egypt_tidekv67_e12",
+      "scene": "ancient-egypt",
+      "index": 12,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267001312,
+      "engine_seed": 267201336,
+      "model_seed": 267101284,
+      "noise_seed_base": 2671120000,
+      "order_seed": 267301308,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "racing_tidekv67_e12",
+      "scene": "racing",
+      "index": 12,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267002312,
+      "engine_seed": null,
+      "model_seed": 267102284,
+      "noise_seed_base": 2672120000,
+      "order_seed": 267302308,
+      "chunks": 97,
+      "fps": 40
+    }
+  ],
+  "cells": [
+    [
+      "whole_stack_parallel_prepare",
+      "plain"
+    ],
+    [
+      "wavefront",
+      "plain"
+    ],
+    [
+      "wavefront",
+      "journal_accept"
+    ],
+    [
+      "wavefront",
+      "borrowed_accept"
+    ]
+  ],
+  "group_size": 10,
+  "capacity": 2,
+  "rejection_points": [
+    40,
+    64,
+    88
+  ],
+  "measured_repeats": 3,
+  "runs_per_episode": 18,
+  "qualification_runs_per_episode": 6,
+  "total_runs": 108,
+  "total_timed_runs": 72,
+  "forced_recoveries": 18,
+  "generated_blocks": 10512,
+  "contrasts": [
+    [
+      "borrowed_net_vs_ordinary",
+      [
+        "wavefront",
+        "borrowed_accept"
+      ],
+      [
+        "whole_stack_parallel_prepare",
+        "plain"
+      ]
+    ],
+    [
+      "borrowed_vs_old_journal",
+      [
+        "wavefront",
+        "borrowed_accept"
+      ],
+      [
+        "wavefront",
+        "journal_accept"
+      ]
+    ],
+    [
+      "wavefront_vs_ordinary",
+      [
+        "wavefront",
+        "plain"
+      ],
+      [
+        "whole_stack_parallel_prepare",
+        "plain"
+      ]
+    ],
+    [
+      "borrowed_checkpoint_vs_wavefront",
+      [
+        "wavefront",
+        "borrowed_accept"
+      ],
+      [
+        "wavefront",
+        "plain"
+      ]
+    ]
+  ],
+  "research_source_sha256": {
+    "analyze_matrix_borrowed_tail_58.py": "8bf600d0b29d861d6d412794ead2c1409fa39c5e9fbf47adec2b8180d2a48ae3",
+    "analyze_matrix_consumer_value_61.py": "123c228cf5112878166e51ac6798e512be441ab277ef9233d557a4c927547bcc",
+    "analyze_matrix_direct_change_64.py": "cead8e2ef272e1e83a0b652373e7020f91c64ad91b4bbcbaadeffa8c4910ad58",
+    "analyze_matrix_producer_boundary_63.py": "452266bb934573bac5aad15b77d9570fc28e1b3bed0e38a17a1679a8d73443e1",
+    "analyze_matrix_transfer_67.py": "82a44f73a2bd26d70af491edfd3990edd143e74bd00be2289a7bf079bd8d8731",
+    "capture_matrix_transfer_67.py": "150250e16a509f488c0829537dd7309bc068183b6aaf22beb84084d4800a69bf",
+    "check_matrix_borrowed_tail_58.py": "5dde1c9a0c77e40b1d26b9a8f5d1bb01ee5ea4aa3c09df2eca8f6d2b7d1ac761",
+    "check_matrix_consumer_value_61.py": "dcca7e99cc6e391ebad96c4b8139bfbb595b2e9f7cf84922e13cd087ea704919",
+    "check_matrix_direct_change_64.py": "2b1bdac827f644467ae7b45612a7016926ab201c5e1d151f579f1328b720f756",
+    "check_matrix_producer_boundary_63.py": "91035149ac0ec751b90fe5604592c92ab80bae92ca0bcaa2072e2900a85230f4",
+    "encoder_fork.py": "188a1404ecf6540c5cf23d422bd058f845df6911a26f430bed9d5cd19badf06f",
+    "group_graphs.py": "00cca2ff6ae9469552d041b6632218f299bf66a7b559fdf5ab83b91c9938147c",
+    "kv_adaptive_context_lean.py": "f0fe9a1390de827719a7f1b3ffc870404273d0ea5e04b138741bf0f585a09375",
+    "kv_adaptive_refresh.py": "421cf57609254d64be02b0cce54b24c8a5f568b2fa7a1fd5bf235a6e04c85f7d",
+    "kv_checkpoint_cost_replay.py": "004e0f3505a75bc41a019c2dec2c19598717c4b93fdf263d16937454571222c7",
+    "kv_early_host_pipeline.py": "6556d9c384e3b037f40b9cfe34f9a92d431b4f1b36a2055467790ae97d7591a9",
+    "kv_lag_observer_v3.py": "e63e6e9008e4d2a195b79b4c219c8e02982a85d5d0db3413550ab416afd4e59f",
+    "kv_policy_v3_collect.py": "162b654ba9c6e6a34830f70fd458309780f1a692abc4a627cf6139eff96d50bf",
+    "kv_policy_v3_common.py": "e3349136fdb4584edde7ef4b616bff5aa6e4c209d6990c5ed608935df6ae6af3",
+    "kv_policy_v3_runtime.py": "fec873269ecb001804b64a627a483ae436435a15bd53474530fcd71480087a82",
+    "kv_policy_v3_suite.py": "da60cd3b601c24327ccc4ec692a8fb48ed36ae79c81bda849c3e071d3a36628a",
+    "kv_spec_signal_suite.py": "bb33816c1de810ad5477f1e4cca9f034c227b956803d5be603bc322cd818faab",
+    "kv_stage_observer.py": "62673feeee4f086c4ad48223e02fd12573fd0dffd9fd76d5e7d32d8588906713",
+    "kv_stage_v2_suite.py": "8ba06260973ec807ae63ca75b639c02fc8008f68ad8dba710fbbb656259d3c95",
+    "launch_facts.py": "8a214e1531312a2e6f5c58f7c1280717ea8930fe7d8da7d2acb39634999b5e56",
+    "long_state_stress.py": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+    "matrix_borrowed_tail_journal_58.py": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993",
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "matrix_consumer_value_61.py": "5eea9433b6c9882efe33e79988dd7efbe7f05b7917737e46f82cfef525816bac",
+    "matrix_direct_change_64.py": "365d02edac1803a5d2c394b262bb264fceb8badfe64834321c39228507990123",
+    "matrix_producer_boundary_63.py": "798f050a4a2c91dca18aa8265bf6e47b7d868ac4e8d8f581f64ce56794fa0698",
+    "matrix_wavefront_rob_journal_01.py": "ccc6b084578e976e8b519e60c5b004bec65bc7c48c733f0761da9e828281962e",
+    "matrix_wavefront_stream_01.py": "76b6852a6139556ce89313c50f699107ba021383f470a6f1812cd0988069bc7d",
+    "online_wavefront.py": "cdfd080ede06e21adb686d72495caa79c57335f25b60e6bdcd038f30fea04660",
+    "probe_matrix_borrowed_tail_58.py": "42b8c35544291aeb739d23b16d15797f71d66ae6e64c266696e178c28e393b4f",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "probe_matrix_consumer_value_61.py": "aab9cc442ede6fcf9988a7d88e382ba22a0891d7f96eac21e2a2780ae32fa174",
+    "probe_matrix_direct_change_64.py": "253fb45fbe8114441b6015c811b3fc4742879a01962b55b9a928768625e4b2bc",
+    "probe_matrix_producer_boundary_63.py": "92fec7222512dcff93cb1a2c99349ed6ef1e8881066529f3d9311a87c1fbcb88",
+    "probe_matrix_transfer_67.py": "57c2f1d6741a841ef1c4f794e312e2f06a21fbf47e2706ca8051b080f6ee6215",
+    "rob_async_journal.py": "92013a96d1c7da5916aa355aee1602581c4828d61dd5a02296828d6a99967c15",
+    "rob_dit_headroom_suite_02.py": "2456463724fe8d27de9384fadfbe4f58ce8fe205fc74ee729e7d80a794404eea",
+    "rob_dit_headroom_suite_03.py": "f30b7399dc103a9040926f0f79d3e1dcd23283b2db97c51c1a60fe65fc5b7a2b",
+    "rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12",
+    "rob_multistep_policy_journal.py": "8902b67c746dfbf1ce372e11def72f6897967577c19dd59f4b006987185e3933",
+    "rob_policy_journal.py": "04d180323e8d5c5d9aad599559283f856b0b842200852af7419fe73aa8c1c853",
+    "rob_pool_publish_v3.py": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+    "rob_publish_pipeline.py": "ed7aa3b14962a3eb5dc4a98e7429a65a5b0420ccc8eab4f40c97997d0097d363",
+    "rob_signal_pipeline.py": "b0085b686e0dbc56cf1b6b62c13e96fee1a138e5d673a8d0dd2ded103cb70ed6",
+    "run_matrix_borrowed_tail_58.py": "e8a1ad65d4613274d2e4248359ab7075442f25f247a7303df3751ed8a23b08af",
+    "run_matrix_consumer_value_61.py": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
+    "run_matrix_direct_change_64.py": "46b8b6eb7b20c7ada028dfc94d34a0b3368d26274dc497a1a212a62f3e073a8e",
+    "run_matrix_producer_boundary_63.py": "55b790e6e49ad19e741542aa6abdd9a1bc7e45728bb9ab3cdbdd68aaf45364b5",
+    "run_matrix_transfer_67.py": "eb03813f904bc798b44a4b7997c1195d176f2621964919a30b36cd4b81471f6e",
+    "spec_signal_contract.py": "71b6f5431bf624daac2d067537120b6d309bdebca5772a78782357c23a7946c4",
+    "spec_signal_observer.py": "8f875d078c04614cb9fa63ed7ec29dc89c45b7b551af44f70e02418a6693ac8e",
+    "static_refinement_cache.py": "aa65f63593e3a7853590c868015687b8dd744b42a4c5de3b24d8375af8cde3ca",
+    "wavefront.py": "3018d7b2ef563f42b95c8569459251d59624d9fae34dfcfd6f496f1edd267b20"
+  },
+  "primary": "borrowed_net_vs_ordinary",
+  "corroboration_gate": "All six episode median paired net gains positive and finite stratified episode-bootstrap95 lower bound above zero; all outputs/full recorded states exact. No extra repeats or tuning after a failure.",
+  "statistics": "Aggregate each episode by median of three paired logFPS ratios. Equal weighting of six independent command/noise trajectories. Exhaustive 3^3 x 3^3 scene-stratified bootstrap729 resamples. Main95 interval plus optional four-contrast Bonferroni95; small exploratory sample, not population, P95response or human Q confirmation.",
+  "contract": [
+    "Independent of new human labels: forced reject-once at frozen heads 40/64/88, cancel both unpublished slots, youngest-first rollback, replay identical already-known input and noise, ordered commit. No quality scorer or artificial scoring delay.",
+    "Actual native encode, two denoise steps, decode, owned pinned copies and clean updates preserved. Withhold host outputs in 2-entry pool. Host-ready copy completion and unique clean-owner events govern publication/recycling.",
+    "When previous clean A is pending, B snapshots only its group rows after real A-group event and before its ring update; codec on original side/root owners, full metadata and three RNG states saved. No checkpoint-wide wait for A.",
+    "Restore root waits old A/B/encoder writers, restores youngest first, invalidates derived Sage, records a restore fence for retiring leases, advances epoch without changing committed prefix; rebuild cost charged on replay. Snapshots allocated on B are retained through root restoration.",
+    "Every97 published latent/RGB chunks and final complete base/text state must equal this fresh episode native reference; also discarded candidate outputs must match their native reference. Stop on mismatch/capture/new graph during measured run.",
+    "Reference plain mode is exact FastStream path; native vs wave under identical journal/queue/rejection conditions isolates incremental overlap after rollback support. No future user action prediction.",
+    "New candidate borrows previous-tail values from the canonical ring destination populated by the unchanged next-block plan. It still privately saves sink K and the overwritten ring destination. Full-ring capacity21, history19, at most two pending entries; reject unsupported lifetime.",
+    "At rollback wait all existing owner fences, restore tail from borrowed ring destination BEFORE restoring the private destination snapshot; then restore metadata and invalidate derived Sage exactly as baseline. Youngest-first suffix recovery unchanged.",
+    "Report actual owned journal peak separately from borrowed aliases and whole allocator peak. Against old journal compare cost and memory; against ordinary plain report total net throughput. No model, precision, steps, inputs or future-control changes.",
+    "Only logical-control native40 inputs are newly captured. This is unpaced L1 cost transfer, not a new live60 or arrival deadline experiment.",
+    "Frozen58 kernel, precision, two steps, group10, capacity2 and full maintenance shared. Fresh ordinary native97chunk reference per episode; all arms match full outputs/recorded state.",
+    "Four timing cells, one warm pass each, native reference and one borrowed fixed-rejection qualification, then three shuffled timing visits percell. Full cost includes first timed prep and final drain.",
+    "All arrays are remote-only. No media generation, human review, model download or action prediction."
+  ],
+  "resource_budget": {
+    "minimum_free_disk_GiB": 20,
+    "expected_new_raw_input_GiB": 2.7,
+    "raw_input_budget_GiB": 4,
+    "model_download_bytes": 0,
+    "raw_network_bytes": 0,
+    "GPU_batch_attempts": 1,
+    "worker_timeout_seconds": 2400,
+    "monitor_interval_seconds": 1800
+  },
+  "goal_complete": false,
+  "prelaunch_editorial_check": "Removed inherited58 six-cell wording before any remote upload or capture; actual design has4timing cells plus2extra qualification paths."
+}

@@ -128,3 +128,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | application_closure65 | 旧Matrix人评到58精确输出及原生40/60资格审计 | racing旧两段接受性恢复；40延迟无稳定增益、60平均工作仍不足，不重跑 | evidence/TideKV_Application_Closure_65_summary.json；TideKV_Reflection_10.txt |
 
 | requirements66 | H0–H8/E0–E7与交付核对 | 六新轨迹确认58列为下一项；未测呈现与已完成负信号分开 | evidence/TideKV_Requirements_66_summary.json |
+
+| transfer67 | 两场景六新原生轨迹、冻结58四路成本确认 | 已启动，结果未产生；非实时呈现或新质量实验 | sources/Matrix_Transfer_67_protocol.json；evidence/Matrix_Transfer_67_launch.json |

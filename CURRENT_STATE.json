@@ -1,12 +1,30 @@
 {
-  "snapshot_utc": "2026-11-15T19:00:27.822014+00:00",
+  "snapshot_utc": "2026-11-15T19:08:40.363368+00:00",
   "goal_status": "active",
-  "phase": "requirements66_complete_confirmation67_preparation",
-  "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T18:58:25.574934+00:00",
+  "phase": "transfer67_running",
+  "active_GPU_job_at_last_check": {
+    "status": "running_native_capture_then_six_GPU_workers",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "launch": "Matrix_Transfer_67_launch.json",
+    "preflight": "Matrix_Transfer_67_preflight.json",
+    "pid": 1939639,
+    "start_ticks": "202797816",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "fresh_episodes": 6,
+    "planned_rollouts": 108,
+    "planned_timed_rollouts": 72,
+    "planned_fixed_recoveries": 18,
+    "planned_generated_blocks": 10512,
+    "monitor_interval_seconds": 1800,
+    "new_human_labels_required": false,
+    "new_model_download_bytes": 0,
+    "raw_network_transfer_bytes": 0
+  },
+  "last_job_check": "2026-11-15T19:05:54.531852+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "冻结并执行67六条新原生轨迹的Matrix58强普通/纯波前/旧日志/借用日志确认；回答独立输入下的完整成本与等价性，再整理当前证据交付。",
+  "next_action": "约半小时后核对67协调器/子PID及自动CPU审计结果；若提前完成直接导入。结果按六个新episode归并，反思后生成当前可复现证据包。不补有利种子、不重扫信号。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -1862,6 +1880,25 @@
       "historical_response_status": "all_unresolved_not_failure_labels",
       "new_GPU_runs": 0,
       "new_human_labels": 0
+    },
+    "transfer67": {
+      "status": "running_native_capture_then_six_GPU_workers",
+      "protocol": "Matrix_Transfer_67_protocol.json",
+      "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+      "launch": "Matrix_Transfer_67_launch.json",
+      "preflight": "Matrix_Transfer_67_preflight.json",
+      "pid": 1939639,
+      "start_ticks": "202797816",
+      "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+      "fresh_episodes": 6,
+      "planned_rollouts": 108,
+      "planned_timed_rollouts": 72,
+      "planned_fixed_recoveries": 18,
+      "planned_generated_blocks": 10512,
+      "monitor_interval_seconds": 1800,
+      "new_human_labels_required": false,
+      "new_model_download_bytes": 0,
+      "raw_network_transfer_bytes": 0
     }
   },
   "review09": {
@@ -1950,7 +1987,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_completed_requirements_audit_and_identified_independent_confirmation_gap",
+  "last_turn_classification": "progress_frozen_and_started_fresh_input_confirmation",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2441,7 +2478,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T19:00:27.822014+00:00",
+  "updated_utc": "2026-11-15T19:08:40.363368+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4065,7 +4102,25 @@
     "new_human_labels_required": false
   },
   "active_cpu_job": null,
-  "active_gpu_job": null,
+  "active_gpu_job": {
+    "status": "running_native_capture_then_six_GPU_workers",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "launch": "Matrix_Transfer_67_launch.json",
+    "preflight": "Matrix_Transfer_67_preflight.json",
+    "pid": 1939639,
+    "start_ticks": "202797816",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "fresh_episodes": 6,
+    "planned_rollouts": 108,
+    "planned_timed_rollouts": 72,
+    "planned_fixed_recoveries": 18,
+    "planned_generated_blocks": 10512,
+    "monitor_interval_seconds": 1800,
+    "new_human_labels_required": false,
+    "new_model_download_bytes": 0,
+    "raw_network_transfer_bytes": 0
+  },
   "active_cpu_analysis": null,
   "matrix_borrowed_tail58": {
     "status": "completed_independently_audited",
@@ -4142,7 +4197,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_Requirements66_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_Transfer67prep_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4191,7 +4246,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "requirements66_complete_confirmation67_preparation",
+  "current_phase": "transfer67_running",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4280,5 +4335,24 @@
     "historical_response_status": "all_unresolved_not_failure_labels",
     "new_GPU_runs": 0,
     "new_human_labels": 0
+  },
+  "transfer67": {
+    "status": "running_native_capture_then_six_GPU_workers",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "launch": "Matrix_Transfer_67_launch.json",
+    "preflight": "Matrix_Transfer_67_preflight.json",
+    "pid": 1939639,
+    "start_ticks": "202797816",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "fresh_episodes": 6,
+    "planned_rollouts": 108,
+    "planned_timed_rollouts": 72,
+    "planned_fixed_recoveries": 18,
+    "planned_generated_blocks": 10512,
+    "monitor_interval_seconds": 1800,
+    "new_human_labels_required": false,
+    "new_model_download_bytes": 0,
+    "raw_network_transfer_bytes": 0
   }
 }

@@ -1,0 +1,114 @@
+--- frozen58probe
++++ confirmation67probe
+@@ -1,4 +1,4 @@
+-"""Bounded two-scene comparison of private versus borrowed-tail rollback; no perceptual Q decision."""
++"""Fresh-input confirmation of frozen58 exact execution; no new online policy or Q labels."""
+ import argparse
+ from collections import deque
+ from contextlib import nullcontext
+@@ -14,7 +14,16 @@
+ from matrix_game.scenes import add_model_arguments, resolve_model_arguments
+ from matrix_game.inference.loader import ModelComponents
+ from kv_stage_v2_suite import SeededModel, noise_for, push
+-from kv_policy_v3_suite import inputs
++import numpy as np
++from PIL import Image
++from matrix_game.inference.preprocessing import frames_to_tensor
++
++def fresh_inputs(dataset, ep):
++    rows = [json.loads(line) for line in (dataset/'chunks.jsonl').read_text().splitlines()]
++    assert len(rows) == 97
++    assert all(row['noise_seed'] == ep['noise_seed_base']+i for i,row in enumerate(rows))
++    data = [frames_to_tensor([Image.fromarray(x) for x in np.load(dataset/f'chunk_{i:03}.npy')]) for i in range(97)]
++    return rows, data
+ from kv_spec_signal_suite import state as base_state
+ from long_state_stress import digest
+ from launch_facts import capture, digest_file
+@@ -40,16 +49,17 @@
+ def main():
+     parser = argparse.ArgumentParser(); add_model_arguments(parser)
+     parser.add_argument('--out', type=Path, required=True)
++    parser.add_argument('--episode-id', required=True)
+     args = parser.parse_args(); resolve_model_arguments(args)
+     args.out.mkdir(exist_ok=False)
+-    status = dict(status='running_borrowed_tail58', pid=os.getpid(),
++    status = dict(status='running_transfer67', pid=os.getpid(),
+                   runs=[], goal_complete=False)
+     def progress(phase, **kw):
+         status.update(phase=phase, **kw); write(args.out/'status.json', status)
+         print(phase, kw, flush=True)
+     stream = None; managers = {}
+     try:
+-        protocol_path = D/'Matrix_Borrowed_Tail_58_protocol.json'
++        protocol_path = D/'Matrix_Transfer_67_protocol.json'
+         p = json.loads(protocol_path.read_text())
+         assert args.scene in p['scenes'] and args.dit_runtime == 'rtx5080-sage'
+         assert tuple(args.steps) == tuple(args.first_steps) == (1000, 500)
+@@ -62,16 +72,10 @@
+                     '--format=csv,noheader'], text=True).strip()
+         for name, sha in p['research_source_sha256'].items():
+             assert digest_file(D/name) == sha
+-        parent = R/'runs/matrix_wavefront_timed_01'
+-        assert digest_file(parent/'analysis_01.json') == p['parent_timed_analysis_sha256']
+-        pilot = R/'runs/matrix_wavefront_rob_recovery_01/analysis_01.json'
+-        assert digest_file(pilot) == p['parent_recovery_pilot_analysis_sha256']
+-        reference = parent/args.scene/'r-1_f0_native'
+-        ref_outputs = json.loads((reference/'outputs.json').read_text())
+-        ref_state = json.loads((reference/'final_state.json').read_text())
+-        ep = next(e for e in json.loads((D/'kv_policy_v3_protocol.json').read_text())['episodes']
+-                  if e['scene'] == args.scene and e['index'] == p['episode_index'])
+-        dataset = R/'datasets/kv_policy_v3'/ep['id']
++        ep = next(e for e in p['episodes'] if e['id'] == args.episode_id)
++        assert ep['scene'] == args.scene
++        dataset = R/'datasets/matrix_transfer_67'/ep['id']
++        ref_outputs = ref_state = None
+         manifest = json.loads((dataset/'COMPLETE.json').read_text())
+         for name, sha in manifest['array_sha256'].items():
+             assert digest_file(dataset/name) == sha
+@@ -82,10 +86,11 @@
+         (args.out/'launch_environment.json').write_bytes((R/facts['environment_snapshot_path']).read_bytes())
+         progress('loading')
+         base = ModelComponents(args); base.load(); model = SeededModel(base, ep['model_seed'])
+-        write(args.out/'model_config.json', base.config()); rows, data = inputs(ep, True)
++        write(args.out/'model_config.json', base.config()); rows, data = fresh_inputs(dataset, ep)
+         cells = [tuple(cell) for cell in p['cells']]
+-        order = [(-1, method, arm) for method, arm in cells]
+-        rng = random.Random(p['randomization_seed'])
++        order = [(-2, 'native', 'plain')] + [(-1, method, arm) for method, arm in cells]
++        order.append((-1, 'wavefront', 'borrowed_reject'))
++        rng = random.Random(ep['order_seed'])
+         for repeat in range(p['measured_repeats']):
+             grid = list(cells); rng.shuffle(grid)
+             order.extend((repeat, method, arm) for method, arm in grid)
+@@ -181,6 +186,9 @@
+             rejected_records = [dict(index=c.index, latent=digest(c.latent), rgb=digest(c.rgb)) for c in rejected_outputs]
+             final = dict(base_state(stream, model), text_derived=text_state(stream, model))
+             assert [c.index for c in outputs] == list(range(97))
++            if ref_outputs is None:
++                assert repeat == -2 and method == 'native' and arm == 'plain'
++                ref_outputs, ref_state = records, final
+             assert records == ref_outputs and final == ref_state and before_text == final['text_derived']
+             assert all(r == ref_outputs[r['index']] for r in rejected_records)
+             assert sorted(already_rejected) == (p['rejection_points'] if arm in ('forced_reject', 'borrowed_reject') else [])
+@@ -191,7 +199,7 @@
+             dispatch = [] if active_manager is None else list(active_manager.records)
+             write(folder/'dispatch.json', dispatch)
+             result = dict(label=label, repeat=repeat, timing_eligible=repeat >= 0,
+-                method=method, arm=arm, wall_seconds=(ended-started)/1e9,
++                episode_id=ep['id'], scene=ep['scene'], method=method, arm=arm, started_ns=started, ended_ns=ended, wall_seconds=(ended-started)/1e9,
+                 output_frames=260, fps=260e9/(ended-started), attempted_chunks=65+len(rejected_records),
+                 published_chunks=65, forced_recoveries=len(recoveries), peak_slots=peak_slots,
+                 max_live_journal_bytes=max_journal_bytes, max_borrowed_alias_bytes=max_borrowed_alias_bytes, peak_allocated=peak_allocated,
+@@ -205,9 +213,10 @@
+             gc.collect()
+         for manager in managers.values(): manager.clear()
+         for name, sha in p['research_source_sha256'].items(): assert digest_file(D/name) == sha
+-        progress('done', status='completed_borrowed_tail58', active_label=None)
++        assert len(status['runs']) == p['runs_per_episode']
++        progress('done', status='completed_transfer67', active_label=None)
+     except BaseException:
+-        progress('failed', status='failed_borrowed_tail58', error=traceback.format_exc())
++        progress('failed', status='failed_transfer67', error=traceback.format_exc())
+         raise
+     finally:
+         if stream is not None: stream.close()
