@@ -1,0 +1,88 @@
+{
+  "schema": "waypoint_ordinary_calendar45/v1",
+  "created_utc": "2026-11-15T09:23:46.079655+00:00",
+  "purpose": "Actual causal strong ordinary baseline: isolate calendar admission from fixed pacing before any ROB promotion.",
+  "prior43_gate": "failed; unchanged",
+  "configuration": {
+    "global_window": 256,
+    "actual_global_history": 32,
+    "compact_KV_MiB": 1008,
+    "precision": "FP8W8A8;BF16KV",
+    "resolution": [
+      1024,
+      512
+    ],
+    "steps": 3,
+    "model_fps": 60,
+    "ts_mult": 1,
+    "maintenance": "completeP8; no ROB"
+  },
+  "arms": [
+    "paced",
+    "calendar"
+  ],
+  "order": [
+    [
+      466,
+      "paced"
+    ],
+    [
+      466,
+      "calendar"
+    ],
+    [
+      467,
+      "calendar"
+    ],
+    [
+      467,
+      "paced"
+    ]
+  ],
+  "prefix": "Reuse exact complete43 snapshot at frame137; restore all KV/decoder/context/RNG/pool state before each arm; no regenerated prefix.",
+  "blocks_per_run": 375,
+  "bounded_drain_blocks": 405,
+  "steady_seconds": [
+    9,
+    24
+  ],
+  "calendar": {
+    "G_ms": 63,
+    "full_M_ms": 19,
+    "provisional_M_ms": 0.3,
+    "bookkeeping_ms": 0.1,
+    "period": 8,
+    "lookahead": "known maintenance indices only; never controls or future measured durations",
+    "fixed_guard_origin": "Chosen retrospectively in44; no heldout claim"
+  },
+  "publication": {
+    "shared_by_both_arms": true,
+    "slot_capacity_CPU_batches": 1,
+    "batch_bytes": 6291456,
+    "release": "Previous last uniform display tick at max fixed phase1/120 plus0.5ms; precedes next first tick at phase0",
+    "consumer": "trace FIFO4,60Hz,phases0and1/120",
+    "endpoint": "actual CPU publication journal, reconstructed display; not physical input-to-visible response",
+    "wait_empty_before_generation": true
+  },
+  "observer": "Keep same synchronous full-history audit atframe256; all cost charged and full trace reported separately; preserve44fulltrace failure.",
+  "source": "Independent actual input process10; consume only received events at actual admission.",
+  "metrics": [
+    "steady/alltrace repeat and drop counts for both fixed phases",
+    "mean/P95 input-arrival to first carrying displayed batch",
+    "per-frame admission age at matched display ticks; no claim of actual visible semantic response",
+    "host service FPS, all bookkeeping and publisher overhead, queue/staging delay",
+    "generation guard violations and deadline misses including frame256 observer",
+    "GPU utilization, board memory, allocator peak",
+    "raw RGB hash/finite/context/input/prefix/zero-live-compilation audit"
+  ],
+  "quality": "New FP8/history quality unrated; prior32 labels not transferred; no newreview media now.",
+  "stopping": "One paired two-trajectory process only; no cost/phase/config search. Reflect before new ROB design. Implementation failures retained and repaired only for concrete contract defects.",
+  "resources": {
+    "download_bytes": 0,
+    "media_transfer_bytes": 0,
+    "raw_tensors_stay": "5080",
+    "necessary_large_transfers": "IPv6first"
+  },
+  "CPU_contract_sha256": "d9ae51435e8e48d76d1173c26f1075ca9016013b4d358ecabf7fa90f41adae53",
+  "scheduler_sha256": "af7537ae0a1a2443e0d5acc1d4e990e1e4157f8e1275ec5b9bd547a366ff2dde"
+}

@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T09:15:47.919231+00:00",
+  "snapshot_utc": "2026-11-15T09:41:09.356078+00:00",
   "goal_status": "active_not_complete",
-  "phase": "compact42_passed_history43_measured_gate_failed_uniform44_strong_baseline_bound",
+  "phase": "ordinary46_causal_calendar_validated_freshness_tradeoff",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T09:15:47.791645+00:00;42/43GPUprocessesterminal,43/44CPUauditscomplete,GPUidle.",
+  "last_job_check": "2026-11-15T09:41:09.216711+00:00;45/46GPUterminal,CPUanalysescomplete,GPUidle.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Implement and CPU-audit a causal ordinary P8 calendar using fixed cost guards and known display deadlines, including bounded output staging. Then freeze a minimal same-process ordinary fixed-pacing/calendar comparison. Do not automatically promote43 into ROB or change history/precision/resolution/steps/power.",
+  "next_action": "先对现有分段完整维护在同一FP8/紧凑历史路径做一次有界资格和成本核查，复用已有前缀/一个父状态。以实测成本和相同因果日历、G预算、显示期限判断剩余输入新鲜度空间；只有净空间存在才冻结最小普通日历/渐进ROB对照。不得扩展配置或成本守卫网格，不自动转入多父ROB或未来动作预测。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -15,7 +15,8 @@
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim.",
     "continuous_budget31": "Ordinary completeP8 accepted at108groups, versus216fullP4; both samebudgethalf-layer policies rejected. Credit ordinary frequency reduction. No new FPS result.",
     "numerical_attribution": "37actual configs/binaries captured, savedK notexact by1tiny element; bounded attribution stopped without B. Cause remains unknown, sameprocess performance evidence retained.",
-    "history_candidate": "Compact42passedGPU;43ordinaryreal32history mean63to64ms,phase0loss28of900,otherphasezero;bothphasegatefailed,noROB/newQ. Uniform44ordinarycalendaroraclezero-loss;remainingconditionaladmissiongap2.17to2.56msmean,11.55to11.82msmax."
+    "history_candidate": "Compact42passedGPU;43ordinaryreal32history mean63to64ms,phase0loss28of900,otherphasezero;bothphasegatefailed,noROB/newQ. Uniform44ordinarycalendaroraclezero-loss;remainingconditionaladmissiongap2.17to2.56msmean,11.55to11.82msmax.",
+    "strong_ordinary_calendar": "45/46因果普通日历实测可将偏移0的28/900重复和28丢帧降为零，两固定相位均平稳。修正46的同样平稳相位下，事件到携带帧均值增加6.164/6.525ms、输入年龄增加4.646/4.615ms；没有稳定吞吐收益。ROB下一项必须证明同期限、同维护量下输入更新的净增量，43原自动门槛失败保持不变。"
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -915,6 +916,160 @@
       "guard_episode466": "fails_fulltrace_due_to_frame256_one_time_history_audit_outside_steady",
       "guard_episode467": "passes_conditional_trace_allcosts",
       "new_GPU_runs": 0
+    },
+    "calendar45": {
+      "status": "completed_calendar45_analysis",
+      "summary": "Waypoint_Ordinary_Calendar_45_summary.json",
+      "manifest": "Waypoint_Ordinary_Calendar_45_manifest.json",
+      "terminal": "Waypoint_Ordinary_Calendar_45_terminal.json",
+      "GPU_process_live": false,
+      "processes_terminal": true,
+      "total_generated_blocks": 1522,
+      "timed_blocks": 1500,
+      "raw_RGB_frames_audited": 6000,
+      "input_events_audited": 4376,
+      "new_raw_artifact_bytes": 9437652022,
+      "new_ROB_runs": 0,
+      "new_Q_scores": 0,
+      "service_fps": [
+        63.634252597672834,
+        63.34482735384302,
+        63.31870948011263,
+        63.11978767326509
+      ],
+      "all_calendar_steady_phases_lossless": true,
+      "pairs": [
+        {
+          "episode": 466,
+          "phases": [
+            {
+              "phase": 0,
+              "paced_repeat": 28,
+              "calendar_repeat": 0,
+              "paced_drop": 28,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 1.2143485488888928,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 2.9692346206261533,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.31977350000001
+            },
+            {
+              "phase": 0.008333333333333333,
+              "paced_repeat": 0,
+              "calendar_repeat": 0,
+              "paced_drop": 0,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 3.783601884444437,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.734121053406994,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.320036499999986
+            }
+          ],
+          "calendar_service_fps_percent": -0.4548261856074598
+        },
+        {
+          "episode": 467,
+          "phases": [
+            {
+              "phase": 0,
+              "paced_repeat": 28,
+              "calendar_repeat": 0,
+              "paced_drop": 28,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": -0.25401837111111547,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 2.4615851629834253,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.314636250000007
+            },
+            {
+              "phase": 0.008333333333333333,
+              "paced_repeat": 0,
+              "calendar_repeat": 0,
+              "paced_drop": 0,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 3.948735764444436,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 5.5769933968692555,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.328363000000024
+            }
+          ],
+          "calendar_service_fps_percent": 0.31514967679746597
+        }
+      ],
+      "combined_guard_counterexample": "46CPUaudit retains92misses with45pre-generation gate at unchangedguardcosts; actual45measuredresults remain valid."
+    },
+    "calendar46": {
+      "status": "completed_calendar46_analysis",
+      "summary": "Waypoint_Ordinary_Calendar_46_summary.json",
+      "manifest": "Waypoint_Ordinary_Calendar_46_manifest.json",
+      "terminal": "Waypoint_Ordinary_Calendar_46_terminal.json",
+      "GPU_process_live": false,
+      "processes_terminal": true,
+      "total_generated_blocks": 1522,
+      "timed_blocks": 1500,
+      "raw_RGB_frames_audited": 6000,
+      "input_events_audited": 4376,
+      "new_raw_artifact_bytes": 9437652022,
+      "new_ROB_runs": 0,
+      "new_Q_scores": 0,
+      "service_fps": [
+        63.27963978579164,
+        63.49199853090267,
+        63.38719792087264,
+        63.355132433081884
+      ],
+      "all_calendar_steady_phases_lossless": true,
+      "pairs": [
+        {
+          "episode": 466,
+          "phases": [
+            {
+              "phase": 0,
+              "paced_repeat": 28,
+              "calendar_repeat": 0,
+              "paced_drop": 28,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 1.8661338177777793,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.261216978821366,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.332341750000012
+            },
+            {
+              "phase": 0.008333333333333333,
+              "paced_repeat": 0,
+              "calendar_repeat": 0,
+              "paced_drop": 0,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 4.645877128888884,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 6.164224950276235,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.339607750000027
+            }
+          ],
+          "calendar_service_fps_percent": 0.33558779068574296
+        },
+        {
+          "episode": 467,
+          "phases": [
+            {
+              "phase": 0,
+              "paced_repeat": 28,
+              "calendar_repeat": 0,
+              "paced_drop": 28,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 1.229594678888887,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.3458202375690576,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.332353249999997
+            },
+            {
+              "phase": 0.008333333333333333,
+              "paced_repeat": 0,
+              "calendar_repeat": 0,
+              "paced_drop": 0,
+              "calendar_drop": 0,
+              "calendar_minus_paced_mean_admission_age_ms": 4.614879048888895,
+              "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 6.525071324125236,
+              "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.333375499999988
+            }
+          ],
+          "calendar_service_fps_percent": 0.050612296998386874
+        }
+      ],
+      "repair": "Wait before CPUcopy only; prior CPUpublication can overlap GPUgeneration; no guard/config change."
     }
   },
   "review09": {
@@ -944,13 +1099,12 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "Implement and CPU-audit a causal ordinary P8 calendar using fixed cost guards and known display deadlines, including bounded output staging. Then freeze a minimal same-process ordinary fixed-pacing/calendar comparison. Do not automatically promote43 into ROB or change history/precision/resolution/steps/power.",
+  "next_entry_rule": "先对现有分段完整维护在同一FP8/紧凑历史路径做一次有界资格和成本核查，复用已有前缀/一个父状态。以实测成本和相同因果日历、G预算、显示期限判断剩余输入新鲜度空间；只有净空间存在才冻结最小普通日历/渐进ROB对照。不得扩展配置或成本守卫网格，不自动转入多父ROB或未来动作预测。",
   "full_goal_open_items": [
-    "Actual latency/freshness versus a causal strongordinaryclockpolicy at matchedQ anddeadlines",
-    "ROB increment includingrealversion/stagingcost,not justa weakpacing baseline",
-    "Internal speculative information incrementalvalue beyondfixedmaintenance policy",
-    "Generalization andhumanquality for any promoted newconfiguration",
-    "CausalstrongordinarycalendarimplementationandminimalpairedmeasurementbeforeanyROBpromotion"
+    "Actual ROB inputfreshness increment versus qualified causal strongordinary, complete cost and equal Q/deadlines",
+    "Separate generic work splitting, bounded version protection, storage and internal speculative-information contributions",
+    "New FP8/history quality only for a promoted meaningful comparison; no32scoretransfer",
+    "Broader applicability after mechanism increment established; no grid for a positive result"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -990,7 +1144,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_compact42_runtime_history43_real_measurement_uniform44_baseline_bound",
+  "last_turn_classification": "progress_causal_ordinary45_measured_repair46_qualified_and_measured",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1479,7 +1633,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T09:15:47.919231+00:00",
+  "updated_utc": "2026-11-15T09:41:09.356078+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2203,5 +2357,166 @@
     "conclusion": "Research_Reflection_40.txt",
     "next_design": "Research_Next_40_design.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_History_40"
+  },
+  "calendar45": {
+    "status": "completed_calendar45_analysis",
+    "summary": "Waypoint_Ordinary_Calendar_45_summary.json",
+    "manifest": "Waypoint_Ordinary_Calendar_45_manifest.json",
+    "terminal": "Waypoint_Ordinary_Calendar_45_terminal.json",
+    "GPU_process_live": false,
+    "processes_terminal": true,
+    "total_generated_blocks": 1522,
+    "timed_blocks": 1500,
+    "raw_RGB_frames_audited": 6000,
+    "input_events_audited": 4376,
+    "new_raw_artifact_bytes": 9437652022,
+    "new_ROB_runs": 0,
+    "new_Q_scores": 0,
+    "service_fps": [
+      63.634252597672834,
+      63.34482735384302,
+      63.31870948011263,
+      63.11978767326509
+    ],
+    "all_calendar_steady_phases_lossless": true,
+    "pairs": [
+      {
+        "episode": 466,
+        "phases": [
+          {
+            "phase": 0,
+            "paced_repeat": 28,
+            "calendar_repeat": 0,
+            "paced_drop": 28,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 1.2143485488888928,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 2.9692346206261533,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.31977350000001
+          },
+          {
+            "phase": 0.008333333333333333,
+            "paced_repeat": 0,
+            "calendar_repeat": 0,
+            "paced_drop": 0,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 3.783601884444437,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.734121053406994,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.320036499999986
+          }
+        ],
+        "calendar_service_fps_percent": -0.4548261856074598
+      },
+      {
+        "episode": 467,
+        "phases": [
+          {
+            "phase": 0,
+            "paced_repeat": 28,
+            "calendar_repeat": 0,
+            "paced_drop": 28,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": -0.25401837111111547,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 2.4615851629834253,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.314636250000007
+          },
+          {
+            "phase": 0.008333333333333333,
+            "paced_repeat": 0,
+            "calendar_repeat": 0,
+            "paced_drop": 0,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 3.948735764444436,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 5.5769933968692555,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.328363000000024
+          }
+        ],
+        "calendar_service_fps_percent": 0.31514967679746597
+      }
+    ],
+    "combined_guard_counterexample": "46CPUaudit retains92misses with45pre-generation gate at unchangedguardcosts; actual45measuredresults remain valid."
+  },
+  "calendar46": {
+    "status": "completed_calendar46_analysis",
+    "summary": "Waypoint_Ordinary_Calendar_46_summary.json",
+    "manifest": "Waypoint_Ordinary_Calendar_46_manifest.json",
+    "terminal": "Waypoint_Ordinary_Calendar_46_terminal.json",
+    "GPU_process_live": false,
+    "processes_terminal": true,
+    "total_generated_blocks": 1522,
+    "timed_blocks": 1500,
+    "raw_RGB_frames_audited": 6000,
+    "input_events_audited": 4376,
+    "new_raw_artifact_bytes": 9437652022,
+    "new_ROB_runs": 0,
+    "new_Q_scores": 0,
+    "service_fps": [
+      63.27963978579164,
+      63.49199853090267,
+      63.38719792087264,
+      63.355132433081884
+    ],
+    "all_calendar_steady_phases_lossless": true,
+    "pairs": [
+      {
+        "episode": 466,
+        "phases": [
+          {
+            "phase": 0,
+            "paced_repeat": 28,
+            "calendar_repeat": 0,
+            "paced_drop": 28,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 1.8661338177777793,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.261216978821366,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.332341750000012
+          },
+          {
+            "phase": 0.008333333333333333,
+            "paced_repeat": 0,
+            "calendar_repeat": 0,
+            "paced_drop": 0,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 4.645877128888884,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 6.164224950276235,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.339607750000027
+          }
+        ],
+        "calendar_service_fps_percent": 0.33558779068574296
+      },
+      {
+        "episode": 467,
+        "phases": [
+          {
+            "phase": 0,
+            "paced_repeat": 28,
+            "calendar_repeat": 0,
+            "paced_drop": 28,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 1.229594678888887,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 4.3458202375690576,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.332353249999997
+          },
+          {
+            "phase": 0.008333333333333333,
+            "paced_repeat": 0,
+            "calendar_repeat": 0,
+            "paced_drop": 0,
+            "calendar_drop": 0,
+            "calendar_minus_paced_mean_admission_age_ms": 4.614879048888895,
+            "calendar_minus_paced_mean_arrival_to_carrying_frame_ms": 6.525071324125236,
+            "calendar_minus_paced_p95_arrival_to_carrying_frame_ms": 8.333375499999988
+          }
+        ],
+        "calendar_service_fps_percent": 0.050612296998386874
+      }
+    ],
+    "repair": "Wait before CPUcopy only; prior CPUpublication can overlap GPUgeneration; no guard/config change."
+  },
+  "reflection41": {
+    "status": "archived_verified",
+    "receipt": "Research_Scheduling_41_receipt.json",
+    "conclusion": "Research_Reflection_41.txt",
+    "next_design": "Research_Next_41_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Scheduling_41"
   }
 }

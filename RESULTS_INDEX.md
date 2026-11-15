@@ -82,3 +82,6 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | compact42 | GPU有序KV/状态及注意力参考通过，紧凑初始append成功，实际KV1008MiB | 通用表示共用，无新吞吐/Q结论 | reports/Waypoint_Compact_GPU_42 |
 | history43 | 1044生成块，750计时块/3000RGB帧审计；约63FPS服务产能；相位0各28/900重复与28丢帧 | 另一固定相位零；自动ROB门槛失败，新增策略Q未评 | reports/Waypoint_Compact_History_43; reports/Waypoint_Compact_Headroom_43 |
 | uniform44 | 同均匀无损失期限：普通oracle也零损失；免维护准入差均值2.17—2.56ms，最大11.55—11.82ms | 已测时长不变的条件分析；固定守卫第1轨迹全量失败、第2通过，不改旧结论 | reports/Waypoint_Uniform_Deadline_44 |
+
+| calendar45 | 同进程普通固定/时钟计划四段，6000RGB帧/4376事件审计；普通时钟计划两相位零损失 | 预生成CPU槽等待有可避免串行；组合守卫反例保留 | reports/Waypoint_Ordinary_Calendar_45 |
+| calendar46 | 修复等待位置后原预算/原负载再次四段实测，6000RGB帧/4376事件审计 | 45/46因果普通日历实测可将偏移0的28/900重复和28丢帧降为零，两固定相位均平稳。修正46的同样平稳相位下，事件到携带帧均值增加6.164/6.525ms、输入年龄增加4.646/4.615ms；没有稳定吞吐收益。ROB下一项必须证明同期限、同维护量下输入更新的净增量，43原自动门槛失败保持不变。 | reports/Waypoint_Ordinary_Calendar_46 |

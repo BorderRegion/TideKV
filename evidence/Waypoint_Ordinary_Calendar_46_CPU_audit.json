@@ -1,0 +1,100 @@
+{
+  "status": "passed_calendar46_CPU_contract",
+  "checks": [
+    "1192_closed_calendar_equals_independent_backward_recurrence",
+    "complete_generation_maintenance_bookkeeping_costs_charged",
+    "both_fixed_phases_FIFO4_lossless_at_guarded_costs",
+    "late_wakeup_charged_and_overload_not_hidden",
+    "real_thread_one_batch_backpressure_and_ordered_publication",
+    "actual_publication_never_predated_readiness_or_release",
+    "full_combined_guard_costs_and_CPU_slot_placement",
+    "45_pre_generation_gate_counterexample_retained_92misses",
+    "46_gate_before_CPU_copy_zero_misses_and_one_batch_bound",
+    "late_wakeups_still_charged"
+  ],
+  "prior45_counterexample": {
+    "placement": "before_generation",
+    "missed_generation_deadlines": 92,
+    "first_misses": [
+      8,
+      9,
+      16,
+      17,
+      24,
+      25,
+      32,
+      33,
+      40,
+      41,
+      48,
+      49
+    ],
+    "playback": [
+      {
+        "phase": 0,
+        "repeat": 28,
+        "drop": 28,
+        "peak": 4
+      },
+      {
+        "phase": 0.008333333333333333,
+        "repeat": 0,
+        "drop": 0,
+        "peak": 4
+      }
+    ]
+  },
+  "corrected46": {
+    "placement": "before_CPU_copy",
+    "missed_generation_deadlines": 0,
+    "first_misses": [],
+    "playback": [
+      {
+        "phase": 0,
+        "repeat": 0,
+        "drop": 0,
+        "peak": 4
+      },
+      {
+        "phase": 0.008333333333333333,
+        "repeat": 0,
+        "drop": 0,
+        "peak": 4
+      }
+    ]
+  },
+  "disturbance": {
+    "placement": "before_CPU_copy",
+    "missed_generation_deadlines": 24,
+    "first_misses": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171
+    ],
+    "playback": [
+      {
+        "phase": 0,
+        "repeat": 6,
+        "drop": 6,
+        "peak": 4
+      },
+      {
+        "phase": 0.008333333333333333,
+        "repeat": 4,
+        "drop": 4,
+        "peak": 4
+      }
+    ]
+  },
+  "GPU_runs": 0,
+  "future_input_access": false
+}
