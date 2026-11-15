@@ -1,0 +1,384 @@
+{
+  "status": "completed_numeric31_independent_CPU_audit",
+  "files_verified": 5,
+  "tensors_verified": 60,
+  "raw_bytes": 125850971,
+  "comparisons": {
+    "compiled12_vs_compiled24": [
+      {
+        "layer": 0,
+        "exact": false,
+        "relative_L2": 1.253644768439699e-05,
+        "max_abs": 0.0078125
+      },
+      {
+        "layer": 1,
+        "exact": false,
+        "relative_L2": 0.0006883866153657436,
+        "max_abs": 0.03125
+      },
+      {
+        "layer": 2,
+        "exact": false,
+        "relative_L2": 0.0037434271071106195,
+        "max_abs": 0.046875
+      },
+      {
+        "layer": 3,
+        "exact": false,
+        "relative_L2": 0.005992548074573278,
+        "max_abs": 0.046875
+      },
+      {
+        "layer": 4,
+        "exact": false,
+        "relative_L2": 0.00631534680724144,
+        "max_abs": 0.0625
+      },
+      {
+        "layer": 5,
+        "exact": false,
+        "relative_L2": 0.007759802974760532,
+        "max_abs": 0.078125
+      },
+      {
+        "layer": 6,
+        "exact": false,
+        "relative_L2": 0.008465385995805264,
+        "max_abs": 0.09375
+      },
+      {
+        "layer": 7,
+        "exact": false,
+        "relative_L2": 0.008976326324045658,
+        "max_abs": 0.078125
+      },
+      {
+        "layer": 8,
+        "exact": false,
+        "relative_L2": 0.008107018657028675,
+        "max_abs": 0.125
+      },
+      {
+        "layer": 9,
+        "exact": false,
+        "relative_L2": 0.009238038212060928,
+        "max_abs": 0.2109375
+      },
+      {
+        "layer": 10,
+        "exact": false,
+        "relative_L2": 0.009436829946935177,
+        "max_abs": 0.25
+      },
+      {
+        "layer": 11,
+        "exact": false,
+        "relative_L2": 0.01471730973571539,
+        "max_abs": 0.30078125
+      }
+    ],
+    "eager12_vs_eager24": [
+      {
+        "layer": 0,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 1,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 2,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 3,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 4,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 5,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 6,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 7,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 8,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 9,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 10,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 11,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      }
+    ],
+    "compiled24_vs_eager24": [
+      {
+        "layer": 0,
+        "exact": false,
+        "relative_L2": 0.0040834639221429825,
+        "max_abs": 0.0625
+      },
+      {
+        "layer": 1,
+        "exact": false,
+        "relative_L2": 0.008241752162575722,
+        "max_abs": 0.09375
+      },
+      {
+        "layer": 2,
+        "exact": false,
+        "relative_L2": 0.00995726976543665,
+        "max_abs": 0.1015625
+      },
+      {
+        "layer": 3,
+        "exact": false,
+        "relative_L2": 0.011831004172563553,
+        "max_abs": 0.09375
+      },
+      {
+        "layer": 4,
+        "exact": false,
+        "relative_L2": 0.011543176136910915,
+        "max_abs": 0.125
+      },
+      {
+        "layer": 5,
+        "exact": false,
+        "relative_L2": 0.013279814273118973,
+        "max_abs": 0.1328125
+      },
+      {
+        "layer": 6,
+        "exact": false,
+        "relative_L2": 0.013990559615194798,
+        "max_abs": 0.15625
+      },
+      {
+        "layer": 7,
+        "exact": false,
+        "relative_L2": 0.014386140741407871,
+        "max_abs": 0.15625
+      },
+      {
+        "layer": 8,
+        "exact": false,
+        "relative_L2": 0.012804041616618633,
+        "max_abs": 0.2265625
+      },
+      {
+        "layer": 9,
+        "exact": false,
+        "relative_L2": 0.014608900994062424,
+        "max_abs": 0.25
+      },
+      {
+        "layer": 10,
+        "exact": false,
+        "relative_L2": 0.014523149468004704,
+        "max_abs": 0.359375
+      },
+      {
+        "layer": 11,
+        "exact": false,
+        "relative_L2": 0.020567476749420166,
+        "max_abs": 0.9921875
+      }
+    ],
+    "compiled12_vs_eager12": [
+      {
+        "layer": 0,
+        "exact": false,
+        "relative_L2": 0.004083472304046154,
+        "max_abs": 0.0625
+      },
+      {
+        "layer": 1,
+        "exact": false,
+        "relative_L2": 0.008241788484156132,
+        "max_abs": 0.09375
+      },
+      {
+        "layer": 2,
+        "exact": false,
+        "relative_L2": 0.009965842589735985,
+        "max_abs": 0.1015625
+      },
+      {
+        "layer": 3,
+        "exact": false,
+        "relative_L2": 0.011820022948086262,
+        "max_abs": 0.09375
+      },
+      {
+        "layer": 4,
+        "exact": false,
+        "relative_L2": 0.01152661070227623,
+        "max_abs": 0.140625
+      },
+      {
+        "layer": 5,
+        "exact": false,
+        "relative_L2": 0.0132327601313591,
+        "max_abs": 0.1298828125
+      },
+      {
+        "layer": 6,
+        "exact": false,
+        "relative_L2": 0.013962124474346638,
+        "max_abs": 0.1875
+      },
+      {
+        "layer": 7,
+        "exact": false,
+        "relative_L2": 0.014379856176674366,
+        "max_abs": 0.1875
+      },
+      {
+        "layer": 8,
+        "exact": false,
+        "relative_L2": 0.012709938921034336,
+        "max_abs": 0.2734375
+      },
+      {
+        "layer": 9,
+        "exact": false,
+        "relative_L2": 0.014636622741818428,
+        "max_abs": 0.421875
+      },
+      {
+        "layer": 10,
+        "exact": false,
+        "relative_L2": 0.014560725539922714,
+        "max_abs": 0.4140625
+      },
+      {
+        "layer": 11,
+        "exact": false,
+        "relative_L2": 0.020990604534745216,
+        "max_abs": 1.23046875
+      }
+    ],
+    "compiled24_repeat_vs_compiled24": [
+      {
+        "layer": 0,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 1,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 2,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 3,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 4,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 5,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 6,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 7,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 8,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 9,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 10,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      },
+      {
+        "layer": 11,
+        "exact": true,
+        "relative_L2": 0.0,
+        "max_abs": 0.0
+      }
+    ]
+  },
+  "GPU_CPU_reports_exact": true,
+  "CUDA_initialized": false,
+  "generated_blocks": 4,
+  "continuous_branches": 0,
+  "source_summary_sha256": "c1c2ebda4043299e555fc6dca42eb22575de0514c02b1d7dae8c99cea169d0c1",
+  "quality_claim": false
+}

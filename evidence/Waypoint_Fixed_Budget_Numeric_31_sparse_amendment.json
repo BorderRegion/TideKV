@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-15T05:35:24.975121+00:00",
+  "failure_run": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_numeric_31",
+  "failure": "Eager outer model called eager FlexAttention dense sdpa_dense/math_attention fallback; attempted additional4.03GiB and exhausted15.47GiB card. Compiled24/12 outputs preserved, eager comparison incomplete.",
+  "diagnosed_change": "Explicitly compile unchanged official FlexAttention only during eager-outer calls, keeping surrounding official operations eager. Restore original function in finally.",
+  "scope": "This is an execution-path numerical diagnostic, not a memory-pressure workload or method performance result.",
+  "invariants": [
+    "same4generatedblocks",
+    "same full/prefix operation order",
+    "same weights inputs noise state",
+    "no attention mask/algorithm approximation",
+    "no numerical threshold relaxation",
+    "no automatic continuous launch"
+  ]
+}

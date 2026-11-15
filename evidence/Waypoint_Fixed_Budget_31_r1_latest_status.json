@@ -1,0 +1,108 @@
+{
+  "checked_utc": "2026-11-15T05:30:05.798401+00:00",
+  "status": {
+    "status": "failed_fixed_budget31",
+    "pid": 1910944,
+    "created_utc": "2026-11-15T05:29:05.983118+00:00",
+    "runs": [],
+    "timing_trial": false,
+    "human_quality_pending": true,
+    "total_generated_blocks": 4,
+    "updated_utc": "2026-11-15T05:29:56.421509+00:00",
+    "sampler_pid": null,
+    "frame": 160,
+    "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_fixed_budget_31_r1.py\", line 167, in main\n    assert max(x['relative_L2'] for x in differences) <= protocol['half_qualification']['max_relative_L2']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "process_stat": null,
+  "qualification": {
+    "checks": [
+      {
+        "parent": 164,
+        "layers": [
+          {
+            "layer": 0,
+            "exact": true,
+            "relative_L2": 0.0,
+            "max_abs": 0.0
+          },
+          {
+            "layer": 1,
+            "exact": true,
+            "relative_L2": 0.0,
+            "max_abs": 0.0
+          },
+          {
+            "layer": 2,
+            "exact": true,
+            "relative_L2": 0.0,
+            "max_abs": 0.0
+          },
+          {
+            "layer": 3,
+            "exact": true,
+            "relative_L2": 0.0,
+            "max_abs": 0.0
+          },
+          {
+            "layer": 4,
+            "exact": false,
+            "relative_L2": 0.0002108701883116737,
+            "max_abs": 0.03125
+          },
+          {
+            "layer": 5,
+            "exact": false,
+            "relative_L2": 0.0032367161475121975,
+            "max_abs": 0.046875
+          },
+          {
+            "layer": 6,
+            "exact": false,
+            "relative_L2": 0.005108453333377838,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 7,
+            "exact": false,
+            "relative_L2": 0.006810967810451984,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 8,
+            "exact": false,
+            "relative_L2": 0.006672099698334932,
+            "max_abs": 0.125
+          },
+          {
+            "layer": 9,
+            "exact": false,
+            "relative_L2": 0.007963639684021473,
+            "max_abs": 0.1875
+          },
+          {
+            "layer": 10,
+            "exact": false,
+            "relative_L2": 0.008566297590732574,
+            "max_abs": 0.28125
+          },
+          {
+            "layer": 11,
+            "exact": false,
+            "relative_L2": 0.014933835715055466,
+            "max_abs": 0.8125
+          }
+        ],
+        "all_finite": true,
+        "no_pending_task": true,
+        "RNG_unchanged": true,
+        "upper_provisional_published": true
+      }
+    ],
+    "threshold": {
+      "reference": "Official full cache pass first12 clean tails, same prepass state, parents164 and168; publish upper provisional values and leave RNG unchanged",
+      "max_relative_L2": 0.01,
+      "scope": "Predeclared BF16 numerical engineering guard, not Q or equivalence claim; exactness and actual differences reported",
+      "failure": "Preserve failed evidence; no threshold tuning"
+    }
+  }
+}

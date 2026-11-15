@@ -1,0 +1,122 @@
+{
+  "status": "review29_all_accepted_simple_stop_matches_hindsight",
+  "policies": [
+    {
+      "rule": "always_finish",
+      "choices": [
+        "F",
+        "F",
+        "F",
+        "F"
+      ],
+      "feasible": true,
+      "total_clean_groups": 128
+    },
+    {
+      "rule": "always_stop",
+      "choices": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "feasible": true,
+      "total_clean_groups": 120
+    },
+    {
+      "rule": "finish_if_current_mouse_nonzero",
+      "choices": [
+        "F",
+        "S",
+        "F",
+        "S"
+      ],
+      "feasible": true,
+      "total_clean_groups": 124
+    },
+    {
+      "rule": "finish_if_current_mouse_zero",
+      "choices": [
+        "S",
+        "F",
+        "S",
+        "F"
+      ],
+      "feasible": true,
+      "total_clean_groups": 124
+    }
+  ],
+  "hindsight_choices": [
+    "S",
+    "S",
+    "S",
+    "S"
+  ],
+  "hindsight_total_clean_groups": 120,
+  "best_simple_total_clean_groups": 120,
+  "clean_groups_saved_over_best_simple": 0,
+  "finite_selection_headroom": false,
+  "interpretation": "Within these four single-decision windows, always-stop is acceptable and matches finite hindsight. This establishes a local quality-feasible work reduction; internal-information selection adds zero work savings over the strongest simple rule here. It does not establish repeated-stop quality, FPS, whole-board VRAM reduction or native realtime.",
+  "package_id": "63ffbfb92cf62e4153822a762d0772a50fb4a947073c7b312d48035116fec269",
+  "recorded_utc": "2026-11-15T05:16:32.954022+00:00",
+  "receipt": "Waypoint_Review_29_Verbal_01_receipt.json",
+  "accepted_clips": 8,
+  "contexts_no_clear_preference": 4,
+  "numeric_Q": null,
+  "all_finish_total_clean_groups": 128,
+  "all_stop_total_clean_groups": 120,
+  "maintenance_groups_saved": 8,
+  "maintenance_group_reduction_percent": 6.25,
+  "policycases": [
+    {
+      "id": "case01",
+      "context": "mouse_plus12",
+      "groups": {
+        "F": 32,
+        "S": 30
+      },
+      "acceptable": {
+        "F": true,
+        "S": true
+      }
+    },
+    {
+      "id": "case02",
+      "context": "neutral",
+      "groups": {
+        "F": 32,
+        "S": 30
+      },
+      "acceptable": {
+        "F": true,
+        "S": true
+      }
+    },
+    {
+      "id": "case03",
+      "context": "mouse_plus12",
+      "groups": {
+        "F": 32,
+        "S": 30
+      },
+      "acceptable": {
+        "F": true,
+        "S": true
+      }
+    },
+    {
+      "id": "case04",
+      "context": "neutral",
+      "groups": {
+        "F": 32,
+        "S": 30
+      },
+      "acceptable": {
+        "F": true,
+        "S": true
+      }
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_media_transfers": 0
+}

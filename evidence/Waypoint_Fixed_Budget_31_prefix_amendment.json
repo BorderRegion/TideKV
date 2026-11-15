@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-15T05:28:24.007014+00:00",
+  "original_protocol_sha256": "ce5841c3f2d205da0d591f471336e8698f8c9b5971b53fd72e701f253e199a51",
+  "original_run": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31",
+  "status": "first_attempt_stopped_at_predeclared_numerical_guard",
+  "original_generated_blocks": 4,
+  "continuous_branches_started": 0,
+  "max_layer_relative_L2": 0.015428576618432999,
+  "original_guard_max_relative_L2": 0.01,
+  "diagnosis": "Hand-written prefix forward matches the first-layer KV exactly but increasingly differs from the official compiled full-forward values. Mathematical operation order appears corresponding on source inspection; compiler arithmetic versus adapter details is not yet isolated.",
+  "change": "Replace duplicated preparation/position/transformer forward with the official engine._cache_pass on a temporary12-layer ModuleList; restore the original24-layer list in finally before any generation.",
+  "purpose": "Bounded implementation-path qualification, not threshold relaxation or parameter search.",
+  "unchanged": [
+    "same threshold0.01",
+    "same parents164/168",
+    "same model/RNG/inputs/budget/horizons",
+    "same four fixed policies"
+  ],
+  "failure_policy": "If official-prefix path also fails the same qualification, preserve both attempts and do not start continuous branches. Diagnose the numeric reference before further retries."
+}

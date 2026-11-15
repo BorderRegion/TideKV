@@ -1,0 +1,152 @@
+{
+  "status": "received_verbal_acceptability_review29",
+  "recorded_utc": "2026-11-15T05:16:32.954022+00:00",
+  "package_id": "63ffbfb92cf62e4153822a762d0772a50fb4a947073c7b312d48035116fec269",
+  "user_message_verbatim": "我看了，但是都挺好，看不出区别。都可以接受。除了都有点糊糊的，应该是模型本身的问题",
+  "source": "User chat response following review29 request; one global statement",
+  "formal_browser_export_received": false,
+  "raw_export_created_by_assistant": false,
+  "raw_sha256": "446f5719cd8911fe58f12a4c39c6a57968c9e3e35c73735781712f9c491044cd",
+  "private_mapping_sha256": "864e321ab20d7a29e8b79819d6ceaf76e727f37dcdbf57779454a48adbebda0d",
+  "cases": [
+    {
+      "id": "case01",
+      "episode": 466,
+      "context": "mouse_plus12",
+      "sides": {
+        "A": {
+          "action": "S",
+          "video_sha256": "9d964334741f16302a9d66a6935be943a0dbf768d8458c1a4eaa7526a8e13558",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        },
+        "B": {
+          "action": "F",
+          "video_sha256": "d8fe40062d8e8e845fb6a7323071ed5c2d624682f2c09e1ca7a33529b93e4a72",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        }
+      },
+      "preference": "no_perceptible_difference",
+      "common_observation": "both look somewhat blurry"
+    },
+    {
+      "id": "case02",
+      "episode": 466,
+      "context": "neutral",
+      "sides": {
+        "A": {
+          "action": "S",
+          "video_sha256": "33b153616954144befb110189502b27f2aac6b3e41a3ff4c3a5c9437aa768133",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        },
+        "B": {
+          "action": "F",
+          "video_sha256": "f451616c30fe4ff9c8c5f6c4e9d11e192fe398b07b2b648678a6a34b2beabf25",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        }
+      },
+      "preference": "no_perceptible_difference",
+      "common_observation": "both look somewhat blurry"
+    },
+    {
+      "id": "case03",
+      "episode": 467,
+      "context": "mouse_plus12",
+      "sides": {
+        "A": {
+          "action": "S",
+          "video_sha256": "ab278723c706d0881dcf3617c311111ea14f8270dcd1389c69fa54b27e6da6bb",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        },
+        "B": {
+          "action": "F",
+          "video_sha256": "882c32612d95352363317d959ef7b09c7e880386289ba32c961c9445e9366cdb",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        }
+      },
+      "preference": "no_perceptible_difference",
+      "common_observation": "both look somewhat blurry"
+    },
+    {
+      "id": "case04",
+      "episode": 467,
+      "context": "neutral",
+      "sides": {
+        "A": {
+          "action": "F",
+          "video_sha256": "1df810f416540bf26f03fae5827274b732821f8194998e4787ab11d13e79f877",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        },
+        "B": {
+          "action": "S",
+          "video_sha256": "3636bb0aacd01a1ace33013673166bb2d031cbb89eff48e3d2e51466d6c5471c",
+          "acceptable": true,
+          "scores": {
+            "visual": null,
+            "temporal": null,
+            "response": null
+          },
+          "source": "User global verbal statement for this batch; no numeric scores supplied"
+        }
+      },
+      "preference": "no_perceptible_difference",
+      "common_observation": "both look somewhat blurry"
+    }
+  ],
+  "numeric_scores_supplied": false,
+  "weights_supplied": false,
+  "composite_Q": null,
+  "blur_attribution": {
+    "observed": "both sides somewhat blurry",
+    "user_hypothesis": "possibly model itself",
+    "causal_attribution_verified": false
+  },
+  "independent_units": {
+    "reviewers": 1,
+    "parent_trajectories": 2,
+    "contexts": 4,
+    "clips": 8
+  },
+  "batch_policy": "review29 only; do not pool scores or transfer acceptance to continuous repeated cancellation"
+}

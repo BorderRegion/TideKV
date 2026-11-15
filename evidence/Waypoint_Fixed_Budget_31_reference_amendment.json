@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-15T05:39:11.164215+00:00",
+  "status": "evidence_based_reference_revision_not_numeric_threshold_tuning",
+  "prior_attempts": [
+    "waypoint_fixed_budget_31",
+    "waypoint_fixed_budget_31_r1"
+  ],
+  "prior_result": "Both failed the original1%compiled-relative reference guard; retain as failures, not reclassified passes.",
+  "diagnostic": "Waypoint_Fixed_Budget_Numeric_31_CPU_summary.json",
+  "diagnostic_sha256": "48f722ded78c22867ab216d780795c0b7ca8f9f414c730f8ffc10e757bfb28fc",
+  "evidence": {
+    "compiled_prefix_vs_full_max_relative_L2": 0.01471730973571539,
+    "eager_outer_prefix_vs_full_exact": true,
+    "compiled_full_repeat_exact": true,
+    "compiled_full_vs_eager_outer_max_relative_L2": 0.020567476749420166,
+    "compiled_prefix_vs_eager_outer_max_relative_L2": 0.020990604534745216
+  },
+  "interpretation": "The official same-math prefix already differs when changing full-graph compilation context.1%was an added engineering screen, not a user quality requirement; it cannot alone identify an incorrect prefix. This does not identify a specific compiler kernel or prove visual equivalence.",
+  "new_qualification": "At both previously fixed parent164/168, compare official24-layer versus12-layer outer eager execution with the same sparse compiled attention. Require exact first12 tail tensors, finite state, unchanged RNG, correct provisional publication, restoration of original24-layer module list. Keep compiled numeric differences and old1%pass/fail in evidence without converting them to Q.",
+  "unchanged": [
+    "model and four fixed policies",
+    "same input/RNG/normal initial state",
+    "same horizons and budgets",
+    "no score or acceptance imputation",
+    "new continuous quality remains pending"
+  ],
+  "additional_fix": "Preserve partial CPU output arrays on any continuous driver exception."
+}

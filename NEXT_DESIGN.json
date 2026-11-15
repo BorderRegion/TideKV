@@ -1,32 +1,26 @@
 {
-  "status": "value_choice29_GPU_CPU_review_delivery_complete; within_batch_quality_pending",
-  "current_evidence": "Waypoint_Value_Choice_29_conclusion.txt",
-  "next_action": "Ingest review29 acceptability and optional raw quality axes, preserving verbal feedback and batch identity. Evaluate the predefined finite-context rules before any internal-signal or deeperROB experiment.",
-  "review29": {
-    "package_id": "63ffbfb92cf62e4153822a762d0772a50fb4a947073c7b312d48035116fec269",
-    "ac6_archive": "/home/ubuntu/ftp/Waypoint_Value_Choice_Review_29.zip",
-    "archive_bytes": 15790621,
-    "pairs": 4,
-    "clip_seconds": 2.3333333333333335,
-    "export_filename": "waypoint_value_choice_review_29_labels.json",
-    "verbal_feedback_valid": true,
-    "do_not_transfer_review21_scores": true,
-    "acceptability": "yes/no are definite for primary comparison; borderline/unjudgeable/missing stay unresolved rather than being forced into a class. Raw Q axes and weights retained.",
-    "review_request_sent": true,
-    "feedback_received_at_write": false
-  },
-  "policy_interpreter": "interpret_waypoint_value_choice_29.py",
-  "branches_after_feedback": [
-    "If stopping is acceptable in all four contexts, simplest stopping matches the finite-action oracle: no adaptive-signal promotion. Any repeated-stop deployment requires a separate continuous qualification with a strong fixed sparse-maintenance baseline.",
-    "If every context requires finishing, stop this cancellation-action branch; do not refit scalar thresholds.",
-    "If current-input simple rules match hindsight, attribute selection to that simple rule, not internal speculation information.",
-    "Only if useful variation remains within the same simple context, design one causal internal-information contrast with extraction/verification overhead and an unused trajectory.",
-    "Unknown or no-feasible-action cases remain in the evidence. Do not stitch independently selected branch outcomes into a claimed continuous policy."
+  "status": "fixed_budget31_r2_launched_after_numeric_reference_diagnosis",
+  "review29_resolved": true,
+  "review29_summary": "Waypoint_Review_29_Verbal_01_summary.json",
+  "review29_extra_selection_groups_over_simple": 0,
+  "next_action": "Inspect actual31r2 process and qualification; if completed execute analyze_waypoint_fixed_budget_31_r2.py on5080, then assess continuous output review need. Do not restart from old running state.",
+  "launch": "Waypoint_Fixed_Budget_31_r2_launch.json",
+  "protocol": "Waypoint_Fixed_Budget_31_r2_protocol.json",
+  "numeric_evidence": "Waypoint_Fixed_Budget_Numeric_31_CPU_summary.json",
+  "reference_amendment": "Waypoint_Fixed_Budget_31_reference_amendment.json",
+  "same_budget_baselines": [
+    "ordinary fused first12-layer P4",
+    "ordinary full P8"
   ],
-  "later_ROB_test": "Hold selection decisions fixed to isolate scheduling/state-lifetime contribution. Add two entries only with independently ready useful tasks and actual ordering cost.",
-  "realtime_requirement": "The current local diagnostic does not resolve native60 feasibility. Any later application claim still requires normal model time, strong ordinary scheduling/buffering, acceptable Q and an explicit delivery/response endpoint.",
-  "periodic_reflection": "Record reasoning at each qualification/result/feedback checkpoint; state the answered causal question, strongest simple alternative and stop/continue decision. Do not schedule status-only GPU grids while waiting.",
-  "new_GPU_runs_selected": 0,
-  "full_goal_complete": false,
-  "network": "Raw data stay5080. Only necessary review29zip was sent once toac6 viaIPv6; no automatic further media transfer."
+  "continuation_rules": [
+    "Preserve first failures and all amendments",
+    "No review29 acceptance transfer to new continuous outputs",
+    "No learned predictor: finite29 headroom over simple stopping was zero",
+    "Credit ordinary baseline if it matches quality and work",
+    "Diagnostic work counts/memory do not establish FPS or native60",
+    "Do not start live performance grid without quality and real application headroom"
+  ],
+  "new_media_transfer_authorized_by_this_plan": false,
+  "new_model_downloads": 0,
+  "full_goal_complete": false
 }

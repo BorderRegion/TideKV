@@ -1,0 +1,24 @@
+{
+  "status": "launched",
+  "created_utc": "2026-11-15T05:29:04.441859+00:00",
+  "protocol_sha256": "6033f04f506491665479038320218af2f64a53bbbc34d51cc9cbbdb606ea59c8",
+  "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r1",
+  "log": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r1.launch.log",
+  "launch_source_sha256": "e5c952602aa70b7922a5f4689e214fedb914d983a0eef6f3e865279c15dd64b6",
+  "probe_source_sha256": "adcc071199c1148601d6496aa2e9f5fc5091138683f3ae2e7c9a50d9f2b6eea2",
+  "pid": 1910944,
+  "proc_start_ticks": "197896828",
+  "selected_environment": {
+    "HF_HUB_OFFLINE": "1",
+    "LOCAL_FILES_ONLY": "1",
+    "PYTHONUNBUFFERED": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TORCHINDUCTOR_COMPILE_THREADS": "4",
+    "TORCH_LOGS": "recompiles",
+    "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+    "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01",
+    "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01",
+    "CUDA_CACHE_PATH": "/home/ws/work/kv_video_exp/cache/cuda-waypoint-official-01",
+    "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+  }
+}

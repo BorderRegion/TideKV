@@ -1,0 +1,26 @@
+{
+  "status": "fixed_budget31_r2_launched_after_numeric_reference_diagnosis",
+  "review29_resolved": true,
+  "review29_summary": "Waypoint_Review_29_Verbal_01_summary.json",
+  "review29_extra_selection_groups_over_simple": 0,
+  "next_action": "Inspect actual31r2 process and qualification; if completed execute analyze_waypoint_fixed_budget_31_r2.py on5080, then assess continuous output review need. Do not restart from old running state.",
+  "launch": "Waypoint_Fixed_Budget_31_r2_launch.json",
+  "protocol": "Waypoint_Fixed_Budget_31_r2_protocol.json",
+  "numeric_evidence": "Waypoint_Fixed_Budget_Numeric_31_CPU_summary.json",
+  "reference_amendment": "Waypoint_Fixed_Budget_31_reference_amendment.json",
+  "same_budget_baselines": [
+    "ordinary fused first12-layer P4",
+    "ordinary full P8"
+  ],
+  "continuation_rules": [
+    "Preserve first failures and all amendments",
+    "No review29 acceptance transfer to new continuous outputs",
+    "No learned predictor: finite29 headroom over simple stopping was zero",
+    "Credit ordinary baseline if it matches quality and work",
+    "Diagnostic work counts/memory do not establish FPS or native60",
+    "Do not start live performance grid without quality and real application headroom"
+  ],
+  "new_media_transfer_authorized_by_this_plan": false,
+  "new_model_downloads": 0,
+  "full_goal_complete": false
+}
