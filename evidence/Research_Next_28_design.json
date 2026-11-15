@@ -1,0 +1,32 @@
+{
+  "status": "review_complete_readiness_audit_done_GPU_workload_not_selected",
+  "basis": ["Research_Reflection_28_conclusion.txt", "Research_Readiness_28_summary.json", "Waypoint_Review_21_Verbal_01_summary.json"],
+  "goal": "Single-device normal-model-time generation at acceptable adjustable composite Q, causal inputs and explicit output/response deadlines; internal verification helps KV lifetime/value decisions and bounded ROB execution.",
+  "implementation_scope_now": "One pending parent, four sequential six-layer groups; fixed P4 admission, interleaved computation, progressive publication/retirement. No multiple-parent out-of-order issue and no quality-adaptive early stop in the measured driver.",
+  "next_action": "Identify one natural exposed-cost workpoint after a strong ordinary baseline, using existing source/traces first. Name its decoder/model time, actual state/transfer cost and consumer deadline; freeze only one mechanism contrast if meaningful headroom remains. No GPU candidate is selected by this design.",
+  "dependency_order": [
+    "Confirm model clock, legal inputs/history, practical quality target and endpoint.",
+    "Include ordinary async, buffering/layout fixes and simple fixed maintenance policies in the common baseline.",
+    "Measure residual deadline or real capacity/offload harm and a conditional optimistic headroom bound; stop if effectively already absorbed or generation alone is infeasible.",
+    "Choose either task-order or internal-value contrast according to the observed cause, without jointly changing unrelated settings.",
+    "Only after correctness/cost qualification compare paired quality and causal deadline/resource outcomes on an unused trajectory."
+  ],
+  "task_order_branch": {
+    "enter_if": "At least two useful independent ready tasks exist and fixed ordering blocks one; parent snapshots and canonical publication remain valid.",
+    "comparison": "Same tasks, work and publication contract: fixed order versus bounded two-entry scheduler; account for state, waiting and retirement.",
+    "stop_if": "Only one task is ready, interference consumes the gain, or actual output/input deadline does not improve."
+  },
+  "internal_value_branch": {
+    "enter_if": "A causal internal signal with counted extraction cost can select between maintenance alternatives whose downstream acceptable-Q consequences differ.",
+    "comparison": "Same engine, eligible actions and actual maintenance budget: strong fixed policy versus signal selection; randomized or shuffled-signal diagnostic only if needed to identify information value.",
+    "stop_if": "A fixed sparse policy explains the entire benefit, the signal arrives after the decision, quality is unacceptable, or information overhead consumes the gain.",
+    "oracle": "Offline perfect selection is diagnostic only; no future user inputs in the deployed policy."
+  },
+  "quality": {"review21_complete": true, "new_labels_now": false, "cross_batch_pooling": false, "all_positive_labels_are_not_a_classifier": true, "weights": "Adjustable; no unrequested fixed weights or new universal Q threshold."},
+  "primary_metrics": ["Normal model-time/wall-time ratio", "Deadline misses at a fixed named endpoint", "Input freshness and response timing separately", "Mean FPS and complete drained work", "Per-axis Q and explicit acceptability", "Task-private live bytes, allocated/reserved peaks and sampled board VRAM separately"],
+  "do_not_restart": ["Current fixed-work cost22 scheduling grid", "Workpoint23 adjacent-parameter search", "Unjustified deeper ROB", "Failed scalar/KV-norm threshold grids", "Action prediction", "Qwen old offload grid without new residual cost"],
+  "full_goal_complete": false,
+  "new_GPU_runs_selected": 0,
+  "new_model_downloads_selected": 0,
+  "network": "Heavy work stays5080. No media transfer for preparation. Necessary large files prioritize IPv6."
+}

@@ -44,3 +44,5 @@ minWM审计25：11份功能源码哈希、30层双KV容量计算，真实generat
 review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip`，源/目的SHA256一致，83,159,808字节。见 `evidence/Waypoint_Review_21_AC6_Delivery_01.json`；尚未收到本批质量反馈。
 
 最新反馈更新：此前历史记录中的review21待评状态已解除，见Waypoint_Review_21_Verbal_01_receipt.json。完整研究未结束；NEXT_DESIGN.json已更新为27，无新GPU协议被选中。
+
+| readiness28 | 实际maintain21四路径CPU路由与远端精确重放；明确单父任务/固定四组；四步FP8免费维护界约58.2—58.3FPS | 控制流和既有数据审计，非GPU结果；未来GPU负载尚未选定 | reports/Research_Readiness_28；evidence/Research_Reflection_28_conclusion.txt |

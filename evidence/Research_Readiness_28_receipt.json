@@ -1,0 +1,46 @@
+{
+  "status": "archived_with_exact_independent_remote_CPU_replay",
+  "verified_utc": "2026-11-15T04:03:23.304354+00:00",
+  "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Readiness_28",
+  "input_hashes_verified": 8,
+  "existing_reports_mirrored_server_side": {
+    "Waypoint_FP8_Opportunity_12_summary.json": "/home/ws/work/kv_video_exp/reports/Waypoint_FP8_Opportunity_12/summary.json"
+  },
+  "preflight_note": "Initial checks stopped before writes because an old summary lived only in its report directory; located and hash-verified that original, no new GPU attempts.",
+  "remote_CPU_replay_exact": true,
+  "free_bytes": 429168726016,
+  "files": [
+    {
+      "name": "audit_research_readiness_28.py",
+      "bytes": 8538,
+      "sha256": "d42164dce5f98280440e5eafaa121fd1e709c29ceecb592f436250e659c0e90c"
+    },
+    {
+      "name": "Research_Readiness_28_summary.json",
+      "bytes": 5778,
+      "sha256": "f097a3feb2420bb6ae78fd8846be1c364b9f649757399f32689543eb7418ac44"
+    },
+    {
+      "name": "Research_Validation_28_protocol.json",
+      "bytes": 1779,
+      "sha256": "a6b92291e58d47c945934c5040cdf77abb3d0a217deb8d0a9993c31a182a78b5"
+    },
+    {
+      "name": "Research_Reflection_28_conclusion.txt",
+      "bytes": 6815,
+      "sha256": "2ad512cc0303f7e79bf4435e26c52d501a0d1304ea1ed2a98181c3dc2044e566"
+    },
+    {
+      "name": "Research_Next_28_design.json",
+      "bytes": 3899,
+      "sha256": "80ea0c3a158583c49ab7639b43844eb07e120f0fb0f538d496a4f489d77982ae"
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_media_transfers": 0,
+  "root_base_hashes": {
+    "ACTIVE_RESEARCH_STATE.json": "4af21bb137018f9329eee849da1ebf617f5bb0a2915ee2499266ab0d78a2ce69",
+    "VERDICT.md": "05e2eb252847c1623c4f05c3d22321800586ca0cbfc578421373aa9daeac7bca",
+    "DECISIONS.md": "6ef3e8ef9fc97669fe7a4e7d92b33cefb7a1e630cb95c29a8c65143dbf065b9a"
+  }
+}

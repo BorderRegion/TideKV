@@ -1,16 +1,16 @@
 {
-  "snapshot_utc": "2026-11-15T02:08:51.984741+00:00",
-  "goal_status": "not_complete_review21_blocker_resolved",
-  "phase": "review21_quality_integrated",
+  "snapshot_utc": "2026-11-15T04:04:23.421737+00:00",
+  "goal_status": "not_complete_next_validation_prepared",
+  "phase": "readiness28_prepared_natural_workpoint_selection_remaining",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T02:07:19.591550+00:00; remote nvidia-smi compute process list empty; no new GPU job launched.",
+  "last_job_check": "2026-11-15T04:03:23.304354+00:00; no GPU compute process; independent CPU audit completed.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Consolidate accepted-quality storage and host-tail evidence. Further GPU work requires a concrete opportunity against the equally optimized ordinary baseline; no repeat review21 labels needed.",
+  "next_action": "Select one natural residual-cost workpoint after an optimized ordinary baseline, then freeze only the corresponding task-order or internal-value contrast. Current workpoints do not qualify for another maintenance-only GPU grid. Review21 is complete.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
-    "internal_signal": "Actual group completion controls visibility and releases references; no extra forward. Continuous exact same-visible execution established. Calibrated Q confidence or a lifetime predictor is not yet validated.",
+    "internal_signal": "Actual completion controls publication and retirement without extra model forward. Measured driver has one pending parent and fixed four-group schedule; multiple-parent out-of-order selection and Q-based stopping are not implemented in this path.",
     "Q": "Review21 user verbal feedback: all six clips accepted, all18axes5/5, no clear preference. Within batch only; reviewed continuous progressive policy is acceptable. No calibrated confidence or exact timed22output ratings inferred.",
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim."
   },
@@ -514,13 +514,13 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "Require real presentation/inputdeadline harm afterstrongordinarypacing/asyncbuffering, notonlyhostlateness.",
+  "next_entry_rule": "Natural residual application deadline or actual storage/offload cost after shared ordinary optimizations; a causal ready-task/value choice must exist before promoting a larger ROB or information policy.",
   "full_goal_open_items": [
     "Q at any newly selected configuration; current reviewed21policy acceptability received, broader-scene/general confidence remains open",
     "Independent value of internal speculation/verification information",
     "Normal-time realtime at a natural workpoint",
-    "Causal input response with endpoint explicitly named; physical display test scope awaiting user clarification, host-ready is not actualvisible",
-    "Independent scene/longtrace validation"
+    "Independent scene/longtrace validation",
+    "Causal response at a named endpoint; host delivery and actual visible response distinguished, physical display supplementary unless explicitly required"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -554,7 +554,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "new_user_quality_evidence_integrated",
+  "last_turn_classification": "goal_and_implementation_scope_reviewed_CPU_readiness_verified",
   "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1009,7 +1009,7 @@
       "resolution": "User supplied complete verbal review21 feedback"
     }
   ],
-  "updated_utc": "2026-11-15T02:08:51.984741+00:00",
+  "updated_utc": "2026-11-15T04:04:23.421737+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1024,5 +1024,27 @@
     "batch_independent": true,
     "archive_status": "archived_verified"
   },
-  "goal_service_last_observed_status": "blocked"
+  "goal_service_last_observed_status": "blocked",
+  "readiness28": {
+    "status": "preparation_complete_existing_CPU_audit_verified_GPU_workload_not_selected",
+    "summary": "Research_Readiness_28_summary.json",
+    "conclusion": "Research_Reflection_28_conclusion.txt",
+    "protocol": "Research_Validation_28_protocol.json",
+    "next_design": "Research_Next_28_design.json",
+    "receipt": "Research_Readiness_28_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Readiness_28",
+    "independent_remote_CPU_replay_exact": true,
+    "new_GPU_runs": 0,
+    "new_model_downloads": 0,
+    "new_media_transfers": 0
+  },
+  "current_implementation_scope": {
+    "pending_parent_capacity": 1,
+    "span_blocks": 4,
+    "groups": 4,
+    "layers_per_group": 6,
+    "multiple_parent_out_of_order": false,
+    "quality_adaptive_stop": false,
+    "completion_driven_publication_retirement": true
+  }
 }
