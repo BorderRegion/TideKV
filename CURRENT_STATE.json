@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-14T21:25:01.067666+00:00",
+  "snapshot_utc": "2026-11-15T01:51:09.813526+00:00",
   "goal_status": "blocked_not_complete",
   "phase": "blocked_waiting_existing_review21_quality_feedback",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "Sourceaudit25 started no GPU; independent synchronous remoteCPU replay completed successfully andmatchedlocalresult.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Await review21quality/acceptabilityfeedback or newexternal evidence thatjustifies independentmechanism work; stopautomaticstatusloop. Onuserresume checkactualgoalstatus andresetblockedauditcounterforfreshresumedrun.",
+  "next_action": "Userreviewsac6:/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip; accept exportedlabels or verbalfeedback. Fullresearchgoal remainsblocked waitingquality; deliverytaskdone.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
@@ -554,8 +554,8 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
-  "previous_goal_turn_classification": "no_progress: review21feedback absent afterauthoritativechecks; no liveprocesswait or justified newGPU selected",
+  "last_turn_classification": "progress: userauthorizedreview21zip delivered5080toac6directIPv6, sourceanddestinationSHA256verified",
+  "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
     "protocol": "Waypoint_Consumer_Deferral_19_protocol.json",
@@ -712,7 +712,7 @@
     "archive_sha256": "3034a72e6e7bda744bceec2bfa633f02ff76b0bc256a3e3aff665564c5a3d590",
     "directory": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21",
     "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21_private_mapping.json",
-    "transferred": false,
+    "transferred": true,
     "human_feedback_received": false,
     "batch": "21",
     "checks": {
@@ -725,7 +725,10 @@
     "summary": "Waypoint_Continuation_Review_21_summary.json",
     "UI_check": "Waypoint_Review_21_UI_check.json",
     "exported_labels_filename": "waypoint_continuation_review_21_labels.json",
-    "quality_scope": "Within batch21 only; preserve review04 verbal feedback and separate review09."
+    "quality_scope": "Within batch21 only; preserve review04 verbal feedback and separate review09.",
+    "delivery_receipt": "Waypoint_Review_21_AC6_Delivery_01.json",
+    "ac6_archive": "/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip",
+    "delivered_utc": "2026-11-15T01:49:56.825406+00:00"
   },
   "cost22": {
     "status": "completed_cost22_analysis",
@@ -971,5 +974,24 @@
     "goal_status_receipt": "Research_Continuation_26_goal_status.json",
     "receipt": "Research_Continuation_26_receipt.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Continuation_26"
+  },
+  "review21_delivery": {
+    "status": "delivered_and_SHA256_verified",
+    "checked_utc": "2026-11-15T01:49:56.825406+00:00",
+    "source_host": "5080",
+    "source": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Continuation_Review_21.zip",
+    "destination_host": "ac6.chaoxi.online",
+    "destination": "/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip",
+    "bytes": 83159808,
+    "sha256": "3034a72e6e7bda744bceec2bfa633f02ff76b0bc256a3e3aff665564c5a3d590",
+    "free_bytes_after": 847306752,
+    "route": "5080directtoac6_SCP_IPv6_forced",
+    "transfer_attempts": 1,
+    "local_media_copy": false,
+    "temporary_file_removed": true,
+    "host_key_verification": "Pinned destinationed25519 publickey obtainedfromauthenticatedac6session; strictverification onsource",
+    "scope": "User explicitly requested this existingreview21zip onac6. No additional media or model copies.",
+    "human_feedback_received": false,
+    "goal_service_status_at_delivery": "blocked"
   }
 }

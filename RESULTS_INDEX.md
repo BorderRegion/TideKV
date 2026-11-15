@@ -39,3 +39,6 @@ minWM审计25：11份功能源码哈希、30层双KV容量计算，真实generat
 
 
 连续检查26：三轮仅状态核查，review21无新反馈；目标服务已返回blocked，完整目标未完成。无GPU任务等待，无新增实验/模型/视频传输。检查账本与状态回执见 `evidence/Research_Continuation_26_checks.json`、`evidence/Research_Continuation_26_goal_status.json`；原始证据与科学结论不变。恢复目标后重新开始阻塞计数。
+
+
+review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip`，源/目的SHA256一致，83,159,808字节。见 `evidence/Waypoint_Review_21_AC6_Delivery_01.json`；尚未收到本批质量反馈。
