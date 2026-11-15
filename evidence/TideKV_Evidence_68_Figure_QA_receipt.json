@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-15T19:44:50.531113+00:00",
+  "figures": [
+    "figures/01_version_memory.png",
+    "figures/02_fresh_episode_effects.png",
+    "figures/04_waypoint_host_gap_tradeoff.png",
+    "figures/03_component_contrasts.png"
+  ],
+  "figure_PNG_bytes": 206142,
+  "SSH_response_payload_bytes": 275033,
+  "purpose": "Visual verification of four generated scientific plots only; no source video/tensor/model transfer.",
+  "transport": "Existing SSH control channel; small figure copies. sp hostname IPv6 lookup returned onlyIPv4-mapped addresses, not a nativeIPv6 destination.",
+  "new_GPU_runs": 0,
+  "visual_inspection": "passed_all_four",
+  "checks": [
+    "Axes, values and panel titles readable; no clipped labels.",
+    "Memory panels distinguish private owned metrics from whole allocation.",
+    "Six episode names correctly attached to fresh-input points.",
+    "Finite bootstrap bars plotted on actual percent scale; small-sample scope retained in caption index.",
+    "Waypoint plot explicitly uses host batch gaps/serviceFPS, not visible response."
+  ]
+}

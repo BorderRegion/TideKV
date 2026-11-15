@@ -1,0 +1,80 @@
+{
+  "schema": "tidekv_mechanism_derivation68/v1",
+  "created_utc": "2026-11-15T19:18:19.518229+00:00",
+  "scope": "First-principles derivation from frozen58; no67results inspected and no new experiment.",
+  "source_sha256": {
+    "Matrix_Borrowed_Tail_58_CPU_audit.json": "6019c63fb2692c6cd28974e59d57d8187f2e7dc5c12a4d14f2732047c60d7f15",
+    "Matrix_Borrowed_Tail_58_attribution.json": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
+    "matrix_borrowed_tail_journal_58.py": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993"
+  },
+  "owned_memory": {
+    "formula": "pending_entries * K_and_V * tokens_per_block * heads * head_dim * bytes_per_element * layers",
+    "pending_entries": 2,
+    "K_and_V": 2,
+    "tokens_per_block": 405,
+    "heads": 24,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "layers": 30,
+    "removed_per_journal_bytes": 149299200,
+    "removed_at_two_entries_bytes": 298598400,
+    "removed_MiB": 284.765625,
+    "actual_GPU_owned_reduction_matches": true
+  },
+  "cost_checks": [
+    {
+      "scene": "ancient-egypt",
+      "repeat": 0,
+      "net_gain_percent": 0.923819630475009,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.18028083076922796,
+      "residual_zero_checkpoint_extra_fps_percent": 0.6353096413124204
+    },
+    {
+      "scene": "ancient-egypt",
+      "repeat": 1,
+      "net_gain_percent": 1.05951946510765,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.35314390769231296,
+      "residual_zero_checkpoint_extra_fps_percent": 0.5193744276300816
+    },
+    {
+      "scene": "ancient-egypt",
+      "repeat": 2,
+      "net_gain_percent": 1.0508438948208187,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.378646384615381,
+      "residual_zero_checkpoint_extra_fps_percent": 0.5964287450580752
+    },
+    {
+      "scene": "racing",
+      "repeat": 0,
+      "net_gain_percent": 0.9968921938369624,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.30245393846153834,
+      "residual_zero_checkpoint_extra_fps_percent": 0.565343082363734
+    },
+    {
+      "scene": "racing",
+      "repeat": 1,
+      "net_gain_percent": 0.9428818008600848,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.3089677846153822,
+      "residual_zero_checkpoint_extra_fps_percent": 0.6225875508337975
+    },
+    {
+      "scene": "racing",
+      "repeat": 2,
+      "net_gain_percent": 1.0071571767801712,
+      "multiplicative_identity": true,
+      "removed_path_ms_per_block": 0.37007060000000536,
+      "residual_zero_checkpoint_extra_fps_percent": 0.6502609556064076
+    }
+  ],
+  "limits": [
+    "Path timing differences include stream contention and host costs; they are not isolated copy-kernel durations.",
+    "The hypothetical zero-checkpoint gain is conditional on unchanged remaining costs, not a general method upper bound.",
+    "Borrowed slots must outlive all readers/restore operations; canonical tail copying already belongs to the ordinary model path.",
+    "Correct fixed rejection does not determine online useful rejection frequency or validate a perceptual quality gate."
+  ]
+}

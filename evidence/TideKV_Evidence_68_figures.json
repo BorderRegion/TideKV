@@ -1,0 +1,45 @@
+{
+  "figures": [
+    {
+      "id": "01_version_memory",
+      "caption": "Different owned-memory metrics in two backends, not whole-card savings. Matrix67 fresh inputs; Waypoint21 accepted batch, episode467 has identical owned peaks.",
+      "sources": [
+        "Matrix_Transfer_67_analysis.json",
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "02_fresh_episode_effects",
+      "caption": "Six independent command/noise episodes; grey points are three technical pairs, colored dots are episode medians. Full L1 maintenance/drain charged, no presentation or new human-Q claim.",
+      "sources": [
+        "Matrix_Transfer_67_analysis.json",
+        "Matrix_Transfer_67_protocol.json"
+      ]
+    },
+    {
+      "id": "03_component_contrasts",
+      "caption": "Point estimates aggregate per-episode median log ratios. Finite stratified episode bootstrap, four-contrast Bonferroni intervals; only three new episodes per scene. An exploratory small-sample estimate, not broad-population or latency-tail confidence.",
+      "sources": [
+        "Matrix_Transfer_67_analysis.json",
+        "Matrix_Transfer_67_protocol.json"
+      ]
+    },
+    {
+      "id": "04_waypoint_host_gap_tradeoff",
+      "caption": "Cost22 two fixed trajectories, two technical visits each. Host-ready gap, not display gap or action response. Review21 supports the same policy in separate outputs; scores are not assigned to these timing frames.",
+      "sources": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    }
+  ],
+  "original_six_figure_requirement_status": {
+    "critical_path": "Historical trace figures indexed in Requirements66; this package adds component plots.",
+    "arrival_phase_correct_response": "Current-method semantic labels/presentation unavailable; not substituted.",
+    "response_CDF_deadline": "Host proxy evidence only; no current correct-response CDF fabricated.",
+    "stall_response_Pareto": "Host gap/service trade-off is shown with its actual endpoints, not a response Pareto.",
+    "ablation_intervals": "Fresh-input service component contrasts provided.",
+    "memory_waste_reuse": "Owned-memory measurements provided; forced recovery is not an online acceptance rate."
+  }
+}

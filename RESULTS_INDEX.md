@@ -132,3 +132,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | transfer67 | 两场景六新原生轨迹、冻结58四路成本确认 | 已启动，结果未产生；非实时呈现或新质量实验 | sources/Matrix_Transfer_67_protocol.json；evidence/Matrix_Transfer_67_launch.json |
 
 | transfer67完成 | 六新输入确认与独立整数时间重算 | 净+1.027%/六轨迹全正；108回放/18恢复精确；owned日志−36.98% | evidence/Matrix_Transfer_67_summary.json；TideKV_Reflection_12.txt |
+
+| evidence68 | 当前证据包与独立原始记录/整数时间核验 | 115文件、108运行、24对比、4图；原端点缺口明确保留 | evidence/TideKV_Evidence_68_receipt.json；TideKV_Reflection_13.txt |
