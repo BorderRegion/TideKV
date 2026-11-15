@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-15T05:45:49.386017+00:00",
+  "failed_run": "waypoint_fixed_budget_31_r2",
+  "failed_after_generated_blocks": 303,
+  "primary_completed_records": 0,
+  "preserved_full_reference_blocks": 219,
+  "diagnosed_cause": "Official _prep_inputs recompiled when ctrl.button tensor length changed0to1; the short161..179 warmup contained no pressed buttons.",
+  "evidence": "Recompile log at2026-11-15 13:41:26 local explicitly reports ctrl.button size expected0actual1; full reference219rows and CPU outputs preserved.",
+  "fix": "Precompile all button-cardinality schemas present in the frozen input records using prep_inputs only, then fully restore normal saved state before any generated branch.",
+  "unchanged": [
+    "all input values/noise/model/policies/horizons",
+    "no-new-graphs primary guard",
+    "semantic qualification at164/168"
+  ],
+  "additional_check": "Require new466fullP4all219rows to match preservedr2rows exactly",
+  "scope": "Implementation warmup fix; no policy gets future input values, no input prediction, no new result from failedattempt"
+}

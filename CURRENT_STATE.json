@@ -1,17 +1,17 @@
 {
-  "snapshot_utc": "2026-11-15T05:42:54.237126+00:00",
+  "snapshot_utc": "2026-11-15T05:47:26.222945+00:00",
   "goal_status": "active_not_complete",
-  "phase": "fixed_budget31_r2_running_continuous_after_semantic_qualification",
+  "phase": "fixed_budget31_r3_running",
   "active_GPU_job_at_last_check": {
     "status": "launched",
-    "created_utc": "2026-11-15T05:39:59.113223+00:00",
-    "protocol_sha256": "2d3b03eafb44c5addcd383fd9e7bf6eaeb3fa9170e54fd1b285a4842b65fb023",
-    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2",
-    "log": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2.launch.log",
-    "launch_source_sha256": "f4cafe7d8ba87185dbda317e2b42fa55d5aba44812739bb75bb10f5657da67d0",
-    "probe_source_sha256": "7fe94db0e8fb9f01e9e9f40a8ba143f2052c99521f5173da024232e4d8d9c35f",
-    "pid": 1911721,
-    "proc_start_ticks": "197962295",
+    "created_utc": "2026-11-15T05:45:49.720437+00:00",
+    "protocol_sha256": "e09185e4a387aba710f8bf065b90aa07f03db6895a3b440f8e470ea8f747a716",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3",
+    "log": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3.launch.log",
+    "launch_source_sha256": "9a4552d1703682fb70be24bed14eeae8aae99db54b0b0214ea8fcba152a36de3",
+    "probe_source_sha256": "9a3a13a4a42ddb2d98022ea6502c7b3d5c72690893ced353f8b7409a068a219e",
+    "pid": 1911982,
+    "proc_start_ticks": "197997355",
     "selected_environment": {
       "HF_HUB_OFFLINE": "1",
       "LOCAL_FILES_ONLY": "1",
@@ -26,10 +26,10 @@
       "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
     }
   },
-  "last_job_check": "2026-11-15T05:41:24.375901+00:00; PID/start identity checked live, both semantic reference checkpoints passed; primary continuous branch running.",
+  "last_job_check": "2026-11-15T05:47:26.180109+00:00; r3 actual PID/start verified; r2 terminal with219reference blocks preserved.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Verify live31r2 PID/start ticks, wait for terminal then run analyze_waypoint_fixed_budget_31_r2.py on5080. Review29 is resolved. New continuous outputs require separate Q after raw audit.",
+  "next_action": "Check actual31r3 PID/start and status; finish the same four fixed policies, then execute analyze_waypoint_fixed_budget_31_r3.py on5080. Preserve stoppedr2 and compare its219full-reference rows.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
@@ -1067,7 +1067,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T05:42:54.237126+00:00",
+  "updated_utc": "2026-11-15T05:47:26.222945+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1213,7 +1213,7 @@
   },
   "fixed_budget31": {
     "status": "running_fixed_budget31",
-    "protocol": "Waypoint_Fixed_Budget_31_r2_protocol.json",
+    "protocol": "Waypoint_Fixed_Budget_31_r3_protocol.json",
     "first_attempt": {
       "status": "failed_numerical_guard",
       "generated_blocks": 4,
@@ -1221,18 +1221,18 @@
       "max_relative_L2": 0.015428576618432999
     },
     "amendment": "Waypoint_Fixed_Budget_31_prefix_amendment.json",
-    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3",
     "quality_pending": true,
     "launch": {
       "status": "launched",
-      "created_utc": "2026-11-15T05:39:59.113223+00:00",
-      "protocol_sha256": "2d3b03eafb44c5addcd383fd9e7bf6eaeb3fa9170e54fd1b285a4842b65fb023",
-      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2",
-      "log": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2.launch.log",
-      "launch_source_sha256": "f4cafe7d8ba87185dbda317e2b42fa55d5aba44812739bb75bb10f5657da67d0",
-      "probe_source_sha256": "7fe94db0e8fb9f01e9e9f40a8ba143f2052c99521f5173da024232e4d8d9c35f",
-      "pid": 1911721,
-      "proc_start_ticks": "197962295",
+      "created_utc": "2026-11-15T05:45:49.720437+00:00",
+      "protocol_sha256": "e09185e4a387aba710f8bf065b90aa07f03db6895a3b440f8e470ea8f747a716",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3",
+      "log": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3.launch.log",
+      "launch_source_sha256": "9a4552d1703682fb70be24bed14eeae8aae99db54b0b0214ea8fcba152a36de3",
+      "probe_source_sha256": "9a3a13a4a42ddb2d98022ea6502c7b3d5c72690893ced353f8b7409a068a219e",
+      "pid": 1911982,
+      "proc_start_ticks": "197997355",
       "selected_environment": {
         "HF_HUB_OFFLINE": "1",
         "LOCAL_FILES_ONLY": "1",
@@ -1272,7 +1272,7 @@
         "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
       }
     },
-    "protocol_sha256": "2d3b03eafb44c5addcd383fd9e7bf6eaeb3fa9170e54fd1b285a4842b65fb023",
+    "protocol_sha256": "e09185e4a387aba710f8bf065b90aa07f03db6895a3b440f8e470ea8f747a716",
     "numeric_diagnosis": {
       "status": "completed_and_CPU_audited",
       "summary": "Waypoint_Fixed_Budget_Numeric_31_CPU_summary.json",
@@ -1282,16 +1282,18 @@
     },
     "reference_amendment": "Waypoint_Fixed_Budget_31_reference_amendment.json",
     "continuous_branches_completed": 0,
-    "last_check": "2026-11-15T05:41:24.375901+00:00",
+    "last_check": "2026-11-15T05:47:26.180109+00:00",
     "last_case": "466_full_P4",
-    "last_frame": 192,
+    "last_frame": 288,
     "qualification_parents": [
       164,
       168
     ],
     "semantic_reference_exact_both_parents": true,
-    "checkpoint": "Waypoint_Fixed_Budget_31_r2_status_checkpoint.json",
-    "CPU_analyzer": "analyze_waypoint_fixed_budget_31_r2.py"
+    "checkpoint": "Waypoint_Fixed_Budget_31_r3_status_checkpoint.json",
+    "CPU_analyzer": "analyze_waypoint_fixed_budget_31_r3.py",
+    "r2_terminal": "Waypoint_Fixed_Budget_31_r2_terminal.json",
+    "warmup_amendment": "Waypoint_Fixed_Budget_31_input_warmup_amendment.json"
   },
   "reflection31": {
     "status": "checkpoint_archived_verified_trial_in_progress",
@@ -1299,5 +1301,12 @@
     "conclusion": "Research_Reflection_31_progress.txt",
     "next_design": "Research_Next_32_design.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_31"
+  },
+  "reflection31_update": {
+    "status": "archived_verified",
+    "receipt": "Research_Fixed31_Input_Warmup_01_receipt.json",
+    "conclusion": "Research_Reflection_31_running_update_01.txt",
+    "next_design": "Research_Next_33_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Fixed31_Input_Warmup_01"
   }
 }

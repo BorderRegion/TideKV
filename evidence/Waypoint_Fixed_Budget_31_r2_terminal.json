@@ -1,0 +1,65 @@
+{
+  "status": {
+    "status": "failed_fixed_budget31",
+    "pid": 1911721,
+    "created_utc": "2026-11-15T05:40:00.678613+00:00",
+    "runs": [
+      {
+        "name": "466_full_P4_warm",
+        "arm": "full_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/466_full_P4_warm.json",
+        "groups": 16,
+        "raw": null
+      },
+      {
+        "name": "466_full_P8_warm",
+        "arm": "full_P8",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/466_full_P8_warm.json",
+        "groups": 8,
+        "raw": null
+      },
+      {
+        "name": "466_half_immediate_P4_warm",
+        "arm": "half_immediate_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/466_half_immediate_P4_warm.json",
+        "groups": 8,
+        "raw": null
+      },
+      {
+        "name": "466_half_progressive_P4_warm",
+        "arm": "half_progressive_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/466_half_progressive_P4_warm.json",
+        "groups": 8,
+        "raw": null
+      }
+    ],
+    "timing_trial": false,
+    "human_quality_pending": true,
+    "total_generated_blocks": 303,
+    "updated_utc": "2026-11-15T05:41:44.102729+00:00",
+    "sampler_pid": null,
+    "frame": 368,
+    "case": "466_full_P4",
+    "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_fixed_budget_31_r2.py\", line 228, in main\n    if not warm:assert graphs()==graph0, ('new_graph_after_warmup',name)\n                       ^^^^^^^^^^^^^^^^\nAssertionError: ('new_graph_after_warmup', '466_full_P4')\n"
+  },
+  "rows": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/failed_partial_rows.json",
+    "sha256": "9cd51af31dc3bc26e15587bfc3c7a66a1b2e3f26c1b1e91c1ccff79e7e85c318",
+    "count": 219
+  },
+  "raw_preserved": true,
+  "raw_bytes": 1406669831,
+  "process_absent": true
+}

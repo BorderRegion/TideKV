@@ -55,3 +55,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | review29_verbal | 4组8侧全接受，无明显差别；120组简单停止等于有限事后选择，完整128组 | 无数值Q；单次局部取消，不能转为连续策略接受性；共同模糊未归因 | evidence/Waypoint_Review_29_Verbal_01_summary.json |
 | fixed_budget31_numeric | 独立CPU核对5文件60张量；外围逐算子prefix全同、编译24重复全同，编译prefix/full差1.4717% | 两次原1%资格失败、一次dense-eager OOM均保留；数值差不代表Q | reports/Waypoint_Fixed_Budget_Numeric_31 |
 | fixed_budget31_r2 | 两时点语义资格通过，四固定预算策略连续实验运行中 | 设计108对216组尚待全程实测；新Q、性能均未完成 | runs/waypoint_fixed_budget_31_r2 |
+
+| fixed_budget31_r3 | 补齐按钮张量0/1等基数的预热；同一连续设计重跑，要求旧219参考行精确重放 | r2在新图检查停止且原始输出保留；r3当前运行状态见CURRENT_STATE | runs/waypoint_fixed_budget_31_r3 |
