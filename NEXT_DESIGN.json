@@ -1,18 +1,11 @@
 {
-  "status": "consumer_value61_GPU_running",
-  "decision_document": "TideKV_Consumer_Value_61_plan.txt",
-  "current_GPU_job": {
-    "pid": 1937018,
-    "start_ticks": "202196149",
-    "started_utc": "2026-11-15T17:25:37.655573+00:00",
-    "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-    "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-    "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-  },
+  "status": "consumer_value61_completed_affinity_stopped",
+  "decision_document": "TideKV_Reflection_07.txt",
+  "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "decision": "实际后继query可安全提前获取；完整分支多约1ms，固定省略机会约6.2ms，成本上有继续空间。下一步必须证明选择价值及质量。",
-  "next_action": "61协调器与GPU子进程已核实存活。长时运行常规复查目标2026-11-15T17:55:38Z；故障/新输入可提前。完成后读取独立CPU审计，按冻结门槛反思信息价值，不用观察超时作为重启依据。",
+  "decision": "关闭已失败的关注度打分；下一项只核验局部producer信息切口，不扩建调度器。",
+  "next_action": "61已完成并停止旧KV关注度信号。下一步仅准备layer20 producer前缀的原生K/V精确性与增量成本资格，复用59两场景固定父子捕获；不重跑61长视频，不调61阈值。63协议尚未冻结、GPU未启动。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -104,19 +97,13 @@
     "Paper claim/evidence matrix using retained positive and negative branches"
   ],
   "resource_changes": {
-    "GPU_workers": 4,
-    "initial_failed_workers": 1,
-    "diagnostic_workers": 1,
-    "corrected_workers": 2,
-    "corrected_timed_pairs": 24,
-    "corrected_all_pairs": 42,
-    "diagnostic_pairs": 5,
-    "initial_failed_pair_attempts": 2,
-    "total_prefix_initialization_blocks": 128,
-    "raw_query_bytes_retained_remote": 19914708,
-    "new_model_download_bytes": 0,
-    "media_transfer_bytes": 0,
-    "raw_tensor_transfer_bytes": 0
+    "GPU_workers": 2,
+    "rollouts": 64,
+    "counterfactual_blocks": 1536,
+    "prefix_blocks": 180,
+    "raw_artifact_bytes": 4004532160,
+    "model_download_bytes": 0,
+    "media_or_tensor_transfer_bytes": 0
   },
   "goal_service_last_observed_status": "active",
   "goal_service_note": "User explicitly resumed active before this experiment; overall research objective still incomplete.",
@@ -141,26 +128,32 @@
     "dependency_summary": "TideKV_Dependency_02_summary.json"
   },
   "immediate_task": {
-    "status": "running_actual_GPU_counterfactuals",
+    "status": "completed_independent_audit_affinity_selector_stopped",
+    "summary": "Matrix_Consumer_Value_61_summary.json",
+    "analysis": "Matrix_Consumer_Value_61_analysis.json",
+    "attribution": "Matrix_Consumer_Value_61_attribution.json",
+    "reflection": "TideKV_Reflection_07.txt",
     "protocol": "Matrix_Consumer_Value_61_protocol.json",
-    "launch": {
-      "pid": 1937018,
-      "start_ticks": "202196149",
-      "started_utc": "2026-11-15T17:25:37.655573+00:00",
-      "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-      "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-      "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-    },
-    "live_check": "Matrix_Consumer_Value_61_live_check.json",
-    "plan": "TideKV_Consumer_Value_61_plan.txt",
-    "independent_CPU_audit": "automatic_after_GPU_batch",
-    "cases": 16,
+    "conditions": 16,
+    "parents": 4,
     "rollouts": 64,
     "counterfactual_blocks": 1536,
     "prefix_blocks": 180,
-    "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
-    "information_value_result": null,
-    "human_Q_evaluated": false
+    "independent_raw_artifacts_checked": 96,
+    "query_reference_exact": true,
+    "complete_fork_restores": 64,
+    "query_mean_reference_deviation": 0.08191284060269949,
+    "best_simple_mean_reference_deviation": 0.06376468196846155,
+    "query_worse_percent": 28.461145063366168,
+    "query_better_groups": 1,
+    "oracle_remaining_reference_distance_improvement_percent": 9.664458079828798,
+    "human_Q_evaluated": false,
+    "online_selector": false,
+    "end_to_end_FPS_measured": false,
+    "current_GPU_job": null,
+    "current_CPU_job": null,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Value_61"
   },
   "end_to_end_entry_conditions": [
     "natural task and fixed native model time",
@@ -170,7 +163,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T17:38:24.922449+00:00",
+  "updated_utc": "2026-11-15T18:03:23.477571+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -197,37 +190,21 @@
     "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   },
   "next_minimal_task": {
-    "status": "frozen_and_running",
-    "question": "At fixed parent state, do different already-arrived successor inputs change maintenance value, and can actual query information distinguish that value beyond simple current-input controls?",
-    "first_action": "61协调器与GPU子进程已核实存活。长时运行常规复查目标2026-11-15T17:55:38Z；故障/新输入可提前。完成后读取独立CPU审计，按冻结门槛反思信息价值，不用观察超时作为重启依据。",
-    "comparison_axes": [
-      "same parent with at least two legal actual successor conditions, no future-action prediction",
-      "same successor input/noise under full and omitted parent upper maintenance",
-      "parent-only residual, current-input delta/norm, and child-query information",
-      "fixed equal maintenance budget and same information availability for ordinary baseline"
-    ],
+    "status": "producer_boundary63_qualification_preparation_not_frozen",
+    "question": "Can layer20cleanK/V be obtained from the retained parent prefix before upper maintenance, exactly and at a cost leaving omission opportunity?",
+    "first_action": "Inspect reusable59capture/source contracts; prepare two-scene single-parent/child exact native K/V and cost comparison before any information-policy rollout.",
+    "inputs": "Existing matrix_causal_wavefront_02 dependency_capture.pt per scene, protocol59R1 hashes.",
     "required_scope": [
-      "Complete child generation and subsequent propagation; first-denoise distance alone is not humanQ.",
-      "Freeze signal and controls before inspecting outcomes; no e09 threshold tuning.",
-      "Count selector, buffering and any rollback cost before net performance claim.",
-      "Use human acceptability only within the matching reviewed cohort; request new labels only for a concrete necessary comparison."
+      "Original runtime hooks and owned scratch; no upstream modification.",
+      "Scratch layer20K/V must equal original native clean writes; complete continuation and full state must remain exact.",
+      "Count extra producer projection and owned graph/scratch memory; compare full and omitted pair costs against qualified59controls.",
+      "No new long video, model download or human review for this qualification."
     ],
     "stops": [
-      "If no value heterogeneity beyond simple controls, stop this selector.",
-      "If actual safe skip fraction and selector cost cannot clear measured cost, stop this working point.",
-      "Do not build a larger scheduler or repeat timing before the information question changes."
-    ],
-    "coverage_audit": "Matrix_Consumer_Counterfactual_60_preparation.json",
-    "exclude_features": [
-      "upper-parent clean KV delta available only after executing the work being considered for omission"
-    ],
-    "reference_requirements": [
-      "Original two-step schedule, paired initial and re-noising RNG, complete codec state and propagation.",
-      "Do not reuse alternating-step phase137 outcomes as two-step counterfactuals.",
-      "Use a full diagnostic snapshot or qualified per-block journal chain; one compact write-set journal cannot restore a multi-block horizon."
-    ],
-    "protocol": "Matrix_Consumer_Value_61_protocol.json",
-    "query_score_or_successor_variants_frozen": true
+      "Stop if native K/V or continuation exactness fails until the cause is identified and a distinct correction is recorded.",
+      "Stop this candidate if its incremental cost consumes the omission opportunity.",
+      "No score fitting or threshold sweep on61. Any reused counterfactual must match state/input/RNG hashes; positive information findings need separate conditions."
+    ]
   },
   "consumer_query59": {
     "status": "completed_GPU_and_independent_CPU_audit",
@@ -272,26 +249,32 @@
   },
   "previous_GPU_result": "Matrix_Consumer_Query_59_r1_summary.json",
   "consumer_value61": {
-    "status": "running_actual_GPU_counterfactuals",
+    "status": "completed_independent_audit_affinity_selector_stopped",
+    "summary": "Matrix_Consumer_Value_61_summary.json",
+    "analysis": "Matrix_Consumer_Value_61_analysis.json",
+    "attribution": "Matrix_Consumer_Value_61_attribution.json",
+    "reflection": "TideKV_Reflection_07.txt",
     "protocol": "Matrix_Consumer_Value_61_protocol.json",
-    "launch": {
-      "pid": 1937018,
-      "start_ticks": "202196149",
-      "started_utc": "2026-11-15T17:25:37.655573+00:00",
-      "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-      "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-      "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-    },
-    "live_check": "Matrix_Consumer_Value_61_live_check.json",
-    "plan": "TideKV_Consumer_Value_61_plan.txt",
-    "independent_CPU_audit": "automatic_after_GPU_batch",
-    "cases": 16,
+    "conditions": 16,
+    "parents": 4,
     "rollouts": 64,
     "counterfactual_blocks": 1536,
     "prefix_blocks": 180,
-    "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
-    "information_value_result": null,
-    "human_Q_evaluated": false
+    "independent_raw_artifacts_checked": 96,
+    "query_reference_exact": true,
+    "complete_fork_restores": 64,
+    "query_mean_reference_deviation": 0.08191284060269949,
+    "best_simple_mean_reference_deviation": 0.06376468196846155,
+    "query_worse_percent": 28.461145063366168,
+    "query_better_groups": 1,
+    "oracle_remaining_reference_distance_improvement_percent": 9.664458079828798,
+    "human_Q_evaluated": false,
+    "online_selector": false,
+    "end_to_end_FPS_measured": false,
+    "current_GPU_job": null,
+    "current_CPU_job": null,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Value_61"
   },
   "attention_value62": {
     "status": "CPU_mathematical_and_source_boundary_audit_complete",
@@ -303,9 +286,11 @@
     "read61_numeric_outcomes": false
   },
   "conditional_candidate62": {
-    "status": "await61_no_automatic_GPU_launch",
+    "status": "bounded_producer_qualification_preparation_after61",
     "source_audit": "TideKV_Attention_Value_62_analysis.json",
-    "condition": "First inspect frozen61result and oracle-versus-simple opportunity. Only meaningful remaining decision space can justify a separate native producer-prefix exactness and cost qualification.",
-    "forbid": "Do not tune61threshold/score or call ordinary softmax a nativeSage/Qbound."
-  }
+    "condition": "61oracle leaves9.66percent finite reference-distance room; no expansion justified. Only exactness and incremental-cost qualification of the already source-grounded producer cut is next.",
+    "forbid": "Do not tune61threshold/score or call ordinary softmax a nativeSage/Qbound.",
+    "no_information_or_quality_claim": true
+  },
+  "current_CPU_job": null
 }

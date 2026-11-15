@@ -1,0 +1,136 @@
+{
+  "schema": "matrix_consumer_value61/v1",
+  "status": "passed_independent_counterfactual_audit",
+  "created_utc": "2026-11-15T17:44:45.609562+00:00",
+  "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
+  "auditor_sha256": "123c228cf5112878166e51ac6798e512be441ab277ef9233d557a4c927547bcc",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "parents": 4,
+  "conditions": 16,
+  "full_rollouts": 64,
+  "generated_counterfactual_blocks": 1536,
+  "prefix_blocks": 180,
+  "hashchecked_raw_artifacts": 96,
+  "query_full_and_partial_references_exact": true,
+  "query_samples_equal_before_intervention": true,
+  "numeric_screen_passed": false,
+  "groups": [
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "loss": {
+        "query": 0.10531695217395923,
+        "input_delta": 0.08961729392432694,
+        "input_rms": 0.0946485159864733,
+        "fixed_first": 0.08961729392432694,
+        "oracle": 0.08961729392432694,
+        "random_expectation": 0.10167939012813783
+      },
+      "selected_source": {
+        "query": 45,
+        "input_delta": 33,
+        "input_rms": 41,
+        "fixed_first": 33,
+        "oracle": 33
+      },
+      "query_beats_best_simple": false,
+      "skip_loss_min": 0.08961729392432694,
+      "skip_loss_max": 0.11713479842779186
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "loss": {
+        "query": 0.11279481816020859,
+        "input_delta": 0.0769293931371014,
+        "input_rms": 0.11279481816020859,
+        "fixed_first": 0.0769293931371014,
+        "oracle": 0.06406465080475153,
+        "random_expectation": 0.08890048054962019
+      },
+      "selected_source": {
+        "query": 69,
+        "input_delta": 57,
+        "input_rms": 69,
+        "fixed_first": 57,
+        "oracle": 61
+      },
+      "query_beats_best_simple": false,
+      "skip_loss_min": 0.06406465080475153,
+      "skip_loss_max": 0.11279481816020859
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "loss": {
+        "query": 0.06274604686654875,
+        "input_delta": 0.03550790810013568,
+        "input_rms": 0.074164467629448,
+        "fixed_first": 0.03550790810013568,
+        "oracle": 0.03550790810013568,
+        "random_expectation": 0.05690614395264263
+      },
+      "selected_source": {
+        "query": 41,
+        "input_delta": 33,
+        "input_rms": 45,
+        "fixed_first": 33,
+        "oracle": 33
+      },
+      "query_beats_best_simple": false,
+      "skip_loss_min": 0.03550790810013568,
+      "skip_loss_max": 0.074164467629448
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "loss": {
+        "query": 0.046793545210081416,
+        "input_delta": 0.05300413271228217,
+        "input_rms": 0.05300413271228217,
+        "fixed_first": 0.05300413271228217,
+        "oracle": 0.041218831210319586,
+        "random_expectation": 0.04802999066303639
+      },
+      "selected_source": {
+        "query": 61,
+        "input_delta": 57,
+        "input_rms": 57,
+        "fixed_first": 57,
+        "oracle": 69
+      },
+      "query_beats_best_simple": true,
+      "skip_loss_min": 0.041218831210319586,
+      "skip_loss_max": 0.05300413271228217
+    }
+  ],
+  "matched_budget_mean_rgb_deviation": {
+    "query": 0.08191284060269949,
+    "input_delta": 0.06376468196846155,
+    "input_rms": 0.08365298362210302,
+    "fixed_first": 0.06376468196846155,
+    "oracle": 0.057602171009883435,
+    "random_expectation": 0.07387900132335926
+  },
+  "strongest_simple_screen": "input_delta",
+  "query_better_groups": 1,
+  "decision": "Stop this fixed query-affinity selector; no threshold/grid followup on these outcomes.",
+  "scorer_diagnostic_cost": {
+    "gpu_ms_median": 0.22409600019454956,
+    "wall_ms_median": 30.541828,
+    "scope": "Unoptimized witness gather and synchronized scalar, not a deployment timing or end-to-end benefit."
+  },
+  "limitations": [
+    "Recorded-condition replacement after a common prefix is a controlled counterfactual, not a natural interactive trajectory.",
+    "One omitted parent upper maintenance per independently restored branch; not repeated adaptive omission.",
+    "Four conditions per fixed parent are ranked offline under one-of-four skip budget. This tests discrimination, not an online rule with access to future conditions.",
+    "RGB/latent distance from a full-maintenance reference is not human Q or acceptability.",
+    "Four fixed parent groups; no population significance or general query-information bound.",
+    "Scorer excludes sink and new-child keys and samples history; it is not actual full-window Sage attention mass."
+  ],
+  "new_model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0
+}

@@ -1,0 +1,64 @@
+{
+  "status": "passed_independent_local_metric_recompute",
+  "source_analysis_sha256": "b45d78bd84b744e19bb01768c6dfb2a1b04d8fd806f74c3da8d0efffb9625373",
+  "means": {
+    "query": 0.08191284060269949,
+    "input_delta": 0.06376468196846155,
+    "input_rms": 0.08365298362210302,
+    "fixed_first": 0.06376468196846155,
+    "random_expectation": 0.07387900132335926,
+    "oracle": 0.057602171009883435
+  },
+  "query_worse_than_best_simple_percent": 28.461145063366168,
+  "oracle_reduction_from_best_simple_percent": 9.664458079828798,
+  "query_better_groups": 1,
+  "query_screen_passed": false,
+  "group_error_ranges": [
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "minimum": 0.08961729392432694,
+      "maximum": 0.11713479842779186,
+      "ratio": 1.3070557400081815
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "minimum": 0.06406465080475153,
+      "maximum": 0.11279481816020859,
+      "ratio": 1.7606404896199457
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "minimum": 0.03550790810013568,
+      "maximum": 0.074164467629448,
+      "ratio": 2.0886746529898956
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "minimum": 0.041218831210319586,
+      "maximum": 0.05300413271228217,
+      "ratio": 1.2859203222388316
+    }
+  ],
+  "propagation_by_scene": [
+    {
+      "scene": "ancient-egypt",
+      "conditions": 8,
+      "first_child_mean_rgb_rmse": 0.038630353409225916,
+      "last_four_blocks_mean_rgb_rmse": 0.11768364107228713,
+      "first_child_mean_latent_relative_rmse": 0.23602625302213218
+    },
+    {
+      "scene": "racing",
+      "conditions": 8,
+      "first_child_mean_rgb_rmse": 0.021875772698737007,
+      "last_four_blocks_mean_rgb_rmse": 0.06208620491941254,
+      "first_child_mean_latent_relative_rmse": 0.1301915589707368
+    }
+  ],
+  "scorer_scope_correction": "QueryWitness.run starts host timer after asynchronously enqueuing the query producer; end.synchronize also waits predecessor work. Median30.54ms wall is not marginal scorer overhead. Median0.224ms event span covers enqueued scorer operations, not an end-to-end deployment cost.",
+  "decision": "Stop frozen sampled-stale-parent-affinity score; 25percent offline omission budget is not a measured safe rate. Oracle has finite9.66percent reference-distance room, not throughput/Q improvement."
+}

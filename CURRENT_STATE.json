@@ -1,19 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T17:38:24.922449+00:00",
+  "snapshot_utc": "2026-11-15T18:03:23.477571+00:00",
   "goal_status": "active",
-  "phase": "consumer_value61_GPU_running",
-  "active_GPU_job_at_last_check": {
-    "pid": 1937018,
-    "start_ticks": "202196149",
-    "started_utc": "2026-11-15T17:25:37.655573+00:00",
-    "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-    "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-    "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-  },
-  "last_job_check": "2026-11-15T17:28:56.620741+00:00",
+  "phase": "consumer_value61_completed_affinity_stopped",
+  "active_GPU_job_at_last_check": null,
+  "last_job_check": "2026-11-15T17:57:58.258415+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "61协调器与GPU子进程已核实存活。长时运行常规复查目标2026-11-15T17:55:38Z；故障/新输入可提前。完成后读取独立CPU审计，按冻结门槛反思信息价值，不用观察超时作为重启依据。",
+  "next_action": "61已完成并停止旧KV关注度信号。下一步仅准备layer20 producer前缀的原生K/V精确性与增量成本资格，复用59两场景固定父子捕获；不重跑61长视频，不调61阈值。63协议尚未冻结、GPU未启动。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -29,7 +22,8 @@
     "same_deadline_bound51": "51同期限条件核查：等工作理想维护拆分平均空间2.34至2.42ms，实际ROB维护成本吃掉0.07至0.14ms；双方固定守卫各有约5ms事后余量，ROB略多，未制造相对正收益。49约2.2ms携带帧实测保持；此工况的维护优化上限本来较小，新FP8接受性待50。",
     "matrix58": "双槽私有日志−36.98%，旧ROB吞吐+0.386至0.442%，强普通净+0.997至1.051%；同输出/状态，固定片段重复。",
     "matrix_signal137": "实际父细化残差同预算选择两场景未胜固定后一次，既有停止决定保持；不同的后继消费候选未实现。",
-    "consumer_query59": "Actual child query exact before upper parent maintenance; full branch +0.909–1.023ms, fixed omission opportunity6.216–6.310ms in pair, no selector/Q/newFPS claim."
+    "consumer_query59": "Actual child query exact before upper parent maintenance; full branch +0.909–1.023ms, fixed omission opportunity6.216–6.310ms in pair, no selector/Q/newFPS claim.",
+    "consumer_value61": "Complete same-parent counterfactuals exact; stale-parent affinity failed frozen screen (+28.46%reference distance vsbest simple,1/4wins). NoQ/FPSclaim."
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -1741,26 +1735,32 @@
       "current_external_dependency": null
     },
     "consumer_value61": {
-      "status": "running_actual_GPU_counterfactuals",
+      "status": "completed_independent_audit_affinity_selector_stopped",
+      "summary": "Matrix_Consumer_Value_61_summary.json",
+      "analysis": "Matrix_Consumer_Value_61_analysis.json",
+      "attribution": "Matrix_Consumer_Value_61_attribution.json",
+      "reflection": "TideKV_Reflection_07.txt",
       "protocol": "Matrix_Consumer_Value_61_protocol.json",
-      "launch": {
-        "pid": 1937018,
-        "start_ticks": "202196149",
-        "started_utc": "2026-11-15T17:25:37.655573+00:00",
-        "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-        "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-        "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-      },
-      "live_check": "Matrix_Consumer_Value_61_live_check.json",
-      "plan": "TideKV_Consumer_Value_61_plan.txt",
-      "independent_CPU_audit": "automatic_after_GPU_batch",
-      "cases": 16,
+      "conditions": 16,
+      "parents": 4,
       "rollouts": 64,
       "counterfactual_blocks": 1536,
       "prefix_blocks": 180,
-      "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
-      "information_value_result": null,
-      "human_Q_evaluated": false
+      "independent_raw_artifacts_checked": 96,
+      "query_reference_exact": true,
+      "complete_fork_restores": 64,
+      "query_mean_reference_deviation": 0.08191284060269949,
+      "best_simple_mean_reference_deviation": 0.06376468196846155,
+      "query_worse_percent": 28.461145063366168,
+      "query_better_groups": 1,
+      "oracle_remaining_reference_distance_improvement_percent": 9.664458079828798,
+      "human_Q_evaluated": false,
+      "online_selector": false,
+      "end_to_end_FPS_measured": false,
+      "current_GPU_job": null,
+      "current_CPU_job": null,
+      "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Value_61"
     },
     "attention_value62": {
       "status": "CPU_mathematical_and_source_boundary_audit_complete",
@@ -1840,10 +1840,10 @@
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "remote_snapshot_sync": {
     "status": "verified",
-    "receipt": "TideKV_Query59_remote_sync.json",
-    "synced_commit": "7ac7dfe77d3b354b845dac38a9819bdd9ad38960",
-    "synced_utc": "2026-11-15T17:06:02.959634+00:00",
-    "note": "Verified phase59 mirror; the current preparation checkpoint will have its own receipt."
+    "receipt": "TideKV_AttentionValue62_remote_sync.json",
+    "synced_commit": "c7afbd607e7f87bd8bd785c45c98f21cc063e2b3",
+    "synced_utc": "2026-11-15T17:39:20.934771+00:00",
+    "note": "Last verified snapshot;61completion has its own receipt."
   },
   "remote_access": {
     "status": "recovered_authenticated",
@@ -1856,7 +1856,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_CPU_attention_value_counterexample_and_source_boundary_while61_runs",
+  "last_turn_classification": "progress_completed61_GPU_CPU_audits_reflected_and_stopped_failed_score",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2347,7 +2347,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T17:38:24.922449+00:00",
+  "updated_utc": "2026-11-15T18:03:23.477571+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2398,7 +2398,8 @@
       "general_multi_parent_out_of_order": false,
       "quality_adaptive_validation": false,
       "early_consumer_query_qualified": true,
-      "consumer_query_scope": "Fixed parent/child pair, original runtime bindings preserved; no online quality policy."
+      "consumer_query_scope": "Fixed parent/child pair, original runtime bindings preserved; no online quality policy.",
+      "consumer_affinity_screen": "completed_and_stopped_no_incremental_value"
     }
   },
   "core_question29": {
@@ -3970,14 +3971,7 @@
     "new_human_labels_required": false
   },
   "active_cpu_job": null,
-  "active_gpu_job": {
-    "pid": 1937018,
-    "start_ticks": "202196149",
-    "started_utc": "2026-11-15T17:25:37.655573+00:00",
-    "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-    "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-    "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-  },
+  "active_gpu_job": null,
   "active_cpu_analysis": null,
   "matrix_borrowed_tail58": {
     "status": "completed_independently_audited",
@@ -4054,7 +4048,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_AttentionValue62_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_ConsumerValue61_complete_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4067,26 +4061,32 @@
     "current_external_dependency": null
   },
   "consumer_value61": {
-    "status": "running_actual_GPU_counterfactuals",
+    "status": "completed_independent_audit_affinity_selector_stopped",
+    "summary": "Matrix_Consumer_Value_61_summary.json",
+    "analysis": "Matrix_Consumer_Value_61_analysis.json",
+    "attribution": "Matrix_Consumer_Value_61_attribution.json",
+    "reflection": "TideKV_Reflection_07.txt",
     "protocol": "Matrix_Consumer_Value_61_protocol.json",
-    "launch": {
-      "pid": 1937018,
-      "start_ticks": "202196149",
-      "started_utc": "2026-11-15T17:25:37.655573+00:00",
-      "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
-      "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
-      "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
-    },
-    "live_check": "Matrix_Consumer_Value_61_live_check.json",
-    "plan": "TideKV_Consumer_Value_61_plan.txt",
-    "independent_CPU_audit": "automatic_after_GPU_batch",
-    "cases": 16,
+    "conditions": 16,
+    "parents": 4,
     "rollouts": 64,
     "counterfactual_blocks": 1536,
     "prefix_blocks": 180,
-    "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
-    "information_value_result": null,
-    "human_Q_evaluated": false
+    "independent_raw_artifacts_checked": 96,
+    "query_reference_exact": true,
+    "complete_fork_restores": 64,
+    "query_mean_reference_deviation": 0.08191284060269949,
+    "best_simple_mean_reference_deviation": 0.06376468196846155,
+    "query_worse_percent": 28.461145063366168,
+    "query_better_groups": 1,
+    "oracle_remaining_reference_distance_improvement_percent": 9.664458079828798,
+    "human_Q_evaluated": false,
+    "online_selector": false,
+    "end_to_end_FPS_measured": false,
+    "current_GPU_job": null,
+    "current_CPU_job": null,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Value_61"
   },
   "attention_value62": {
     "status": "CPU_mathematical_and_source_boundary_audit_complete",
