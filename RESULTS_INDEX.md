@@ -120,3 +120,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | consumer_value61_completed | 固定父状态、实际后继query关注度与简单控制 | 64回放与CPU审计完成；关注度偏差+28.46%，1/4组赢，停止；无Q/FPS结论 | evidence/Matrix_Consumer_Value_61_summary.json；TideKV_Reflection_07.txt |
 
 | attention_value62 | 同父query关注度不足的数学反例、producer前缀源码切口 | CPU审查完成；0新GPU；候选尚无精确性/成本/Q结果，等待61 | evidence/TideKV_Attention_Value_62_analysis.json；TideKV_Attention_Value_62_reasoning.txt |
+
+| producer_boundary63 | 真实父KV前缀的精确性与成本 | 新增完整路径约0.07ms，固定省略仍约6.1ms；选择价值待验证 | evidence/Matrix_Producer_Boundary_63_summary.json；TideKV_Reflection_08.txt |

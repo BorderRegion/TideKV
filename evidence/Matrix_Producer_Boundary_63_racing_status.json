@@ -1,0 +1,746 @@
+{
+  "status": "completed_producer_boundary63",
+  "pid": 1938250,
+  "qualifications": [
+    {
+      "mode": "wavefront_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.6221760511398315,
+          "end_ms": 9.542880058288574
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.551648139953613,
+          "end_ms": 25.894399642944336
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.548543930053711,
+          "end_ms": 23.359712600708008
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 25.89571189880371,
+          "end_ms": 39.34975814819336
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 23.360095977783203,
+          "end_ms": 52.674049377441406
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 52.67580795288086,
+          "end_ms": 74.81670379638672
+        }
+      ]
+    },
+    {
+      "mode": "query_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.1373759508132935,
+          "end_ms": 9.04150390625
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.046239852905273,
+          "end_ms": 24.321184158325195
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.042400360107422,
+          "end_ms": 22.757568359375
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.321887969970703,
+          "end_ms": 32.632991790771484
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.6333122253418,
+          "end_ms": 33.54127883911133
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 33.54608154296875,
+          "end_ms": 40.701087951660156
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 40.7031364440918,
+          "end_ms": 49.044639587402344
+        }
+      ],
+      "child_query_exact": true,
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/racing/query_full_witness.pt",
+      "raw_sha256": "a3fa1b1ca1d7dadcb38938c5cb8c6e26f6978a2654db0fd224230f405c7c867f",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        }
+      }
+    },
+    {
+      "mode": "query_skip_upper",
+      "reference": "partial",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.2184640169143677,
+          "end_ms": 9.10531234741211
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.110336303710938,
+          "end_ms": 24.370080947875977
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.106335639953613,
+          "end_ms": 22.961055755615234
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.370784759521484,
+          "end_ms": 32.69724655151367
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.698177337646484,
+          "end_ms": 32.815006256103516
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 32.815582275390625,
+          "end_ms": 41.157535552978516
+        }
+      ],
+      "child_query_exact": true,
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/racing/query_skip_upper_witness.pt",
+      "raw_sha256": "67f95c4f502dee640cfb3c48802303f768437068e1c13fa67bd18da28d213e94",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        }
+      }
+    },
+    {
+      "mode": "producer_query_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.9861760139465332,
+          "end_ms": 8.873311996459961
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.882080078125,
+          "end_ms": 24.228351593017578
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.878656387329102,
+          "end_ms": 22.567264556884766
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.228960037231445,
+          "end_ms": 32.55433654785156
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.567583084106445,
+          "end_ms": 33.405311584472656
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 33.31257629394531,
+          "end_ms": 33.50563049316406
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 33.51113510131836,
+          "end_ms": 40.67363357543945
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 40.67567825317383,
+          "end_ms": 49.02537536621094
+        }
+      ],
+      "child_query_exact": true,
+      "producer_KV_exact": true,
+      "producer_KV_owned": true,
+      "producer_retained_entry_storage_bytes": 10197504,
+      "producer_KV_bytes": 4976640,
+      "memory_scope": "Explicit entry storages only; graph intermediates and allocator/pool overhead excluded.",
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/racing/producer_query_full_witness.pt",
+      "raw_sha256": "f53b2c4783adbf1322c94491c2425d9f9307f1cf4b5a4051079b32dc47f8d90f",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "producer_k": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "288f174f9d74967d362d8047d3b2a51fa8af7962ddd4598c810948046597d8ec"
+        },
+        "producer_v": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "451413ec4892d2db0c2194384ae6df7a30d792a3d36a9b8a87e8d0b1a007e546"
+        }
+      }
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "reference": "partial",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.2908480167388916,
+          "end_ms": 9.18239974975586
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.1876802444458,
+          "end_ms": 24.60588836669922
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.184032440185547,
+          "end_ms": 22.93574333190918
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.606592178344727,
+          "end_ms": 32.928958892822266
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.93609619140625,
+          "end_ms": 23.16102409362793
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.92982482910156,
+          "end_ms": 33.04774475097656
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 33.04841613769531,
+          "end_ms": 41.38719940185547
+        }
+      ],
+      "child_query_exact": true,
+      "producer_KV_exact": true,
+      "producer_KV_owned": true,
+      "producer_retained_entry_storage_bytes": 10197504,
+      "producer_KV_bytes": 4976640,
+      "memory_scope": "Explicit entry storages only; graph intermediates and allocator/pool overhead excluded.",
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/racing/producer_query_skip_upper_witness.pt",
+      "raw_sha256": "0dd309938ee5eef4f3046f550fd117fd633590e2c1bbe528f63bab5dafa311b6",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "671e3b3338a21dc99abb2f11991a3885430dd34564d341ab8587556b912414b7"
+        },
+        "producer_k": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "288f174f9d74967d362d8047d3b2a51fa8af7962ddd4598c810948046597d8ec"
+        },
+        "producer_v": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "451413ec4892d2db0c2194384ae6df7a30d792a3d36a9b8a87e8d0b1a007e546"
+        }
+      }
+    }
+  ],
+  "warmups": [
+    {
+      "mode": "wavefront_full",
+      "exact": true
+    },
+    {
+      "mode": "query_full",
+      "exact": true
+    },
+    {
+      "mode": "query_skip_upper",
+      "exact": true
+    },
+    {
+      "mode": "producer_query_full",
+      "exact": true
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "exact": true
+    }
+  ],
+  "event_witnesses": [
+    {
+      "mode": "producer_query_full",
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ],
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.1213760375976562,
+          "end_ms": 9.010560035705566
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.0164155960083,
+          "end_ms": 24.4135684967041
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.012224197387695,
+          "end_ms": 22.7475528717041
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.41427230834961,
+          "end_ms": 32.745121002197266
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.74787139892578,
+          "end_ms": 22.968704223632812
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.7454719543457,
+          "end_ms": 32.861568450927734
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 32.863616943359375,
+          "end_ms": 40.02035140991211
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 40.02268981933594,
+          "end_ms": 48.3639030456543
+        }
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ],
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.9966719746589661,
+          "end_ms": 8.882111549377441
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.890144348144531,
+          "end_ms": 24.266687393188477
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.886848449707031,
+          "end_ms": 22.7706241607666
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.267391204833984,
+          "end_ms": 32.59823989868164
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.77097511291504,
+          "end_ms": 23.11280059814453
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.59859085083008,
+          "end_ms": 32.71468734741211
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 32.715423583984375,
+          "end_ms": 41.05209732055664
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "mode": "query_skip_upper",
+      "repeat": 0,
+      "wall_ms": 41.192679,
+      "gpu_event_ms": 41.18998336791992,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 0,
+      "wall_ms": 41.304463,
+      "gpu_event_ms": 41.301856994628906,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 0,
+      "wall_ms": 47.318381,
+      "gpu_event_ms": 47.31545639038086,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 0,
+      "wall_ms": 48.278693,
+      "gpu_event_ms": 48.2757453918457,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 0,
+      "wall_ms": 48.210404,
+      "gpu_event_ms": 48.207489013671875,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 1,
+      "wall_ms": 41.224887,
+      "gpu_event_ms": 41.22166442871094,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 1,
+      "wall_ms": 48.380909,
+      "gpu_event_ms": 48.37839889526367,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 1,
+      "wall_ms": 48.339711,
+      "gpu_event_ms": 48.33715057373047,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_skip_upper",
+      "repeat": 1,
+      "wall_ms": 41.012562,
+      "gpu_event_ms": 41.009952545166016,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 1,
+      "wall_ms": 47.289563,
+      "gpu_event_ms": 47.28668975830078,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_skip_upper",
+      "repeat": 2,
+      "wall_ms": 41.011971,
+      "gpu_event_ms": 41.00908660888672,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 2,
+      "wall_ms": 41.127361,
+      "gpu_event_ms": 41.125152587890625,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 2,
+      "wall_ms": 48.301056,
+      "gpu_event_ms": 48.29801559448242,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 2,
+      "wall_ms": 48.217937,
+      "gpu_event_ms": 48.2151985168457,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 2,
+      "wall_ms": 47.285855,
+      "gpu_event_ms": 47.28246307373047,
+      "peak_allocated": 12456623616,
+      "peak_reserved": 13608419328,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    }
+  ],
+  "phase": "done",
+  "mode": null,
+  "repeat": null
+}

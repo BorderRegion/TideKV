@@ -1,0 +1,42 @@
+{
+  "status": "passed_CPU_import_and_declared_dependency_checks",
+  "source_sha256": "91035149ac0ec751b90fe5604592c92ab80bae92ca0bcaa2072e2900a85230f4",
+  "implementation_sha256": "798f050a4a2c91dca18aa8265bf6e47b7d868ac4e8d8f581f64ce56794fa0698",
+  "original_prefix_AST": {
+    "prefix_statements": 9,
+    "original_statements": 22,
+    "normalized_query_ready_after_scratch_KV_writes": true,
+    "original_arithmetic_AST_unchanged": true
+  },
+  "declared_event_orders": [
+    {
+      "full": false,
+      "topological_order": [
+        "A0",
+        "A1",
+        "B0",
+        "B1",
+        "producer",
+        "query",
+        "decision",
+        "B2"
+      ]
+    },
+    {
+      "full": true,
+      "topological_order": [
+        "A0",
+        "A1",
+        "B0",
+        "B1",
+        "producer",
+        "query",
+        "decision",
+        "A2",
+        "B2"
+      ]
+    }
+  ],
+  "CUDA_initialized": false,
+  "native_KV_exactness_and_actual_event_order": "pending_GPU"
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "matrix_producer_boundary63_protocol/v1",
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T18:14:38.233198+00:00",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episode_index": 8,
+  "modes": [
+    "wavefront_full",
+    "query_full",
+    "query_skip_upper",
+    "producer_query_full",
+    "producer_query_skip_upper"
+  ],
+  "measured_repeats": 3,
+  "randomization_seed": 2026111603,
+  "research_source_sha256": {
+    "analyze_matrix_producer_boundary_63.py": "452266bb934573bac5aad15b77d9570fc28e1b3bed0e38a17a1679a8d73443e1",
+    "check_matrix_producer_boundary_63.py": "91035149ac0ec751b90fe5604592c92ab80bae92ca0bcaa2072e2900a85230f4",
+    "encoder_fork.py": "188a1404ecf6540c5cf23d422bd058f845df6911a26f430bed9d5cd19badf06f",
+    "group_graphs.py": "00cca2ff6ae9469552d041b6632218f299bf66a7b559fdf5ab83b91c9938147c",
+    "kv_adaptive_context_lean.py": "f0fe9a1390de827719a7f1b3ffc870404273d0ea5e04b138741bf0f585a09375",
+    "kv_adaptive_refresh.py": "421cf57609254d64be02b0cce54b24c8a5f568b2fa7a1fd5bf235a6e04c85f7d",
+    "kv_checkpoint_cost_replay.py": "004e0f3505a75bc41a019c2dec2c19598717c4b93fdf263d16937454571222c7",
+    "kv_early_host_pipeline.py": "6556d9c384e3b037f40b9cfe34f9a92d431b4f1b36a2055467790ae97d7591a9",
+    "kv_lag_observer_v3.py": "e63e6e9008e4d2a195b79b4c219c8e02982a85d5d0db3413550ab416afd4e59f",
+    "kv_policy_v3_collect.py": "162b654ba9c6e6a34830f70fd458309780f1a692abc4a627cf6139eff96d50bf",
+    "kv_policy_v3_common.py": "e3349136fdb4584edde7ef4b616bff5aa6e4c209d6990c5ed608935df6ae6af3",
+    "kv_policy_v3_runtime.py": "fec873269ecb001804b64a627a483ae436435a15bd53474530fcd71480087a82",
+    "kv_policy_v3_suite.py": "da60cd3b601c24327ccc4ec692a8fb48ed36ae79c81bda849c3e071d3a36628a",
+    "kv_spec_signal_suite.py": "bb33816c1de810ad5477f1e4cca9f034c227b956803d5be603bc322cd818faab",
+    "kv_stage_observer.py": "62673feeee4f086c4ad48223e02fd12573fd0dffd9fd76d5e7d32d8588906713",
+    "kv_stage_v2_suite.py": "8ba06260973ec807ae63ca75b639c02fc8008f68ad8dba710fbbb656259d3c95",
+    "launch_facts.py": "8a214e1531312a2e6f5c58f7c1280717ea8930fe7d8da7d2acb39634999b5e56",
+    "long_state_stress.py": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "matrix_producer_boundary_63.py": "798f050a4a2c91dca18aa8265bf6e47b7d868ac4e8d8f581f64ce56794fa0698",
+    "online_wavefront.py": "cdfd080ede06e21adb686d72495caa79c57335f25b60e6bdcd038f30fea04660",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "probe_matrix_producer_boundary_63.py": "92fec7222512dcff93cb1a2c99349ed6ef1e8881066529f3d9311a87c1fbcb88",
+    "rob_async_journal.py": "92013a96d1c7da5916aa355aee1602581c4828d61dd5a02296828d6a99967c15",
+    "rob_dit_headroom_suite_02.py": "2456463724fe8d27de9384fadfbe4f58ce8fe205fc74ee729e7d80a794404eea",
+    "rob_dit_headroom_suite_03.py": "f30b7399dc103a9040926f0f79d3e1dcd23283b2db97c51c1a60fe65fc5b7a2b",
+    "rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12",
+    "rob_multistep_policy_journal.py": "8902b67c746dfbf1ce372e11def72f6897967577c19dd59f4b006987185e3933",
+    "rob_policy_journal.py": "04d180323e8d5c5d9aad599559283f856b0b842200852af7419fe73aa8c1c853",
+    "rob_pool_publish_v3.py": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+    "rob_publish_pipeline.py": "ed7aa3b14962a3eb5dc4a98e7429a65a5b0420ccc8eab4f40c97997d0097d363",
+    "rob_signal_pipeline.py": "b0085b686e0dbc56cf1b6b62c13e96fee1a138e5d673a8d0dd2ded103cb70ed6",
+    "run_matrix_producer_boundary_63.py": "55b790e6e49ad19e741542aa6abdd9a1bc7e45728bb9ab3cdbdd68aaf45364b5",
+    "spec_signal_contract.py": "71b6f5431bf624daac2d067537120b6d309bdebca5772a78782357c23a7946c4",
+    "spec_signal_observer.py": "8f875d078c04614cb9fa63ed7ec29dc89c45b7b551af44f70e02418a6693ac8e",
+    "static_refinement_cache.py": "aa65f63593e3a7853590c868015687b8dd744b42a4c5de3b24d8375af8cde3ca",
+    "wavefront.py": "3018d7b2ef563f42b95c8569459251d59624d9fae34dfcfd6f496f1edd267b20"
+  },
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "matrix_game/inference/rtx5090_sage/causal_model.py": "e5f1c90d8d82a17529987ef65f8cdda2175f0f51079a713339289cfcb6a0e7a5",
+    "matrix_game/inference/rtx5080/model.py": "bd5a01d774d1630896abc7193b3fdc0e26c4656852bd9680adbb3339e48c48d5",
+    "matrix_game/inference/rtx5080/linears.py": "6581d7dcd590852933639cf8a95e000e5ffb6ec21447342c0ff78e589556d11a",
+    "matrix_game/inference/rtx5080/text_attention.py": "14f2765b014ce1e17597432dea240f44c64c0649ab805c842f8f06dbb2e9fdf9",
+    "matrix_game/inference/rtx5080/self_attention.py": "d1a7ad3bd2a47d34e4b459d56c4c35cb113c86aac3eb1cfcd2473ce3957a9986",
+    "matrix_game/inference/rtx5090/kernels.py": "cf03eb03931971a7cd7365ee945328ece39dc47c8d993c1b394330d258fa63b3"
+  },
+  "capture_sha256": {
+    "ancient-egypt": "f2ff7c24893cc1628b2196912dc51c621606f057a0d43617849e5c6f51b5adb9",
+    "racing": "69d9cc53253dd6d69555e4ad49c6d8c7025bdc57d56796f851a743f23c7de0a5"
+  },
+  "CPU_checks_sha256": "db04a1db06068b654dec63377ba02ef77707764785c320b0901cb3e508da9c49",
+  "question": "Can the first omitted layer actual clean K/V be obtained from retained parent activation before the maintenance decision, exactly and with remaining complete-pair omission opportunity?",
+  "implementation": "Original qualified9-statement QKV prefix at layer20 on retained clean-parent state, owned scratch and separate graph pool. Original3runtime hooks inherited unchanged. Producer runs onAstream afterA0..19; child query runs onBstream. Decision event waits for both; fullAupper then precedesBupper, or fixed skip proceeds directly.",
+  "correctness": [
+    "Independent original fullAclean supplies actual tailK/V20 before nativeBfirstdenoise. NativeABmust match frozen capturefullreference.",
+    "Producer scratch K/V must equal those native clean writes bitwise; child earlyquery must equal original observed query.",
+    "Allfullpairs match capturedfullreference and allskippairs match separately executed serialpartialreference, also checked against59R1.",
+    "Scratch storage must not alias formalKV or childqueryentry; timedcaptures forbidden.",
+    "Two separate warm event witnesses per scene must satisfy every actual writer/consumer/decision edge; spans are not utilization."
+  ],
+  "controls": "Strong ordinary fullwavefront; existing query-only full/skip paths; producer+query full/skip paths. Same parent/child, actualinputs, graph residency, restore procedure and arithmetic.",
+  "timing": "Each timed pair includes both preparations, prefixes, probes, dependency waits, upper path and GPUdrain. Complete CPUrestore/history rebuild, reference hashing, subsequent child denoise, codec and any future score excluded.",
+  "resources": {
+    "GPU_workers": 2,
+    "sequential": true,
+    "timed_pairs": 30,
+    "total_pairs_including_references_qualifications_warmups_events": 58,
+    "prefix_initialization_blocks": 64,
+    "raw_witness_budget_bytes": 134217728,
+    "remote_free_bytes": 355299049472,
+    "model_download_bytes": 0,
+    "media_or_tensor_transfer_bytes": 0
+  },
+  "memory_scope": "Report K/V logical bytes and explicit retainedentry unique storages, plus same-residency timed allocatorpeaks. Neither is isolated deployment total increment.",
+  "advance_gate": "Require allnativeK/V,continuation and event checks. Require fixed producer+queryskip to retain positive saving relative to strongfullwavefront in every technical pair. Then freeze actual-change information test before use; qualification alone is no selector/Q benefit.",
+  "stops": [
+    "Stop at first qualification failure and preserve original results; distinct correction required.",
+    "Stop this workpoint if extra producer cost exhausts fixed omission opportunity.",
+    "No61score/threshold retuning or longvideo regeneration in this experiment."
+  ],
+  "exclusions": [
+    "No action prediction",
+    "No quality/acceptance selection",
+    "No end-to-endFPS or native-deadline result",
+    "No nativeSageattention-delta qualification",
+    "No claim that producer work is free"
+  ]
+}

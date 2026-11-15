@@ -1,0 +1,746 @@
+{
+  "status": "completed_producer_boundary63",
+  "pid": 1938141,
+  "qualifications": [
+    {
+      "mode": "wavefront_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.5885119438171387,
+          "end_ms": 9.498559951782227
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.506879806518555,
+          "end_ms": 25.59334373474121
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.503264427185059,
+          "end_ms": 23.722976684570312
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 25.593887329101562,
+          "end_ms": 39.29142379760742
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 23.72332763671875,
+          "end_ms": 52.61433410644531
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 52.616127014160156,
+          "end_ms": 74.79084777832031
+        }
+      ]
+    },
+    {
+      "mode": "query_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.9722880125045776,
+          "end_ms": 8.872960090637207
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.878239631652832,
+          "end_ms": 24.183488845825195
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.873727798461914,
+          "end_ms": 22.777536392211914
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.184223175048828,
+          "end_ms": 32.50553512573242
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.505889892578125,
+          "end_ms": 33.41075134277344
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 33.41279983520508,
+          "end_ms": 40.57670211791992
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 40.57875061035156,
+          "end_ms": 48.90796661376953
+        }
+      ],
+      "child_query_exact": true,
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/ancient-egypt/query_full_witness.pt",
+      "raw_sha256": "0e4a8483480ecfd5df457919aa883abb29fa551a6f65507de9d5f391afc891a8",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        }
+      }
+    },
+    {
+      "mode": "query_skip_upper",
+      "reference": "partial",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.2134720087051392,
+          "end_ms": 9.09382438659668
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.098527908325195,
+          "end_ms": 24.394432067871094
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.095040321350098,
+          "end_ms": 22.83692741394043
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.395103454589844,
+          "end_ms": 32.70457458496094
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.70492935180664,
+          "end_ms": 32.82223892211914
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 32.82281494140625,
+          "end_ms": 41.150142669677734
+        }
+      ],
+      "child_query_exact": true,
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/ancient-egypt/query_skip_upper_witness.pt",
+      "raw_sha256": "99702d9ef33cc6ea9c9218d83511af629f4a7d83fed1ae0a4f99e247ea662aed",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        }
+      }
+    },
+    {
+      "mode": "producer_query_full",
+      "reference": "full",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.9593600034713745,
+          "end_ms": 8.842623710632324
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.851167678833008,
+          "end_ms": 24.25315284729004
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.847711563110352,
+          "end_ms": 22.985088348388672
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.253503799438477,
+          "end_ms": 32.57484817504883
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.985408782958984,
+          "end_ms": 33.43315124511719
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 33.330528259277344,
+          "end_ms": 33.5333137512207
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 33.5371208190918,
+          "end_ms": 40.69619369506836
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 40.698238372802734,
+          "end_ms": 49.033599853515625
+        }
+      ],
+      "child_query_exact": true,
+      "producer_KV_exact": true,
+      "producer_KV_owned": true,
+      "producer_retained_entry_storage_bytes": 10197504,
+      "producer_KV_bytes": 4976640,
+      "memory_scope": "Explicit entry storages only; graph intermediates and allocator/pool overhead excluded.",
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/ancient-egypt/producer_query_full_witness.pt",
+      "raw_sha256": "5faefa9e833081153e4bae8a72610d212874567e4a1d71efce834149851098c6",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "producer_k": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "62d71e25cf3f50bbdad5d6de560b5c1f2defcebbf4d817935a7158f6aace1df7"
+        },
+        "producer_v": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "c0f5746e9f55bfd923e556f48ab7f257e1407aa889aa0e0396586acea21cf080"
+        }
+      }
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "reference": "partial",
+      "exact": true,
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.2773120403289795,
+          "end_ms": 9.159903526306152
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 9.16534423828125,
+          "end_ms": 24.51785659790039
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 9.161055564880371,
+          "end_ms": 22.843616485595703
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.518592834472656,
+          "end_ms": 32.8388786315918
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.843936920166016,
+          "end_ms": 23.066848754882812
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.83980941772461,
+          "end_ms": 32.95561599731445
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 32.956321716308594,
+          "end_ms": 41.297119140625
+        }
+      ],
+      "child_query_exact": true,
+      "producer_KV_exact": true,
+      "producer_KV_owned": true,
+      "producer_retained_entry_storage_bytes": 10197504,
+      "producer_KV_bytes": 4976640,
+      "memory_scope": "Explicit entry storages only; graph intermediates and allocator/pool overhead excluded.",
+      "raw_path": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63/ancient-egypt/producer_query_skip_upper_witness.pt",
+      "raw_sha256": "0e3a1f2e3b06f22b3e9689040805939aa6b5ec9b73821b9187efca9c6dd4a962",
+      "raw_digests": {
+        "early_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "actual_query": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "9af4c16606d309624aed33b8ff2c7cab802f6293b352c19a1a4f5122b1d19d68"
+        },
+        "producer_k": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "62d71e25cf3f50bbdad5d6de560b5c1f2defcebbf4d817935a7158f6aace1df7"
+        },
+        "producer_v": {
+          "shape": [
+            1,
+            405,
+            24,
+            128
+          ],
+          "dtype": "torch.bfloat16",
+          "sha256": "c0f5746e9f55bfd923e556f48ab7f257e1407aa889aa0e0396586acea21cf080"
+        }
+      }
+    }
+  ],
+  "warmups": [
+    {
+      "mode": "wavefront_full",
+      "exact": true
+    },
+    {
+      "mode": "query_full",
+      "exact": true
+    },
+    {
+      "mode": "query_skip_upper",
+      "exact": true
+    },
+    {
+      "mode": "producer_query_full",
+      "exact": true
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "exact": true
+    }
+  ],
+  "event_witnesses": [
+    {
+      "mode": "producer_query_full",
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ],
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.98089599609375,
+          "end_ms": 8.873567581176758
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.878399848937988,
+          "end_ms": 24.2827205657959
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.875264167785645,
+          "end_ms": 22.62076759338379
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.283424377441406,
+          "end_ms": 32.608158111572266
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.621408462524414,
+          "end_ms": 22.8439998626709
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.60847854614258,
+          "end_ms": 32.72457504272461
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 32.72662353515625,
+          "end_ms": 39.887454986572266
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 39.889793395996094,
+          "end_ms": 48.235103607177734
+        }
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ],
+      "events": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 0.9643200039863586,
+          "end_ms": 8.853376388549805
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.861056327819824,
+          "end_ms": 24.299392700195312
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.857728004455566,
+          "end_ms": 22.832063674926758
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 24.303007125854492,
+          "end_ms": 32.62278366088867
+        },
+        {
+          "role": "producer",
+          "group": 20,
+          "begin_ms": 22.832416534423828,
+          "end_ms": 23.180543899536133
+        },
+        {
+          "role": "query",
+          "group": 20,
+          "begin_ms": 32.62313461303711,
+          "end_ms": 32.739200592041016
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 32.73990249633789,
+          "end_ms": 41.07865524291992
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "mode": "query_skip_upper",
+      "repeat": 0,
+      "wall_ms": 41.013537,
+      "gpu_event_ms": 41.01081466674805,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 0,
+      "wall_ms": 41.157813,
+      "gpu_event_ms": 41.15478515625,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 0,
+      "wall_ms": 47.194374,
+      "gpu_event_ms": 47.19136047363281,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 0,
+      "wall_ms": 48.317161,
+      "gpu_event_ms": 48.31315231323242,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 0,
+      "wall_ms": 48.159319,
+      "gpu_event_ms": 48.15654373168945,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 1,
+      "wall_ms": 41.103439,
+      "gpu_event_ms": 41.10111999511719,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 1,
+      "wall_ms": 48.141686,
+      "gpu_event_ms": 48.13945770263672,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 1,
+      "wall_ms": 48.151283,
+      "gpu_event_ms": 48.14876937866211,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_skip_upper",
+      "repeat": 1,
+      "wall_ms": 40.961016,
+      "gpu_event_ms": 40.9587516784668,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 1,
+      "wall_ms": 47.220234,
+      "gpu_event_ms": 47.21782302856445,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_skip_upper",
+      "repeat": 2,
+      "wall_ms": 40.992527,
+      "gpu_event_ms": 40.990047454833984,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_skip_upper",
+      "repeat": 2,
+      "wall_ms": 41.028556,
+      "gpu_event_ms": 41.02531051635742,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "producer_query_full",
+      "repeat": 2,
+      "wall_ms": 48.21169,
+      "gpu_event_ms": 48.208831787109375,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "query_full",
+      "repeat": 2,
+      "wall_ms": 48.144581,
+      "gpu_event_ms": 48.141632080078125,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "mode": "wavefront_full",
+      "repeat": 2,
+      "wall_ms": 47.30217,
+      "gpu_event_ms": 47.29827117919922,
+      "peak_allocated": 12454274560,
+      "peak_reserved": 13610516480,
+      "exact": true,
+      "captures": [
+        8,
+        1,
+        1
+      ]
+    }
+  ],
+  "phase": "done",
+  "mode": null,
+  "repeat": null
+}
