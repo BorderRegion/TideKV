@@ -1,0 +1,108 @@
+{
+  "status": "received_user_verbal_review",
+  "recorded_utc": "2026-11-15T02:07:19.639838+00:00",
+  "package_id": "4e10cdf147d2d8db882f9f5dd6b478913fabf295345342ae024b7f135c656359",
+  "user_message_verbatim": "可以，都是满分，我很难分辨哪个更好哪个更不好，都是可以接受的",
+  "source": "User chat feedback immediately following review21 ac6 delivery",
+  "formal_browser_export_received": false,
+  "raw_export_created_by_assistant": false,
+  "source_raw": "Waypoint_Review_21_Verbal_01_raw.txt",
+  "raw_sha256": "09716ec0bb2f6000d9cb3fe85aa65eafc99a8f0a42dd6d811713da1da3112ae5",
+  "identity": "Waypoint_Review_21_Verbal_01_identity.json",
+  "cases": [
+    {
+      "id": "case01",
+      "episode": 466,
+      "preference": "similar",
+      "preference_text": "难以区分优劣",
+      "sides": {
+        "A": {
+          "arm": "native_P4",
+          "video_sha256": "75e9b3c2be9a07bf8fd808d3e7e822d565738daa1642ce96855bcc9c68c43d9b",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        },
+        "B": {
+          "arm": "atomic_P4",
+          "video_sha256": "9977ca100a11f22814ac477fc311e7357f781a9cdfdcd8b63aa65f9727eefa89",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        },
+        "C": {
+          "arm": "progressive_P4",
+          "video_sha256": "15f3797d4ac5ed2c0d6c9f6beca3e84f2bf86eb6840222fc205b1ed1bf32b3c0",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        }
+      }
+    },
+    {
+      "id": "case02",
+      "episode": 467,
+      "preference": "similar",
+      "preference_text": "难以区分优劣",
+      "sides": {
+        "A": {
+          "arm": "progressive_P4",
+          "video_sha256": "e12d7c823d54971c02ec29215aeb382bea12955b640eae2e2c94a1c24480c083",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        },
+        "B": {
+          "arm": "native_P4",
+          "video_sha256": "2cdfcd071e8d1f4d1ce4607fa27ecc30fd0fb1e0a6a4b26270c5eee8efad904e",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        },
+        "C": {
+          "arm": "atomic_P4",
+          "video_sha256": "ffac45608c14514451c1def2400fc393639bba16409c2b82f08443be3ff09061",
+          "scores": {
+            "visual": 5,
+            "temporal": 5,
+            "response": 5
+          },
+          "accept": "yes",
+          "score_provenance": "Transcribed from the user global statement, not separate browser selections"
+        }
+      }
+    }
+  ],
+  "weights_specified_by_user": null,
+  "q_formula": "sum(w*(score-1)/4)/sum(w), nonnegative finite weights and positive sum",
+  "derived_Q_for_any_valid_weights": 1.0,
+  "batch_policy": "Review21 within-batch only. Do not pool with review04 or relabel cost22/workpoint23. Future JSON for this review is not an independent review.",
+  "independent_units": {
+    "reviewers": 1,
+    "trajectories": 2,
+    "initial_scenes": 1,
+    "unique_clips": 6,
+    "ordinal_axis_entries": 18
+  },
+  "coverage_note": "All scores transcribed from one global statement. No per-frame response latency or calibrated acceptance probability supplied."
+}

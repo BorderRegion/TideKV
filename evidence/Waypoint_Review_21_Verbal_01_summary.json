@@ -1,0 +1,108 @@
+{
+  "status": "accepted_review21_quality_evidence_integrated",
+  "recorded_utc": "2026-11-15T02:07:19.639838+00:00",
+  "receipt": "Waypoint_Review_21_Verbal_01_receipt.json",
+  "per_arm": {
+    "native_P4": {
+      "clips": 2,
+      "visual": 5,
+      "temporal": 5,
+      "response": 5,
+      "accepted": 2
+    },
+    "atomic_P4": {
+      "clips": 2,
+      "visual": 5,
+      "temporal": 5,
+      "response": 5,
+      "accepted": 2
+    },
+    "progressive_P4": {
+      "clips": 2,
+      "visual": 5,
+      "temporal": 5,
+      "response": 5,
+      "accepted": 2
+    }
+  },
+  "no_clear_preference_cases": 2,
+  "normalized_Q_any_valid_weights": 1.0,
+  "positive_conclusion": "In this batch the reviewer accepts all continuous trajectories and sees no clear quality preference; progressive partial visibility has no reported perceptible quality penalty.",
+  "storage_comparison": {
+    "baseline": "atomic_P4",
+    "candidate": "progressive_P4",
+    "private_owned_MiB": {
+      "baseline": 63.39699363708496,
+      "candidate": 39.39699363708496
+    },
+    "reduction_MiB": 24,
+    "reduction_percent": 37.85668471503176,
+    "scope": "Task-private ownership, not whole GPU memory"
+  },
+  "separate_cost22_measurement": {
+    "native_P4": {
+      "offline_fps_gain_percent": [
+        -0.7911964434609398,
+        -0.24716584739803427
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.8269672812500062,
+        -0.2577168125000071
+      ],
+      "host_gap_p95_reduction_percent": [
+        13.254509939083192,
+        13.357488029657583
+      ],
+      "host_gap_max_reduction_percent": [
+        13.28224007274661,
+        13.42362033263581
+      ]
+    },
+    "atomic_P4": {
+      "offline_fps_gain_percent": [
+        -0.36962188950505626,
+        0.27315242818166663
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.386332890624999,
+        0.28481270312499873
+      ],
+      "host_gap_p95_reduction_percent": [
+        -0.08183932803849103,
+        0.00857463229279043
+      ],
+      "host_gap_max_reduction_percent": [
+        -0.11401062406988238,
+        0.11670404021584257
+      ]
+    },
+    "private_progressive_P4": {
+      "offline_fps_gain_percent": [
+        -0.3986133125006064,
+        -0.028661890330183848
+      ],
+      "mean_complete_block_ms_saved": [
+        -0.4166350468750011,
+        -0.029845359375002545
+      ],
+      "host_gap_p95_reduction_percent": [
+        14.390242761326844,
+        14.456123509889828
+      ],
+      "host_gap_max_reduction_percent": [
+        14.391504592548564,
+        14.516866543125529
+      ]
+    }
+  },
+  "quality_performance_link": "Same policy in separately audited runs; review21 ROB RGB differs from cost22 RGB after an exact prefix. No direct frame-level rating of timed cost22 outputs is assigned.",
+  "not_established": [
+    "Universal perceptual equivalence or quality superiority",
+    "Calibrated Q confidence or learned KV lifetime",
+    "FPS increase or native60 application advantage"
+  ],
+  "next_decision": "Accept review21 evidence; no repeat labels needed for these clips. Stop same-work scheduling optimization at its measured near-mean tail bound; require a concrete exposed cost/consumer deadline before a new GPU comparison. All-positive ordinal labels cannot train or validate a value gate.",
+  "new_GPU_runs": 0,
+  "new_media_transfers": 0,
+  "new_model_downloads": 0
+}

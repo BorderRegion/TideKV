@@ -21,7 +21,7 @@
 | progressive20 | 64块资格通过，同可见语义24块对比精确一致；对原子ROB私有持有量减少24MiB/37.857%；8个短后继数值更接近nativeP4 | 全部24层校正相同，差异来自发布时机；无新Q/FPS，原始1.014GB留5080 | reports/Waypoint_Progressive_Qualification_20；reports/Waypoint_Progressive_Attribution_20 |
 
 | continuation21 | 2216块连续对照完成；486个同可见语义块精确一致；两条轨迹的私有持有量均比原子ROB减少24MiB/37.857% | 连续数值距离方向混合；9.364GB原始数据留5080；本轮诊断不测FPS | reports/Waypoint_Continuation_21；runs/waypoint_continuation_21 |
-| review21 | 两组三路盲评、六条972帧视频、完整输入提示、可调Q及独立接受性；归档完整性和表单检查通过 | 83,159,808字节，未传输，等待本批反馈；各批独立 | review_packages/Waypoint_Continuation_Review_21.zip；reports/Waypoint_Continuation_Review_21 |
+| review21 | 两组三路、六段视频，用户口头反馈18分项均5/5、全部可接受、难分优劣；源视频/映射哈希核对通过 | 本批独立；同策略质量证据，不给计时22输出补逐帧评分；83,159,808字节已IPv6交付ac6 | reports/Waypoint_Review_21_Verbal_01；evidence/Waypoint_Review_21_Verbal_01_conclusion.txt |
 | cost22 | 16窗口/1024计时块：对普通P4尾间隔−13.3%，吞吐−0.25%至−0.79%；同输出调度尾间隔−14.4% | 相对旧原子ROB无稳定速度增益；完整复核通过；2.517GB原始数据留远端 | reports/Waypoint_Cost_22；runs/waypoint_cost_22 |
 | cost_bridge22 | 384对已有块核验，普通跨批精确，分组RGB平均差1.760/1.568（满量程255） | 无新GPU；不把数值差异直接当Q或已隔离的原因 | reports/Waypoint_Cost_Bridge_22 |
 | workpoint23 | 750计时块，原生60平均57.99/58.16ms，各87次维护拖延接入 | 普通两相位播放均零稳定重复/丢帧；9.295GB原始留远端；不追加ROB/新Q包 | reports/Waypoint_Workpoint_23 |
@@ -42,3 +42,5 @@ minWM审计25：11份功能源码哈希、30层双KV容量计算，真实generat
 
 
 review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip`，源/目的SHA256一致，83,159,808字节。见 `evidence/Waypoint_Review_21_AC6_Delivery_01.json`；尚未收到本批质量反馈。
+
+最新反馈更新：此前历史记录中的review21待评状态已解除，见Waypoint_Review_21_Verbal_01_receipt.json。完整研究未结束；NEXT_DESIGN.json已更新为27，无新GPU协议被选中。
