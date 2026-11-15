@@ -1,0 +1,82 @@
+{
+  "schema": "maintenance_value_reasoning62/v1",
+  "status": "CPU_mathematical_and_source_boundary_audit_complete",
+  "created_utc": "2026-11-15T17:35:49.487833+00:00",
+  "source_sha256": "bc9864a80f42714e1cb9ea641cc9233d0410c65072ff6e9cfbab460c3ed2adf9",
+  "source_files_sha256": {
+    "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "/home/ws/work/kv_video_exp/research/matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "/home/ws/work/kv_video_exp/research/matrix_consumer_value_61.py": "5eea9433b6c9882efe33e79988dd7efbe7f05b7917737e46f82cfef525816bac"
+  },
+  "mathematical_model": "Exact softmax attention for one query/head, not quantized Sage arithmetic or a model-Q bound.",
+  "exact_identity": "a=softmax(qK^T/sqrt(d)), a_prime=softmax(qK_prime^T/sqrt(d)); y_prime-y=a_prime*(V_prime-V)+(a_prime-a)*V.",
+  "first_order_identity": "delta_y approximately sum_parent a_i*delta_v_i + sum_parent a_i*(v_i-y)*(q*delta_k_i/sqrt(d)); only a small-perturbation interpretation.",
+  "fixed_keys_bound": "Only if delta_K=0: norm(delta_y)<=old_parent_attention_mass*max_parent norm(delta_v). Attention mass alone does not provide this bound when K changes.",
+  "counterexample": {
+    "parent_old_key": 0,
+    "parent_new_key": 2,
+    "other_key": 1,
+    "parent_value": 1,
+    "other_value": 0,
+    "cases": [
+      {
+        "query": -5.0,
+        "old_parent_attention_mass": 0.9933071490757153,
+        "new_parent_attention_mass": 0.006692850924284856,
+        "old_output": 0.9933071490757153,
+        "new_output": 0.006692850924284856,
+        "absolute_output_change": 0.9866142981514304,
+        "value_change_term": 0.0,
+        "attention_routing_change_term": -0.9866142981514304
+      },
+      {
+        "query": 0.0,
+        "old_parent_attention_mass": 0.5,
+        "new_parent_attention_mass": 0.5,
+        "old_output": 0.5,
+        "new_output": 0.5,
+        "absolute_output_change": 0.0,
+        "value_change_term": 0.0,
+        "attention_routing_change_term": 0.0
+      },
+      {
+        "query": 5.0,
+        "old_parent_attention_mass": 0.006692850924284856,
+        "new_parent_attention_mass": 0.9933071490757153,
+        "old_output": 0.006692850924284856,
+        "new_output": 0.9933071490757153,
+        "absolute_output_change": 0.9866142981514304,
+        "value_change_term": 0.0,
+        "attention_routing_change_term": 0.9866142981514304
+      }
+    ],
+    "lowest_old_attention_query": 5.0,
+    "lowest_output_change_query": 0.0,
+    "conclusion": "At one fixed parent, a query with very low old-parent attention can have very large update effect. Relative affinity is not a sufficient maintenance-value statistic."
+  },
+  "effect_on61": "The frozen61score remains a legitimate empirical correlation screen, not a guarantee. Do not change its protocol, threshold or completed observations based on this audit. No61numerical outputs were read here.",
+  "boundary_candidate": {
+    "status": "source_grounded_not_GPU_qualified_or_costed",
+    "available_parent_state": "A clean activation/e0/rotations after complete layers0..19, already retained at the59query decision cut.",
+    "additional_work": "Run only layer20 original modulation, bound QKV projection and qk normalization/rotation into owned scratch. This computes clean K/V for layer20 without executing layer20 attention/FFN or layers21..29.",
+    "retained_raw_KV_bytes": 4976640,
+    "extra_memory_scope": "Only two BF16K/V tensors, not total scratch, graph pools, query storage or deployment-memory increment.",
+    "potential_information": "Actual first omitted layer producer change, paired with actual child query; separates maintenance magnitude from old-cache affinity.",
+    "excluded_claims": [
+      "Not a free feature",
+      "Not the full upper10layer KV delta",
+      "Not native Sage attention equivalence",
+      "Not a quality gate or measured speedup"
+    ],
+    "required_qualification": [
+      "Preserve the original three runtime hooks and prove scratch K/V equal native layer20clean writes.",
+      "Measure the incremental producer-prefix and score cost against the remaining omission budget.",
+      "Any attention-output comparison must account for actual child placement, sink rotation, parent move and Sage quantization/normalization.",
+      "A change in first omitted layer attention is still a local predictor; complete downstream Q/acceptability remains separate."
+    ]
+  },
+  "decision": "Await61audit and compare its discrimination with its oracle opportunity. Keep the boundary candidate as a mechanistic alternative, not an automatic additional GPU experiment.",
+  "new_GPU_runs": 0,
+  "model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0
+}

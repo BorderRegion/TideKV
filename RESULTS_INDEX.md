@@ -118,3 +118,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | consumer_counterfactual60_preparation | 旧快照/输入/去噪日程的CPU覆盖审查 | 确认需要完整原生前缀；提前信号不得使用尚未执行维护的KV差异；0新GPU运行 | evidence/Matrix_Consumer_Counterfactual_60_preparation.json；TideKV_Reflection_06.txt |
 
 | consumer_value61_running | 固定父状态、实际后继query关注度与简单控制 | GPU回放进行中；无信息价值/Q/FPS结果 | sources/Matrix_Consumer_Value_61_protocol.json；evidence/TideKV_Consumer_Value_61_plan.txt |
+
+| attention_value62 | 同父query关注度不足的数学反例、producer前缀源码切口 | CPU审查完成；0新GPU；候选尚无精确性/成本/Q结果，等待61 | evidence/TideKV_Attention_Value_62_analysis.json；TideKV_Attention_Value_62_reasoning.txt |
