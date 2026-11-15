@@ -1,0 +1,130 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T07:40:15.048230+00:00",
+  "question": "At which grouped-maintenance boundary do separateprocesses diverge with frozen common source/model/state, and are actual operator inputs identical?",
+  "sources": {
+    "waypoint_complete_p8_32.py": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "check_waypoint_complete_p8_32.py": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "probe_waypoint_value_choice_29_r1.py": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3",
+    "waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "probe_waypoint_group_attribution_36.py": "7074a5d3c3523a28bee4087d6541d0c947b97c9504dedf0c1f4a3c1b6d5eede9"
+  },
+  "parent_states": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "48ca5aa645bea475e19cf95c4962e9f20736aad1338d4950e51d66e81994c491"
+    }
+  ],
+  "metadata_sha256": {
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent.json": "bb12fef1c0119a579c7f399f85f21d7ea140d482d2bd6fe6a7b3bfd8d1a56614",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent.json": "4a7b0a04036fcabab362c458e269d552871fe67fc581839b12b8de02dcb7d061",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/runtime.json": "5fa32fbc8626fe358af8f017adfdc2550888bd72e79af1a9b51a50d2e37b2a61",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_native_P8.json": "248e1d66dbe525af7e880829f860047cf1cae226bc578130ee8bb0d1760cb686",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_private_progressive_P8.json": "e1d890e5fc77d33bb1d8f720e62f44c717199f2f01ba1945d3b796ae28f2d5a0",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_progressive_P8.json": "5a2a8f5ce861267cfc91a67769f49ca6b8ca0d87cb595131a3b13d04a268c0be",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_native_P8.json": "0b616012520ecd28c1cbd11b225e3aff3034023f094172d99c1e7c34993102f8",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_private_progressive_P8.json": "65674d39ba6480fc7a51d588dd49c3601c91cf2b11d0071bde45b8c21ad18a47",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_progressive_P8.json": "a3687b8b1c159bd8a6c6a530b5ae8441184b89c81d27f088a06bb14bedc583de",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Review_32_Verbal_01_summary.json": "3a065647b296ef9703517b8bfbc040ffd3e37e3644b72090377e9a0effecee96",
+    "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33/run6.json": "35bfe98ec9e87fc83b5bc734406a0b43953404fa06bf53db843a78bab30a0675",
+    "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33/run8.json": "e220b6d047103ad10e5917b8c5f7f46413f8f7dfb45237071d53397fff301570",
+    "/home/ws/work/kv_video_exp/reports/Waypoint_Group_Provenance_36/summary.json": "8a421c474e4f765bb3a115dff7b69d965edbb753bb532eca3aed7fed0e55ba28"
+  },
+  "controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "quality_basis": {
+    "package_id": "9fc99b359293f99aa376d5cecb07e12149deff12eb5a337a418de978968fa2bc",
+    "summary_path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_32_Verbal_01_summary.json",
+    "summary_sha256": "3a065647b296ef9703517b8bfbc040ffd3e37e3644b72090377e9a0effecee96",
+    "matched_acceptance_band": "borderline",
+    "numeric_Q": null,
+    "scope": "All4clips explicitly marginally acceptable; not5/5 or fully accepted. Reviewed configuration evidence, timed output identity checked separately."
+  },
+  "timed_indices": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171
+  ],
+  "windows": [
+    {
+      "ordinal": 0,
+      "arm": "native_P8",
+      "traced": false
+    },
+    {
+      "ordinal": 1,
+      "arm": "progressive_P8",
+      "traced": false
+    },
+    {
+      "ordinal": 2,
+      "arm": "progressive_P8",
+      "traced": true
+    },
+    {
+      "ordinal": 3,
+      "arm": "progressive_P8",
+      "traced": true
+    }
+  ],
+  "budget": {
+    "warm_blocks_per_process": 57,
+    "prefix_blocks_per_process": 3,
+    "diagnostic_blocks_per_process": 32,
+    "total_generated_blocks_per_process": 92,
+    "processes": 2,
+    "total_generated_blocks": 184,
+    "raw_files_per_process": 1,
+    "raw_file_byte_limit": 268435456
+  },
+  "fixed": {
+    "engine": "ExistingBF16fourstep1024x512",
+    "constructor_seed": 464,
+    "prefix": "Normal160 andsame provisional161..163 prefix",
+    "work": "Onecomplete refresh4groups per164..171window",
+    "pending_parent_capacity": 1,
+    "task_lifetime_blocks": 4
+  },
+  "timing_contract": null,
+  "checks": [
+    "Common frozen source/runtime/initial modelparameter fingerprints",
+    "Sameprocess observed vsunobserved progressive output/finalstate exact",
+    "Repeated grouptraces withinprocess exact",
+    "Peroperator prepare/segment input, full6layercachebuffer and output hashes",
+    "Save onlysmallgroupinput/output/tail tensors, not fullcache",
+    "Capture actual loaded compiledPython source catalog afterwarmup andfreeze sourcecopies",
+    "Zero newgraphs; alltasksdrained; crossprocess difference is measured outcome"
+  ],
+  "interpretation": "Two shortprocesses for causal source/state/operator attribution; no speed or quality claim.",
+  "stop": "Preserve invalid windows, stop on reference/repeat/lifecycle/newgraphfailure. No expansion to grids to obtain positive numbers.",
+  "network": "No downloads, media or raw transfer; all outputs5080",
+  "performance_trial": false,
+  "total_generated_blocks": 184,
+  "scope": "No upstream model or operator edit. Python wrappers call original compiledprepare/segment and record before/after; validate observer doesnotchange output withinprocess."
+}

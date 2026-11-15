@@ -1,0 +1,372 @@
+{
+  "status": "completed_existing_group_provenance36",
+  "roots": [
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+    "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+    "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1"
+  ],
+  "common_source_files": 35,
+  "source_disagreements": [],
+  "common_sources": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/__init__.py",
+      "sha256": "1aeb0b53082c6f6c9e1e6c44705de9ae1abc1a93a71b9b76008675501bdff5fb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae.py",
+      "sha256": "0e8affd3ee1e06b854a168bd1d09ca24aca08fdb3328b490f30a33cf470afa4e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae_nn.py",
+      "sha256": "2e9da3cbef71db0ed9df330cc015dfafd9ed472ade548d96d3a6197c2f0cce45"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/__init__.py",
+      "sha256": "52294836fbf58982de7bc055bb67ed130a636f5bbb0f878316a6aa79db8f07fb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py",
+      "sha256": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/base_model.py",
+      "sha256": "a5d01e8b2551fa79b54dd1724d5ad24b224b1cd9c6bf45a266c9bdfcf9d63261"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/nn.py",
+      "sha256": "f10e0482ed7dd713df45bdc280925b9ce05930bed832673c7a0d320daa042477"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/world_model.py",
+      "sha256": "f5945cdb91ca5d0671bab7804a50b50bf1e9b2ef7d19103b0c9c7b97b033905a"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/patch_model.py",
+      "sha256": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/quantize.py",
+      "sha256": "314ee81a85f0e5f37e26f5b20b6bc0d60aeee2be5cd90965fa16ec7130d2f24f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/world_engine.py",
+      "sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/taehv.py",
+      "sha256": "9abeedb3a6ce4904cce5160d54b89809d36c2a4560eaddaf9dad7f7eacb9b2ab"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_lingbot_continuous_control_01.py",
+      "sha256": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/analyze_waypoint_consumer_deferral_19.py",
+      "sha256": "48de297226e1b2de25945d8e8b052098129213daa9960b2eb4e7ff6ae36abff4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/check_waypoint_complete_p8_32.py",
+      "sha256": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/check_waypoint_continuation_driver_21.py",
+      "sha256": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/check_waypoint_value_choice_29.py",
+      "sha256": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/launch_waypoint_consumer_deferral_19.py",
+      "sha256": "ac5d708c40c3910bfb0862b7d1ed122514264a7ea5cefe234e6c9abd56b73756"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/lingbot_continuous_control_01.py",
+      "sha256": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_confirmation_08.py",
+      "sha256": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_consumer_deferral_19.py",
+      "sha256": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_masked_live_04.py",
+      "sha256": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_official_g0_01.py",
+      "sha256": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_progressive_20.py",
+      "sha256": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_value_choice_29_r1.py",
+      "sha256": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_complete_p8_32.py",
+      "sha256": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_continuation_driver_21.py",
+      "sha256": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py",
+      "sha256": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_progressive_pool_20.py",
+      "sha256": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_02.py",
+      "sha256": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_08.py",
+      "sha256": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_value_choice_29.py",
+      "sha256": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py",
+      "sha256": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/dit/config.yaml",
+      "sha256": "5f335e4a0e12aa0c99691214ff509fac69449087ae12c5d2073272de96815feb"
+    }
+  ],
+  "runtime_records": [
+    {
+      "root": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+      "sha256": "9df185aa5ea357f75a68525c5091c96b8dafc77ba43ef0a505cb36e6023674a3",
+      "runtime": {
+        "torch_version": "2.12.1+cu130",
+        "gpu": "NVIDIA GeForce RTX 5080",
+        "cached_noise_table_sha256": "ef5b99cc4e53d3886fe78689f7e472d3622a8d66a05c80b6b773ade7a76c50a1",
+        "cached_cond_sha256": [
+          "f6eb1765cc8e2d98c3a04df0339e5dbfe28028e09ed662ca18ff1180ec69bf9e",
+          "f1d6e538890b11447cc722cf66d3fce7324b5e5c978e12e8a943b556201aa4f6",
+          "43287c2968ad6ae202405b4cdfc3e2febe4fdc436770ccfbae34b39c041421e3",
+          "195fef19ee69383b1a6209b4b0f6e8d7d6717a36bb17f50e621e7312a0d42a08",
+          "080bec5c1e308630b83260c9e414f20e8b4fc89e676bc69609bcf9ae6e9def68",
+          "c40a469405d105339bdf30f9cd28397872dadf17881cbc154966ee32a88e4eeb",
+          "6e114820ca33711d2b06387f42f649a163c62d6c8f12715d4d9afcea98d4f13c",
+          "cef98d513c73ce0d63104fe86131d02b0ee7a75c79e226669f3cf9e634b5cb32",
+          "dd03367341b054b84d5b9e06fa03f82cac81af13334ee8e223e81e8df1a0d822",
+          "836a457d3876c0017d1d9af1fdb6bad7b804d46dc722d7bac01b46e82ce4505f",
+          "48023180d5b0f75c9770142b521ba1874a80ce127b9b59810421a807f43497dd",
+          "700387676763d70bd233a97ebd73c06af8690ea48bf65c0d8c4aa3f77e290428",
+          "54444ebe57d4fa5c55b227ae716fb9abcafa228e66df5e6c6b849e5e1dba1d72",
+          "0aba9f4084b7da1ee6830938ce1059c87887372763e0b2a3c00cc44bc33e5cf1",
+          "2ab5833dc71a535ca67c868411db641ec94cb3cd9b910b75499cac5441fefecb",
+          "1bda50fa369b8201068c2f833059f571509f07e5367f5b095bc1ba7f0e0199b3",
+          "2c043e580d97337aad65dba27290be98be6bdd28bdfa873de221763f75f37857",
+          "9ce626c60dd99d7d9a844bafffc370dab6f26b1ed663bccf7ef7f6a0f0beb30f",
+          "761dca9b20ab0954ab31bda433470abc9a7078cecc0054ff9e393628081ded08",
+          "307421e54b066da4230903e8c63a0bf932217c87516078e2052fe2c73299b97c",
+          "204d47c8a12f0784d60c7e595c0181b3ccdd97391ce3d9ac9a59b4a81ce652ab",
+          "65624ea021e92b1ba5ac190d6dfc83e8934e5d45df872ab1c9d65bb86e16e1e8",
+          "1a7151e363ac386fb080ea2291e3480b9fd11af1a6c6d186cef99058e88f8a13",
+          "e399e1af1bf42671e0cf703925f41ebd9c1d39bf41fc88bab409854e9b2aaf6c"
+        ]
+      }
+    },
+    {
+      "root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+      "sha256": "9df185aa5ea357f75a68525c5091c96b8dafc77ba43ef0a505cb36e6023674a3",
+      "runtime": {
+        "torch_version": "2.12.1+cu130",
+        "gpu": "NVIDIA GeForce RTX 5080",
+        "cached_noise_table_sha256": "ef5b99cc4e53d3886fe78689f7e472d3622a8d66a05c80b6b773ade7a76c50a1",
+        "cached_cond_sha256": [
+          "f6eb1765cc8e2d98c3a04df0339e5dbfe28028e09ed662ca18ff1180ec69bf9e",
+          "f1d6e538890b11447cc722cf66d3fce7324b5e5c978e12e8a943b556201aa4f6",
+          "43287c2968ad6ae202405b4cdfc3e2febe4fdc436770ccfbae34b39c041421e3",
+          "195fef19ee69383b1a6209b4b0f6e8d7d6717a36bb17f50e621e7312a0d42a08",
+          "080bec5c1e308630b83260c9e414f20e8b4fc89e676bc69609bcf9ae6e9def68",
+          "c40a469405d105339bdf30f9cd28397872dadf17881cbc154966ee32a88e4eeb",
+          "6e114820ca33711d2b06387f42f649a163c62d6c8f12715d4d9afcea98d4f13c",
+          "cef98d513c73ce0d63104fe86131d02b0ee7a75c79e226669f3cf9e634b5cb32",
+          "dd03367341b054b84d5b9e06fa03f82cac81af13334ee8e223e81e8df1a0d822",
+          "836a457d3876c0017d1d9af1fdb6bad7b804d46dc722d7bac01b46e82ce4505f",
+          "48023180d5b0f75c9770142b521ba1874a80ce127b9b59810421a807f43497dd",
+          "700387676763d70bd233a97ebd73c06af8690ea48bf65c0d8c4aa3f77e290428",
+          "54444ebe57d4fa5c55b227ae716fb9abcafa228e66df5e6c6b849e5e1dba1d72",
+          "0aba9f4084b7da1ee6830938ce1059c87887372763e0b2a3c00cc44bc33e5cf1",
+          "2ab5833dc71a535ca67c868411db641ec94cb3cd9b910b75499cac5441fefecb",
+          "1bda50fa369b8201068c2f833059f571509f07e5367f5b095bc1ba7f0e0199b3",
+          "2c043e580d97337aad65dba27290be98be6bdd28bdfa873de221763f75f37857",
+          "9ce626c60dd99d7d9a844bafffc370dab6f26b1ed663bccf7ef7f6a0f0beb30f",
+          "761dca9b20ab0954ab31bda433470abc9a7078cecc0054ff9e393628081ded08",
+          "307421e54b066da4230903e8c63a0bf932217c87516078e2052fe2c73299b97c",
+          "204d47c8a12f0784d60c7e595c0181b3ccdd97391ce3d9ac9a59b4a81ce652ab",
+          "65624ea021e92b1ba5ac190d6dfc83e8934e5d45df872ab1c9d65bb86e16e1e8",
+          "1a7151e363ac386fb080ea2291e3480b9fd11af1a6c6d186cef99058e88f8a13",
+          "e399e1af1bf42671e0cf703925f41ebd9c1d39bf41fc88bab409854e9b2aaf6c"
+        ]
+      }
+    },
+    {
+      "root": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1",
+      "sha256": "9df185aa5ea357f75a68525c5091c96b8dafc77ba43ef0a505cb36e6023674a3",
+      "runtime": {
+        "torch_version": "2.12.1+cu130",
+        "gpu": "NVIDIA GeForce RTX 5080",
+        "cached_noise_table_sha256": "ef5b99cc4e53d3886fe78689f7e472d3622a8d66a05c80b6b773ade7a76c50a1",
+        "cached_cond_sha256": [
+          "f6eb1765cc8e2d98c3a04df0339e5dbfe28028e09ed662ca18ff1180ec69bf9e",
+          "f1d6e538890b11447cc722cf66d3fce7324b5e5c978e12e8a943b556201aa4f6",
+          "43287c2968ad6ae202405b4cdfc3e2febe4fdc436770ccfbae34b39c041421e3",
+          "195fef19ee69383b1a6209b4b0f6e8d7d6717a36bb17f50e621e7312a0d42a08",
+          "080bec5c1e308630b83260c9e414f20e8b4fc89e676bc69609bcf9ae6e9def68",
+          "c40a469405d105339bdf30f9cd28397872dadf17881cbc154966ee32a88e4eeb",
+          "6e114820ca33711d2b06387f42f649a163c62d6c8f12715d4d9afcea98d4f13c",
+          "cef98d513c73ce0d63104fe86131d02b0ee7a75c79e226669f3cf9e634b5cb32",
+          "dd03367341b054b84d5b9e06fa03f82cac81af13334ee8e223e81e8df1a0d822",
+          "836a457d3876c0017d1d9af1fdb6bad7b804d46dc722d7bac01b46e82ce4505f",
+          "48023180d5b0f75c9770142b521ba1874a80ce127b9b59810421a807f43497dd",
+          "700387676763d70bd233a97ebd73c06af8690ea48bf65c0d8c4aa3f77e290428",
+          "54444ebe57d4fa5c55b227ae716fb9abcafa228e66df5e6c6b849e5e1dba1d72",
+          "0aba9f4084b7da1ee6830938ce1059c87887372763e0b2a3c00cc44bc33e5cf1",
+          "2ab5833dc71a535ca67c868411db641ec94cb3cd9b910b75499cac5441fefecb",
+          "1bda50fa369b8201068c2f833059f571509f07e5367f5b095bc1ba7f0e0199b3",
+          "2c043e580d97337aad65dba27290be98be6bdd28bdfa873de221763f75f37857",
+          "9ce626c60dd99d7d9a844bafffc370dab6f26b1ed663bccf7ef7f6a0f0beb30f",
+          "761dca9b20ab0954ab31bda433470abc9a7078cecc0054ff9e393628081ded08",
+          "307421e54b066da4230903e8c63a0bf932217c87516078e2052fe2c73299b97c",
+          "204d47c8a12f0784d60c7e595c0181b3ccdd97391ce3d9ac9a59b4a81ce652ab",
+          "65624ea021e92b1ba5ac190d6dfc83e8934e5d45df872ab1c9d65bb86e16e1e8",
+          "1a7151e363ac386fb080ea2291e3480b9fd11af1a6c6d186cef99058e88f8a13",
+          "e399e1af1bf42671e0cf703925f41ebd9c1d39bf41fc88bab409854e9b2aaf6c"
+        ]
+      }
+    }
+  ],
+  "selected_launch_environment_equal": true,
+  "inspected_source": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/world_engine.py",
+      "sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6",
+      "excerpts": [
+        {
+          "line": 19,
+          "text": "COMPILE_OPTIONS = {"
+        },
+        {
+          "line": 20,
+          "text": "    \"max_autotune\": True,"
+        },
+        {
+          "line": 21,
+          "text": "    \"coordinate_descent_tuning\": True,"
+        },
+        {
+          "line": 22,
+          "text": "    \"triton.cudagraphs\": True,"
+        },
+        {
+          "line": 184,
+          "text": "    @torch.compile(fullgraph=True, dynamic=False, options=COMPILE_OPTIONS)"
+        },
+        {
+          "line": 194,
+          "text": "    @torch.compile(fullgraph=True, dynamic=False, options=COMPILE_OPTIONS)"
+        }
+      ]
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae.py",
+      "sha256": "0e8affd3ee1e06b854a168bd1d09ca24aca08fdb3328b490f30a33cf470afa4e",
+      "excerpts": [
+        {
+          "line": 7,
+          "text": "    _ENCODE_SIZES = {(720, 1280): (512, 1024), (360, 640): (256, 512)}"
+        },
+        {
+          "line": 8,
+          "text": "    _DECODE_SIZES = {v: k for k, v in _ENCODE_SIZES.items()}"
+        },
+        {
+          "line": 22,
+          "text": "        self._img_size = None if height is None else self._DECODE_SIZES[(height * scale, width * scale)]"
+        },
+        {
+          "line": 65,
+          "text": "            rgb = self._resize(rgb, self._ENCODE_SIZES[self._img_size or img.shape[1:3]])"
+        },
+        {
+          "line": 91,
+          "text": "            decoded = self._resize(decoded, self._img_size or self._DECODE_SIZES[decoded.shape[-2:]])"
+        }
+      ]
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+      "excerpts": [
+        {
+          "line": 39,
+          "text": "    full_kv_num_blocks = full_bm.sum(dim=-1, dtype=torch.int32)[None, None].contiguous()"
+        },
+        {
+          "line": 40,
+          "text": "    full_kv_indices = full_bm.argsort(dim=-1, descending=True, stable=True).to(torch.int32)[None, None].contiguous()"
+        },
+        {
+          "line": 49,
+          "text": "        full_kv_num_blocks,"
+        },
+        {
+          "line": 64,
+          "text": "    def __init__(self, B, H, L, Dh, dtype, tokens_per_frame: int, pinned_dilation: int = 1):"
+        },
+        {
+          "line": 70,
+          "text": "        self.pinned_dilation = pinned_dilation"
+        },
+        {
+          "line": 71,
+          "text": "        self.num_buckets = (L // self.tpf) // self.pinned_dilation"
+        },
+        {
+          "line": 72,
+          "text": "        assert (L // self.tpf) % pinned_dilation == 0 and L % self.tpf == 0"
+        },
+        {
+          "line": 118,
+          "text": "        bucket = (frame_idx + (self.pinned_dilation - 1)) // self.pinned_dilation"
+        },
+        {
+          "line": 119,
+          "text": "        slot = bucket % self.num_buckets"
+        },
+        {
+          "line": 129,
+          "text": "        write_step = (frame_idx.remainder(self.pinned_dilation) == 0)"
+        },
+        {
+          "line": 165,
+          "text": "                config.global_pinned_dilation if ((layer_idx - off) % period == 0) else 1,"
+        }
+      ]
+    }
+  ],
+  "old_process_loaded_compiled_module_catalog_available": false,
+  "conclusion": "Common frozen source and recorded runtime/initial cached embeddings match. Source enables autotuning and CUDA graphs, but this is not causal attribution. Old runs lack per-process loaded compiled-module catalogs and group-input/output fingerprints. One bounded paired-process diagnostic can fill that gap.",
+  "new_GPU_generation_blocks": 0,
+  "new_media_transfer_bytes": 0
+}

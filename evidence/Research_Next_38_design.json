@@ -1,0 +1,47 @@
+{
+  "status": "group36_completed_divergence_localized_inside_second_group_next_kernel_replay",
+  "decision_document": "Research_Reflection_38.txt",
+  "current_GPU_job": null,
+  "current_external_dependency": null,
+  "full_goal_complete": false,
+  "next_action": "Use saved36operator inputs to prepare a bounded kernel-only attribution probe for the first layer of segmentstart6. Inspect frozen compiled argument mapping before GPU use; record actual Triton launcher configs and postload parameter/conditioning fingerprints. Do not regenerate longtrajectories or ask forreview32 again.",
+  "established": [
+    "35common frozen sources/runtime/launch configuration match in32/33/35",
+    "Two36processes share parameter fingerprints, recordedruntime/backendflags andprefix",
+    "Observer vsplain progressive andobserverrepeats exact withinbothprocesses",
+    "Prepare andsegmentstart0 exact acrossprocesses",
+    "Segmentstart6 enters with identical explicit inputs/fullsixlayerKVbuffers; xandtails divergeaftercall",
+    "150loaded compiledPython source files exact acrossprocesses",
+    "FirstlayerK53of524288andV55of524288elements differ; latergroups amplify",
+    "Autotune cache snapshot is afterprocesses; actualA/Blauncherchoice notcaptured"
+  ],
+  "minimal_next_probe": {
+    "implemented": false,
+    "protocol_frozen": false,
+    "GPU_launched": false,
+    "input": "Existinggroup36 raw before segment6 fromreplicaA; preserve shapes/strides/currentposition, no futureaction input",
+    "candidate_path": "Frozen firstlayer normalization, QKVprojection and K normalization/rope kernels; recover parameter mapping fromcompiledcall andofficialmodel source",
+    "new_model_generated_blocks": 0,
+    "entry_checks": [
+      "Verify raw andcompiled source hashes against36manifest",
+      "Confirm firstlayerindex and exact parameter/buffer mapping; do not guess fromAOTID alone",
+      "Capture modelcachedconditioning and parameter fingerprints plus actualruntime launcher configurations",
+      "Establish that kernelreplay reproduces savedK output before attributing any difference"
+    ],
+    "counterfactual_gate": "Only if directly observed config/output differences justify it, pin the observed config and replay sameinputs; count all overhead separately if laterusedforperformance.",
+    "stop": "No broadconfiggrid. Ifexactmapping/reference reproductionfails, retainfailure andstopthisreplay. Ifboundedprobe cannotattribute cause, preserveunknown anddesignsameprocess quality/performance capture insteadofendlessdeterminismtests.",
+    "claim_scope": "Numerical execution attribution only, no newFPS/Q or realtimeclaim"
+  },
+  "resource_constraints": {
+    "heavy_storage_and_compute": "5080",
+    "new_downloads": 0,
+    "planned_media_transfer_bytes": 0,
+    "necessary_large_transfer": "IPv6first",
+    "reuse_existing_states_and_weights": true
+  },
+  "later_open_questions": [
+    "Natural native60 workpoint with adequateaveragecapacity and actualordinary-baseline deadline deficit",
+    "Internal speculation/verification information beyond bestsimplefixedpolicy",
+    "Independent scenes/longcontinuations and causalactionresponse at a named endpoint"
+  ]
+}

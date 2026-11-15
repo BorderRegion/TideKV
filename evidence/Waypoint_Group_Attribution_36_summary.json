@@ -1,0 +1,464 @@
+{
+  "status": "completed_paired_group36_CPU_audit",
+  "total_generated_blocks": 184,
+  "sameprocess_observer_output_exact": true,
+  "sameprocess_group_repeat_exact": true,
+  "parameter_fingerprints_equal": true,
+  "runtime_and_backendflags_equal": true,
+  "common_prefix": true,
+  "crossprocess_output": {
+    "native_P8": {
+      "rgb_sha256": [],
+      "latent_sha256": [],
+      "noise_sha256": []
+    },
+    "progressive_P8": {
+      "rgb_sha256": [
+        170,
+        171
+      ],
+      "latent_sha256": [
+        170,
+        171
+      ],
+      "noise_sha256": []
+    }
+  },
+  "group_stages": [
+    {
+      "ordinal": 0,
+      "kind": "prepare",
+      "start": null,
+      "difference_paths": {
+        "before": [],
+        "after": []
+      },
+      "tensor_differences": []
+    },
+    {
+      "ordinal": 1,
+      "kind": "segment",
+      "start": 0,
+      "difference_paths": {
+        "before": [],
+        "after": [],
+        "cache_before": [],
+        "frozen_before": [],
+        "tails": [],
+        "masks_after": []
+      },
+      "tensor_differences": []
+    },
+    {
+      "ordinal": 2,
+      "kind": "segment",
+      "start": 6,
+      "difference_paths": {
+        "before": [],
+        "after": [
+          "[0].sha256"
+        ],
+        "cache_before": [],
+        "frozen_before": [],
+        "tails": [
+          ".6.sha256",
+          ".7.sha256",
+          ".8.sha256",
+          ".9.sha256",
+          ".10.sha256",
+          ".11.sha256"
+        ],
+        "masks_after": []
+      },
+      "tensor_differences": [
+        {
+          "path": ".after[0]",
+          "shape": [
+            1,
+            512,
+            2048
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.02847916296832409,
+          "max_absolute": 8.0,
+          "relative_L2": 0.0036111236572827997
+        },
+        {
+          "path": ".tails.6",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 2.2232416796441612e-07,
+          "max_absolute": 0.015625,
+          "relative_L2": 3.267507433310374e-05
+        },
+        {
+          "path": ".tails.7",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.0007587799935322437,
+          "max_absolute": 0.046875,
+          "relative_L2": 0.001978675234138818
+        },
+        {
+          "path": ".tails.8",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.0041838255617534514,
+          "max_absolute": 0.125,
+          "relative_L2": 0.004576824528121297
+        },
+        {
+          "path": ".tails.9",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.007360652805541434,
+          "max_absolute": 0.1875,
+          "relative_L2": 0.0069810626806239015
+        },
+        {
+          "path": ".tails.10",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.01014427658511785,
+          "max_absolute": 0.1875,
+          "relative_L2": 0.008032131491324309
+        },
+        {
+          "path": ".tails.11",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.010958597517394253,
+          "max_absolute": 0.306640625,
+          "relative_L2": 0.013510776105354396
+        }
+      ]
+    },
+    {
+      "ordinal": 3,
+      "kind": "segment",
+      "start": 12,
+      "difference_paths": {
+        "before": [
+          ".x.sha256"
+        ],
+        "after": [
+          "[0].sha256"
+        ],
+        "cache_before": [
+          ".12.kv.sha256",
+          ".13.kv.sha256",
+          ".14.kv.sha256",
+          ".15.kv.sha256",
+          ".16.kv.sha256",
+          ".17.kv.sha256"
+        ],
+        "frozen_before": [],
+        "tails": [
+          ".12.sha256",
+          ".13.sha256",
+          ".14.sha256",
+          ".15.sha256",
+          ".16.sha256",
+          ".17.sha256"
+        ],
+        "masks_after": []
+      },
+      "tensor_differences": [
+        {
+          "path": ".before.x",
+          "shape": [
+            1,
+            512,
+            2048
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.02847916296832409,
+          "max_absolute": 8.0,
+          "relative_L2": 0.0036111236572827997
+        },
+        {
+          "path": ".after[0]",
+          "shape": [
+            1,
+            512,
+            2048
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.047901026362524135,
+          "max_absolute": 16.0,
+          "relative_L2": 0.004331068731129191
+        },
+        {
+          "path": ".tails.12",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.014375859985857886,
+          "max_absolute": 0.28125,
+          "relative_L2": 0.014083658581889095
+        },
+        {
+          "path": ".tails.13",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.015027259597168552,
+          "max_absolute": 0.28125,
+          "relative_L2": 0.015627127949380017
+        },
+        {
+          "path": ".tails.14",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.016512014398760044,
+          "max_absolute": 0.3125,
+          "relative_L2": 0.01512987602726431
+        },
+        {
+          "path": ".tails.15",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.015080796630876137,
+          "max_absolute": 0.359375,
+          "relative_L2": 0.018171366564618558
+        },
+        {
+          "path": ".tails.16",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.02068299927000883,
+          "max_absolute": 0.46875,
+          "relative_L2": 0.018645766820187634
+        },
+        {
+          "path": ".tails.17",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.017082271048128206,
+          "max_absolute": 0.328125,
+          "relative_L2": 0.01675529972441255
+        }
+      ]
+    },
+    {
+      "ordinal": 4,
+      "kind": "segment",
+      "start": 18,
+      "difference_paths": {
+        "before": [
+          ".x.sha256"
+        ],
+        "after": [
+          "[0].sha256"
+        ],
+        "cache_before": [
+          ".18.kv.sha256",
+          ".19.kv.sha256",
+          ".20.kv.sha256",
+          ".21.kv.sha256",
+          ".22.kv.sha256",
+          ".23.kv.sha256"
+        ],
+        "frozen_before": [],
+        "tails": [
+          ".18.sha256",
+          ".19.sha256",
+          ".20.sha256",
+          ".21.sha256",
+          ".22.sha256",
+          ".23.sha256"
+        ],
+        "masks_after": []
+      },
+      "tensor_differences": [
+        {
+          "path": ".before.x",
+          "shape": [
+            1,
+            512,
+            2048
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.047901026362524135,
+          "max_absolute": 16.0,
+          "relative_L2": 0.004331068731129191
+        },
+        {
+          "path": ".after[0]",
+          "shape": [
+            1,
+            512,
+            2048
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.15464460445946315,
+          "max_absolute": 21.0,
+          "relative_L2": 0.005271949570970604
+        },
+        {
+          "path": ".tails.18",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.015674753427955324,
+          "max_absolute": 0.3359375,
+          "relative_L2": 0.017391381147488876
+        },
+        {
+          "path": ".tails.19",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.017887031173195567,
+          "max_absolute": 0.375,
+          "relative_L2": 0.016178754959196948
+        },
+        {
+          "path": ".tails.20",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.02667495852834012,
+          "max_absolute": 2.4453125,
+          "relative_L2": 0.024721717711344862
+        },
+        {
+          "path": ".tails.21",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.0279470886976938,
+          "max_absolute": 7.53125,
+          "relative_L2": 0.036909288429563
+        },
+        {
+          "path": ".tails.22",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.034247417217288856,
+          "max_absolute": 20.44140625,
+          "relative_L2": 0.08663977026948705
+        },
+        {
+          "path": ".tails.23",
+          "shape": [
+            2,
+            1,
+            16,
+            512,
+            64
+          ],
+          "dtype": "torch.bfloat16",
+          "MAE": 0.04235074267631145,
+          "max_absolute": 14.3125,
+          "relative_L2": 0.05141310133280179
+        }
+      ]
+    }
+  ],
+  "compiled_sources": {
+    "common_count": 150,
+    "only_a": [],
+    "only_b": []
+  },
+  "CUDA_initialized": false,
+  "performance_trial": false,
+  "human_quality_inferred": false,
+  "interpretation": "First differing boundary distinguishes differing true inputs from differing compiled-operation outputs. Source-code identity/difference alone is not proof of numerical rootcause; inspect implicated modules before attribution."
+}

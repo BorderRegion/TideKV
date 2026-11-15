@@ -70,3 +70,6 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | costP8_33 | P95约121→105ms，FPS−0.095%至−0.402%；相同发布参考exact | 主机交付收益，非60FPS播放；当前私有张量降17.924% | reports/Waypoint_Cost_P8_33 |
 | bridge34 | native32/33exact；渐进57/64块不同，CPU量化已有raw | 无自动质量转移，无新GPU/媒体 | reports/Waypoint_Cost_Bridge_34 |
 | collection35r1 | 同进程两采集方式/重复exact；六16块窗口，156总块 | 跨进程差异未归因；失败35和修订留存 | reports/Waypoint_Collection_35_r1 |
+
+| group_provenance36 | 35共有冻结源、记录runtime/启动配置一致 | 旧记录无每进程编译/算子输入指纹 | reports/Waypoint_Group_Provenance_36 |
+| group_attribution36 | 两进程184块；首次差异在segment6内部；输入/KV相同，150编译源相同 | 实际launcher未录，调优原因仍是假说；无新FPS/Q；原始组张量留5080 | reports/Waypoint_Group_Attribution_36 |

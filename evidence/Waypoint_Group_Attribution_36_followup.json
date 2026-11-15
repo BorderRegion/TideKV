@@ -1,0 +1,136 @@
+{
+  "status": "completed_group36_first_layer_CPU_followup",
+  "checked_utc": "2026-11-15T07:53:38.476014+00:00",
+  "first_layer_index_zero_based": 6,
+  "first_layer_KV": [
+    {
+      "kind": "K",
+      "elements": 524288,
+      "changed_elements": 53,
+      "changed_fraction": 0.0001010894775390625,
+      "MAE": 1.9460277655980462e-07,
+      "max_absolute": 0.015625,
+      "same_sign_each_element": true,
+      "integer_encoding_distance_histogram": {
+        "1": 41,
+        "2": 6,
+        "4": 2,
+        "5": 1,
+        "6": 1,
+        "17": 1,
+        "43": 1
+      }
+    },
+    {
+      "kind": "V",
+      "elements": 524288,
+      "changed_elements": 55,
+      "changed_fraction": 0.0001049041748046875,
+      "MAE": 2.500455593690276e-07,
+      "max_absolute": 0.015625,
+      "same_sign_each_element": true,
+      "integer_encoding_distance_histogram": {
+        "1": 45,
+        "2": 5,
+        "4": 4,
+        "15": 1
+      }
+    }
+  ],
+  "saved_input_strides": {
+    "x": {
+      "a": [
+        1048576,
+        2048,
+        1
+      ],
+      "b": [
+        1048576,
+        2048,
+        1
+      ]
+    },
+    "v": {
+      "a": [
+        524288,
+        64,
+        1024,
+        1
+      ],
+      "b": [
+        524288,
+        64,
+        1024,
+        1
+      ]
+    },
+    "cond": {
+      "a": [
+        2048,
+        2048,
+        1
+      ],
+      "b": [
+        2048,
+        2048,
+        1
+      ]
+    }
+  },
+  "inspected_compiled_module": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/compiled_sources/246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7.py",
+    "sha256": "246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7"
+  },
+  "autotune_implementation": {
+    "path": "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_inductor/runtime/autotune_cache.py",
+    "sha256": "1150462ffe6eca2ddeab627fface0d600d964cf1ca5a87823fa10ca4ff48b6a0"
+  },
+  "current_autotune_cache": [
+    {
+      "kernel_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/uu/cuudmncg47ivyzlkculbgpojvednnhwvmycuacfgqm7xzzp5bq7q.py",
+      "cache_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/uu/0e42db1be21b26027419ffe5e55f05c6e999c5ab7349a3e0d1b0648d410d96d4.best_config",
+      "exists": true,
+      "sha256": "a9c906f6b014f0041773a7dca308280dfbf102bb4e9c07cc407fed419a3023c4",
+      "mtime_utc": "2026-11-15T07:42:42.998460+00:00",
+      "content": {
+        "XBLOCK": 1,
+        "R0_BLOCK": 2048,
+        "num_warps": 4,
+        "num_stages": 1,
+        "configs_hash": "f82728d4a89eb2e6f78e173d74d019de5341cf04ee680acca7ce068cbe37b8e9",
+        "found_by_coordesc": true,
+        "time_taken_ms": 76,
+        "triton_cache_hash": null
+      }
+    },
+    {
+      "kernel_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/hb/chbocuzscis2rbo5fbb2qom7otyotetbasvp3ojgfmkq5qgmnozo.py",
+      "cache_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/hb/2b34c4428161be7ec4678b6fa970ea24dbcc9f7a6b68f2cb036664ed78999c0e.best_config",
+      "exists": false,
+      "sha256": null,
+      "mtime_utc": null,
+      "content": null
+    },
+    {
+      "kernel_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/m4/cm4hwmqyy6umofwgg67duixvl4adxs6q2rawrvszc67qcbhc36fj.py",
+      "cache_path": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01/m4/2c57eec47808a3ad02bec2458f01cbe27d34f79161582d420b4c77434e806824.best_config",
+      "exists": true,
+      "sha256": "eca0574031c934f8078c44fc1cf2885375b67de9129a9a88368cd68b6bc3b84f",
+      "mtime_utc": "2026-11-15T07:42:43.141933+00:00",
+      "content": {
+        "XBLOCK": 8,
+        "num_warps": 4,
+        "num_stages": 1,
+        "configs_hash": "b14aec259222f7b44b1dad3167d12a680f5f588c0b65f17b7babaec5bb8b1c62",
+        "found_by_coordesc": true,
+        "time_taken_ms": 143,
+        "triton_cache_hash": null
+      }
+    }
+  ],
+  "cache_snapshot_scope": "Observed only after both processes exited; cannot reconstruct actual A runtime configuration from this snapshot.",
+  "interpretation": "Earliest divergence is sparse in layer6 KV and then amplifies. Identical compiledPython source does not capture selected Triton launch configurations. Cache timestamps show some entries rewritten during B; actual per-process launcher configs were not recorded, so autotune causality remains a hypothesis.",
+  "CUDA_initialized": false,
+  "new_generation_blocks": 0,
+  "new_media_transfer_bytes": 0
+}
