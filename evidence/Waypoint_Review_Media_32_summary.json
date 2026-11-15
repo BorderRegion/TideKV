@@ -1,0 +1,50 @@
+{
+  "status": "completed_review32_media_cadence_audit",
+  "package_id": "9fc99b359293f99aa376d5cecb07e12149deff12eb5a337a418de978968fa2bc",
+  "rows": [
+    {
+      "case": "case01",
+      "side": "A",
+      "video_sha256": "08700e2062c501b33aa1e49ee5ef750760477de456c1c98635820733510b23e1",
+      "frame_count": 876,
+      "PTS_gap_min_seconds": 0.01666599999999896,
+      "PTS_gap_max_seconds": 0.0166670000000001,
+      "irregular_PTS_frame_indices": [],
+      "adjacent_exact_source_duplicate_indices": []
+    },
+    {
+      "case": "case01",
+      "side": "B",
+      "video_sha256": "416dbe16f611c906069684cb54f180ea5aebceea8323626d9088a0ec94ab55c4",
+      "frame_count": 876,
+      "PTS_gap_min_seconds": 0.01666599999999896,
+      "PTS_gap_max_seconds": 0.0166670000000001,
+      "irregular_PTS_frame_indices": [],
+      "adjacent_exact_source_duplicate_indices": []
+    },
+    {
+      "case": "case02",
+      "side": "A",
+      "video_sha256": "318795297ea185f14abe40f42f6dd9efb7250746f89c687d9575dbd86a76a8c4",
+      "frame_count": 876,
+      "PTS_gap_min_seconds": 0.01666599999999896,
+      "PTS_gap_max_seconds": 0.0166670000000001,
+      "irregular_PTS_frame_indices": [],
+      "adjacent_exact_source_duplicate_indices": []
+    },
+    {
+      "case": "case02",
+      "side": "B",
+      "video_sha256": "3d09a0ad056bf815b0a10eefb3d98fee46df8b1ab4570ae3d9245bbc3ee8da36",
+      "frame_count": 876,
+      "PTS_gap_min_seconds": 0.01666599999999896,
+      "PTS_gap_max_seconds": 0.0166670000000001,
+      "irregular_PTS_frame_indices": [],
+      "adjacent_exact_source_duplicate_indices": []
+    }
+  ],
+  "CUDA_initialized": false,
+  "new_media_transfers": 0,
+  "interpretation": "Presentation timestamps and exact source duplicates only. Uniform timestamps do not exclude perceived near-static/staccato model motion or browser playback stalls; this is not generation-latency evidence."
+}
+

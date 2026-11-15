@@ -1,0 +1,33 @@
+{
+  "status": "clarification_of_inherited_narrative_fields_no_execution_change",
+  "created_utc": "2026-11-15T07:26:21.608661+00:00",
+  "original_protocol_sha256": "1a745a8c710e06f08c24386bb58a708b0da21e803585c862cdf1444ac69cd6ce",
+  "reason": "The35 protocol generator retained obsolete33budget, fixed work text, timing_contract, checks and interpretation fields. The new explicit windows, indices, performance_trial=false and156block execution were frozen before launch. This amendment reconciles narrative to those existing fields; no outcome has been inspected.",
+  "replacement_fields": {
+    "budget": {
+      "warm_blocks": 57,
+      "prefix_blocks": 3,
+      "diagnostic_blocks": 96,
+      "total_generated_blocks": 156,
+      "diagnostic_windows": 6,
+      "raw_files": 0
+    },
+    "fixed": {
+      "prefix": "Normal160, generate161..163 then restore prefix163 before each164..179 window",
+      "work": "2complete refreshes/8six-layer groups per16blocks",
+      "pending_parent_capacity": 1,
+      "task_lifetime_blocks": 4
+    },
+    "timing_contract": null,
+    "checks": [
+      "Same restored prefix/currentcontrols/noise",
+      "Exact two repeats for each progressive collection contract",
+      "Zero newgraphs afterwarmup",
+      "Final draining with8groups eachwindow",
+      "Record crosscontract differences and32/33bridges without asserting equality"
+    ],
+    "interpretation": "Oneepisode sixwindow collection diagnostic; no timing gain or label transfer inferred."
+  },
+  "code_changed": false,
+  "result_seen_before_amendment": false
+}

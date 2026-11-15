@@ -1,0 +1,116 @@
+{
+  "status": "review32_complete_all_borderline",
+  "package_id": "9fc99b359293f99aa376d5cecb07e12149deff12eb5a337a418de978968fa2bc",
+  "receipt": "Waypoint_Review_32_Verbal_01_receipt.json",
+  "labels_all_received": true,
+  "accepted_sides": 0,
+  "borderline_sides": 4,
+  "rejected_sides": 0,
+  "unknown_sides": 0,
+  "numeric_Q": null,
+  "weights": null,
+  "rows": [
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "A",
+      "arm": "native_P8",
+      "acceptability": "borderline",
+      "visual": null,
+      "temporal": null,
+      "response": null,
+      "Q": null,
+      "notes": "Both sides sometimes feel stalled",
+      "record_sha256": "0b616012520ecd28c1cbd11b225e3aff3034023f094172d99c1e7c34993102f8",
+      "video_sha256": "08700e2062c501b33aa1e49ee5ef750760477de456c1c98635820733510b23e1"
+    },
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "B",
+      "arm": "progressive_P8",
+      "acceptability": "borderline",
+      "visual": null,
+      "temporal": null,
+      "response": null,
+      "Q": null,
+      "notes": "Both sides sometimes feel stalled",
+      "record_sha256": "a3687b8b1c159bd8a6c6a530b5ae8441184b89c81d27f088a06bb14bedc583de",
+      "video_sha256": "416dbe16f611c906069684cb54f180ea5aebceea8323626d9088a0ec94ab55c4"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "A",
+      "arm": "native_P8",
+      "acceptability": "borderline",
+      "visual": null,
+      "temporal": null,
+      "response": null,
+      "Q": null,
+      "notes": "A seems to move more in discrete steps near the end thanB",
+      "record_sha256": "248e1d66dbe525af7e880829f860047cf1cae226bc578130ee8bb0d1760cb686",
+      "video_sha256": "318795297ea185f14abe40f42f6dd9efb7250746f89c687d9575dbd86a76a8c4"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "B",
+      "arm": "progressive_P8",
+      "acceptability": "borderline",
+      "visual": null,
+      "temporal": null,
+      "response": null,
+      "Q": null,
+      "notes": "Compared withA, fewer late discrete movements reported",
+      "record_sha256": "5a2a8f5ce861267cfc91a67769f49ca6b8ca0d87cb595131a3b13d04a268c0be",
+      "video_sha256": "3d09a0ad056bf815b0a10eefb3d98fee46df8b1ab4570ae3d9245bbc3ee8da36"
+    }
+  ],
+  "policies": [
+    {
+      "arm": "native_P8",
+      "episodes": [
+        467,
+        466
+      ],
+      "acceptability": [
+        "borderline",
+        "borderline"
+      ],
+      "strict_yes_in_both": false,
+      "within_selected_borderline_band_both": true,
+      "groups_per_episode": 108,
+      "numeric_Q": [
+        null,
+        null
+      ]
+    },
+    {
+      "arm": "progressive_P8",
+      "episodes": [
+        467,
+        466
+      ],
+      "acceptability": [
+        "borderline",
+        "borderline"
+      ],
+      "strict_yes_in_both": false,
+      "within_selected_borderline_band_both": true,
+      "groups_per_episode": 108,
+      "numeric_Q": [
+        null,
+        null
+      ]
+    }
+  ],
+  "selected_acceptance_band": "borderline_or_better_as_explicitly_permitted_by_user_feedback",
+  "matched_acceptance_band_both_policies": true,
+  "visual_preference": "User reports broadly similar visual result; no numeric scores or explicit overall winner",
+  "specific_observations": [
+    "case01both sometimes stall",
+    "case02A moves more in discrete steps toward end thanB"
+  ],
+  "interpretation": "All four clips are marginally acceptable, not fully accepted or5/5. Preserve observed stalls/motion differences. Timing may compare the two configurations within this same stated marginal band; no native60 or display-timing inference from offline video. No transfer of review31numeric ratings."
+}

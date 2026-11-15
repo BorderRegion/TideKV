@@ -1,0 +1,110 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T06:30:43.069517+00:00",
+  "question": "At accepted completeP8 coverage and108groups, qualify progressive execution/publication against ordinary fusedP8 and an exact same-publication execution reference before quality and clean timing.",
+  "human_trigger": "Waypoint_Review_31_Resolved_01_summary.json",
+  "sources": {
+    "waypoint_complete_p8_32.py": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "check_waypoint_complete_p8_32.py": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "probe_waypoint_value_choice_29_r1.py": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3",
+    "waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "probe_waypoint_complete_p8_32.py": "feb888cf922f1b4f62a9b33af5abc62029ea5981231cd0884d9cf59478270cf3",
+    "analyze_waypoint_complete_p8_32.py": "30f048af6a6441158ca57bff60561adbd4e1c960553cef366f5ae1e5cb2c34ba"
+  },
+  "parent_states": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "48ca5aa645bea475e19cf95c4962e9f20736aad1338d4950e51d66e81994c491"
+    }
+  ],
+  "metadata_sha256": {
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent.json": "bb12fef1c0119a579c7f399f85f21d7ea140d482d2bd6fe6a7b3bfd8d1a56614",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent.json": "4a7b0a04036fcabab362c458e269d552871fe67fc581839b12b8de02dcb7d061",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/runtime.json": "5fa32fbc8626fe358af8f017adfdc2550888bd72e79af1a9b51a50d2e37b2a61",
+    "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/466_full_P8.json": "95ba7dad1b68f8d5c1314c1c470f5c8788570dd0eb62e744645dd8eb42209c3d",
+    "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/467_full_P8.json": "3bfe0e984bf0ce9ba64e9b889d0324dce63ba45842a032b99df445bbc9799c56",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588"
+  },
+  "controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "fixed": {
+    "engine": "existing original BF16 Waypoint fourstep1024x512 native60 modelclock",
+    "constructor_seed": 464,
+    "frames": [
+      161,
+      379
+    ],
+    "blocks_per_branch": 219,
+    "frames_per_clip": 876,
+    "clip_seconds": 14.6,
+    "normal_initialization": "Restore stage19 saved parent160, validate its original signature, then reinstate its already-computed clean correction into all canonical parent160 slots and disposable tails. Do not treat the intentionally rolled-back snapshot as a normal full-maintenance starting state.",
+    "controls": "Existing recorded controls per episode; RNG restored from same normal start per arm. No future actions are predicted.",
+    "arms": {
+      "native_P8": "Ordinary full fused cache pass each8blocks; noROBtask",
+      "private_progressive_P8": "Compute4groups at parent, retire sequentially at parent..parent+3; exact same-publication execution reference",
+      "progressive_P8": "Compute/retire one6-layer group at parent..parent+3; start every8blocks; all24layers eventually corrected"
+    },
+    "clean_groups_per_trajectory": 108,
+    "pending_parent_capacity": 1,
+    "maximum_task_lifetime_blocks": 4
+  },
+  "order": {
+    "466": [
+      "native_P8",
+      "private_progressive_P8",
+      "progressive_P8"
+    ],
+    "467": [
+      "progressive_P8",
+      "private_progressive_P8",
+      "native_P8"
+    ]
+  },
+  "budget": {
+    "warmup_blocks": 57,
+    "primary_trajectories": 6,
+    "primary_blocks": 1314,
+    "repeat_trajectories": 2,
+    "repeat_blocks": 438,
+    "total_generated_blocks": 1809,
+    "raw_files": 4,
+    "expected_raw_bytes_approx": 5700000000
+  },
+  "checks": [
+    "Complete normal initial state equality and8block output prefix",
+    "Same current inputs, exogenous noise andRNG per trajectory",
+    "438blocks same-publication output/finalstate/events exact",
+    "Full219block native andprogressive same-process repeat each",
+    "No new graphs after warmup, no pending tasks, exact108group coverage",
+    "Independent CPU audit of876rawblocks/3504RGBframes; reference outputs matched by exacthashes",
+    "Cross-process31native output comparison is recorded; priorQreused only ifexact; no gate relaxation on failure"
+  ],
+  "analysis": {
+    "quality": "New progressiveP8 needs own acceptance; reference identical outputs do not add independent quality samples. Native31labels only reused for allRGB/latent exactmatch.",
+    "timing": "Instrumented diagnostic cannot establishFPS/native60. Separate clean matched-budget timing after qualification andquality.",
+    "stop": "Preserve and stop on correctness/reference/repeat/lifecycle failure. Do not promote quality-rejectedP8candidate."
+  },
+  "network": "No model download or rawtensor transfer. All heavy compute/storage on5080; any later necessary media transfer IPv6 first.",
+  "periodic_reflection": "After qualification, CPU output audit and actualqualityfeedback; select minimum next comparison."
+}

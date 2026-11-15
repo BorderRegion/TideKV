@@ -65,3 +65,8 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 
 | review31_resolved | 4侧接受、4侧拒绝；普通完整P8/完整P4均5分，两半层方法画面2分；原JSON+更正分开保留 | 普通P8预算优势已获本批接受性；不能归为ROB独有；无新FPS | reports/Waypoint_Review_31_Resolved_01 |
 | completeP8_32_preparation | 三条排程219块108组、27次完整刷新，CPU资格通过 | GPU探针/协议未完成、未启动；新渐进输出需独立Q | reports/Research_Review31_Resolved_36 |
+
+| completeP8_32 | 438同发布块、438重复块exact；876raw块CPU核验 | 108组/219块，单父任务；32评审全部borderline，Q空 | reports/Waypoint_Complete_P8_32 |
+| costP8_33 | P95约121→105ms，FPS−0.095%至−0.402%；相同发布参考exact | 主机交付收益，非60FPS播放；当前私有张量降17.924% | reports/Waypoint_Cost_P8_33 |
+| bridge34 | native32/33exact；渐进57/64块不同，CPU量化已有raw | 无自动质量转移，无新GPU/媒体 | reports/Waypoint_Cost_Bridge_34 |
+| collection35r1 | 同进程两采集方式/重复exact；六16块窗口，156总块 | 跨进程差异未归因；失败35和修订留存 | reports/Waypoint_Collection_35_r1 |

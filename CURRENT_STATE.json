@@ -1,17 +1,17 @@
 {
-  "snapshot_utc": "2026-11-15T06:24:36.330138+00:00",
+  "snapshot_utc": "2026-11-15T07:33:46.502071+00:00",
   "goal_status": "active_not_complete",
-  "phase": "review31_resolved_complete_P8_CPU_routing_prepared_GPU_not_launched",
+  "phase": "completeP8_32_review32_cost33_bridge34_collection35_complete_next_source_attribution",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T06:24:36.388638+00:00; completed31 process absent; no32GPU attempt; remoteCPU schedule check passed.",
+  "last_job_check": "2026-11-15T07:33:46.341055+00:00; all32/33/35processes terminal, GPU idle.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Implement and freeze one bounded complete-P8 GPU qualification/continuous diagnostic using the prepared32routing, then launch on5080 after actual idle/source/state verification. Do not rerun31 or ask for its labels again.",
+  "next_action": "First inspect existing frozen source/runtime/compiled-group provenance to locate crossprocess grouped-maintenance differences. Then freeze at most one bounded paired-process group-input/output diagnostic if existing artifacts cannot identify the cause. Do not repeat the full performance grid or request32 labels again.",
   "method_evidence": {
-    "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
-    "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
+    "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
+    "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
     "internal_signal": "Simple fixed stopping matched hindsight in29; ordinary completeP8 matches finite policy-selection minimum in31. No observed extra selection savings in these sets; no new predictor.",
-    "Q": "review31 complete with correction: fullP4/fullP8 allaxes5 andaccepted in both; bothhalf-layer methods visual2/temporal5/response5 and rejected in both. Q0.75 never overrides rejection. review21/29 remain separate.",
+    "Q": "review32allfourborderline,axes/Q/weightsnull; no31numerictransfer. Ordinary32/33exact; progressive57of64rowsdifferent. Withinprocess35collectioncontracts and repeats exact; rootcausecrossprocessunresolved.",
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim.",
     "continuous_budget31": "Ordinary completeP8 accepted at108groups, versus216fullP4; both samebudgethalf-layer policies rejected. Credit ordinary frequency reduction. No new FPS result."
   },
@@ -600,16 +600,183 @@
       ]
     },
     "complete_p8_32": {
-      "status": "CPU_routing_qualified_GPU_not_implemented_or_launched",
+      "status": "completed_completeP8_32_independent_CPU_analysis",
       "routing": "waypoint_complete_p8_32.py",
       "CPU_check": "Waypoint_Complete_P8_32_CPU_check.json",
       "design": "Research_Next_36_design.json",
-      "GPU_probe_implemented": false,
-      "GPU_protocol_frozen": false,
-      "GPU_launched": false,
-      "new_GPU_runs": 0,
+      "GPU_probe_implemented": true,
+      "GPU_protocol_frozen": true,
+      "GPU_launched": true,
+      "new_GPU_runs": 1,
       "groups_per_219blocks": 108,
-      "requires_new_candidate_quality": true
+      "requires_new_candidate_quality": false,
+      "protocol": "Waypoint_Complete_P8_32_protocol.json",
+      "protocol_sha256": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+      "probe": "probe_waypoint_complete_p8_32.py",
+      "CPU_analyzer": "analyze_waypoint_complete_p8_32.py",
+      "launch": {
+        "status": "launched",
+        "created_utc": "2026-11-15T06:31:06.583502+00:00",
+        "protocol_sha256": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+        "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+        "log": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32.launch.log",
+        "launch_source_sha256": "779ecaf6f7a924236acdf9ff58e79fa25d20b1ae1d8acd51724ea819486be5e7",
+        "probe_source_sha256": "feb888cf922f1b4f62a9b33af5abc62029ea5981231cd0884d9cf59478270cf3",
+        "pid": 1913312,
+        "proc_start_ticks": "198269042",
+        "selected_environment": {
+          "HF_HUB_OFFLINE": "1",
+          "LOCAL_FILES_ONLY": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "TORCHINDUCTOR_COMPILE_THREADS": "4",
+          "TORCH_LOGS": "recompiles",
+          "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+          "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01",
+          "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01",
+          "CUDA_CACHE_PATH": "/home/ws/work/kv_video_exp/cache/cuda-waypoint-official-01",
+          "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+        }
+      },
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+      "last_check": "2026-11-15T07:33:46.341055+00:00",
+      "checkpoint": "Waypoint_Complete_P8_32_running_checkpoint.json",
+      "generated_block_budget": 1809,
+      "summary": "Waypoint_Complete_P8_32_summary.json",
+      "manifest": "Waypoint_Complete_P8_32_manifest.json",
+      "terminal": "Waypoint_Complete_P8_32_terminal.json",
+      "checks": {
+        "raw_blocks_verified": 876,
+        "raw_RGB_frames_verified": 3504,
+        "raw_bytes": 5626142628
+      },
+      "generated_blocks": 1809,
+      "exact_same_publication_blocks": 438,
+      "exact_same_process_repeat_blocks": 438,
+      "all_processes_terminal": true,
+      "quality_received": true,
+      "quality_summary": "Waypoint_Review_32_Verbal_01_summary.json",
+      "acceptance_band": "borderline",
+      "old31_output_exact": false,
+      "performance_measured": false,
+      "quality_pending": false
+    },
+    "cost_p8_33": {
+      "status": "completed_costP8_33_CPU_audit",
+      "protocol": "Waypoint_Cost_P8_33_protocol.json",
+      "protocol_sha256": "3e9ee6506057958140ccd2fde04d4eeb40dd45002ff4d5bfef962a51a709c5db",
+      "launch": {
+        "status": "launched",
+        "created_utc": "2026-11-15T06:55:37.730324+00:00",
+        "protocol_sha256": "3e9ee6506057958140ccd2fde04d4eeb40dd45002ff4d5bfef962a51a709c5db",
+        "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+        "log": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33.launch.log",
+        "launch_source_sha256": "9281aabb8622a0cd3a8ad96d7aa9348d6b40c86670d4c9b6600a80df523acda3",
+        "probe_source_sha256": "a79723ab106c02e6ce98755ab28349f7b692499bccdc2be20ccd3e5370072d90",
+        "pid": 1914043,
+        "proc_start_ticks": "198416156",
+        "selected_environment": {
+          "HF_HUB_OFFLINE": "1",
+          "LOCAL_FILES_ONLY": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "TORCHINDUCTOR_COMPILE_THREADS": "4",
+          "TORCH_LOGS": "recompiles",
+          "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+          "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01",
+          "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01",
+          "CUDA_CACHE_PATH": "/home/ws/work/kv_video_exp/cache/cuda-waypoint-official-01",
+          "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+        }
+      },
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+      "probe": "probe_waypoint_cost_p8_33.py",
+      "CPU_analyzer": "analyze_waypoint_cost_p8_33.py",
+      "quality_basis": "Waypoint_Review_32_Verbal_01_summary.json",
+      "matched_acceptance_band": "borderline",
+      "timed_windows_planned": 12,
+      "timed_blocks_planned": 768,
+      "total_generated_blocks_planned": 831,
+      "last_check": "2026-11-15T07:33:46.341055+00:00",
+      "checkpoint": "Waypoint_Cost_P8_33_running_checkpoint.json",
+      "summary": "Waypoint_Cost_P8_33_summary.json",
+      "terminal": "Waypoint_Cost_P8_33_terminal.json",
+      "manifest": "Waypoint_Cost_P8_33_manifest.json",
+      "checks": {
+        "timed_windows": 12,
+        "timed_blocks": 768,
+        "raw_blocks_verified": 256,
+        "raw_bytes": 1677895604,
+        "same_arm_repeat_blocks": 384,
+        "same_publication_blocks": 256,
+        "no_new_graphs": true,
+        "all_tasks_drained": true,
+        "CUDA_initialized": false
+      },
+      "paired_ranges": {
+        "native_P8": {
+          "service_fps_gain_percent": [
+            -0.4023416406368274,
+            -0.09478705928822606
+          ],
+          "mean_complete_block_ms_saved": [
+            -0.40889385937499867,
+            -0.09594556250000608
+          ],
+          "host_gap_p95_reduction_percent": [
+            13.123132769748091,
+            13.279589508077628
+          ],
+          "host_gap_max_reduction_percent": [
+            13.170187999860072,
+            13.268357085928118
+          ]
+        },
+        "private_progressive_P8": {
+          "service_fps_gain_percent": [
+            -0.1387106618157219,
+            0.07228153183975738
+          ],
+          "mean_complete_block_ms_saved": [
+            -0.14058151562500143,
+            0.07316496874999245
+          ],
+          "host_gap_p95_reduction_percent": [
+            14.285480595078814,
+            14.495801214010562
+          ],
+          "host_gap_max_reduction_percent": [
+            14.29819859568009,
+            14.592743983053714
+          ]
+        }
+      },
+      "processes_terminal": true,
+      "quality_output_identity": "native32/33exact; progressive57of64rowsdiffer",
+      "native60_claim": false,
+      "conclusion": "Waypoint_Cost_P8_33_conclusion.txt"
+    },
+    "bridge34": {
+      "status": "completed_existing_raw_CPU_bridge34",
+      "summary": "Waypoint_Cost_Bridge_34_summary.json",
+      "new_GPU_blocks": 0,
+      "new_media_transfer_bytes": 0
+    },
+    "collection35": {
+      "status": "completed_collection35r1_CPU_audit",
+      "launch": "Waypoint_Collection_35_r1_launch.json",
+      "protocol": "Waypoint_Collection_35_r1_protocol.json",
+      "prior_failed_terminal": "Waypoint_Collection_35_failed_terminal.json",
+      "performance_trial": false,
+      "summary": "Waypoint_Collection_35_r1_summary.json",
+      "manifest": "Waypoint_Collection_35_r1_manifest.json",
+      "terminal": "Waypoint_Collection_35_r1_terminal.json",
+      "same_contract_repeats_exact": true,
+      "collection_modes_same_process_exact": true,
+      "crossprocess_progressive_mismatch_unresolved": true,
+      "generated_blocks_successful": 156,
+      "generated_blocks_failed": 76,
+      "processes_terminal": true
     }
   },
   "review09": {
@@ -641,11 +808,11 @@
   },
   "next_entry_rule": "First qualify whether state-dependent maintenance choice has value over simple current-context policies. A local causal diagnostic may use existing non-realtime workpoint; a later application claim still requires a natural normal-time residual-cost workpoint.",
   "full_goal_open_items": [
-    "Qualify completeP8 progressive execution, then its own Q and same-budget cost relative to accepted ordinaryP8",
+    "True realtime endpoint and causal actionresponse at natural workload",
     "Independent value of internal speculation/verification information",
-    "Normal-time realtime at a natural workpoint",
-    "Independent scene/longtrace validation",
-    "Causal response at a named endpoint; host delivery and actual visible response distinguished"
+    "Independent scenes and longer stability beyond these two trajectories",
+    "Generic staticKV storage compaction as shared baseline optimization only if justified",
+    "Attribute grouped crossprocess numerical variation without imposing unconditional bitwise equality as quality"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -679,8 +846,8 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_review31_labels_resolved_mechanism_reflection_completeP8_CPU_prepared",
-  "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
+  "last_turn_classification": "progress_completeP8_equalbudget_cost_quality_and_collection_audited",
+  "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
     "protocol": "Waypoint_Consumer_Deferral_19_protocol.json",
@@ -1076,9 +1243,9 @@
     "evidence": "Presentation_Scope_25_status.json"
   },
   "latest_review_check": {
-    "batch": "review31",
+    "batch": "review32",
     "status": "complete",
-    "checked_utc": "2026-11-15T06:24:36.330138+00:00",
+    "checked_utc": "2026-11-15T07:33:46.502071+00:00",
     "remaining_required_labels_for_this_batch": 0
   },
   "blocking_condition_audit": {
@@ -1087,8 +1254,8 @@
     "current_turn_progress": true,
     "blocked_threshold_met": false,
     "goal_service_status": "active",
-    "review29_resolved": true,
-    "review31_resolved": true
+    "review31_resolved": true,
+    "review32_resolved": true
   },
   "continuation26": {
     "checks": "Research_Continuation_26_checks.json",
@@ -1169,7 +1336,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T06:24:36.330138+00:00",
+  "updated_utc": "2026-11-15T07:33:46.502071+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1510,15 +1677,231 @@
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Review31_Resolved_36"
   },
   "complete_p8_32": {
-    "status": "CPU_routing_qualified_GPU_not_implemented_or_launched",
+    "status": "completed_completeP8_32_independent_CPU_analysis",
     "routing": "waypoint_complete_p8_32.py",
     "CPU_check": "Waypoint_Complete_P8_32_CPU_check.json",
     "design": "Research_Next_36_design.json",
-    "GPU_probe_implemented": false,
-    "GPU_protocol_frozen": false,
-    "GPU_launched": false,
-    "new_GPU_runs": 0,
+    "GPU_probe_implemented": true,
+    "GPU_protocol_frozen": true,
+    "GPU_launched": true,
+    "new_GPU_runs": 1,
     "groups_per_219blocks": 108,
-    "requires_new_candidate_quality": true
+    "requires_new_candidate_quality": false,
+    "protocol": "Waypoint_Complete_P8_32_protocol.json",
+    "protocol_sha256": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+    "probe": "probe_waypoint_complete_p8_32.py",
+    "CPU_analyzer": "analyze_waypoint_complete_p8_32.py",
+    "launch": {
+      "status": "launched",
+      "created_utc": "2026-11-15T06:31:06.583502+00:00",
+      "protocol_sha256": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+      "log": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32.launch.log",
+      "launch_source_sha256": "779ecaf6f7a924236acdf9ff58e79fa25d20b1ae1d8acd51724ea819486be5e7",
+      "probe_source_sha256": "feb888cf922f1b4f62a9b33af5abc62029ea5981231cd0884d9cf59478270cf3",
+      "pid": 1913312,
+      "proc_start_ticks": "198269042",
+      "selected_environment": {
+        "HF_HUB_OFFLINE": "1",
+        "LOCAL_FILES_ONLY": "1",
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "TORCHINDUCTOR_COMPILE_THREADS": "4",
+        "TORCH_LOGS": "recompiles",
+        "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+        "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01",
+        "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01",
+        "CUDA_CACHE_PATH": "/home/ws/work/kv_video_exp/cache/cuda-waypoint-official-01",
+        "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+      }
+    },
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32",
+    "last_check": "2026-11-15T07:33:46.341055+00:00",
+    "checkpoint": "Waypoint_Complete_P8_32_running_checkpoint.json",
+    "generated_block_budget": 1809,
+    "summary": "Waypoint_Complete_P8_32_summary.json",
+    "manifest": "Waypoint_Complete_P8_32_manifest.json",
+    "terminal": "Waypoint_Complete_P8_32_terminal.json",
+    "checks": {
+      "raw_blocks_verified": 876,
+      "raw_RGB_frames_verified": 3504,
+      "raw_bytes": 5626142628
+    },
+    "generated_blocks": 1809,
+    "exact_same_publication_blocks": 438,
+    "exact_same_process_repeat_blocks": 438,
+    "all_processes_terminal": true,
+    "quality_received": true,
+    "quality_summary": "Waypoint_Review_32_Verbal_01_summary.json",
+    "acceptance_band": "borderline",
+    "old31_output_exact": false,
+    "performance_measured": false,
+    "quality_pending": false
+  },
+  "review32": {
+    "status": "review32_complete_all_borderline",
+    "package_id": "9fc99b359293f99aa376d5cecb07e12149deff12eb5a337a418de978968fa2bc",
+    "cases": 2,
+    "unique_clips": 4,
+    "frames_per_clip": 876,
+    "fps": 60,
+    "seconds_per_clip": 14.6,
+    "archive": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Complete_P8_Review_32.zip",
+    "archive_bytes": 77321667,
+    "archive_sha256": "bc1564e23cd337f8cb55083adfcdc29ede5a38a1e22c40785e3d31a0122b08eb",
+    "directory": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Complete_P8_Review_32",
+    "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Complete_P8_Review_32_private_mapping.json",
+    "encoding": {
+      "codec": "libx264",
+      "crf": 18,
+      "pixel_format": "yuv420p",
+      "fps": 60,
+      "frames": 876
+    },
+    "transferred": true,
+    "human_feedback_received": true,
+    "checks": {
+      "CPU_only": true,
+      "all_frames_included": true,
+      "media_probe": true,
+      "archive_CRC": true,
+      "public_hashes": true,
+      "private_mapping_excluded": true
+    },
+    "ac6_archive": "/home/ubuntu/ftp/Waypoint_Complete_P8_Review_32.zip",
+    "delivery_receipt": "Waypoint_Review_32_AC6_Delivery_01.json",
+    "feedback_receipt": "Waypoint_Review_32_Verbal_01_receipt.json",
+    "feedback_summary": "Waypoint_Review_32_Verbal_01_summary.json",
+    "accepted_sides": 0,
+    "borderline_sides": 4,
+    "rejected_sides": 0,
+    "unknown_sides": 0,
+    "numeric_scores_supplied": false,
+    "quality_request_pending": false,
+    "media_audit": "Waypoint_Review_Media_32_summary.json"
+  },
+  "cost_p8_33": {
+    "status": "completed_costP8_33_CPU_audit",
+    "protocol": "Waypoint_Cost_P8_33_protocol.json",
+    "protocol_sha256": "3e9ee6506057958140ccd2fde04d4eeb40dd45002ff4d5bfef962a51a709c5db",
+    "launch": {
+      "status": "launched",
+      "created_utc": "2026-11-15T06:55:37.730324+00:00",
+      "protocol_sha256": "3e9ee6506057958140ccd2fde04d4eeb40dd45002ff4d5bfef962a51a709c5db",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+      "log": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33.launch.log",
+      "launch_source_sha256": "9281aabb8622a0cd3a8ad96d7aa9348d6b40c86670d4c9b6600a80df523acda3",
+      "probe_source_sha256": "a79723ab106c02e6ce98755ab28349f7b692499bccdc2be20ccd3e5370072d90",
+      "pid": 1914043,
+      "proc_start_ticks": "198416156",
+      "selected_environment": {
+        "HF_HUB_OFFLINE": "1",
+        "LOCAL_FILES_ONLY": "1",
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "TORCHINDUCTOR_COMPILE_THREADS": "4",
+        "TORCH_LOGS": "recompiles",
+        "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+        "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-waypoint-official-01",
+        "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01",
+        "CUDA_CACHE_PATH": "/home/ws/work/kv_video_exp/cache/cuda-waypoint-official-01",
+        "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+      }
+    },
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_cost_p8_33",
+    "probe": "probe_waypoint_cost_p8_33.py",
+    "CPU_analyzer": "analyze_waypoint_cost_p8_33.py",
+    "quality_basis": "Waypoint_Review_32_Verbal_01_summary.json",
+    "matched_acceptance_band": "borderline",
+    "timed_windows_planned": 12,
+    "timed_blocks_planned": 768,
+    "total_generated_blocks_planned": 831,
+    "last_check": "2026-11-15T07:33:46.341055+00:00",
+    "checkpoint": "Waypoint_Cost_P8_33_running_checkpoint.json",
+    "summary": "Waypoint_Cost_P8_33_summary.json",
+    "terminal": "Waypoint_Cost_P8_33_terminal.json",
+    "manifest": "Waypoint_Cost_P8_33_manifest.json",
+    "checks": {
+      "timed_windows": 12,
+      "timed_blocks": 768,
+      "raw_blocks_verified": 256,
+      "raw_bytes": 1677895604,
+      "same_arm_repeat_blocks": 384,
+      "same_publication_blocks": 256,
+      "no_new_graphs": true,
+      "all_tasks_drained": true,
+      "CUDA_initialized": false
+    },
+    "paired_ranges": {
+      "native_P8": {
+        "service_fps_gain_percent": [
+          -0.4023416406368274,
+          -0.09478705928822606
+        ],
+        "mean_complete_block_ms_saved": [
+          -0.40889385937499867,
+          -0.09594556250000608
+        ],
+        "host_gap_p95_reduction_percent": [
+          13.123132769748091,
+          13.279589508077628
+        ],
+        "host_gap_max_reduction_percent": [
+          13.170187999860072,
+          13.268357085928118
+        ]
+      },
+      "private_progressive_P8": {
+        "service_fps_gain_percent": [
+          -0.1387106618157219,
+          0.07228153183975738
+        ],
+        "mean_complete_block_ms_saved": [
+          -0.14058151562500143,
+          0.07316496874999245
+        ],
+        "host_gap_p95_reduction_percent": [
+          14.285480595078814,
+          14.495801214010562
+        ],
+        "host_gap_max_reduction_percent": [
+          14.29819859568009,
+          14.592743983053714
+        ]
+      }
+    },
+    "processes_terminal": true,
+    "quality_output_identity": "native32/33exact; progressive57of64rowsdiffer",
+    "native60_claim": false,
+    "conclusion": "Waypoint_Cost_P8_33_conclusion.txt"
+  },
+  "bridge34": {
+    "status": "completed_existing_raw_CPU_bridge34",
+    "summary": "Waypoint_Cost_Bridge_34_summary.json",
+    "new_GPU_blocks": 0,
+    "new_media_transfer_bytes": 0
+  },
+  "collection35": {
+    "status": "completed_collection35r1_CPU_audit",
+    "launch": "Waypoint_Collection_35_r1_launch.json",
+    "protocol": "Waypoint_Collection_35_r1_protocol.json",
+    "prior_failed_terminal": "Waypoint_Collection_35_failed_terminal.json",
+    "performance_trial": false,
+    "summary": "Waypoint_Collection_35_r1_summary.json",
+    "manifest": "Waypoint_Collection_35_r1_manifest.json",
+    "terminal": "Waypoint_Collection_35_r1_terminal.json",
+    "same_contract_repeats_exact": true,
+    "collection_modes_same_process_exact": true,
+    "crossprocess_progressive_mismatch_unresolved": true,
+    "generated_blocks_successful": 156,
+    "generated_blocks_failed": 76,
+    "processes_terminal": true
+  },
+  "reflection37": {
+    "status": "archived_verified",
+    "receipt": "Research_CompleteP8_37_receipt.json",
+    "conclusion": "Research_Reflection_37.txt",
+    "next_design": "Research_Next_37_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_CompleteP8_37"
   }
 }

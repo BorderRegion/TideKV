@@ -1,0 +1,252 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T06:54:48.398264+00:00",
+  "question": "Within the user-rated borderline acceptance band, what host-ready gap reduction, full service cost and task storage does completeP8 progressive execution buy over same-budget ordinaryP8?",
+  "sources": {
+    "waypoint_complete_p8_32.py": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "check_waypoint_complete_p8_32.py": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "probe_waypoint_value_choice_29_r1.py": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3",
+    "waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "probe_waypoint_cost_p8_33.py": "a79723ab106c02e6ce98755ab28349f7b692499bccdc2be20ccd3e5370072d90",
+    "analyze_waypoint_cost_p8_33.py": "95a18822273a84ce17b8797002518f205e98042d768b652ffcd21f28297b992a"
+  },
+  "parent_states": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "48ca5aa645bea475e19cf95c4962e9f20736aad1338d4950e51d66e81994c491"
+    }
+  ],
+  "metadata_sha256": {
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent.json": "bb12fef1c0119a579c7f399f85f21d7ea140d482d2bd6fe6a7b3bfd8d1a56614",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent.json": "4a7b0a04036fcabab362c458e269d552871fe67fc581839b12b8de02dcb7d061",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/runtime.json": "5fa32fbc8626fe358af8f017adfdc2550888bd72e79af1a9b51a50d2e37b2a61",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_native_P8.json": "248e1d66dbe525af7e880829f860047cf1cae226bc578130ee8bb0d1760cb686",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_private_progressive_P8.json": "e1d890e5fc77d33bb1d8f720e62f44c717199f2f01ba1945d3b796ae28f2d5a0",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_progressive_P8.json": "5a2a8f5ce861267cfc91a67769f49ca6b8ca0d87cb595131a3b13d04a268c0be",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_native_P8.json": "0b616012520ecd28c1cbd11b225e3aff3034023f094172d99c1e7c34993102f8",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_private_progressive_P8.json": "65674d39ba6480fc7a51d588dd49c3601c91cf2b11d0071bde45b8c21ad18a47",
+    "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_progressive_P8.json": "a3687b8b1c159bd8a6c6a530b5ae8441184b89c81d27f088a06bb14bedc583de",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Review_32_Verbal_01_summary.json": "3a065647b296ef9703517b8bfbc040ffd3e37e3644b72090377e9a0effecee96"
+  },
+  "controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "quality_basis": {
+    "package_id": "9fc99b359293f99aa376d5cecb07e12149deff12eb5a337a418de978968fa2bc",
+    "summary_path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_32_Verbal_01_summary.json",
+    "summary_sha256": "3a065647b296ef9703517b8bfbc040ffd3e37e3644b72090377e9a0effecee96",
+    "matched_acceptance_band": "borderline",
+    "numeric_Q": null,
+    "scope": "All4clips explicitly marginally acceptable; not5/5 or fully accepted. Reviewed configuration evidence, timed output identity checked separately."
+  },
+  "timed_indices": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227
+  ],
+  "windows": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "native_P8"
+    },
+    {
+      "ordinal": 1,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "private_progressive_P8"
+    },
+    {
+      "ordinal": 2,
+      "episode": 466,
+      "repeat": 0,
+      "arm": "progressive_P8"
+    },
+    {
+      "ordinal": 3,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "progressive_P8"
+    },
+    {
+      "ordinal": 4,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "private_progressive_P8"
+    },
+    {
+      "ordinal": 5,
+      "episode": 466,
+      "repeat": 1,
+      "arm": "native_P8"
+    },
+    {
+      "ordinal": 6,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "progressive_P8"
+    },
+    {
+      "ordinal": 7,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "private_progressive_P8"
+    },
+    {
+      "ordinal": 8,
+      "episode": 467,
+      "repeat": 0,
+      "arm": "native_P8"
+    },
+    {
+      "ordinal": 9,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "native_P8"
+    },
+    {
+      "ordinal": 10,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "private_progressive_P8"
+    },
+    {
+      "ordinal": 11,
+      "episode": 467,
+      "repeat": 1,
+      "arm": "progressive_P8"
+    }
+  ],
+  "budget": {
+    "warm_blocks": 57,
+    "prefix_blocks": 6,
+    "timed_blocks": 768,
+    "total_generated_blocks": 831,
+    "timed_windows": 12,
+    "raw_files": 4,
+    "unique_raw_blocks": 256
+  },
+  "fixed": {
+    "engine": "existing original BF16 Waypoint fourstep1024x512 native60 modelclock",
+    "constructor_seed": 464,
+    "normal_initialization": "Restore stage19 saved parent160, validate its original signature, then reinstate its already-computed clean correction into all canonical parent160 slots and disposable tails. Do not treat the intentionally rolled-back snapshot as a normal full-maintenance starting state.",
+    "prefix": "Restore normal160 and generate161..163 with only provisional publication; snapshot at163 before each timed164..227window",
+    "work": "8complete refreshes/32six-layer groups per64blocks in all3arms",
+    "pending_parent_capacity": 1,
+    "task_lifetime_blocks": 4
+  },
+  "timing_contract": {
+    "start": "After complete prefix restoration, graph count, allocator reset and CUDA synchronize",
+    "host_ready": "perf_counter_ns immediately after decoded4frame RGB reachesCPU",
+    "end": "After last maintenance and CUDA synchronize; final maintenance charged",
+    "excluded": [
+      "snapshot/restore",
+      "finite checks",
+      "tensor hashing",
+      "raw file IO",
+      "analysis"
+    ],
+    "shared_retention": "Keep64RGB,clean,noise outputs to audit afterwindow; GPUbytes separately counted and not called deployment memory",
+    "metrics": [
+      "full-window serviceFPS",
+      "mean completeblockms",
+      "63inter-host gaps P95/max",
+      "task-owned and correction payload peaks",
+      "sampledGPUutilization/power/boardmemory strictlywithinwindow"
+    ]
+  },
+  "checks": [
+    "Same initial state/controls/noise acrossarms",
+    "Same-arm64block repeat exact for3arms2episodes",
+    "Private-progressive versusprogressive same-publication output/finalstate/events exact",
+    "Zero newgraphs in all12timedwindows",
+    "Legal finaldraining and32groups8tasks eachwindow",
+    "CPU audit256unique rawblocks with exactRGB/latent/noise hashes",
+    "Report exact32outputbridge without automatically reusing labels on different outputs"
+  ],
+  "interpretation": "Four paired comparisons per baseline; no independent-frame statistical claim. Old13.3percent result not copied. Benchmark remainsBF16fourstep; no native60/physicaldisplay inference.",
+  "stop": "Preserve invalid windows, stop on reference/repeat/lifecycle/newgraphfailure. No expansion to grids to obtain positive numbers.",
+  "network": "No downloads, media or raw transfer; all outputs5080"
+}

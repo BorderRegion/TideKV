@@ -1,61 +1,47 @@
 {
-  "status": "review31_resolved_complete_P8_CPU_routing_prepared_GPU_not_launched",
-  "decision_document": "Research_Reflection_36.txt",
-  "review31_resolved": true,
-  "review31_summary": "Waypoint_Review_31_Resolved_01_summary.json",
-  "review31_additional_selection_saving_over_best_fixed": 0,
-  "best_reviewed_fixed_policy": "ordinary_complete_P8",
-  "stop_candidates": ["half_immediate_P4", "half_progressive_P4"],
-  "next_action": "Implement and freeze one bounded complete-P8 GPU qualification/continuous diagnostic using the prepared32routing, then launch on5080 after actual idle/source/state verification. Do not rerun31 or ask for its labels again.",
-  "causal_question": "When the accepted full-refresh policy uses108groups per219blocks, can incremental execution/publication lower output-gap tails relative to ordinary fusedP8 without unacceptable quality loss or excessive private memory/mean-time cost?",
-  "prepared": {
-    "routing": "waypoint_complete_p8_32.py",
-    "CPU_check_source": "check_waypoint_complete_p8_32.py",
-    "CPU_check_result": "Waypoint_Complete_P8_32_CPU_check.json",
-    "GPU_probe_implemented": false,
-    "GPU_protocol_frozen": false,
-    "GPU_launched": false,
-    "timing_protocol_frozen": false
-  },
-  "qualification_design": {
-    "platform": "Existing pinned BF16 four-step Waypoint1024x512; no downloads or upstream model edits",
-    "normal_start": "Existing parent160 snapshots with already-computed complete clean correction reinstated as in31; validate original snapshots and full restored state",
-    "episodes": [466,467],
-    "range_blocks": [161,379],
-    "groups_per_trajectory": 108,
-    "arms": {
-      "native_P8": "Ordinary fused complete24-layer refresh at every eighth block; no pending ROB",
-      "progressive_P8": "Existing four6-layer groups executed and retired at parent,parent+1,parent+2,parent+3; start every eighth block",
-      "private_progressive_P8": "Same parent snapshot and exact same group publication boundaries as progressiveP8, all four groups computed at parent; execution reference, not an extra work-saving claim"
-    },
-    "scope": "Single pending parent; max_span4 is task lifetime, not4ROBentries; no action prediction",
-    "checks": [
-      "Identical complete initial state, actual inputs/noise and pre-first-maintenance output prefix",
-      "Progressive versus private-progressive output/finalstate equivalence under equal publication schedule",
-      "Within-process full-trajectory repeat checks; cross-process differences reported separately",
-      "Warm all existing input shapes, then restore full initial state; no new graphs in main comparison",
-      "Exact108groups, legal version ownership/retirement, final draining, CPU raw hash audit",
-      "Keep new failures; do not relax a numerical condition solely to continue"
-    ],
-    "raw_storage": "Primary native/progressive outputs on5080; execution-reference rows may use exact output hashes to avoid duplicate video tensors",
-    "review_reuse": "Reuse original31ordinaryP8 labels only if every new RGB/latent row is exactly identical to that rated output; otherwise new outputs need own review. Never transfer old fullP4 acceptance to new progressiveP8.",
-    "stop": "If semantic/lifecycle/equivalence qualification fails, preserve and isolate before any performance claim. If new progressiveP8 is rejected, stop that configuration."
-  },
-  "later_timing_gate": [
-    "Qualify numerical/quality behavior first; compare same completeP8work budget",
-    "Use clean paired timing without raw saving/hashing; include strong ordinary fused baseline and generic shared optimizations",
-    "Report mean time/throughput, output-gap distribution and scoped task storage together",
-    "Do not reuse13.3percent oldP4tail improvement as a newP8measurement",
-    "Do not call BF16diagnostic deployment60FPS or actual visible-response improvement"
-  ],
-  "quality_rules": [
-    "All31scores and explicit acceptability preserved; original conflicting note plus correction separately retained",
-    "Visual2/temporal5/response5 givesQ0.75 under supplied equal weights but is explicitly rejected",
-    "No inventedQcutoff or imputation; weights remain adjustable; batches stay separate"
-  ],
-  "no_new_predictor": "Finite observed selection headroom over ordinaryP8 is zero; no new threshold grid or model is justified here",
+  "status": "completeP8_32_review32_cost33_bridge34_collection35_complete_next_source_attribution",
+  "decision_document": "Research_Reflection_37.txt",
+  "review32_resolved": true,
+  "review32_acceptability": "all_four_borderline",
+  "numeric_Q": null,
   "current_GPU_job": null,
   "current_external_dependency": null,
-  "new_model_downloads": 0,
-  "full_goal_complete": false
+  "full_goal_complete": false,
+  "next_action": "First inspect existing frozen source/runtime/compiled-group provenance to locate crossprocess grouped-maintenance differences. Then freeze at most one bounded paired-process group-input/output diagnostic if existing artifacts cannot identify the cause. Do not repeat the full performance grid or request32 labels again.",
+  "causal_question": "With identical canonical parent history, actual current input/noise and clean parent latent, at which grouped maintenance boundary do independent process outputs first differ, and are actual inputs identical there?",
+  "existing_evidence": {
+    "cost33": "P95hostgap13.123to13.280percent lower than ordinaryP8; FPS0.095to0.402percent lower; fourpairs in twoepisodes",
+    "same_publication_reference": "Exact outputs/finalstate/events; P95hostgap14.285to14.496percent lower; throughputno stablegain",
+    "quality32": "Both configurations user-rated marginally acceptable; no numeric scores",
+    "bridge34": "Ordinary32/33exact; grouped57of64RGB/latent rows differ in bothepisodes; no Qtransfer",
+    "collection35": "Within one newprocess diagnostic32/timing33 collection contracts exact in native andprogressive16block comparisons; progressive repeats exact; crossprocess progressive differs from170",
+    "scoped_storage": "Same-publication private reference48.0005MiB to progressive39.3970MiB; not totalboardmemory"
+  },
+  "next_diagnostic_entry": [
+    "Read existing artifact provenance before creating any new GPU run",
+    "Use already stored weights/actions/states; no downloads or media transfer",
+    "Inspect first divergent group with immutable snapshot/hash of its true input tensors and cache visibility",
+    "Distinguish input/state mismatch, nondeterministic operation and legal numerical-path difference; do not preassign a cause",
+    "Do not edit fixed upstream source or change the mathematical operator merely to make hashes match"
+  ],
+  "stop_or_continue": [
+    "If a state/aliasing defect is found, fix and qualify that defect before further quality/performance work",
+    "If legal numerical path variation is isolated, document it and use sameprocess paired quality/performance capture rather than endless bitwise grids",
+    "If existing source/runtime evidence is insufficient, one short two-process diagnostic is justified, not a parameter search",
+    "Do not treat equality35 as proof that different33outputs were humanrated",
+    "Reassess native60 feasibility only at a natural workpoint with average service capacity and measurable ordinary-baseline deadline deficit"
+  ],
+  "not_next": [
+    "Unsupported1024x576 rawgeometry or treating720p postdecode resize as more DiTcompute",
+    "Longsessions solely to fill unreachable globalcache slots",
+    "Repeated unchangedFP8three-step FIFO workpoint or old cost grid",
+    "New learned predictor without observed selection headroom",
+    "Synthetic memory filling, lowered targetFPS or hidden precomputed actions to manufacture benefits"
+  ],
+  "later_open_questions": [
+    "True realtime endpoint and causal actionresponse at natural workload",
+    "Independent value of internal speculation/verification information",
+    "Independent scenes and longer stability beyond these two trajectories",
+    "Generic staticKV storage compaction as shared baseline optimization only if justified"
+  ]
 }

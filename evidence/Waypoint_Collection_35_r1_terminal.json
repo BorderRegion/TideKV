@@ -1,0 +1,66 @@
+{
+  "status": "completed_collection35",
+  "pid": 1915351,
+  "created_utc": "2026-11-15T07:27:30.866976+00:00",
+  "runs": [
+    {
+      "ordinal": 0,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run0.json"
+    },
+    {
+      "ordinal": 1,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run1.json"
+    },
+    {
+      "ordinal": 2,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run2.json"
+    },
+    {
+      "ordinal": 3,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run3.json"
+    },
+    {
+      "ordinal": 4,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run4.json"
+    },
+    {
+      "ordinal": 5,
+      "record": "/home/ws/work/kv_video_exp/runs/waypoint_collection_35_r1/run5.json"
+    }
+  ],
+  "timing_trial": false,
+  "human_quality_pending": false,
+  "total_generated_blocks": 156,
+  "updated_utc": "2026-11-15T07:28:56.325359+00:00",
+  "sampler_pid": null,
+  "case": "progressive_P8",
+  "ordinal": 5,
+  "capture_mode": "diagnostic32",
+  "comparisons": [
+    {
+      "arm": "native_P8",
+      "first_contract": "diagnostic32",
+      "second_contract": "timing33",
+      "mismatched_indices": {
+        "rgb_sha256": [],
+        "latent_sha256": [],
+        "noise_sha256": []
+      },
+      "final_state_exact": true,
+      "events_exact": true
+    },
+    {
+      "arm": "progressive_P8",
+      "first_contract": "diagnostic32",
+      "second_contract": "timing33",
+      "mismatched_indices": {
+        "rgb_sha256": [],
+        "latent_sha256": [],
+        "noise_sha256": []
+      },
+      "final_state_exact": true,
+      "events_exact": true
+    }
+  ],
+  "same_contract_repeats_exact": true
+}

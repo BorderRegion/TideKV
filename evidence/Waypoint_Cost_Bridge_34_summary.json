@@ -1,0 +1,153 @@
+{
+  "status": "completed_existing_raw_CPU_bridge34",
+  "protocol_sha256": "0465401ab6703c59dfb8f882534366e33e9072c83734193d17034d4c67f33b50",
+  "process_pid": 1915101,
+  "pairs": [
+    {
+      "episode": 466,
+      "arm": "native_P8",
+      "blocks": 64,
+      "exact_RGB_blocks": 64,
+      "exact_latent_blocks": 64,
+      "first_RGB_difference": null,
+      "metrics": {
+        "rgb_MAE_255": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "rgb_RMSE_255": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "rgb_changed_channel_fraction": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "latent_MAE": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "latent_relative_L2": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        }
+      }
+    },
+    {
+      "episode": 466,
+      "arm": "progressive_P8",
+      "blocks": 64,
+      "exact_RGB_blocks": 7,
+      "exact_latent_blocks": 7,
+      "first_RGB_difference": 171,
+      "metrics": {
+        "rgb_MAE_255": {
+          "mean": 0.7049250950415928,
+          "maximum": 0.9510989189147949,
+          "last": 0.821038564046224
+        },
+        "rgb_RMSE_255": {
+          "mean": 1.2780501041561365,
+          "maximum": 1.6847792863845825,
+          "last": 1.6258000135421753
+        },
+        "rgb_changed_channel_fraction": {
+          "mean": 0.40768902003765106,
+          "maximum": 0.5030506451924642,
+          "last": 0.460291067759196
+        },
+        "latent_MAE": {
+          "mean": 0.004426971165230498,
+          "maximum": 0.006086328998208046,
+          "last": 0.005834659561514854
+        },
+        "latent_relative_L2": {
+          "mean": 0.007618079565872904,
+          "maximum": 0.011041863821446896,
+          "last": 0.011041863821446896
+        }
+      }
+    },
+    {
+      "episode": 467,
+      "arm": "progressive_P8",
+      "blocks": 64,
+      "exact_RGB_blocks": 7,
+      "exact_latent_blocks": 7,
+      "first_RGB_difference": 171,
+      "metrics": {
+        "rgb_MAE_255": {
+          "mean": 2.5336777692039805,
+          "maximum": 6.209976037343343,
+          "last": 3.286935647328695
+        },
+        "rgb_RMSE_255": {
+          "mean": 4.846464590169489,
+          "maximum": 13.988539695739746,
+          "last": 5.691945552825928
+        },
+        "rgb_changed_channel_fraction": {
+          "mean": 0.6104786222179731,
+          "maximum": 0.7840609550476074,
+          "last": 0.775590737660726
+        },
+        "latent_MAE": {
+          "mean": 0.030306648222904187,
+          "maximum": 0.09044723212718964,
+          "last": 0.03502617031335831
+        },
+        "latent_relative_L2": {
+          "mean": 0.0607404868278536,
+          "maximum": 0.22454100847244263,
+          "last": 0.06467928737401962
+        }
+      }
+    },
+    {
+      "episode": 467,
+      "arm": "native_P8",
+      "blocks": 64,
+      "exact_RGB_blocks": 64,
+      "exact_latent_blocks": 64,
+      "first_RGB_difference": null,
+      "metrics": {
+        "rgb_MAE_255": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "rgb_RMSE_255": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "rgb_changed_channel_fraction": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "latent_MAE": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        },
+        "latent_relative_L2": {
+          "mean": 0.0,
+          "maximum": 0.0,
+          "last": 0.0
+        }
+      }
+    }
+  ],
+  "blocks": 256,
+  "CUDA_initialized": false,
+  "new_generation_blocks": 0,
+  "media_transfer_bytes": 0,
+  "human_quality_inferred": false,
+  "interpretation": "Descriptive paired numerical differences between existing32 reviewed output and33 clean timing output. No quality threshold, no perceptual-equivalence inference, no root-cause attribution."
+}

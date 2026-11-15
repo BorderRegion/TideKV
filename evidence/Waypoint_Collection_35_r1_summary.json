@@ -1,0 +1,320 @@
+{
+  "status": "completed_collection35r1_CPU_audit",
+  "comparisons": [
+    {
+      "arm": "native_P8",
+      "first_contract": "diagnostic32",
+      "second_contract": "timing33",
+      "mismatched_indices": {
+        "rgb_sha256": [],
+        "latent_sha256": [],
+        "noise_sha256": []
+      },
+      "final_state_exact": true,
+      "events_exact": true
+    },
+    {
+      "arm": "progressive_P8",
+      "first_contract": "diagnostic32",
+      "second_contract": "timing33",
+      "mismatched_indices": {
+        "rgb_sha256": [],
+        "latent_sha256": [],
+        "noise_sha256": []
+      },
+      "final_state_exact": true,
+      "events_exact": true
+    }
+  ],
+  "same_contract_repeats_exact": true,
+  "windows": 6,
+  "compared_generated_blocks": 96,
+  "total_generated_blocks": 156,
+  "new_graphs_after_warmup": 0,
+  "all_tasks_drained": true,
+  "common_prefix": true,
+  "performance_trial": false,
+  "human_quality_inferred": false,
+  "bridges": [
+    {
+      "ordinal": 0,
+      "arm": "native_P8",
+      "capture_mode": "diagnostic32",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [],
+          "latent_sha256": [],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [],
+          "latent_sha256": [],
+          "noise_sha256": []
+        }
+      }
+    },
+    {
+      "ordinal": 1,
+      "arm": "progressive_P8",
+      "capture_mode": "diagnostic32",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        }
+      }
+    },
+    {
+      "ordinal": 2,
+      "arm": "progressive_P8",
+      "capture_mode": "timing33",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        }
+      }
+    },
+    {
+      "ordinal": 3,
+      "arm": "native_P8",
+      "capture_mode": "timing33",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [],
+          "latent_sha256": [],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [],
+          "latent_sha256": [],
+          "noise_sha256": []
+        }
+      }
+    },
+    {
+      "ordinal": 4,
+      "arm": "progressive_P8",
+      "capture_mode": "timing33",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "arm": "progressive_P8",
+      "capture_mode": "diagnostic32",
+      "bridges": {
+        "review32": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        },
+        "timing33": {
+          "rgb_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "latent_sha256": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "noise_sha256": []
+        }
+      }
+    }
+  ],
+  "prior_failed_attempt_retained": true,
+  "interpretation": "Compare two collection contracts within one process after sameprefix restoration. Equality here does not establish crossprocess determinism or transfer humanlabels to different outputs."
+}

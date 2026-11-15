@@ -1,0 +1,172 @@
+{
+  "status": "completed_completeP8_32_independent_CPU_analysis",
+  "checks": {
+    "raw_blocks_verified": 876,
+    "raw_RGB_frames_verified": 3504,
+    "raw_bytes": 5626142628
+  },
+  "protocol_sha256": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+  "generated_blocks": 1809,
+  "primary_trajectories": 6,
+  "raw_trajectories": 4,
+  "matched_normal_starts": 2,
+  "common_input_noise": true,
+  "common_first8_blocks_exact": true,
+  "exact_same_publication_blocks": 438,
+  "exact_same_process_repeat_blocks": 438,
+  "all_tasks_drained": true,
+  "no_new_graphs_after_warmup": true,
+  "CUDA_initialized": false,
+  "old31_bridges": [
+    {
+      "episode": 466,
+      "original31_output_exact": false,
+      "mismatched_rows": {
+        "index": 0,
+        "input": 0,
+        "rgb_sha256": 211,
+        "latent_sha256": 211,
+        "noise_sha256": 0,
+        "rng_before": 0,
+        "rng_after": 0,
+        "clean_groups": 0
+      },
+      "old31_acceptability_reusable": false
+    },
+    {
+      "episode": 467,
+      "original31_output_exact": false,
+      "mismatched_rows": {
+        "index": 0,
+        "input": 0,
+        "rgb_sha256": 211,
+        "latent_sha256": 211,
+        "noise_sha256": 0,
+        "rng_before": 0,
+        "rng_after": 0,
+        "clean_groups": 0
+      },
+      "old31_acceptability_reusable": false
+    }
+  ],
+  "arms": [
+    {
+      "name": "466_native_P8",
+      "episode": 466,
+      "arm": "native_P8",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "max_correction_payload_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_native_P8.pt",
+        "bytes": 1406535637,
+        "sha256": "376ed46f6a39d3f767035c16902e2af4a9acf58ab49336da7874975e44f6a7d3"
+      },
+      "old31_bridge": {
+        "source": "466_full_P8",
+        "mismatched_rows": {
+          "index": 0,
+          "input": 0,
+          "rgb_sha256": 211,
+          "latent_sha256": 211,
+          "noise_sha256": 0,
+          "rng_before": 0,
+          "rng_after": 0,
+          "clean_groups": 0
+        },
+        "original31_output_exact": false,
+        "label_reuse_only_if_exact": true
+      }
+    },
+    {
+      "name": "466_private_progressive_P8",
+      "episode": 466,
+      "arm": "private_progressive_P8",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 50332182,
+      "sampled_scratch_peak_bytes": 12916736,
+      "max_correction_payload_bytes": 50331648,
+      "raw": null,
+      "old31_bridge": null
+    },
+    {
+      "name": "466_progressive_P8",
+      "episode": 466,
+      "arm": "progressive_P8",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 41310742,
+      "sampled_scratch_peak_bytes": 38082560,
+      "max_correction_payload_bytes": 12582912,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/466_progressive_P8.pt",
+        "bytes": 1406535677,
+        "sha256": "a62098f5316140113771713a3ced6b2c507496d8f39ee8696e92c15869a16549"
+      },
+      "old31_bridge": null
+    },
+    {
+      "name": "467_progressive_P8",
+      "episode": 467,
+      "arm": "progressive_P8",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 41310742,
+      "sampled_scratch_peak_bytes": 38082560,
+      "max_correction_payload_bytes": 12582912,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_progressive_P8.pt",
+        "bytes": 1406535677,
+        "sha256": "8f4ed12b983476ac9c9567eca9d038ce01e32fb7a5949f79c5343478c55d8c8e"
+      },
+      "old31_bridge": null
+    },
+    {
+      "name": "467_private_progressive_P8",
+      "episode": 467,
+      "arm": "private_progressive_P8",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 50332182,
+      "sampled_scratch_peak_bytes": 12916736,
+      "max_correction_payload_bytes": 50331648,
+      "raw": null,
+      "old31_bridge": null
+    },
+    {
+      "name": "467_native_P8",
+      "episode": 467,
+      "arm": "native_P8",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "max_correction_payload_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_complete_p8_32/467_native_P8.pt",
+        "bytes": 1406535637,
+        "sha256": "16fdd2071e7806dadb23e66c7af20bb502f8c6d56c71d72f1f6a9e100a03c718"
+      },
+      "old31_bridge": {
+        "source": "467_full_P8",
+        "mismatched_rows": {
+          "index": 0,
+          "input": 0,
+          "rgb_sha256": 211,
+          "latent_sha256": 211,
+          "noise_sha256": 0,
+          "rng_before": 0,
+          "rng_after": 0,
+          "clean_groups": 0
+        },
+        "original31_output_exact": false,
+        "label_reuse_only_if_exact": true
+      }
+    }
+  ],
+  "new_candidate_quality_received": false,
+  "interpretation": "Complete coverage and108groups per trajectory are shared. Same-publication reference isolates execution semantics; no FPS inferred from instrumented run. Native old31 labels transfer only for exact outputs; new progressiveP8 needs its own quality."
+}
