@@ -1,0 +1,445 @@
+{
+  "schema": "matrix_consumer_query_result/v1",
+  "status": "passed_independent_query_and_cost_audit",
+  "created_utc": "2026-11-15T16:56:10.657770+00:00",
+  "protocol_sha256": "b3b662072bcc385b9a745cd9f5069638adadd6cd5603a82c266e8522e426a33c",
+  "auditor_sha256": "a4f2d1cc8b0e2d565c7d6637f9bbddaa28c0ae163648d608c3db6b55586527e7",
+  "scenes": [
+    {
+      "scene": "ancient-egypt",
+      "pairs": [
+        {
+          "repeat": 0,
+          "wavefront_full_ms": 47.331369,
+          "deferred_full_ms": 48.040735,
+          "query_full_ms": 48.263972,
+          "query_skip_upper_ms": 40.95592,
+          "deferral_penalty_ms": 0.7093659999999957,
+          "query_extraction_extra_ms": 0.22323700000000457,
+          "full_query_penalty_ms": 0.9326030000000003,
+          "optimistic_skip_saving_ms": 6.375449000000003,
+          "full_query_wall_change_percent": 1.9703697985156587,
+          "optimistic_skip_wall_change_percent": -13.46981744812833,
+          "conditional_break_even_skip_fraction": 0.1276130766447748
+        },
+        {
+          "repeat": 1,
+          "wavefront_full_ms": 47.184959,
+          "deferred_full_ms": 48.199989,
+          "query_full_ms": 48.207694,
+          "query_skip_upper_ms": 40.951061,
+          "deferral_penalty_ms": 1.015030000000003,
+          "query_extraction_extra_ms": 0.0077049999999943,
+          "full_query_penalty_ms": 1.0227349999999973,
+          "optimistic_skip_saving_ms": 6.233897999999996,
+          "full_query_wall_change_percent": 2.1675021483011037,
+          "optimistic_skip_wall_change_percent": -13.211621101546356,
+          "conditional_break_even_skip_fraction": 0.1409379529046044
+        },
+        {
+          "repeat": 2,
+          "wavefront_full_ms": 47.212532,
+          "deferred_full_ms": 48.012061,
+          "query_full_ms": 48.272849,
+          "query_skip_upper_ms": 40.902839,
+          "deferral_penalty_ms": 0.7995289999999997,
+          "query_extraction_extra_ms": 0.260787999999998,
+          "full_query_penalty_ms": 1.0603169999999977,
+          "optimistic_skip_saving_ms": 6.309693000000003,
+          "full_query_wall_change_percent": 2.2458380330036,
+          "optimistic_skip_wall_change_percent": -13.364445270590453,
+          "conditional_break_even_skip_fraction": 0.14386913993332406
+        }
+      ],
+      "statistics": {
+        "wavefront_full_ms": {
+          "values": [
+            47.331369,
+            47.184959,
+            47.212532
+          ],
+          "min": 47.184959,
+          "median": 47.212532,
+          "max": 47.331369
+        },
+        "deferred_full_ms": {
+          "values": [
+            48.040735,
+            48.199989,
+            48.012061
+          ],
+          "min": 48.012061,
+          "median": 48.040735,
+          "max": 48.199989
+        },
+        "query_full_ms": {
+          "values": [
+            48.263972,
+            48.207694,
+            48.272849
+          ],
+          "min": 48.207694,
+          "median": 48.263972,
+          "max": 48.272849
+        },
+        "query_skip_upper_ms": {
+          "values": [
+            40.95592,
+            40.951061,
+            40.902839
+          ],
+          "min": 40.902839,
+          "median": 40.951061,
+          "max": 40.95592
+        },
+        "deferral_penalty_ms": {
+          "values": [
+            0.7093659999999957,
+            1.015030000000003,
+            0.7995289999999997
+          ],
+          "min": 0.7093659999999957,
+          "median": 0.7995289999999997,
+          "max": 1.015030000000003
+        },
+        "query_extraction_extra_ms": {
+          "values": [
+            0.22323700000000457,
+            0.0077049999999943,
+            0.260787999999998
+          ],
+          "min": 0.0077049999999943,
+          "median": 0.22323700000000457,
+          "max": 0.260787999999998
+        },
+        "full_query_penalty_ms": {
+          "values": [
+            0.9326030000000003,
+            1.0227349999999973,
+            1.0603169999999977
+          ],
+          "min": 0.9326030000000003,
+          "median": 1.0227349999999973,
+          "max": 1.0603169999999977
+        },
+        "optimistic_skip_saving_ms": {
+          "values": [
+            6.375449000000003,
+            6.233897999999996,
+            6.309693000000003
+          ],
+          "min": 6.233897999999996,
+          "median": 6.309693000000003,
+          "max": 6.375449000000003
+        },
+        "full_query_wall_change_percent": {
+          "values": [
+            1.9703697985156587,
+            2.1675021483011037,
+            2.2458380330036
+          ],
+          "min": 1.9703697985156587,
+          "median": 2.1675021483011037,
+          "max": 2.2458380330036
+        },
+        "optimistic_skip_wall_change_percent": {
+          "values": [
+            -13.46981744812833,
+            -13.211621101546356,
+            -13.364445270590453
+          ],
+          "min": -13.46981744812833,
+          "median": -13.364445270590453,
+          "max": -13.211621101546356
+        },
+        "conditional_break_even_skip_fraction": {
+          "values": [
+            0.1276130766447748,
+            0.1409379529046044,
+            0.14386913993332406
+          ],
+          "min": 0.1276130766447748,
+          "median": 0.1409379529046044,
+          "max": 0.14386913993332406
+        }
+      },
+      "cell_wall_ms": {
+        "wavefront_full": {
+          "values": [
+            47.331369,
+            47.184959,
+            47.212532
+          ],
+          "min": 47.184959,
+          "median": 47.212532,
+          "max": 47.331369
+        },
+        "deferred_full": {
+          "values": [
+            48.040735,
+            48.199989,
+            48.012061
+          ],
+          "min": 48.012061,
+          "median": 48.040735,
+          "max": 48.199989
+        },
+        "query_full": {
+          "values": [
+            48.263972,
+            48.207694,
+            48.272849
+          ],
+          "min": 48.207694,
+          "median": 48.263972,
+          "max": 48.272849
+        },
+        "query_skip_upper": {
+          "values": [
+            40.95592,
+            40.951061,
+            40.902839
+          ],
+          "min": 40.902839,
+          "median": 40.951061,
+          "max": 40.95592
+        }
+      },
+      "allocated_peaks": {
+        "wavefront_full": 12366264320,
+        "deferred_full": 12366264320,
+        "query_full": 12366264320,
+        "query_skip_upper": 12366264320
+      },
+      "exact_full_modes": true,
+      "early_query_matches_original": true,
+      "skip_matches_partial_reference": true,
+      "raw_query_tensors_checked": 4
+    },
+    {
+      "scene": "racing",
+      "pairs": [
+        {
+          "repeat": 0,
+          "wavefront_full_ms": 47.270823,
+          "deferred_full_ms": 48.037118,
+          "query_full_ms": 48.132661,
+          "query_skip_upper_ms": 41.183906,
+          "deferral_penalty_ms": 0.7662949999999995,
+          "query_extraction_extra_ms": 0.09554299999999927,
+          "full_query_penalty_ms": 0.8618379999999988,
+          "optimistic_skip_saving_ms": 6.086917,
+          "full_query_wall_change_percent": 1.8231922892478547,
+          "optimistic_skip_wall_change_percent": -12.876689284635468,
+          "conditional_break_even_skip_fraction": 0.12402768553503454
+        },
+        {
+          "repeat": 1,
+          "wavefront_full_ms": 47.219004,
+          "deferred_full_ms": 48.049221,
+          "query_full_ms": 48.16363,
+          "query_skip_upper_ms": 41.003311,
+          "deferral_penalty_ms": 0.8302170000000046,
+          "query_extraction_extra_ms": 0.11440899999999488,
+          "full_query_penalty_ms": 0.9446259999999995,
+          "optimistic_skip_saving_ms": 6.215693000000002,
+          "full_query_wall_change_percent": 2.0005208072580327,
+          "optimistic_skip_wall_change_percent": -13.163541103069443,
+          "conditional_break_even_skip_fraction": 0.13192512791678687
+        },
+        {
+          "repeat": 2,
+          "wavefront_full_ms": 47.251938,
+          "deferred_full_ms": 48.061735,
+          "query_full_ms": 48.160895,
+          "query_skip_upper_ms": 40.930832,
+          "deferral_penalty_ms": 0.8097969999999961,
+          "query_extraction_extra_ms": 0.0991599999999977,
+          "full_query_penalty_ms": 0.9089569999999938,
+          "optimistic_skip_saving_ms": 6.321106,
+          "full_query_wall_change_percent": 1.9236396187601645,
+          "optimistic_skip_wall_change_percent": -13.37745342847102,
+          "conditional_break_even_skip_fraction": 0.12571909816000146
+        }
+      ],
+      "statistics": {
+        "wavefront_full_ms": {
+          "values": [
+            47.270823,
+            47.219004,
+            47.251938
+          ],
+          "min": 47.219004,
+          "median": 47.251938,
+          "max": 47.270823
+        },
+        "deferred_full_ms": {
+          "values": [
+            48.037118,
+            48.049221,
+            48.061735
+          ],
+          "min": 48.037118,
+          "median": 48.049221,
+          "max": 48.061735
+        },
+        "query_full_ms": {
+          "values": [
+            48.132661,
+            48.16363,
+            48.160895
+          ],
+          "min": 48.132661,
+          "median": 48.160895,
+          "max": 48.16363
+        },
+        "query_skip_upper_ms": {
+          "values": [
+            41.183906,
+            41.003311,
+            40.930832
+          ],
+          "min": 40.930832,
+          "median": 41.003311,
+          "max": 41.183906
+        },
+        "deferral_penalty_ms": {
+          "values": [
+            0.7662949999999995,
+            0.8302170000000046,
+            0.8097969999999961
+          ],
+          "min": 0.7662949999999995,
+          "median": 0.8097969999999961,
+          "max": 0.8302170000000046
+        },
+        "query_extraction_extra_ms": {
+          "values": [
+            0.09554299999999927,
+            0.11440899999999488,
+            0.0991599999999977
+          ],
+          "min": 0.09554299999999927,
+          "median": 0.0991599999999977,
+          "max": 0.11440899999999488
+        },
+        "full_query_penalty_ms": {
+          "values": [
+            0.8618379999999988,
+            0.9446259999999995,
+            0.9089569999999938
+          ],
+          "min": 0.8618379999999988,
+          "median": 0.9089569999999938,
+          "max": 0.9446259999999995
+        },
+        "optimistic_skip_saving_ms": {
+          "values": [
+            6.086917,
+            6.215693000000002,
+            6.321106
+          ],
+          "min": 6.086917,
+          "median": 6.215693000000002,
+          "max": 6.321106
+        },
+        "full_query_wall_change_percent": {
+          "values": [
+            1.8231922892478547,
+            2.0005208072580327,
+            1.9236396187601645
+          ],
+          "min": 1.8231922892478547,
+          "median": 1.9236396187601645,
+          "max": 2.0005208072580327
+        },
+        "optimistic_skip_wall_change_percent": {
+          "values": [
+            -12.876689284635468,
+            -13.163541103069443,
+            -13.37745342847102
+          ],
+          "min": -13.37745342847102,
+          "median": -13.163541103069443,
+          "max": -12.876689284635468
+        },
+        "conditional_break_even_skip_fraction": {
+          "values": [
+            0.12402768553503454,
+            0.13192512791678687,
+            0.12571909816000146
+          ],
+          "min": 0.12402768553503454,
+          "median": 0.12571909816000146,
+          "max": 0.13192512791678687
+        }
+      },
+      "cell_wall_ms": {
+        "wavefront_full": {
+          "values": [
+            47.270823,
+            47.219004,
+            47.251938
+          ],
+          "min": 47.219004,
+          "median": 47.251938,
+          "max": 47.270823
+        },
+        "deferred_full": {
+          "values": [
+            48.037118,
+            48.049221,
+            48.061735
+          ],
+          "min": 48.037118,
+          "median": 48.049221,
+          "max": 48.061735
+        },
+        "query_full": {
+          "values": [
+            48.132661,
+            48.16363,
+            48.160895
+          ],
+          "min": 48.132661,
+          "median": 48.160895,
+          "max": 48.16363
+        },
+        "query_skip_upper": {
+          "values": [
+            41.183906,
+            41.003311,
+            40.930832
+          ],
+          "min": 40.930832,
+          "median": 41.003311,
+          "max": 41.183906
+        }
+      },
+      "allocated_peaks": {
+        "wavefront_full": 12368613376,
+        "deferred_full": 12368613376,
+        "query_full": 12368613376,
+        "query_skip_upper": 12368613376
+      },
+      "exact_full_modes": true,
+      "early_query_matches_original": true,
+      "skip_matches_partial_reference": true,
+      "raw_query_tensors_checked": 4
+    }
+  ],
+  "raw_query_tensors_checked": 8,
+  "timed_pair_executions": 24,
+  "total_pair_executions_including_reference_qualification_warmup": 42,
+  "prefix_initialization_blocks": 64,
+  "new_model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0,
+  "limits": [
+    "Two fixed actual parent/child pairs and three technical timing repeats per mode.",
+    "All work in the pair is charged; initial CPU snapshot restore, subsequent hashing, RGB codec and live arrival are outside this diagnostic.",
+    "Query prefix is recomputed against owned scratch; full child still runs original arithmetic. A fused reuse implementation could have a different cost.",
+    "Skip-upper is a fixed optimistic omission control with changed downstream flow; it is not a quality-qualified decision or measured acceptance probability.",
+    "Break-even fraction assumes unchanged measured pair costs, a zero-extra-cost selector and a linear mixture of these two branches; not a policy performance prediction.",
+    "Shared resident graph pools affect allocator peaks; no isolated-deployment minimum or general ROB bound."
+  ]
+}

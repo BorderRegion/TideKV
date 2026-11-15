@@ -1,0 +1,62 @@
+{
+  "status": "CPU_AST_import_passed_runtime_binding_assertion_pending_GPU",
+  "AST": {
+    "prefix_statements": 9,
+    "original_statements": 22,
+    "normalized_query_ready_after_scratch_KV_writes": true,
+    "original_arithmetic_AST_unchanged": true
+  },
+  "diagnostic": [
+    {
+      "label": "native_full_before_partial",
+      "flow_exact": true,
+      "full_state_exact": true,
+      "mismatch_count": 0,
+      "first_paths": []
+    },
+    {
+      "label": "wavefront_before_partial",
+      "flow_exact": true,
+      "full_state_exact": true,
+      "mismatch_count": 0,
+      "first_paths": []
+    },
+    {
+      "label": "serial_partial",
+      "flow_exact": false,
+      "full_state_exact": false,
+      "mismatch_count": 81,
+      "first_paths": [
+        "/flow/sha256",
+        "/state/kv/20/k/sha256",
+        "/state/kv/20/v/sha256"
+      ]
+    },
+    {
+      "label": "wavefront_after_partial",
+      "flow_exact": true,
+      "full_state_exact": true,
+      "mismatch_count": 0,
+      "first_paths": []
+    },
+    {
+      "label": "observed_wavefront_after_partial",
+      "flow_exact": false,
+      "full_state_exact": false,
+      "mismatch_count": 78,
+      "first_paths": [
+        "/flow/sha256",
+        "/state/kv/20/k/sha256",
+        "/state/kv/20/v/sha256"
+      ]
+    }
+  ],
+  "diagnostic_status_sha256": "98ce1519e7d4af5c4b4baa0690216a100cecafe5fb1ac73a83619b7d57a43d53",
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5080/model.py": "bd5a01d774d1630896abc7193b3fdc0e26c4656852bd9680adbb3339e48c48d5",
+    "matrix_game/inference/rtx5080/linears.py": "6581d7dcd590852933639cf8a95e000e5ffb6ec21447342c0ff78e589556d11a",
+    "matrix_game/inference/rtx5080/text_attention.py": "14f2765b014ce1e17597432dea240f44c64c0649ab805c842f8f06dbb2e9fdf9",
+    "matrix_game/inference/rtx5080/self_attention.py": "d1a7ad3bd2a47d34e4b459d56c4c35cb113c86aac3eb1cfcd2473ce3957a9986",
+    "matrix_game/inference/rtx5090/kernels.py": "cf03eb03931971a7cd7365ee945328ece39dc47c8d993c1b394330d258fa63b3"
+  }
+}

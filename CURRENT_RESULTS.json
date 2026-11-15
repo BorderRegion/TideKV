@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-15T16:32:03.255441+00:00",
+  "updated_utc": "2026-11-15T17:02:27.265781+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -205,6 +205,19 @@
         "Matrix_Borrowed_Tail_58_summary.json",
         "Matrix_Borrowed_Tail_58_attribution.json"
       ]
+    },
+    {
+      "id": "matrix_consumer_query59",
+      "topic": "实际后继信息的成本资格",
+      "model": "Matrix",
+      "baseline": "强普通波前的父clean＋子首次去噪",
+      "result": "完整query分支多0.91–1.02ms；固定省略机会6.22–6.31ms",
+      "quality": "query与原算子一致；省略尚未质量评估",
+      "scope": "24计时计算对；不包含完整视频、在线判定及恢复。条件安全省略比例门槛约13–14%，不是已测安全率。",
+      "sources": [
+        "Matrix_Consumer_Query_59_r1_summary.json",
+        "TideKV_Reflection_05.txt"
+      ]
     }
   ],
   "sources_sha256": {
@@ -226,32 +239,38 @@
     "TideKV_Matrix_History_57_metrics.json": "3a87e3a26934ede69ea7c37890aa3462ded855afca66efd4a730f1b2b692ae7e",
     "Matrix_Borrowed_Tail_58_summary.json": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef",
     "Matrix_Borrowed_Tail_58_attribution.json": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
-    "Matrix_Paired_KV_Budget_Selection_Decision_01.json": "7b3896139d8030105a8ce49120c6623749fcfdc0ec7a9fcc2e83b0e9c8d7fa8a"
+    "Matrix_Paired_KV_Budget_Selection_Decision_01.json": "7b3896139d8030105a8ce49120c6623749fcfdc0ec7a9fcc2e83b0e9c8d7fa8a",
+    "Matrix_Consumer_Query_59_r1_summary.json": "fec55c4045770e0dd31fca67b334f0c3d9c1ecaac52e02fa9b888cc43fe49b6f"
   },
   "scientific_status": "已接受版本存储、维护尾部、Matrix精确执行与有限重复强基线吞吐正收益均保留；联合原生实时/Q/应用增量及独立内部信息价值未补齐。",
   "new_experiments": {
-    "status": "completed_independently_audited",
-    "summary": "Matrix_Borrowed_Tail_58_summary.json",
-    "attribution": "Matrix_Borrowed_Tail_58_attribution.json",
-    "reflection": "TideKV_Reflection_04.txt",
-    "rollouts": 48,
-    "forced_recoveries": 48,
-    "generated_blocks_including_prefix_and_replay": 4752,
-    "private_journal_saved_bytes": 298598400,
-    "private_journal_saved_percent": 36.97996918335902,
-    "borrowed_vs_private_accept_paired_median_percent": [
-      0.4417695341943251,
-      0.3862468717484857
+    "status": "completed_GPU_and_independent_CPU_audit",
+    "summary": "Matrix_Consumer_Query_59_r1_summary.json",
+    "reflection": "TideKV_Reflection_05.txt",
+    "flow": "Matrix_Consumer_Query_59_flow.txt",
+    "failure_audit": "Matrix_Consumer_Query_59_failure_audit.json",
+    "raw_query_tensors_checked": 8,
+    "timed_pairs": 24,
+    "R1_total_pairs_including_reference_warmup": 42,
+    "full_query_penalty_ms": [
+      1.0227349999999973,
+      0.9089569999999938
     ],
-    "borrowed_net_vs_strong_ordinary_paired_median_percent": [
-      1.0508438948208187,
-      0.9968921938369624
+    "fixed_skip_saving_ms": [
+      6.309693000000003,
+      6.215693000000002
     ],
-    "outputs_and_complete_recorded_states_exact": true,
+    "conditional_zero_selector_cost_break_even_skip_fraction": [
+      0.1409379529046044,
+      0.12571909816000146
+    ],
+    "early_query_exact": true,
+    "full_modes_exact": true,
+    "skip_quality_evaluated": false,
+    "online_selector_implemented": false,
+    "end_to_end_FPS_measured": false,
     "live_GPU_job": false,
-    "new_human_Q_required": false,
-    "new_model_or_media_transfer_bytes": 0,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Borrowed_Tail_58"
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   }
 }

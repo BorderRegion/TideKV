@@ -1,0 +1,77 @@
+{
+  "schema": "matrix_consumer_query_protocol/v1",
+  "status": "frozen_runtime_hook_correction_before_GPU_launch",
+  "created_utc": "2026-11-15T16:51:33.203606+00:00",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episode_index": 8,
+  "modes": [
+    "wavefront_full",
+    "deferred_full",
+    "query_full",
+    "query_skip_upper"
+  ],
+  "measured_repeats": 3,
+  "randomization_seed": 2026111602,
+  "research_source_sha256": {
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "kv_stage_v2_suite.py": "8ba06260973ec807ae63ca75b639c02fc8008f68ad8dba710fbbb656259d3c95",
+    "kv_policy_v3_suite.py": "da60cd3b601c24327ccc4ec692a8fb48ed36ae79c81bda849c3e071d3a36628a",
+    "rob_dit_headroom_suite_03.py": "f30b7399dc103a9040926f0f79d3e1dcd23283b2db97c51c1a60fe65fc5b7a2b",
+    "long_state_stress.py": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+    "launch_facts.py": "8a214e1531312a2e6f5c58f7c1280717ea8930fe7d8da7d2acb39634999b5e56",
+    "matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "probe_matrix_consumer_query_59_r1.py": "bc1c1e674b04971242d36eee3bbdb3ea908bb61e447d124022457fe9d888980a",
+    "run_matrix_consumer_query_59_r1.py": "d2f63e19f7bac869bf3914a0c424eb1a8e3998d044cfc25e875492e999340dbe"
+  },
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "matrix_game/inference/rtx5090_sage/causal_model.py": "e5f1c90d8d82a17529987ef65f8cdda2175f0f51079a713339289cfcb6a0e7a5",
+    "matrix_game/inference/rtx5080/model.py": "bd5a01d774d1630896abc7193b3fdc0e26c4656852bd9680adbb3339e48c48d5",
+    "matrix_game/inference/rtx5080/linears.py": "6581d7dcd590852933639cf8a95e000e5ffb6ec21447342c0ff78e589556d11a",
+    "matrix_game/inference/rtx5080/text_attention.py": "14f2765b014ce1e17597432dea240f44c64c0649ab805c842f8f06dbb2e9fdf9",
+    "matrix_game/inference/rtx5080/self_attention.py": "d1a7ad3bd2a47d34e4b459d56c4c35cb113c86aac3eb1cfcd2473ce3957a9986",
+    "matrix_game/inference/rtx5090/kernels.py": "cf03eb03931971a7cd7365ee945328ece39dc47c8d993c1b394330d258fa63b3"
+  },
+  "capture_sha256": {
+    "ancient-egypt": "f2ff7c24893cc1628b2196912dc51c621606f057a0d43617849e5c6f51b5adb9",
+    "racing": "69d9cc53253dd6d69555e4ad49c6d8c7025bdc57d56796f851a743f23c7de0a5"
+  },
+  "CPU_audit_sha256": "b840de4b6df3bf28961b5b4965809fced650490ddcd7c0d3ae8c4b5f36a76f14",
+  "question": "Does obtaining an actual child query before upper parent maintenance leave meaningful decision opportunity after its real scheduling and extraction cost?",
+  "contracts": [
+    "Reuse existing native two-step parent-A clean and child-B first-denoise dependency snapshots; both actual inputs already available. No future user input prediction.",
+    "Each scene:32 prefix initialization blocks;one serial partial reference;four observed qualifications;four uninstrumented warmups;three randomized timed visits per mode. 42 pair executions total; no full-video or live-arrival test.",
+    "wavefront_full is the existing strong concurrent exact baseline. deferred_full only adds B-prefix-to-A-upper dependency. query_full also extracts actual layer20 normalized query using original AST prefix and private scratch before child upper placement. query_skip_upper is an optimistic fixed omission diagnostic, not a policy or accepted quality.",
+    "Original full block executes unchanged after the query prefix; this deliberately charges duplicated projection/normalization. No speculative benefit from assuming free query reuse.",
+    "Full modes must equal original actual native flow and full KV/derived state; omission must equal separately generated serial partial reference. Early query must exactly equal query captured in original child block. CPU independently checks retained query tensors.",
+    "Qualification-only actual-query callback removed and affected graph rewarmed before timing. No source changes or captures during timing; stage preparation, scratch copies, synchronization and drain included.",
+    "CPU snapshot restore and state hashing excluded from pair timing; no RGB/codec/end-to-end FPS, Q, scoring-policy, rollback or presentation claim from this pair experiment.",
+    "Report per-pair late-full penalty, added query cost, fixed-omission opportunity, and conditional break-even skip fraction assuming zero further selector cost. This is not measured acceptance probability or a universal ceiling.",
+    "Two scenes, one batch, no favorable-outcome repeats or parameter scan. Any mismatch or timed capture stops the batch; preserve failure."
+  ],
+  "resources": {
+    "new_model_download_bytes": 0,
+    "media_transfer_bytes": 0,
+    "raw_tensor_transfer_bytes": 0,
+    "raw_query_tensors_stay": "5080",
+    "minimum_free_bytes": 10737418240,
+    "new_human_reviews": 0
+  },
+  "amendment": {
+    "parent_protocol_sha256": "a4784d5a80a1694c7f408d5518bc38a4a72b33886980c2b111649d159ee5f94d",
+    "original_failure": "runs/matrix_consumer_query_59: first observed baseline qualification mismatch, zero timing records",
+    "diagnostic": "runs/matrix_consumer_query_59_diagnostic",
+    "diagnostic_status_sha256": "98ce1519e7d4af5c4b4baa0690216a100cecafe5fb1ac73a83619b7d57a43d53",
+    "fix": "Preserve every bound original block_fn keyword: RTX5080 project_qkv, Sage self_attention and Sage cross_attention; use the same bindings in scratch prefix and observation wrapper. Persist raw qualification proof before assertions. No workload, policy, threshold, timing or baseline changes.",
+    "failed_sources_and_outputs_preserved": true,
+    "new_runtime_guard": "Require original partial function identity and exactly those three bindings before using query adapter."
+  }
+}

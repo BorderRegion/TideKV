@@ -29,3 +29,5 @@ TideKV（朝汐）长期证据账本
 10. Matrix借用历史副本58：两场景各六组、每组一次资格及三次随机顺序计时，共48次回放/48次强制恢复。双槽私有日志807,459,840→508,861,440B，减284.766MiB/36.980%。全接受对旧日志配对FPS中位+0.442%/+0.386%，对强普通无日志准备并行净+1.051%/+0.997%；六对均正。强制拒绝路径对旧日志+0.390%/+0.449%。同进程全接受allocated峰值少约285MiB，但比无日志普通仍多约488MiB，不能将日志下降百分比写成全卡节省。发布/丢弃RGB、latent及最终完整记录状态均等于原生参考，无计时新捕获。输入预先已知，无新原生到达/显示或绝对Q结论。原始明细、协议和独立重算见Matrix_Borrowed_Tail_58_summary.json、analysis.json、attribution.json及TideKV_Reflection_04.txt。
 
 11. 恢复内部信号既有负结果：Matrix_Paired_KV_Budget_02（历史phase137）已完成14项逻辑运行/1358块，同局部/总维护预算比较实际父细化残差与固定前/后、随机、当前输入变化。两个e09场景残差均未超过固定后一次；事后边界核查同方向。58重新核对远端分析与manifest哈希。不重做这项选择器，不把参考距离当Q；与实际后继query的尚未实现候选区分。见Matrix_Paired_KV_Budget_Selection_Decision_01.json、Matrix_Consumer_KV_Feasibility_01.json、TideKV_Signal_History_58_audit.json。
+
+12. 后继query59：R1两场景各四路径、三次计时重复，24计时计算对；八原始query张量CPU重核。真实query在父后十层维护之前取得，与原块实际query逐位一致；完整路径flow/物理KV及派生状态等于原生，省略等于独立部分参考。相对强普通波前，完整query分支额外1.023/0.909ms，固定省略机会6.310/6.216ms；零额外判定成本的线性混合条件门槛约14.09%/12.57%。它是父clean+子首次去噪的成本资格，不是完整FPS、安全省略率、人类Q或ROB独立收益。初版漏继承RTX5080绑定，0计时行；五对诊断后修正，失败保留。来源：Matrix_Consumer_Query_59_r1_summary.json、failure_audit.json、TideKV_Reflection_05.txt。

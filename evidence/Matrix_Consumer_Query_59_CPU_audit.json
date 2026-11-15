@@ -1,0 +1,118 @@
+{
+  "status": "source_AST_prefix_and_observer_qualified",
+  "AST": {
+    "prefix_statements": 9,
+    "original_statements": 22,
+    "normalized_query_ready_after_scratch_KV_writes": true,
+    "original_arithmetic_AST_unchanged": true
+  },
+  "CUDA_initialized": false,
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "matrix_game/inference/rtx5090_sage/causal_model.py": "e5f1c90d8d82a17529987ef65f8cdda2175f0f51079a713339289cfcb6a0e7a5"
+  },
+  "capture_sha256": {
+    "ancient-egypt": "f2ff7c24893cc1628b2196912dc51c621606f057a0d43617849e5c6f51b5adb9",
+    "racing": "69d9cc53253dd6d69555e4ad49c6d8c7025bdc57d56796f851a743f23c7de0a5"
+  },
+  "old_event_witnesses": [
+    {
+      "scene": "ancient-egypt",
+      "source": "/home/ws/work/kv_video_exp/runs/matrix_causal_wavefront_02/ancient-egypt/dependency_events.json",
+      "sha256": "17f5f48062340c1060fd1d4e676bf16021fe00d474beab76df5ca4cd7fba870d",
+      "rows": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.0404479503631592,
+          "end_ms": 8.91708755493164
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.92512035369873,
+          "end_ms": 25.02457618713379
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.92182445526123,
+          "end_ms": 23.053375244140625
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 25.029983520507812,
+          "end_ms": 38.862911224365234
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 23.053728103637695,
+          "end_ms": 35.83699035644531
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 38.863616943359375,
+          "end_ms": 47.1921272277832
+        }
+      ],
+      "parent_suffix_done_before_child_layer20_ms": 3.025920867919922,
+      "scope": "Recorded group CUDA-event spans include waiting/contention; not active kernels or SM occupancy."
+    },
+    {
+      "scene": "racing",
+      "source": "/home/ws/work/kv_video_exp/runs/matrix_causal_wavefront_02/racing/dependency_events.json",
+      "sha256": "93b3373e6a251a833084de5af342a03182567e56cc548b089a14ccf082497353",
+      "rows": [
+        {
+          "role": "A",
+          "group": 0,
+          "begin_ms": 1.110975980758667,
+          "end_ms": 8.993120193481445
+        },
+        {
+          "role": "B",
+          "group": 0,
+          "begin_ms": 8.998623847961426,
+          "end_ms": 25.69455909729004
+        },
+        {
+          "role": "A",
+          "group": 1,
+          "begin_ms": 8.995039939880371,
+          "end_ms": 22.736223220825195
+        },
+        {
+          "role": "B",
+          "group": 1,
+          "begin_ms": 25.695295333862305,
+          "end_ms": 38.953311920166016
+        },
+        {
+          "role": "A",
+          "group": 2,
+          "begin_ms": 22.737184524536133,
+          "end_ms": 35.15327835083008
+        },
+        {
+          "role": "B",
+          "group": 2,
+          "begin_ms": 38.953983306884766,
+          "end_ms": 47.282527923583984
+        }
+      ],
+      "parent_suffix_done_before_child_layer20_ms": 3.8000335693359375,
+      "scope": "Recorded group CUDA-event spans include waiting/contention; not active kernels or SM occupancy."
+    }
+  ],
+  "new_source_sha256": {
+    "matrix_consumer_query_59.py": "3ac9da68c9d1594cb2fb8f8e066df96a853444a2e48ecf9a643e6a0b083c4f47",
+    "probe_matrix_consumer_query_59.py": "6f14e511c77da08c6b0955df58b2fa3586bb11c5b36419cc2151860e4368136c",
+    "run_matrix_consumer_query_59.py": "10d87e6f1e51e11730d70a17b7bb2081c6759a8e7edc7abd0dd84497a9cccb45"
+  },
+  "checked_utc": "2026-11-15T16:43:22.035502+00:00"
+}

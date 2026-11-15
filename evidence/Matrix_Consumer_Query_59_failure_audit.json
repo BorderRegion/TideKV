@@ -1,0 +1,24 @@
+{
+  "status": "independent_failed_attempt_and_diagnostic_rechecked",
+  "initial_failed_scene": "ancient-egypt",
+  "timing_rows_in_failed_attempt": 0,
+  "diagnostic_pairs": 5,
+  "full_native_and_unobserved_exact": true,
+  "observation_wrapper_not_exact": true,
+  "initial_failed_source_and_output_preserved": true,
+  "files_sha256": {
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59/status.json": "c03124849d6ef19029c13aee1cb38088cf535a331510832c44b54314d09bcd8a",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59/ancient-egypt/status.json": "9173688996b76dd2b14c4ee8da0ed22506ba4a8d2fe39cd8e9bba510c3ee7182",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/status.json": "98ce1519e7d4af5c4b4baa0690216a100cecafe5fb1ac73a83619b7d57a43d53",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/native_full_before_partial_proof.json": "f02af00350aad639f5eb9442ad88cbb249fe2e8c611dd8b35578281bbd8a1451",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/wavefront_before_partial_proof.json": "f02af00350aad639f5eb9442ad88cbb249fe2e8c611dd8b35578281bbd8a1451",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/serial_partial_proof.json": "ac49353501de9e4841e83f2a5d7584d4fc4cbc3c32b825b612101835767393f5",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/wavefront_after_partial_proof.json": "f02af00350aad639f5eb9442ad88cbb249fe2e8c611dd8b35578281bbd8a1451",
+    "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_diagnostic/observed_wavefront_after_partial_proof.json": "0daccb8ce9f12b590adb6858a7060f7e67737596206969b6ba8ebd2661936d9b"
+  },
+  "new_GPU_runs": 0,
+  "checked_utc": "2026-11-15T16:52:42.693867+00:00",
+  "identified_source_error": "Adapter dropped bound RTX5080 project_qkv and cross_attention hooks, although AST statements were retained.",
+  "correction": "Forward the complete immutable original block_fn keyword bindings into both the prefix and observed block; assert exact expected bindings.",
+  "corrected_GPU_result": "pending_separate_R1"
+}

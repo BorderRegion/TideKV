@@ -1,0 +1,63 @@
+{
+  "schema": "matrix_consumer_query_protocol/v1",
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T16:44:35.087960+00:00",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episode_index": 8,
+  "modes": [
+    "wavefront_full",
+    "deferred_full",
+    "query_full",
+    "query_skip_upper"
+  ],
+  "measured_repeats": 3,
+  "randomization_seed": 2026111602,
+  "research_source_sha256": {
+    "matrix_consumer_query_59.py": "3ac9da68c9d1594cb2fb8f8e066df96a853444a2e48ecf9a643e6a0b083c4f47",
+    "probe_matrix_consumer_query_59.py": "6f14e511c77da08c6b0955df58b2fa3586bb11c5b36419cc2151860e4368136c",
+    "run_matrix_consumer_query_59.py": "10d87e6f1e51e11730d70a17b7bb2081c6759a8e7edc7abd0dd84497a9cccb45",
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "kv_stage_v2_suite.py": "8ba06260973ec807ae63ca75b639c02fc8008f68ad8dba710fbbb656259d3c95",
+    "kv_policy_v3_suite.py": "da60cd3b601c24327ccc4ec692a8fb48ed36ae79c81bda849c3e071d3a36628a",
+    "rob_dit_headroom_suite_03.py": "f30b7399dc103a9040926f0f79d3e1dcd23283b2db97c51c1a60fe65fc5b7a2b",
+    "long_state_stress.py": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+    "launch_facts.py": "8a214e1531312a2e6f5c58f7c1280717ea8930fe7d8da7d2acb39634999b5e56"
+  },
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "matrix_game/inference/rtx5090_sage/causal_model.py": "e5f1c90d8d82a17529987ef65f8cdda2175f0f51079a713339289cfcb6a0e7a5"
+  },
+  "capture_sha256": {
+    "ancient-egypt": "f2ff7c24893cc1628b2196912dc51c621606f057a0d43617849e5c6f51b5adb9",
+    "racing": "69d9cc53253dd6d69555e4ad49c6d8c7025bdc57d56796f851a743f23c7de0a5"
+  },
+  "CPU_audit_sha256": "105bc6161f50c5427c25b9d46ec65eef94a60791ca429e46f7dd872f7bb2ad71",
+  "question": "Does obtaining an actual child query before upper parent maintenance leave meaningful decision opportunity after its real scheduling and extraction cost?",
+  "contracts": [
+    "Reuse existing native two-step parent-A clean and child-B first-denoise dependency snapshots; both actual inputs already available. No future user input prediction.",
+    "Each scene:32 prefix initialization blocks;one serial partial reference;four observed qualifications;four uninstrumented warmups;three randomized timed visits per mode. 42 pair executions total; no full-video or live-arrival test.",
+    "wavefront_full is the existing strong concurrent exact baseline. deferred_full only adds B-prefix-to-A-upper dependency. query_full also extracts actual layer20 normalized query using original AST prefix and private scratch before child upper placement. query_skip_upper is an optimistic fixed omission diagnostic, not a policy or accepted quality.",
+    "Original full block executes unchanged after the query prefix; this deliberately charges duplicated projection/normalization. No speculative benefit from assuming free query reuse.",
+    "Full modes must equal original actual native flow and full KV/derived state; omission must equal separately generated serial partial reference. Early query must exactly equal query captured in original child block. CPU independently checks retained query tensors.",
+    "Qualification-only actual-query callback removed and affected graph rewarmed before timing. No source changes or captures during timing; stage preparation, scratch copies, synchronization and drain included.",
+    "CPU snapshot restore and state hashing excluded from pair timing; no RGB/codec/end-to-end FPS, Q, scoring-policy, rollback or presentation claim from this pair experiment.",
+    "Report per-pair late-full penalty, added query cost, fixed-omission opportunity, and conditional break-even skip fraction assuming zero further selector cost. This is not measured acceptance probability or a universal ceiling.",
+    "Two scenes, one batch, no favorable-outcome repeats or parameter scan. Any mismatch or timed capture stops the batch; preserve failure."
+  ],
+  "resources": {
+    "new_model_download_bytes": 0,
+    "media_transfer_bytes": 0,
+    "raw_tensor_transfer_bytes": 0,
+    "raw_query_tensors_stay": "5080",
+    "minimum_free_bytes": 10737418240,
+    "new_human_reviews": 0
+  }
+}
