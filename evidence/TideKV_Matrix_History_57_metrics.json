@@ -1,0 +1,114 @@
+{
+  "schema": "tidekv_matrix_history_metrics/v1",
+  "created_utc": "2026-11-15T16:16:26.104553+00:00",
+  "status": "recomputed_from72record_CSV",
+  "source": "/home/jiu/vedio_kv_exp/Matrix_Wavefront_ROB_Recovery_02_Report/all_costs.csv",
+  "source_sha256": "cb359f2953cfec22f7fffbcfa08cbf4af1634272f9a0111e2dcb65e2db2fb0ae",
+  "scenes": [
+    {
+      "scene": "ancient-egypt",
+      "pairs": [
+        {
+          "repeat": 0,
+          "ordinary_plain_fps": 49.57881926359676,
+          "wavefront_plain_fps": 50.358677677092345,
+          "wavefront_private_journal_fps": 49.853337033425,
+          "concurrency_gain_percent": 1.5729668940869468,
+          "checkpoint_change_percent": -1.0034827500985388,
+          "net_gain_percent": 0.5536996925414872,
+          "multiplicative_decomposition_exact": true
+        },
+        {
+          "repeat": 1,
+          "ordinary_plain_fps": 49.532204826835326,
+          "wavefront_plain_fps": 50.338908082988695,
+          "wavefront_private_journal_fps": 49.78113231197037,
+          "concurrency_gain_percent": 1.6286439478589765,
+          "checkpoint_change_percent": -1.1080410606022273,
+          "net_gain_percent": 0.5025568435834682,
+          "multiplicative_decomposition_exact": true
+        },
+        {
+          "repeat": 2,
+          "ordinary_plain_fps": 49.53090289630282,
+          "wavefront_plain_fps": 50.274144348381654,
+          "wavefront_private_journal_fps": 49.80752327068406,
+          "concurrency_gain_percent": 1.5005610813008552,
+          "checkpoint_change_percent": -0.9281531963310607,
+          "net_gain_percent": 0.5584803793307946,
+          "multiplicative_decomposition_exact": true
+        }
+      ],
+      "summary": {
+        "concurrency_gain_percent": {
+          "min": 1.5005610813008552,
+          "median": 1.5729668940869468,
+          "max": 1.6286439478589765
+        },
+        "checkpoint_change_percent": {
+          "min": -1.1080410606022273,
+          "median": -1.0034827500985388,
+          "max": -0.9281531963310607
+        },
+        "net_gain_percent": {
+          "min": 0.5025568435834682,
+          "median": 0.5536996925414872,
+          "max": 0.5584803793307946
+        }
+      }
+    },
+    {
+      "scene": "racing",
+      "pairs": [
+        {
+          "repeat": 0,
+          "ordinary_plain_fps": 49.57012150981467,
+          "wavefront_plain_fps": 50.35718190305029,
+          "wavefront_private_journal_fps": 49.81395859223544,
+          "concurrency_gain_percent": 1.5877717650536471,
+          "checkpoint_change_percent": -1.078740490007335,
+          "net_gain_percent": 0.49190333812776377,
+          "multiplicative_decomposition_exact": true
+        },
+        {
+          "repeat": 1,
+          "ordinary_plain_fps": 49.54203611438864,
+          "wavefront_plain_fps": 50.352489172610326,
+          "wavefront_private_journal_fps": 49.79286833232146,
+          "concurrency_gain_percent": 1.635889684369074,
+          "checkpoint_change_percent": -1.11140650538738,
+          "net_gain_percent": 0.5063017946086656,
+          "multiplicative_decomposition_exact": true
+        },
+        {
+          "repeat": 2,
+          "ordinary_plain_fps": 49.541062798139926,
+          "wavefront_plain_fps": 50.276211307413035,
+          "wavefront_private_journal_fps": 49.80205997911821,
+          "concurrency_gain_percent": 1.4839175176126984,
+          "checkpoint_change_percent": -0.943092798690881,
+          "net_gain_percent": 0.526829999674705,
+          "multiplicative_decomposition_exact": true
+        }
+      ],
+      "summary": {
+        "concurrency_gain_percent": {
+          "min": 1.4839175176126984,
+          "median": 1.5877717650536471,
+          "max": 1.635889684369074
+        },
+        "checkpoint_change_percent": {
+          "min": -1.11140650538738,
+          "median": -1.078740490007335,
+          "max": -0.943092798690881
+        },
+        "net_gain_percent": {
+          "min": 0.49190333812776377,
+          "median": 0.5063017946086656,
+          "max": 0.526829999674705
+        }
+      }
+    }
+  ],
+  "scope": "Recalculated old fixed-input technical repeats; no new GPU trials, no population confidence or new Q labels."
+}

@@ -1,0 +1,263 @@
+{
+  "updated_utc": "2026-11-13T07:55:25.370793+00:00",
+  "rule_file": "Matrix_Paired_KV_Budget_Continuation_Rule_01.json",
+  "rule_sha256": "621266e2c6abd2f6af08d4d3decab192cb3be35eddf45639e1591598a9b8534a",
+  "result": {
+    "report": "/home/ws/work/kv_video_exp/reports/Matrix_Paired_KV_Budget_02",
+    "analysis_sha256": "26e8455afedf1d55b6138fdaebe1f2e1ccb0a7f5049d0c7262f6e996dd129b5a",
+    "manifest_sha256": "d73a1afa707e2272aa4141411f4c88886609f87d3ef3a765de1bb8e110dc9713",
+    "files_verified": 15,
+    "logical_model_workers": 14,
+    "new_GPU_workers_after_logging_fix": 13,
+    "recovered_terminal_failed_null": 1,
+    "model_output_groups": 1358,
+    "exact_e08_native_null_outputs": 194,
+    "exact_e08_saved_states": 14,
+    "CPU_scalar_checks": 1372,
+    "CPU_action_checks": 910,
+    "raw_latent_hash_checks": 910,
+    "raw_RGB_chunk_hash_checks": 780,
+    "approximate_policy_runs": 10,
+    "partial_clean_per_policy": 16,
+    "full_clean_per_policy": 49,
+    "local_budget_pairs_per_policy": 16,
+    "primary_diagnostic": "All65 postwarm mean latent relativeRMSE to same-input native full30; not human Q.",
+    "summaries": [
+      {
+        "scene": "racing",
+        "episode": 9,
+        "policy": "fixed_first",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.47391151238314055,
+        "maximum_latent_relative_RMSE": 0.8091306675176714,
+        "Q_ref_median": 0.8991989423108895,
+        "Q_ref_minimum": 0.8427509366012965,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 34
+      },
+      {
+        "scene": "racing",
+        "episode": 9,
+        "policy": "fixed_second",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.4503610421755685,
+        "maximum_latent_relative_RMSE": 0.7686253661534159,
+        "Q_ref_median": 0.9069992655176482,
+        "Q_ref_minimum": 0.831010586264153,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      },
+      {
+        "scene": "racing",
+        "episode": 9,
+        "policy": "random",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.4775101195606091,
+        "maximum_latent_relative_RMSE": 0.7899311085574697,
+        "Q_ref_median": 0.8817502664618648,
+        "Q_ref_minimum": 0.8323524052209835,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 34
+      },
+      {
+        "scene": "racing",
+        "episode": 9,
+        "policy": "input_motion",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.4607706620600191,
+        "maximum_latent_relative_RMSE": 0.7517489139605945,
+        "Q_ref_median": 0.887703564937113,
+        "Q_ref_minimum": 0.8435984115715504,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      },
+      {
+        "scene": "racing",
+        "episode": 9,
+        "policy": "verified_residual",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.4699752808266748,
+        "maximum_latent_relative_RMSE": 0.7715386719494287,
+        "Q_ref_median": 0.8873469659074846,
+        "Q_ref_minimum": 0.8368151826709805,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      },
+      {
+        "scene": "ancient-egypt",
+        "episode": 9,
+        "policy": "fixed_first",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.8345601709222616,
+        "maximum_latent_relative_RMSE": 1.1867993593033521,
+        "Q_ref_median": 0.7890843838496298,
+        "Q_ref_minimum": 0.7480454835873778,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 34
+      },
+      {
+        "scene": "ancient-egypt",
+        "episode": 9,
+        "policy": "fixed_second",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.7393350721105493,
+        "maximum_latent_relative_RMSE": 0.9898256290165071,
+        "Q_ref_median": 0.8098690033808524,
+        "Q_ref_minimum": 0.7549902544274805,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      },
+      {
+        "scene": "ancient-egypt",
+        "episode": 9,
+        "policy": "random",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.8251831456116457,
+        "maximum_latent_relative_RMSE": 1.0431907581413367,
+        "Q_ref_median": 0.7889892010422914,
+        "Q_ref_minimum": 0.7458431592097863,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 34
+      },
+      {
+        "scene": "ancient-egypt",
+        "episode": 9,
+        "policy": "input_motion",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.8000093535464318,
+        "maximum_latent_relative_RMSE": 1.1495181972299722,
+        "Q_ref_median": 0.8023092821679164,
+        "Q_ref_minimum": 0.7266987665247011,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      },
+      {
+        "scene": "ancient-egypt",
+        "episode": 9,
+        "policy": "verified_residual",
+        "actual20_count": 16,
+        "actual30_count": 49,
+        "mean_latent_relative_RMSE": 0.7458655125524001,
+        "maximum_latent_relative_RMSE": 1.0208827220592902,
+        "Q_ref_median": 0.806636664908789,
+        "Q_ref_minimum": 0.7549902544274805,
+        "Q_ref_known_frames": 259,
+        "unknown_first_temporal_frame": 1,
+        "first_omission_chunk": 36
+      }
+    ],
+    "paired_controls": [
+      {
+        "scene": "racing",
+        "signal_policy": "verified_residual",
+        "control_policy": "fixed_first",
+        "mean_latent_error_signal_minus_control": -0.003936231556465775,
+        "median_Q_ref_signal_minus_control": -0.011851976403404851,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "racing",
+        "signal_policy": "verified_residual",
+        "control_policy": "fixed_second",
+        "mean_latent_error_signal_minus_control": 0.019614238651106286,
+        "median_Q_ref_signal_minus_control": -0.01965229961016357,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "racing",
+        "signal_policy": "verified_residual",
+        "control_policy": "random",
+        "mean_latent_error_signal_minus_control": -0.007534838733934346,
+        "median_Q_ref_signal_minus_control": 0.005596699445619802,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "racing",
+        "signal_policy": "verified_residual",
+        "control_policy": "input_motion",
+        "mean_latent_error_signal_minus_control": 0.009204618766655681,
+        "median_Q_ref_signal_minus_control": -0.0003565990296283683,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "ancient-egypt",
+        "signal_policy": "verified_residual",
+        "control_policy": "fixed_first",
+        "mean_latent_error_signal_minus_control": -0.08869465836986157,
+        "median_Q_ref_signal_minus_control": 0.01755228105915929,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "ancient-egypt",
+        "signal_policy": "verified_residual",
+        "control_policy": "fixed_second",
+        "mean_latent_error_signal_minus_control": 0.006530440441850804,
+        "median_Q_ref_signal_minus_control": -0.0032323384720633896,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "ancient-egypt",
+        "signal_policy": "verified_residual",
+        "control_policy": "random",
+        "mean_latent_error_signal_minus_control": -0.07931763305924566,
+        "median_Q_ref_signal_minus_control": 0.017647463866497626,
+        "matched_local_and_total_KV_budget": true
+      },
+      {
+        "scene": "ancient-egypt",
+        "signal_policy": "verified_residual",
+        "control_policy": "input_motion",
+        "mean_latent_error_signal_minus_control": -0.05414384099403169,
+        "median_Q_ref_signal_minus_control": 0.004327382740872632,
+        "matched_local_and_total_KV_budget": true
+      }
+    ],
+    "best_simple_control_by_scene": {
+      "racing": "fixed_second",
+      "ancient-egypt": "fixed_second"
+    },
+    "signal_beats_best_simple_scenes": [],
+    "selector_continuation_decision": "stop_tuning_this_selector_on_e09",
+    "boundary_sensitivity": {
+      "report": "/home/ws/work/kv_video_exp/reports/Matrix_Paired_KV_Budget_Boundary_01",
+      "analysis_sha256": "d22fb98753263f665356ee00d0d49503b9ecef7c22ceb384c674c9aac24760c1",
+      "manifest_sha256": "053ab3e226f5ac0f474879ab95b1011cefdd92c9ef920aadfc6116345d4f4e23",
+      "files_verified": 6,
+      "posthoc": true,
+      "prior_budget_checks": 150,
+      "best_by_scene": {
+        "racing": {
+          "best_policy": "fixed_second",
+          "signal_beats_all_simple": false
+        },
+        "ancient-egypt": {
+          "best_policy": "fixed_second",
+          "signal_beats_all_simple": false
+        }
+      },
+      "primary_endpoint_replaced": false
+    },
+    "net_speedup_established": false,
+    "human_quality_or_confidence_validated": false,
+    "full_quality_deadline_ROB": false
+  },
+  "scope": "Selector screening only; no new user quality criterion or general rejection of KV/ROB."
+}

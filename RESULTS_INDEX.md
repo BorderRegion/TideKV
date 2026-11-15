@@ -107,3 +107,8 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | dependency02_last_reader55 | CPU最小版本读集合反事实与单父GPU提前释放 | 无保护读错；必要旧槽36MiB；已优化ROB显式峰值71.314→59.314MiB，输出一致，微计时无稳定加速 | evidence/TideKV_Reflection_02.txt；evidence/TideKV_Claim_Evidence_02.json |
 
 | application_gate56 | 原始时间基准与已有完整服务预算核查 | 原生40触发固定源码断言；60平均超预算、30已测固定周期有余量；未启动P16或新GPU | evidence/TideKV_Application_Gate_56_summary.json；evidence/TideKV_Application_Gate_56_conclusion.txt |
+
+
+| matrix_history57 | 三份原始CPU审计重跑，所有非时间字段与旧报告一致 | 恢复强普通基线约1.5%波前与约0.5%日志后净收益；原40FPS主机期限普通已全达标 | evidence/TideKV_Matrix_History_57_summary.json；metrics.json |
+| matrix_borrowed_tail58 | 48回放/48恢复/4752实际生成块，输出/完整记录状态一致 | 私有日志−36.98%；对旧ROB+0.386–0.442%；对强普通净+0.997–1.051%，固定两场景技术重复 | evidence/Matrix_Borrowed_Tail_58_summary.json；TideKV_Reflection_04.txt |
+| matrix_signal_history58 | 重核历史137分析/manifest四文件哈希 | 实际父细化残差同预算选择未胜固定后一次；保留停止决定，不重做 | evidence/Matrix_Paired_KV_Budget_Selection_Decision_01.json；TideKV_Signal_History_58_audit.json |

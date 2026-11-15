@@ -1,0 +1,108 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "utc": "2026-11-15T16:09:39.401534+00:00",
+  "goal_complete": false,
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "parent_timed_analysis_sha256": "8c26492d417b1155e6ebb4abd7ec13cd1d52cb23a19ebc4af28be20db3d6d4f6",
+  "episode_index": 8,
+  "methods": [
+    "whole_stack_parallel_prepare",
+    "wavefront"
+  ],
+  "arms": [
+    "plain",
+    "journal_accept",
+    "borrowed_accept",
+    "forced_reject",
+    "borrowed_reject"
+  ],
+  "group_size": 10,
+  "capacity": 2,
+  "rejection_points": [
+    40,
+    64,
+    88
+  ],
+  "measured_repeats": 3,
+  "qualified_runs": 12,
+  "total_runs": 48,
+  "randomization_seed": 2026111601,
+  "research_source_sha256": {
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "matrix_wavefront_stream_01.py": "76b6852a6139556ce89313c50f699107ba021383f470a6f1812cd0988069bc7d",
+    "rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12",
+    "rob_pool_publish_v3.py": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+    "matrix_wavefront_rob_journal_01.py": "ccc6b084578e976e8b519e60c5b004bec65bc7c48c733f0761da9e828281962e",
+    "matrix_borrowed_tail_journal_58.py": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993",
+    "check_matrix_borrowed_tail_58.py": "5dde1c9a0c77e40b1d26b9a8f5d1bb01ee5ea4aa3c09df2eca8f6d2b7d1ac761",
+    "probe_matrix_borrowed_tail_58.py": "42b8c35544291aeb739d23b16d15797f71d66ae6e64c266696e178c28e393b4f",
+    "run_matrix_borrowed_tail_58.py": "e8a1ad65d4613274d2e4248359ab7075442f25f247a7303df3751ed8a23b08af"
+  },
+  "contract": [
+    "Independent of new human labels: forced reject-once at frozen heads 40/64/88, cancel both unpublished slots, youngest-first rollback, replay identical already-known input and noise, ordered commit. No quality scorer or artificial scoring delay.",
+    "Actual native encode, two denoise steps, decode, owned pinned copies and clean updates preserved. Withhold host outputs in 2-entry pool. Host-ready copy completion and unique clean-owner events govern publication/recycling.",
+    "When previous clean A is pending, B snapshots only its group rows after real A-group event and before its ring update; codec on original side/root owners, full metadata and three RNG states saved. No checkpoint-wide wait for A.",
+    "Restore root waits old A/B/encoder writers, restores youngest first, invalidates derived Sage, records a restore fence for retiring leases, advances epoch without changing committed prefix; rebuild cost charged on replay. Snapshots allocated on B are retained through root restoration.",
+    "Every97 published latent/RGB chunks and final complete base/text state must equal prior native; also discarded candidate outputs must match their native reference. Stop on mismatch/capture/new graph during measured run.",
+    "Reference plain mode is exact FastStream path; native vs wave under identical journal/queue/rejection conditions isolates incremental overlap after rollback support. No future user action prediction.",
+    "New candidate borrows previous-tail values from the canonical ring destination populated by the unchanged next-block plan. It still privately saves sink K and the overwritten ring destination. Full-ring capacity21, history19, at most two pending entries; reject unsupported lifetime.",
+    "At rollback wait all existing owner fences, restore tail from borrowed ring destination BEFORE restoring the private destination snapshot; then restore metadata and invalidate derived Sage exactly as baseline. Youngest-first suffix recovery unchanged.",
+    "Six frozen cells per scene, one preflight then three randomized timed visits. ordinary-plain and wavefront-plain controls have no journal; old/new journals share queue, accept/reject events and all output semantics. Forced rejection uses fixed old positions40/64/88, not a predicted or human Q decision.",
+    "Report actual owned journal peak separately from borrowed aliases and whole allocator peak. Against old journal compare cost and memory; against ordinary plain report total net throughput. No model, precision, steps, inputs or future-control changes.",
+    "Stop on any output/state/source mismatch or new timed CUDA capture. Preserve failed attempts; no favorable-outcome repeats, no new scenes or parameter sweep. Existing fixed-input workload is an execution/recovery mechanism test, not new native realtime or human-quality evidence."
+  ],
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "per_scene_total_runs": 24,
+  "parent_recovery_pilot_analysis_sha256": "f826fc902d7bded646bfba159354393ed0148a4a4a8a180d095deab1b795a27d",
+  "question": "Can existing canonical ring movement replace redundant private tail snapshots while preserving two-entry rollback and net performance against ordinary preparation?",
+  "cells": [
+    [
+      "whole_stack_parallel_prepare",
+      "plain"
+    ],
+    [
+      "wavefront",
+      "plain"
+    ],
+    [
+      "wavefront",
+      "journal_accept"
+    ],
+    [
+      "wavefront",
+      "borrowed_accept"
+    ],
+    [
+      "wavefront",
+      "forced_reject"
+    ],
+    [
+      "wavefront",
+      "borrowed_reject"
+    ]
+  ],
+  "CPU_qualification": {
+    "path": "reports/TideKV_Matrix_Borrowed_Tail_58/CPU_audit.json",
+    "cases": 57,
+    "ring_phases": 19,
+    "wrong_restore_order_failures": 57,
+    "overlong_lifetime_rejected": true,
+    "GPU_not_yet_qualified": true,
+    "sha256": "6019c63fb2692c6cd28974e59d57d8187f2e7dc5c12a4d14f2732047c60d7f15"
+  },
+  "resource_budget": {
+    "GPU_batch_attempts": 1,
+    "rollouts": 48,
+    "generated_published_blocks": 4656,
+    "forced_recoveries": 48,
+    "model_download_bytes": 0,
+    "raw_RGB_transfer_bytes": 0,
+    "review_packages": 0,
+    "minimum_free_disk_GiB": 10,
+    "all_evidence": "5080; output/state hashes and small summaries only locally"
+  }
+}

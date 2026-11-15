@@ -1,0 +1,59 @@
+{
+  "schema": "tidekv_claim_evidence/v3",
+  "updated_utc": "2026-11-15T16:32:03.255441+00:00",
+  "claims": [
+    {
+      "claim": "Preserve delayed consumers with minimal live versions",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Last_Reader_55_summary.json"
+      ],
+      "status": "supported_in_scoped_schedules"
+    },
+    {
+      "claim": "Existing canonical versions can replace redundant private rollback snapshots",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_CPU_audit.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "status": "supported_full21_ring_two_pending"
+    },
+    {
+      "claim": "Lower snapshot cost yields net generation benefit",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_attribution.json"
+      ],
+      "status": "six_accept_pairs_positive_two_fixed_episodes",
+      "magnitude": "old ROB +0.386–0.442%; strong ordinary +0.997–1.051%"
+    },
+    {
+      "claim": "Maintenance placement reduces long output gaps",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Cost_P8_33_summary.json"
+      ],
+      "status": "supported_host_output_endpoint"
+    },
+    {
+      "claim": "Actual internal selection beats shared simple rules",
+      "evidence": [
+        "Matrix_Paired_KV_Budget_Selection_Decision_01.json",
+        "Waypoint_Review_29_Verbal_01_summary.json"
+      ],
+      "status": "not_established; retain_negative_controls"
+    },
+    {
+      "claim": "Native-time realtime, accepted Q and strong ordinary application net benefit in same configuration",
+      "evidence": [
+        "BEST_EVIDENCE_LEDGER.txt"
+      ],
+      "status": "joint_workpoint_open"
+    }
+  ],
+  "distinctions": [
+    "Source ring copy is upstream; TideKV changes safe ownership and recovery.",
+    "Wavefront concurrency, rollback infrastructure, signal policy and quality acceptance are separately attributed.",
+    "No learned predictor or future-user-input prediction required or claimed."
+  ]
+}

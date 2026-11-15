@@ -1,0 +1,1112 @@
+{
+  "schema": "matrix_borrowed_tail_cpu/v1",
+  "status": "passed",
+  "cases": 57,
+  "strategies_per_case": 3,
+  "ring_phases_covered": 19,
+  "wrong_restore_order_failures": 57,
+  "overlong_lifetime_rejected": true,
+  "actual_token_block": 405,
+  "actual_capacity": 8505,
+  "tensor_scope": "CPU int64 labels, reduced head width; real placement and journal control flow, no neural computation.",
+  "matrix_BF16_payload_prediction": {
+    "layers": 30,
+    "heads": 24,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "saved_private_bytes_per_journal": 149299200,
+    "saved_private_bytes_at_two_live_journals": 298598400,
+    "scope": "Removed tail clones only; not measured allocator or FPS benefit."
+  },
+  "source_sha256": {
+    "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "/home/ws/work/kv_video_exp/research/rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12",
+    "/home/ws/work/kv_video_exp/research/matrix_borrowed_tail_journal_58.py": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993"
+  },
+  "rows": [
+    {
+      "parent": 32,
+      "initial_ring_slot": 12,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 32,
+      "initial_ring_slot": 12,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 32,
+      "initial_ring_slot": 12,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 33,
+      "initial_ring_slot": 13,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 33,
+      "initial_ring_slot": 13,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 33,
+      "initial_ring_slot": 13,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 34,
+      "initial_ring_slot": 14,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 34,
+      "initial_ring_slot": 14,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 34,
+      "initial_ring_slot": 14,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 35,
+      "initial_ring_slot": 15,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 35,
+      "initial_ring_slot": 15,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 35,
+      "initial_ring_slot": 15,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 36,
+      "initial_ring_slot": 16,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 36,
+      "initial_ring_slot": 16,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 36,
+      "initial_ring_slot": 16,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 37,
+      "initial_ring_slot": 17,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 37,
+      "initial_ring_slot": 17,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 37,
+      "initial_ring_slot": 17,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 38,
+      "initial_ring_slot": 18,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 38,
+      "initial_ring_slot": 18,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 38,
+      "initial_ring_slot": 18,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 39,
+      "initial_ring_slot": 0,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 39,
+      "initial_ring_slot": 0,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 39,
+      "initial_ring_slot": 0,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 40,
+      "initial_ring_slot": 1,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 40,
+      "initial_ring_slot": 1,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 40,
+      "initial_ring_slot": 1,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 41,
+      "initial_ring_slot": 2,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 41,
+      "initial_ring_slot": 2,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 41,
+      "initial_ring_slot": 2,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 42,
+      "initial_ring_slot": 3,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 42,
+      "initial_ring_slot": 3,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 42,
+      "initial_ring_slot": 3,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 43,
+      "initial_ring_slot": 4,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 43,
+      "initial_ring_slot": 4,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 43,
+      "initial_ring_slot": 4,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 44,
+      "initial_ring_slot": 5,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 44,
+      "initial_ring_slot": 5,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 44,
+      "initial_ring_slot": 5,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 45,
+      "initial_ring_slot": 6,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 45,
+      "initial_ring_slot": 6,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 45,
+      "initial_ring_slot": 6,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 46,
+      "initial_ring_slot": 7,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 46,
+      "initial_ring_slot": 7,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 46,
+      "initial_ring_slot": 7,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 47,
+      "initial_ring_slot": 8,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 47,
+      "initial_ring_slot": 8,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 47,
+      "initial_ring_slot": 8,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 48,
+      "initial_ring_slot": 9,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 48,
+      "initial_ring_slot": 9,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 48,
+      "initial_ring_slot": 9,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 49,
+      "initial_ring_slot": 10,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 49,
+      "initial_ring_slot": 10,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 49,
+      "initial_ring_slot": 10,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 50,
+      "initial_ring_slot": 11,
+      "pattern": "one_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 16200
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 9720
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 9720
+        }
+      }
+    },
+    {
+      "parent": 50,
+      "initial_ring_slot": 11,
+      "pattern": "two_pending",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    },
+    {
+      "parent": 50,
+      "initial_ring_slot": 11,
+      "pattern": "accept_first_reject_next_two",
+      "strategies": {
+        "private": {
+          "exact": true,
+          "owned_label_peak_bytes": 32400
+        },
+        "borrowed": {
+          "exact": true,
+          "owned_label_peak_bytes": 19440
+        },
+        "wrong_restore_order": {
+          "exact": false,
+          "owned_label_peak_bytes": 19440
+        }
+      }
+    }
+  ]
+}

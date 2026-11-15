@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T15:49:36.025138+00:00",
+  "snapshot_utc": "2026-11-15T16:32:03.255441+00:00",
   "goal_status": "active",
-  "phase": "dependency02_last_reader55_complete_native_time_gate56_audited",
+  "phase": "matrix_borrowed_tail58_complete_and_reflected",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T15:49:36.025138+00:00;5080GPUidle,noComputeApps,359365013504bytesavailable",
+  "last_job_check": "2026-11-15T16:29:03.263593+00:00;5080 coordinator and watcher absent;GPU no compute apps",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "本轮依赖与回收实验完成。gate56执行固定源码时间检查：30/60合法，40触发断言；既有60平均超预算、30固定节拍无维护积压。停止40/P16候选，不追加参数扫描。下一端到端GPU仅在自然任务或实现变更提供新的质量合格、平均可行及强普通调度后关键等待证据时启动；当前无新合格工作点。",
+  "next_action": "58已完成并反思。沿已有消费者候选审查早期query的合法切口、可用提前量和保存成本；137的父细化残差同预算筛选已失败，不重跑。仅在普通共享优化后仍有机会时冻结一个父子精确续算对照，当前无新GPU运行。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -19,7 +19,9 @@
     "strong_ordinary_calendar": "45/46因果普通日历实测可将偏移0的28/900重复和28丢帧降为零，两固定相位均平稳。修正46的同样平稳相位下，事件到携带帧均值增加6.164/6.525ms、输入年龄增加4.646/4.615ms；没有稳定吞吐收益。ROB下一项必须证明同期限、同维护量下输入更新的净增量，43原自动门槛失败保持不变。",
     "liveness48": "Consumed-tail scratch elision: sameprocess outputs exact; maintenance1.5669percent lower; explicit task+scratch83.37to71.31MiB, allocator unchanged; upfront63.33MiB remains smaller.",
     "freshness49": "强普通与ROB两轨迹两相位均稳态无重复/丢帧；ROB平均携带输入帧提前约2.2ms、输入年龄降低1.84至1.87ms，P95输入延迟基本不变；服务FPS下降0.27至0.40%，allocator增加约21.25MiB。生命周期优化单独降低维护1.57%和显式任务+scratch峰值14.46%，整allocator峰值不降。新FP8质量待评审50，不沿用32。",
-    "same_deadline_bound51": "51同期限条件核查：等工作理想维护拆分平均空间2.34至2.42ms，实际ROB维护成本吃掉0.07至0.14ms；双方固定守卫各有约5ms事后余量，ROB略多，未制造相对正收益。49约2.2ms携带帧实测保持；此工况的维护优化上限本来较小，新FP8接受性待50。"
+    "same_deadline_bound51": "51同期限条件核查：等工作理想维护拆分平均空间2.34至2.42ms，实际ROB维护成本吃掉0.07至0.14ms；双方固定守卫各有约5ms事后余量，ROB略多，未制造相对正收益。49约2.2ms携带帧实测保持；此工况的维护优化上限本来较小，新FP8接受性待50。",
+    "matrix58": "双槽私有日志−36.98%，旧ROB吞吐+0.386至0.442%，强普通净+0.997至1.051%；同输出/状态，固定片段重复。",
+    "matrix_signal137": "实际父细化残差同预算选择两场景未胜固定后一次，既有停止决定保持；不同的后继消费候选未实现。"
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -1663,6 +1665,31 @@
       "numeric_Q": null,
       "feedback_complete": true,
       "more_labels_required": false
+    },
+    "matrix_borrowed_tail58": {
+      "status": "completed_independently_audited",
+      "summary": "Matrix_Borrowed_Tail_58_summary.json",
+      "attribution": "Matrix_Borrowed_Tail_58_attribution.json",
+      "reflection": "TideKV_Reflection_04.txt",
+      "rollouts": 48,
+      "forced_recoveries": 48,
+      "generated_blocks_including_prefix_and_replay": 4752,
+      "private_journal_saved_bytes": 298598400,
+      "private_journal_saved_percent": 36.97996918335902,
+      "borrowed_vs_private_accept_paired_median_percent": [
+        0.4417695341943251,
+        0.3862468717484857
+      ],
+      "borrowed_net_vs_strong_ordinary_paired_median_percent": [
+        1.0508438948208187,
+        0.9968921938369624
+      ],
+      "outputs_and_complete_recorded_states_exact": true,
+      "live_GPU_job": false,
+      "new_human_Q_required": false,
+      "new_model_or_media_transfer_bytes": 0,
+      "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58",
+      "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Borrowed_Tail_58"
     }
   },
   "review09": {
@@ -1742,7 +1769,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_native_time_source_audit_after_completed_dependency_experiments",
+  "last_turn_classification": "completed_frozen_GPU_mechanism_and_independent_audit_with_reflection",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2233,7 +2260,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T15:49:36.025138+00:00",
+  "updated_utc": "2026-11-15T16:32:03.255441+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2272,7 +2299,18 @@
     "completion_driven_publication_retirement": true,
     "fixed_intervention_cancel_tested": true,
     "last_reader_release_qualified": true,
-    "last_reader_release_scope": "Single-parent same-process GPU exactness; no changed quality policy or multi-parent execution"
+    "last_reader_release_scope": "Single-parent same-process GPU exactness; no changed quality policy or multi-parent execution",
+    "legacy_top_level_fields_scope": "Waypoint single pending maintenance parent; Matrix variant is separate below.",
+    "Matrix": {
+      "pending_output_capacity": 2,
+      "history_ring_slots": 19,
+      "full_ring_blocks": 21,
+      "phased_clean_denoise_overlap": true,
+      "youngest_first_suffix_recovery": true,
+      "borrowed_tail_qualified": true,
+      "general_multi_parent_out_of_order": false,
+      "quality_adaptive_validation": false
+    }
   },
   "core_question29": {
     "status": "first_principles_priority_and_paired_diagnostic_designed_not_launched",
@@ -3822,7 +3860,7 @@
   "first_principles_review": {
     "summary": "TideKV_First_Principles_01_analysis.json",
     "completed_scope": "existing_evidence_review_and_plan_revision",
-    "new_dependency_audit_complete": false
+    "new_dependency_audit_complete": true
   },
   "dependency02": {
     "status": "completed",
@@ -3841,5 +3879,49 @@
     "P16_launched": false,
     "new_GPU_runs": 0,
     "new_human_labels_required": false
+  },
+  "active_cpu_job": null,
+  "active_gpu_job": null,
+  "active_cpu_analysis": null,
+  "matrix_borrowed_tail58": {
+    "status": "completed_independently_audited",
+    "summary": "Matrix_Borrowed_Tail_58_summary.json",
+    "attribution": "Matrix_Borrowed_Tail_58_attribution.json",
+    "reflection": "TideKV_Reflection_04.txt",
+    "rollouts": 48,
+    "forced_recoveries": 48,
+    "generated_blocks_including_prefix_and_replay": 4752,
+    "private_journal_saved_bytes": 298598400,
+    "private_journal_saved_percent": 36.97996918335902,
+    "borrowed_vs_private_accept_paired_median_percent": [
+      0.4417695341943251,
+      0.3862468717484857
+    ],
+    "borrowed_net_vs_strong_ordinary_paired_median_percent": [
+      1.0508438948208187,
+      0.9968921938369624
+    ],
+    "outputs_and_complete_recorded_states_exact": true,
+    "live_GPU_job": false,
+    "new_human_Q_required": false,
+    "new_model_or_media_transfer_bytes": 0,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Borrowed_Tail_58"
+  },
+  "matrix_history57": {
+    "status": "three_original_audits_passed_unchanged",
+    "summary": "TideKV_Matrix_History_57_summary.json",
+    "metrics": "TideKV_Matrix_History_57_metrics.json",
+    "restored_strong_ordinary_FPS_evidence": true
+  },
+  "matrix_signal_history": {
+    "status": "historical_report_hashes_rechecked",
+    "summary": "Matrix_Paired_KV_Budget_Selection_Decision_01.json",
+    "receipt": "TideKV_Signal_History_58_audit.json",
+    "decision": "stop_tuning_this_selector_on_e09",
+    "actual_signal": "current_refinement_residual",
+    "signal_beats_best_simple_scenes": [],
+    "diagnostic": "matched-budget reference deviation; not human quality or timing",
+    "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   }
 }

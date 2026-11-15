@@ -1,0 +1,32 @@
+{
+  "status": "source_grounded_candidate_not_implemented",
+  "date": "2026-11-13",
+  "goal_complete": false,
+  "question": "Can actual successor consumption information guide deferred parent KV maintenance without predicting future user inputs?",
+  "candidate_dataflow": "A selected output -> A full prefix0..19 -> B actual input arrives -> B prefix0..19 -> B early layer20 query -> decide A suffix maintenance -> B layer20..29. Preserve ordered history semantics and bounded pending states throughout.",
+  "source": {
+    "commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+    "fused_block": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block.py:19",
+    "KV_plan": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/causal_model.py:259",
+    "Sage_plan": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090_sage/causal_model.py:30",
+    "observed_order": "ln_modulate -> shared Q/K/V projection -> V cache write -> fused query/key normalization+RoPE with K cache write -> optional KV-only return -> attention. _plan_kv also advances ring metadata and prepares Sage companions before block execution."
+  },
+  "consequences": [
+    "An attention callback can observe the actual query, but it is already after child KV writes/placement. It is not automatically a safe point for completing an older parent clean on the same raw buffer.",
+    "A correct early-query adapter must stop before child KV placement/writes, preserve the computed values, and resume the original operations against the finalized parent; or use separately versioned buffers with proven dependencies.",
+    "Existing clean20 stops after layer19 KV and omits its attention/MLP. Retaining a resumable parent state for layer20 may require completing layer19 or a distinct continuation; do not silently treat the old clean20 cost as unchanged.",
+    "Captured role workspaces can overwrite live intermediate activations. Retain owned bounded copies or qualified distinct pools before reusing a role, count both memory and copy cost.",
+    "Published A RGB/latent is immutable. Completing its declared pending KV producer before B consumes the relevant group is different from replacing an already consumed formal history; keep those boundaries explicit."
+  ],
+  "opportunity_gate": "If the full parent suffix already finishes before B arrives, deferring it adds a new wait and has no established latency advantage. Test only after identifying an actual critical dependency/resource opportunity, with eager full-clean fallback when slack permits. GPU utilization percentage alone is not that evidence.",
+  "required_controls": [
+    "Same exact stages with always-full maintenance and with fixed budget, including all staging/probe/recovery costs.",
+    "Strong ordinary shared-history wavefront with the same policy. The same schedule may not require COW/ROB, so separate any incremental version/recovery benefit.",
+    "Actual two-entry work on unretired parent, ordered retirement and directed recovery; configured capacity alone is insufficient.",
+    "Composite-quality/deadline assessment remains necessary. A query-weighted numeric KV-change proxy is not calibrated human Q."
+  ],
+  "prior_art_boundary": "Current-consumer timing may be a candidate distinction from previous-consumer attention reuse, but no novelty assertion is made. See primary-source boundaries04 for WAM-Cache, SpecStream and D3D.",
+  "next_if_pursued": "First qualify a one-parent/one-child exact continuation on cached actual inputs, then measure complete makespan versus eager ordinary execution. Do not build a larger scheduler first.",
+  "new_GPU_jobs": 0,
+  "new_download_bytes": 0
+}

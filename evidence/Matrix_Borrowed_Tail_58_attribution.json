@@ -1,0 +1,431 @@
+{
+  "schema": "tidekv_borrowed_tail_attribution/v1",
+  "status": "paired_arithmetic_verified",
+  "created_utc": "2026-11-15T16:28:28.135273+00:00",
+  "source": "Matrix_Borrowed_Tail_58_analysis.json",
+  "source_sha256": "66d91ad42acaf49923b3ffd3f1f7571f4744a47084628265c5bf599964294e9b",
+  "scenes": [
+    {
+      "scene": "ancient-egypt",
+      "pairs": [
+        {
+          "repeat": 0,
+          "ordinary_fps": 49.59410642073044,
+          "private_ROB_fps": 49.93960944205607,
+          "borrowed_ROB_fps": 50.052266511403815,
+          "wavefront_gain_percent": 1.564998386968175,
+          "private_checkpoint_fps_change_percent": -0.8549568748202452,
+          "borrowing_gain_percent": 0.22558660471396763,
+          "net_gain_percent": 0.923819630475009,
+          "old_checkpoint_ms_per_block": 0.6847925999999906,
+          "borrowed_checkpoint_ms_per_block": 0.5045117692307627,
+          "saved_ms_per_block": 0.18028083076922796,
+          "checkpoint_wall_overhead_removed_percent": 26.326340379441955,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.6353096413124204,
+          "allocated_saved_bytes": 299663360,
+          "allocated_extra_vs_ordinary_bytes": 511335424,
+          "decomposition_exact": true
+        },
+        {
+          "repeat": 1,
+          "ordinary_fps": 49.51386250949257,
+          "private_ROB_fps": 49.818389055433975,
+          "borrowed_ROB_fps": 50.03847152070728,
+          "wavefront_gain_percent": 1.5843967658952574,
+          "private_checkpoint_fps_change_percent": -0.9542448386106517,
+          "borrowing_gain_percent": 0.4417695341943251,
+          "net_gain_percent": 1.05951946510765,
+          "old_checkpoint_ms_per_block": 0.7661788000000058,
+          "borrowed_checkpoint_ms_per_block": 0.41303489230769286,
+          "saved_ms_per_block": 0.35314390769231296,
+          "checkpoint_wall_overhead_removed_percent": 46.09157910559654,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.5193744276300816,
+          "allocated_saved_bytes": 298598400,
+          "allocated_extra_vs_ordinary_bytes": 511335424,
+          "decomposition_exact": true
+        },
+        {
+          "repeat": 2,
+          "ordinary_fps": 49.495934582499494,
+          "private_ROB_fps": 49.780369450349866,
+          "borrowed_ROB_fps": 50.0160595892442,
+          "wavefront_gain_percent": 1.65354017493331,
+          "private_checkpoint_fps_change_percent": -1.0613276050720155,
+          "borrowing_gain_percent": 0.4734600034043801,
+          "net_gain_percent": 1.0508438948208187,
+          "old_checkpoint_ms_per_block": 0.8528081384615377,
+          "borrowed_checkpoint_ms_per_block": 0.4741617538461567,
+          "saved_ms_per_block": 0.378646384615381,
+          "checkpoint_wall_overhead_removed_percent": 44.399949711837586,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.5964287450580752,
+          "allocated_saved_bytes": 298598400,
+          "allocated_extra_vs_ordinary_bytes": 511335424,
+          "decomposition_exact": true
+        }
+      ],
+      "statistics": {
+        "ordinary_fps": {
+          "values": [
+            49.59410642073044,
+            49.51386250949257,
+            49.495934582499494
+          ],
+          "median": 49.51386250949257,
+          "min": 49.495934582499494,
+          "max": 49.59410642073044
+        },
+        "private_ROB_fps": {
+          "values": [
+            49.93960944205607,
+            49.818389055433975,
+            49.780369450349866
+          ],
+          "median": 49.818389055433975,
+          "min": 49.780369450349866,
+          "max": 49.93960944205607
+        },
+        "borrowed_ROB_fps": {
+          "values": [
+            50.052266511403815,
+            50.03847152070728,
+            50.0160595892442
+          ],
+          "median": 50.03847152070728,
+          "min": 50.0160595892442,
+          "max": 50.052266511403815
+        },
+        "wavefront_gain_percent": {
+          "values": [
+            1.564998386968175,
+            1.5843967658952574,
+            1.65354017493331
+          ],
+          "median": 1.5843967658952574,
+          "min": 1.564998386968175,
+          "max": 1.65354017493331
+        },
+        "private_checkpoint_fps_change_percent": {
+          "values": [
+            -0.8549568748202452,
+            -0.9542448386106517,
+            -1.0613276050720155
+          ],
+          "median": -0.9542448386106517,
+          "min": -1.0613276050720155,
+          "max": -0.8549568748202452
+        },
+        "borrowing_gain_percent": {
+          "values": [
+            0.22558660471396763,
+            0.4417695341943251,
+            0.4734600034043801
+          ],
+          "median": 0.4417695341943251,
+          "min": 0.22558660471396763,
+          "max": 0.4734600034043801
+        },
+        "net_gain_percent": {
+          "values": [
+            0.923819630475009,
+            1.05951946510765,
+            1.0508438948208187
+          ],
+          "median": 1.0508438948208187,
+          "min": 0.923819630475009,
+          "max": 1.05951946510765
+        },
+        "old_checkpoint_ms_per_block": {
+          "values": [
+            0.6847925999999906,
+            0.7661788000000058,
+            0.8528081384615377
+          ],
+          "median": 0.7661788000000058,
+          "min": 0.6847925999999906,
+          "max": 0.8528081384615377
+        },
+        "borrowed_checkpoint_ms_per_block": {
+          "values": [
+            0.5045117692307627,
+            0.41303489230769286,
+            0.4741617538461567
+          ],
+          "median": 0.4741617538461567,
+          "min": 0.41303489230769286,
+          "max": 0.5045117692307627
+        },
+        "saved_ms_per_block": {
+          "values": [
+            0.18028083076922796,
+            0.35314390769231296,
+            0.378646384615381
+          ],
+          "median": 0.35314390769231296,
+          "min": 0.18028083076922796,
+          "max": 0.378646384615381
+        },
+        "checkpoint_wall_overhead_removed_percent": {
+          "values": [
+            26.326340379441955,
+            46.09157910559654,
+            44.399949711837586
+          ],
+          "median": 44.399949711837586,
+          "min": 26.326340379441955,
+          "max": 46.09157910559654
+        },
+        "hypothetical_zero_checkpoint_extra_fps_percent": {
+          "values": [
+            0.6353096413124204,
+            0.5193744276300816,
+            0.5964287450580752
+          ],
+          "median": 0.5964287450580752,
+          "min": 0.5193744276300816,
+          "max": 0.6353096413124204
+        },
+        "allocated_saved_bytes": {
+          "values": [
+            299663360,
+            298598400,
+            298598400
+          ],
+          "median": 298598400,
+          "min": 298598400,
+          "max": 299663360
+        },
+        "allocated_extra_vs_ordinary_bytes": {
+          "values": [
+            511335424,
+            511335424,
+            511335424
+          ],
+          "median": 511335424,
+          "min": 511335424,
+          "max": 511335424
+        }
+      }
+    },
+    {
+      "scene": "racing",
+      "pairs": [
+        {
+          "repeat": 0,
+          "ordinary_fps": 49.55006478180234,
+          "private_ROB_fps": 49.85537262245761,
+          "borrowed_ROB_fps": 50.04402550965329,
+          "wavefront_gain_percent": 1.5678711372571819,
+          "private_checkpoint_fps_change_percent": -0.937019552223084,
+          "borrowing_gain_percent": 0.378400315296612,
+          "net_gain_percent": 0.9968921938369624,
+          "old_checkpoint_ms_per_block": 0.7517902307692353,
+          "borrowed_checkpoint_ms_per_block": 0.449336292307697,
+          "saved_ms_per_block": 0.30245393846153834,
+          "checkpoint_wall_overhead_removed_percent": 40.23116104502529,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.565343082363734,
+          "allocated_saved_bytes": 298598400,
+          "allocated_extra_vs_ordinary_bytes": 511773696,
+          "decomposition_exact": true
+        },
+        {
+          "repeat": 1,
+          "ordinary_fps": 49.5377261902533,
+          "private_ROB_fps": 49.81240952154161,
+          "borrowed_ROB_fps": 50.004808395061104,
+          "wavefront_gain_percent": 1.5713396164051208,
+          "private_checkpoint_fps_change_percent": -1.0011154759169028,
+          "borrowing_gain_percent": 0.3862468717484857,
+          "net_gain_percent": 0.9428818008600848,
+          "old_checkpoint_ms_per_block": 0.8039084923076973,
+          "borrowed_checkpoint_ms_per_block": 0.49494070769231513,
+          "saved_ms_per_block": 0.3089677846153822,
+          "checkpoint_wall_overhead_removed_percent": 38.433203227952006,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.6225875508337975,
+          "allocated_saved_bytes": 298598400,
+          "allocated_extra_vs_ordinary_bytes": 511773696,
+          "decomposition_exact": true
+        },
+        {
+          "repeat": 2,
+          "ordinary_fps": 49.51505065088116,
+          "private_ROB_fps": 49.783389618797436,
+          "borrowed_ROB_fps": 50.01374503709785,
+          "wavefront_gain_percent": 1.6639672822687634,
+          "private_checkpoint_fps_change_percent": -1.1036684522387041,
+          "borrowing_gain_percent": 0.46271541585314324,
+          "net_gain_percent": 1.0071571767801712,
+          "old_checkpoint_ms_per_block": 0.8867764615384607,
+          "borrowed_checkpoint_ms_per_block": 0.5167058615384553,
+          "saved_ms_per_block": 0.37007060000000536,
+          "checkpoint_wall_overhead_removed_percent": 41.732118076067685,
+          "hypothetical_zero_checkpoint_extra_fps_percent": 0.6502609556064076,
+          "allocated_saved_bytes": 298598400,
+          "allocated_extra_vs_ordinary_bytes": 511773696,
+          "decomposition_exact": true
+        }
+      ],
+      "statistics": {
+        "ordinary_fps": {
+          "values": [
+            49.55006478180234,
+            49.5377261902533,
+            49.51505065088116
+          ],
+          "median": 49.5377261902533,
+          "min": 49.51505065088116,
+          "max": 49.55006478180234
+        },
+        "private_ROB_fps": {
+          "values": [
+            49.85537262245761,
+            49.81240952154161,
+            49.783389618797436
+          ],
+          "median": 49.81240952154161,
+          "min": 49.783389618797436,
+          "max": 49.85537262245761
+        },
+        "borrowed_ROB_fps": {
+          "values": [
+            50.04402550965329,
+            50.004808395061104,
+            50.01374503709785
+          ],
+          "median": 50.01374503709785,
+          "min": 50.004808395061104,
+          "max": 50.04402550965329
+        },
+        "wavefront_gain_percent": {
+          "values": [
+            1.5678711372571819,
+            1.5713396164051208,
+            1.6639672822687634
+          ],
+          "median": 1.5713396164051208,
+          "min": 1.5678711372571819,
+          "max": 1.6639672822687634
+        },
+        "private_checkpoint_fps_change_percent": {
+          "values": [
+            -0.937019552223084,
+            -1.0011154759169028,
+            -1.1036684522387041
+          ],
+          "median": -1.0011154759169028,
+          "min": -1.1036684522387041,
+          "max": -0.937019552223084
+        },
+        "borrowing_gain_percent": {
+          "values": [
+            0.378400315296612,
+            0.3862468717484857,
+            0.46271541585314324
+          ],
+          "median": 0.3862468717484857,
+          "min": 0.378400315296612,
+          "max": 0.46271541585314324
+        },
+        "net_gain_percent": {
+          "values": [
+            0.9968921938369624,
+            0.9428818008600848,
+            1.0071571767801712
+          ],
+          "median": 0.9968921938369624,
+          "min": 0.9428818008600848,
+          "max": 1.0071571767801712
+        },
+        "old_checkpoint_ms_per_block": {
+          "values": [
+            0.7517902307692353,
+            0.8039084923076973,
+            0.8867764615384607
+          ],
+          "median": 0.8039084923076973,
+          "min": 0.7517902307692353,
+          "max": 0.8867764615384607
+        },
+        "borrowed_checkpoint_ms_per_block": {
+          "values": [
+            0.449336292307697,
+            0.49494070769231513,
+            0.5167058615384553
+          ],
+          "median": 0.49494070769231513,
+          "min": 0.449336292307697,
+          "max": 0.5167058615384553
+        },
+        "saved_ms_per_block": {
+          "values": [
+            0.30245393846153834,
+            0.3089677846153822,
+            0.37007060000000536
+          ],
+          "median": 0.3089677846153822,
+          "min": 0.30245393846153834,
+          "max": 0.37007060000000536
+        },
+        "checkpoint_wall_overhead_removed_percent": {
+          "values": [
+            40.23116104502529,
+            38.433203227952006,
+            41.732118076067685
+          ],
+          "median": 40.23116104502529,
+          "min": 38.433203227952006,
+          "max": 41.732118076067685
+        },
+        "hypothetical_zero_checkpoint_extra_fps_percent": {
+          "values": [
+            0.565343082363734,
+            0.6225875508337975,
+            0.6502609556064076
+          ],
+          "median": 0.6225875508337975,
+          "min": 0.565343082363734,
+          "max": 0.6502609556064076
+        },
+        "allocated_saved_bytes": {
+          "values": [
+            298598400,
+            298598400,
+            298598400
+          ],
+          "median": 298598400,
+          "min": 298598400,
+          "max": 298598400
+        },
+        "allocated_extra_vs_ordinary_bytes": {
+          "values": [
+            511773696,
+            511773696,
+            511773696
+          ],
+          "median": 511773696,
+          "min": 511773696,
+          "max": 511773696
+        }
+      }
+    }
+  ],
+  "all_six_accept_pairs_positive": true,
+  "journal_owned_peak_bytes": {
+    "baseline_bytes": 807459840,
+    "candidate_bytes": 508861440,
+    "saved_bytes": 298598400,
+    "saved_percent": 36.97996918335902
+  },
+  "resource": {
+    "new_GPU_runs": 0,
+    "new_media_or_model_transfer_bytes": 0
+  },
+  "limits": [
+    "Three technical repeats in each of two fixed episodes; no population confidence interval.",
+    "Wall differences are paired end-to-end attribution, not isolated CUDA copy timers.",
+    "Multiplicative decomposition is exact within each pair, not between aggregate medians.",
+    "Zero-checkpoint comparison holds measured wavefront work and scheduling fixed; it is not a global method bound.",
+    "Allocator peaks share resident graph pools and are not isolated-process deployment minima.",
+    "Forced rejects are correctness/recovery controls, not measured natural prediction error.",
+    "No new absolute quality scores, native-time live arrival test or display-deadline claim."
+  ]
+}

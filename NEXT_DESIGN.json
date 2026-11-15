@@ -1,11 +1,11 @@
 {
-  "status": "dependency02_last_reader55_complete_native_time_gate56_audited",
-  "decision_document": "TideKV_Reflection_03.txt",
+  "status": "matrix_borrowed_tail58_complete_and_reflected",
+  "decision_document": "TideKV_Reflection_04.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "decision": "版本必要性与提前回收已实证；本轮任务结束，40FPS候选因原有时间基准不支持而停止，联合应用工作点仍未补齐。",
-  "next_action": "本轮依赖与回收实验完成。gate56执行固定源码时间检查：30/60合法，40触发断言；既有60平均超预算、30固定节拍无维护积压。停止40/P16候选，不追加参数扫描。下一端到端GPU仅在自然任务或实现变更提供新的质量合格、平均可行及强普通调度后关键等待证据时启动；当前无新合格工作点。",
+  "decision": "借用现存版本在不改变输出/恢复的条件下降低37%私有日志并提高约0.4%吞吐，强普通净增益约1%；关闭本点微调。",
+  "next_action": "58已完成并反思。沿已有消费者候选审查早期query的合法切口、可用提前量和保存成本；137的父细化残差同预算筛选已失败，不重跑。仅在普通共享优化后仍有机会时冻结一个父子精确续算对照，当前无新GPU运行。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -97,12 +97,15 @@
     "Paper claim/evidence matrix using retained positive and negative branches"
   ],
   "resource_changes": {
-    "new_GPU_runs": 1,
-    "new_generated_blocks": 72,
-    "new_download_bytes": 0,
+    "new_GPU_batch_attempts": 1,
+    "new_GPU_scene_workers": 2,
+    "rollouts": 48,
+    "generated_blocks": 4752,
+    "new_model_download_bytes": 0,
     "media_transfer_bytes": 0,
     "raw_tensor_transfer_bytes": 0,
-    "new_remote_raw_bytes": 64232531
+    "small_source_download_body_bytes": 293201,
+    "recorded_curl_downloads_all_IPv6": true
   },
   "goal_service_last_observed_status": "active",
   "goal_service_note": "User explicitly resumed active before this experiment; overall research objective still incomplete.",
@@ -127,12 +130,29 @@
     "dependency_summary": "TideKV_Dependency_02_summary.json"
   },
   "immediate_task": {
-    "status": "completed",
-    "dependency_summary": "TideKV_Dependency_02_summary.json",
-    "GPU_summary": "Waypoint_Last_Reader_55_summary.json",
-    "diagram": "TideKV_Dependency_02_timeline.txt",
-    "claim_evidence_matrix": "TideKV_Claim_Evidence_02.json",
-    "reflection": "TideKV_Reflection_02.txt"
+    "status": "completed_independently_audited",
+    "summary": "Matrix_Borrowed_Tail_58_summary.json",
+    "attribution": "Matrix_Borrowed_Tail_58_attribution.json",
+    "reflection": "TideKV_Reflection_04.txt",
+    "rollouts": 48,
+    "forced_recoveries": 48,
+    "generated_blocks_including_prefix_and_replay": 4752,
+    "private_journal_saved_bytes": 298598400,
+    "private_journal_saved_percent": 36.97996918335902,
+    "borrowed_vs_private_accept_paired_median_percent": [
+      0.4417695341943251,
+      0.3862468717484857
+    ],
+    "borrowed_net_vs_strong_ordinary_paired_median_percent": [
+      1.0508438948208187,
+      0.9968921938369624
+    ],
+    "outputs_and_complete_recorded_states_exact": true,
+    "live_GPU_job": false,
+    "new_human_Q_required": false,
+    "new_model_or_media_transfer_bytes": 0,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Borrowed_Tail_58"
   },
   "end_to_end_entry_conditions": [
     "natural task and fixed native model time",
@@ -142,7 +162,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T15:49:36.025138+00:00",
+  "updated_utc": "2026-11-15T16:32:03.255441+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -151,5 +171,38 @@
     "P16_launched": false,
     "new_GPU_runs": 0,
     "new_human_labels_required": false
+  },
+  "matrix_history57": {
+    "status": "three_original_audits_passed_unchanged",
+    "summary": "TideKV_Matrix_History_57_summary.json",
+    "metrics": "TideKV_Matrix_History_57_metrics.json",
+    "restored_strong_ordinary_FPS_evidence": true
+  },
+  "matrix_signal_history": {
+    "status": "historical_report_hashes_rechecked",
+    "summary": "Matrix_Paired_KV_Budget_Selection_Decision_01.json",
+    "receipt": "TideKV_Signal_History_58_audit.json",
+    "decision": "stop_tuning_this_selector_on_e09",
+    "actual_signal": "current_refinement_residual",
+    "signal_beats_best_simple_scenes": [],
+    "diagnostic": "matched-budget reference deviation; not human quality or timing",
+    "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
+  },
+  "next_minimal_task": {
+    "status": "source_and_cost_gate_not_GPU_protocol",
+    "candidate": "Actual successor query before child KV placement, using existing Matrix_Consumer_KV_Feasibility_01",
+    "must_answer": [
+      "Can the actual query be obtained before child placement/writes while preserving exact continuation?",
+      "Does it reveal a decision beyond fixed schedule/age/masks/owner events?",
+      "Is useful lead time greater than probe/staging/restore/verification cost after strong ordinary overlap?",
+      "Is there native-time, quality-supported service capacity and residual application opportunity?"
+    ],
+    "first_GPU_if_qualified": "One parent/child exact continuation versus eager ordinary; include preparation and drain. No larger scheduler first.",
+    "stops": [
+      "Do not retune phase137 parent residual selector on e09.",
+      "Do not repeat zero-miss Matrix40 merely to claim deadline gain.",
+      "Do not reopen FP8 quality failures or arbitrary history/period grids.",
+      "Do not force delayed scoring, predict future actions, or require a learned model."
+    ]
   }
 }

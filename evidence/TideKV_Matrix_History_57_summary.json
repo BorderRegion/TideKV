@@ -1,0 +1,37 @@
+{
+  "schema": "tidekv_matrix_history_reaudit/v1",
+  "created_utc": "2026-11-15T16:01:40.694044+00:00",
+  "status": "passed_three_original_CPU_auditors",
+  "audits": [
+    {
+      "run": "matrix_wavefront_stream_01",
+      "status": "audited_full_continuous_wavefront_stream",
+      "original_analysis_sha256": "f1d025c7cc920078ad396c6f1328d5f612dc15b44d6583ee491fe7edbe4998a9",
+      "new_analysis_sha256": "5b1bf9f3b0e8df391d27728640e8a5d0c4131a0156bb199bc963ce3932633b23",
+      "all_fields_except_utc_equal": true,
+      "source_auditor_sha256": "178863888bb2aa9fbb8cc6d3f818107a906f1c07476eaaac8941f93a4969a1ee",
+      "captured_stdout_bytes": 4146
+    },
+    {
+      "run": "matrix_wavefront_timed_01",
+      "status": "audited_independent_arrival_deadlines_and_complete_state",
+      "original_analysis_sha256": "8c26492d417b1155e6ebb4abd7ec13cd1d52cb23a19ebc4af28be20db3d6d4f6",
+      "new_analysis_sha256": "49e85dc67c20d8f5a65ebc37888147dbc507ea4900db588b2a34f6e7be95845a",
+      "all_fields_except_utc_equal": true,
+      "source_auditor_sha256": "1c0fc8824f5f89e52de3a445e700fd7648bfa4f362141f529eca7c012fbdb402",
+      "captured_stdout_bytes": 12445
+    },
+    {
+      "run": "matrix_wavefront_rob_recovery_02",
+      "status": "audited_repeated_phased_wavefront_bounded_recovery",
+      "original_analysis_sha256": "387d5db4a9bad98f631c1758a6000376f8269eaa57f53728e62ff93938eee96a",
+      "new_analysis_sha256": "656b814e749757a52ffc73f53add8f1bedd50a743b19163039aa66afa0681310",
+      "all_fields_except_utc_equal": true,
+      "source_auditor_sha256": "004aac58a5dc4f9c60596624e421aa68917e711cb9ff8bc604156e1c991589a9",
+      "captured_stdout_bytes": 9717
+    }
+  ],
+  "new_GPU_runs": 0,
+  "historical_reports_unchanged": true,
+  "scope": "Recheck frozen metadata, hashes, ordered output/state records, pairing and deadlines. No new model execution or independent human quality labels."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "tidekv_matrix_history_reaudit_protocol/v1",
+  "created_utc": "2026-11-15T16:01:26.115908+00:00",
+  "question": "Recover omitted strong-ordinary-baseline throughput evidence and preserve realtime/quality scope.",
+  "audits": [
+    {
+      "run": "matrix_wavefront_stream_01",
+      "auditor": "audit_matrix_wavefront_stream_01.py",
+      "auditor_sha256": "178863888bb2aa9fbb8cc6d3f818107a906f1c07476eaaac8941f93a4969a1ee",
+      "analysis_sha256": "f1d025c7cc920078ad396c6f1328d5f612dc15b44d6583ee491fe7edbe4998a9"
+    },
+    {
+      "run": "matrix_wavefront_timed_01",
+      "auditor": "audit_matrix_wavefront_timed_01.py",
+      "auditor_sha256": "1c0fc8824f5f89e52de3a445e700fd7648bfa4f362141f529eca7c012fbdb402",
+      "analysis_sha256": "8c26492d417b1155e6ebb4abd7ec13cd1d52cb23a19ebc4af28be20db3d6d4f6"
+    },
+    {
+      "run": "matrix_wavefront_rob_recovery_02",
+      "auditor": "audit_matrix_wavefront_rob_recovery_02.py",
+      "auditor_sha256": "004aac58a5dc4f9c60596624e421aa68917e711cb9ff8bc604156e1c991589a9",
+      "analysis_sha256": "387d5db4a9bad98f631c1758a6000376f8269eaa57f53728e62ff93938eee96a"
+    }
+  ],
+  "outputs": "reports/TideKV_Matrix_History_57",
+  "raw_evidence": "Read existing remote run metadata only; never overwrite historical reports.",
+  "new_GPU_runs": 0,
+  "new_media_or_model_transfers": 0
+}

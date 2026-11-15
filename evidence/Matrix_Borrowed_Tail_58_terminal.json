@@ -1,0 +1,57 @@
+{
+  "monitor_interval_seconds": 1800,
+  "status": "completed_borrowed_tail58_batch",
+  "pid": 1935010,
+  "child_pid": null,
+  "jobs": [
+    {
+      "scene": "ancient-egypt",
+      "returncode": 0,
+      "result_status": "completed_borrowed_tail58",
+      "result_sha256": "ffeee59547467b283e456ed78957d3aa6eaee1dfba9ab2dcd3266d52ccfd4a84",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_borrowed_tail_58.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "ancient-egypt",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58/ancient-egypt"
+      ]
+    },
+    {
+      "scene": "racing",
+      "returncode": 0,
+      "result_status": "completed_borrowed_tail58",
+      "result_sha256": "f7df58312e5b71d286be8158327f0180dc2608466091a7b14a0248cfb5977045",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_borrowed_tail_58.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "racing",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_borrowed_tail_58/racing"
+      ]
+    }
+  ],
+  "goal_complete": false,
+  "active_scene": null,
+  "child_start_ticks": "201785203"
+}

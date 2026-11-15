@@ -1,0 +1,71 @@
+{
+  "schema": "tidekv_source_screen/v1",
+  "created_utc": "2026-11-15T16:13:46.136615+00:00",
+  "status": "completed_small_source_screen_no_weight_downloads",
+  "sources": [
+    {
+      "model": "ABot-World-0",
+      "url": "https://arxiv.org/abs/2607.19191",
+      "implementation": "https://github.com/amap-cvlab/ABot-World",
+      "published_configuration": {
+        "GPU": "RTX5090",
+        "peak_memory_GiB_approx": 19,
+        "fps_up_to": 16,
+        "action_first_frame_seconds": 1.2
+      },
+      "decision": "Published configuration exceeds available16GiB; no alternate fit or timing verified, so not selected."
+    },
+    {
+      "model": "LingBot-World2.0 1.3B realtime implementation",
+      "url": "https://github.com/kaarelkaarelson/lingbot-world-v2-realtime",
+      "published_configuration": {
+        "GPU": "RTX5090",
+        "FPS": 16.1,
+        "chunk_frames": 16,
+        "chunkwise_decode_peak_GB": 26.4
+      },
+      "decision": "Author reports resource use beyond16GiB; no model download for this workpoint."
+    },
+    {
+      "model": "lucidml/gta Summaryformer",
+      "url": "https://huggingface.co/lucidml/gta",
+      "revision": "05692bbf0f03dcdac5af3e131dc7b088866fd3f8",
+      "source_config": {
+        "parameters": 630205008,
+        "blocks": 28,
+        "width": 1280,
+        "heads": 20,
+        "raw_tokens": 1008,
+        "summary_tokens": 96,
+        "trained_window": 24,
+        "served_window": 16,
+        "body_RGB_frames": 4,
+        "denoise_calls": 3,
+        "additional_clean_calls": 1,
+        "fps_embedding": 12,
+        "encode_fps": 12,
+        "wire_stream_fps": 35,
+        "reprefill_every": 0
+      },
+      "decision": "Potential lightweight model, but no measured service/quality evidence on5080; distinguish model-conditioning FPS from codec metadata and wire FPS. Expensive periodic re-prefill is disabled by default, so cannot assume it supplies a natural maintenance bottleneck. No GPU/model launch selected.",
+      "mechanism_boundary": "Its learned summary memory is an upstream model feature, not TideKV lifecycle/ROB contribution."
+    }
+  ],
+  "history_extension_screen": {
+    "source_23": "Waypoint_Workpoint_23_summary.json",
+    "source_43": "Waypoint_Compact_History_43_summary.json",
+    "observed_FP8_three_step_G_means_ms": [
+      53.74776876231884,
+      53.9055508173913,
+      60.61934492,
+      61.148753364444445
+    ],
+    "observation": "Doubling history increases generation as well as maintenance; this is not a measured BF16/native30 qualification. No new history/period grid launched."
+  },
+  "small_download_body_bytes": 293201,
+  "all_recorded_curl_attempts_IPv6": true,
+  "new_weight_download_bytes": 0,
+  "media_transfer_bytes": 0,
+  "new_GPU_runs": 0,
+  "source_fetch_receipt_sha256": "9ac37dc0212af48d0658ff64a26a2229c8572d7184cc98290f70632eba0b1e83"
+}
