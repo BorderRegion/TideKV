@@ -1,11 +1,11 @@
 {
-  "status": "consumer_query59_complete_cost_opportunity_positive",
-  "decision_document": "TideKV_Reflection_05.txt",
+  "status": "consumer_counterfactual60_inventory_complete",
+  "decision_document": "TideKV_Reflection_06.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
   "decision": "实际后继query可安全提前获取；完整分支多约1ms，固定省略机会约6.2ms，成本上有继续空间。下一步必须证明选择价值及质量。",
-  "next_action": "59成本资格通过。下一项先固定同一父状态，审查可用的实际后继输入与完整/省略反事实覆盖，冻结同父多消费者信息价值对照；比较父残差、当前输入简单规则与query，覆盖完整后继去噪及传播。当前未启动新GPU，不重调137。",
+  "next_action": "60远端CPU覆盖审查完成。先冻结仅使用实际已到达信息的query打分和同父后继变化方式，再重建完整原生前缀，配对完整/省略维护的两步后继与传播；旧59局部快照和137交替步数结果不能直接充当该对照。尚无新GPU协议或任务。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -171,7 +171,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T17:02:27.265781+00:00",
+  "updated_utc": "2026-11-15T17:11:32.815697+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -198,9 +198,9 @@
     "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   },
   "next_minimal_task": {
-    "status": "counterfactual_coverage_preparation_not_frozen_GPU_protocol",
+    "status": "CPU_coverage_audit_complete_signal_and_variants_not_frozen",
     "question": "At fixed parent state, do different already-arrived successor inputs change maintenance value, and can actual query information distinguish that value beyond simple current-input controls?",
-    "first_action": "Check cached actual parent/child inputs, exact timestep/generation schedule, state snapshots and downstream reference coverage; reuse only compatible artifacts.",
+    "first_action": "Freeze one query score using only already available state, successor variations and simple controls. Reconstruct a complete compatible native prefix and validate whole-fork restoration before altered outcomes.",
     "comparison_axes": [
       "same parent with at least two legal actual successor conditions, no future-action prediction",
       "same successor input/noise under full and omitted parent upper maintenance",
@@ -217,6 +217,15 @@
       "If no value heterogeneity beyond simple controls, stop this selector.",
       "If actual safe skip fraction and selector cost cannot clear measured cost, stop this working point.",
       "Do not build a larger scheduler or repeat timing before the information question changes."
+    ],
+    "coverage_audit": "Matrix_Consumer_Counterfactual_60_preparation.json",
+    "exclude_features": [
+      "upper-parent clean KV delta available only after executing the work being considered for omission"
+    ],
+    "reference_requirements": [
+      "Original two-step schedule, paired initial and re-noising RNG, complete codec state and propagation.",
+      "Do not reuse alternating-step phase137 outcomes as two-step counterfactuals.",
+      "Use a full diagnostic snapshot or qualified per-block journal chain; one compact write-set journal cannot restore a multi-block horizon."
     ]
   },
   "consumer_query59": {
@@ -248,5 +257,17 @@
     "live_GPU_job": false,
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
-  }
+  },
+  "counterfactual60_preparation": {
+    "status": "CPU_inventory_complete_no_GPU_experiment",
+    "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
+    "reflection": "TideKV_Reflection_06.txt",
+    "source": "audit_matrix_consumer_coverage_60.py",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Counterfactual_60/preparation.json",
+    "new_GPU_runs": 0,
+    "query_score_or_successor_variants_frozen": false,
+    "full_prefix_regeneration_required": true,
+    "current_external_dependency": null
+  },
+  "previous_GPU_result": "Matrix_Consumer_Query_59_r1_summary.json"
 }

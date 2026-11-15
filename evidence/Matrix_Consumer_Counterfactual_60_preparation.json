@@ -1,0 +1,377 @@
+{
+  "schema": "matrix_consumer_counterfactual_coverage/v1",
+  "status": "CPU_inventory_complete_no_GPU_experiment",
+  "created_utc": "2026-11-15T17:09:28.446546+00:00",
+  "source_sha256": "4808899ef3662e1601e6daa09f0ccaa307cf81bfdadf36cb1be0dfa8554c6764",
+  "upstream_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "upstream_clean": true,
+  "source_files_sha256": {
+    "matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "probe_matrix_consumer_query_59_r1.py": "bc1c1e674b04971242d36eee3bbdb3ea908bb61e447d124022457fe9d888980a",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "probe_matrix_paired_KV_budget_02.py": "1813791c4ab45a2f7cfa201261c72cb04241ace7d290f21a4347d1519df53b26",
+    "matrix_verification_kv_reference_01.py": "767f35efebe466f3f5d7b59689a04c27ad067cfe069a8d7de48044984088295a",
+    "rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12"
+  },
+  "native_stream_sha256": "9764f3e4bf92f97c2b997dcf545210ace791649fc952b00ed1adfed1a1345768",
+  "cases": [
+    {
+      "scene": "ancient-egypt",
+      "capture_path": "/home/ws/work/kv_video_exp/runs/matrix_causal_wavefront_02/ancient-egypt/dependency_capture.pt",
+      "capture_bytes": 3403385533,
+      "capture_sha256": "f2ff7c24893cc1628b2196912dc51c621606f057a0d43617849e5c6f51b5adb9",
+      "pre_keys": [
+        "context",
+        "cross",
+        "kv"
+      ],
+      "calls": {
+        "A": {
+          "keys": [
+            "control",
+            "latent",
+            "position",
+            "timestep"
+          ],
+          "position": 41,
+          "timestep": 0.0,
+          "latent_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ],
+          "control_shape": null
+        },
+        "B": {
+          "keys": [
+            "control",
+            "latent",
+            "position",
+            "timestep"
+          ],
+          "position": 42,
+          "timestep": 1000.0,
+          "latent_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ],
+          "control_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ]
+        }
+      },
+      "sink_rope_mode": "fixed",
+      "episode": {
+        "id": "ancient-egypt_e08",
+        "scene": "ancient-egypt",
+        "index": 8,
+        "split": "confirmation",
+        "command_seed": 473809,
+        "engine_seed": 673825,
+        "model_seed": 875857,
+        "noise_seed_base": 13080000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "dataset_manifest_sha256": "7ec2784d0cc27a7983bd691d8143c2a7b30f1144dfd79a89621b4c85a958fe48",
+      "chunks_sha256": "509b6e15e2b4958a9f5416118d0cfe0a7daf7d3e2eb6a8a4654a73cea31e561f",
+      "cached_input_chunks": [
+        {
+          "chunk": 40,
+          "frame_start": 157,
+          "noise_seed": 13080040,
+          "bytes": 4976768,
+          "manifest_sha256": "4005f4a63fa4721a8670852983f1f4953830cef7722bf57c6d77378dfc974eeb"
+        },
+        {
+          "chunk": 41,
+          "frame_start": 161,
+          "noise_seed": 13080041,
+          "bytes": 4976768,
+          "manifest_sha256": "4f645aa529f79e7be002fa43e7ff43b62ac802c47fd7ecea7795e13e348d8852"
+        },
+        {
+          "chunk": 42,
+          "frame_start": 165,
+          "noise_seed": 13080042,
+          "bytes": 4976768,
+          "manifest_sha256": "11b83be651e6097354b6ee5688cfbbc41098d3aa90ea982f466518ed3116693c"
+        },
+        {
+          "chunk": 43,
+          "frame_start": 169,
+          "noise_seed": 13080043,
+          "bytes": 4976768,
+          "manifest_sha256": "d35a6eadf7827d7c312a9eba9a9ecffb7ae3cdd76e36bc39839512ac8afa7f28"
+        },
+        {
+          "chunk": 44,
+          "frame_start": 173,
+          "noise_seed": 13080044,
+          "bytes": 4976768,
+          "manifest_sha256": "8b1557ca77885e71acd2314d84679121da41e0e082762ce2ecc139912574f308"
+        },
+        {
+          "chunk": 45,
+          "frame_start": 177,
+          "noise_seed": 13080045,
+          "bytes": 4976768,
+          "manifest_sha256": "097f77927c27630a92b43bf1cdbfc7b1880490f8b24051fcf39a4f92071f98f2"
+        },
+        {
+          "chunk": 46,
+          "frame_start": 181,
+          "noise_seed": 13080046,
+          "bytes": 4976768,
+          "manifest_sha256": "8804ab7d6af575140bb5eb38b015296d831b0c0fffc5718cc0c4b490286f618d"
+        },
+        {
+          "chunk": 47,
+          "frame_start": 185,
+          "noise_seed": 13080047,
+          "bytes": 4976768,
+          "manifest_sha256": "8bd48e2fcc0ddab19683899eb7fc45438f6a4f3ff1322085e31f7a86ea095fbb"
+        },
+        {
+          "chunk": 48,
+          "frame_start": 189,
+          "noise_seed": 13080048,
+          "bytes": 4976768,
+          "manifest_sha256": "aa0bd24f97d4477bf720346aa988856c8ac8d2d5b812de4831f217667dc6d2e1"
+        },
+        {
+          "chunk": 49,
+          "frame_start": 193,
+          "noise_seed": 13080049,
+          "bytes": 4976768,
+          "manifest_sha256": "fb128179804535b5ce27cec89d64ac89cf7753b2da3a2b99591c218b8755f637"
+        }
+      ],
+      "historical_reference": {
+        "path": "/home/ws/work/kv_video_exp/runs/matrix_paired_KV_budget_02/ancient-egypt_e09_full30",
+        "status": "completed_paired_KV_budget",
+        "actual_runtime_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "raw_tensor_files": [
+          "postwarm_latents.pt",
+          "signal_raw_samples.pt"
+        ],
+        "generation_schedule": "Alternating two steps on even chunks, one step on odd chunks; see frozen probe_matrix_paired_KV_budget_02.py."
+      },
+      "missing_from_pair_capture": [
+        "stream index/frame state",
+        "all generator states",
+        "streaming encoder and decoder state",
+        "B second-denoise inputs and outputs",
+        "post-B propagation",
+        "same-parent alternative successor conditions"
+      ],
+      "reuse_scope": "A clean/B first-denoise pair exactness only; cached RGB inputs can regenerate a complete compatible native prefix."
+    },
+    {
+      "scene": "racing",
+      "capture_path": "/home/ws/work/kv_video_exp/runs/matrix_causal_wavefront_02/racing/dependency_capture.pt",
+      "capture_bytes": 3403385533,
+      "capture_sha256": "69d9cc53253dd6d69555e4ad49c6d8c7025bdc57d56796f851a743f23c7de0a5",
+      "pre_keys": [
+        "context",
+        "cross",
+        "kv"
+      ],
+      "calls": {
+        "A": {
+          "keys": [
+            "control",
+            "latent",
+            "position",
+            "timestep"
+          ],
+          "position": 40,
+          "timestep": 0.0,
+          "latent_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ],
+          "control_shape": null
+        },
+        "B": {
+          "keys": [
+            "control",
+            "latent",
+            "position",
+            "timestep"
+          ],
+          "position": 41,
+          "timestep": 1000.0,
+          "latent_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ],
+          "control_shape": [
+            1,
+            1,
+            48,
+            30,
+            54
+          ]
+        }
+      },
+      "sink_rope_mode": "future",
+      "episode": {
+        "id": "racing_e08",
+        "scene": "racing",
+        "index": 8,
+        "split": "confirmation",
+        "command_seed": 472809,
+        "engine_seed": null,
+        "model_seed": 874857,
+        "noise_seed_base": 12080000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "dataset_manifest_sha256": "ff4a85f105ac13b7ddfcf102d96bbee5b2b15de34338f9c445aea708d604312b",
+      "chunks_sha256": "3e802b4228502e61b5c2cbea0d046c0b84ab6dea6e4ccd613c78262ce3efb492",
+      "cached_input_chunks": [
+        {
+          "chunk": 40,
+          "frame_start": 157,
+          "noise_seed": 12080040,
+          "bytes": 4976768,
+          "manifest_sha256": "0b167d9de8cebed5d38b6e591c2ec0b5bd472e83a7789b8f3cf24d15231ce6cb"
+        },
+        {
+          "chunk": 41,
+          "frame_start": 161,
+          "noise_seed": 12080041,
+          "bytes": 4976768,
+          "manifest_sha256": "be20d5f04a331e4aaae90baece1cef4111e9e6ee1ffaa8b06af1f23ac6fc2977"
+        },
+        {
+          "chunk": 42,
+          "frame_start": 165,
+          "noise_seed": 12080042,
+          "bytes": 4976768,
+          "manifest_sha256": "0034650537683f2b0fbd4f356eb993270e23ce7d58c769f99766936434ed5aa9"
+        },
+        {
+          "chunk": 43,
+          "frame_start": 169,
+          "noise_seed": 12080043,
+          "bytes": 4976768,
+          "manifest_sha256": "bdc2a7da480a172bbf0d3828a7e61d46551b60c4b12b52503566c978556fd5cc"
+        },
+        {
+          "chunk": 44,
+          "frame_start": 173,
+          "noise_seed": 12080044,
+          "bytes": 4976768,
+          "manifest_sha256": "aa00244c363067174541cfa058b3667260767feb6fa0ee5ae952da0f37a8e09b"
+        },
+        {
+          "chunk": 45,
+          "frame_start": 177,
+          "noise_seed": 12080045,
+          "bytes": 4976768,
+          "manifest_sha256": "eaea7a09fc2cf5174cd71be3af47637caecfa4cdd51e9d199e4748b8d48728b4"
+        },
+        {
+          "chunk": 46,
+          "frame_start": 181,
+          "noise_seed": 12080046,
+          "bytes": 4976768,
+          "manifest_sha256": "f578258db4e0f9631314a04e97ac85df6cf3d0c64e3fe1d9278dcd887a510a57"
+        },
+        {
+          "chunk": 47,
+          "frame_start": 185,
+          "noise_seed": 12080047,
+          "bytes": 4976768,
+          "manifest_sha256": "e2c110e55da21a57732a9a6ca7968127ff9521eeb9212bb63c888e0951ca50db"
+        },
+        {
+          "chunk": 48,
+          "frame_start": 189,
+          "noise_seed": 12080048,
+          "bytes": 4976768,
+          "manifest_sha256": "9413ebfebfa588cda136b11c4d79f8944129a71dbeb13d071ad268e455ce43f8"
+        },
+        {
+          "chunk": 49,
+          "frame_start": 193,
+          "noise_seed": 12080049,
+          "bytes": 4976768,
+          "manifest_sha256": "41bf1ca0b14b51b5a11617ce72d0b85239507693c495c34a800db47cc896ac23"
+        }
+      ],
+      "historical_reference": {
+        "path": "/home/ws/work/kv_video_exp/runs/matrix_paired_KV_budget_02/racing_e09_full30",
+        "status": "completed_paired_KV_budget",
+        "actual_runtime_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "raw_tensor_files": [
+          "postwarm_latents.pt",
+          "signal_raw_samples.pt"
+        ],
+        "generation_schedule": "Alternating two steps on even chunks, one step on odd chunks; see frozen probe_matrix_paired_KV_budget_02.py."
+      },
+      "missing_from_pair_capture": [
+        "stream index/frame state",
+        "all generator states",
+        "streaming encoder and decoder state",
+        "B second-denoise inputs and outputs",
+        "post-B propagation",
+        "same-parent alternative successor conditions"
+      ],
+      "reuse_scope": "A clean/B first-denoise pair exactness only; cached RGB inputs can regenerate a complete compatible native prefix."
+    }
+  ],
+  "decision": "Regenerate a full native prefix once per scene and capture a complete fork; old pair snapshots and alternating-step outcomes cannot establish full two-step successor quality.",
+  "causal_information_boundary": {
+    "legal": [
+      "actual arrived input",
+      "current successor prefix and layer20 query",
+      "already existing parent KV",
+      "already computed parent refinement residual"
+    ],
+    "not_early_available": [
+      "full clean upper-layer parent KV delta",
+      "full-vs-omitted successor outcome",
+      "future inputs"
+    ],
+    "rule": "Do not use the clean upper-layer KV delta as a free feature; producing it performs the work being considered for omission."
+  },
+  "reference_boundary": "Old clean20 reference stops after layer19 KV, whereas the resumable prefix executes layer19 attention/MLP. Raw retained KV may agree, but timing and live activation semantics differ; qualify any reuse explicitly.",
+  "rollback_boundary": "CompactKVJournal covers a one-step write set. A multi-block diagnostic fork needs a full snapshot or validated per-block rollback chain; a single compact journal cannot restore an arbitrary horizon.",
+  "next_required_work": [
+    "Freeze actual successor variation and simple current-input controls before output inspection; distinguish controlled branching from a naturally observed trajectory.",
+    "Freeze one causal query score without using completed upper-clean KV; report scorer costs separately.",
+    "Pair full and omitted maintenance with identical initial and re-noising RNG and native two-step generation; include subsequent propagation.",
+    "First require an exact original full-path reconstruction and complete fork restoration before collecting changed-output evidence."
+  ],
+  "query_score_or_successor_variants_frozen": false,
+  "new_GPU_runs": 0,
+  "model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0,
+  "CUDA_initialized": false,
+  "remote_free_bytes": 359326797824,
+  "GPU_compute_apps": ""
+}

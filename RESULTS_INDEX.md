@@ -114,3 +114,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | matrix_signal_history58 | 重核历史137分析/manifest四文件哈希 | 实际父细化残差同预算选择未胜固定后一次；保留停止决定，不重做 | evidence/Matrix_Paired_KV_Budget_Selection_Decision_01.json；TideKV_Signal_History_58_audit.json |
 
 | consumer_query59 | 提前实际query与完整续算资格、四路径成本对照 | 完整分支+0.91–1.02ms，固定省略机会6.22–6.31ms；条件门槛约13–14%，未验证安全率/Q/完整FPS | evidence/Matrix_Consumer_Query_59_r1_summary.json；TideKV_Reflection_05.txt |
+
+| consumer_counterfactual60_preparation | 旧快照/输入/去噪日程的CPU覆盖审查 | 确认需要完整原生前缀；提前信号不得使用尚未执行维护的KV差异；0新GPU运行 | evidence/Matrix_Consumer_Counterfactual_60_preparation.json；TideKV_Reflection_06.txt |
