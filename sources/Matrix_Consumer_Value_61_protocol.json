@@ -1,0 +1,171 @@
+{
+  "schema": "matrix_consumer_value61_protocol/v1",
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T17:25:23.482692+00:00",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episode_index": 8,
+  "parent_chunks": [
+    32,
+    56
+  ],
+  "successor_source_shifts": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "horizon_blocks": 24,
+  "modes": [
+    "native_full",
+    "native_partial",
+    "query_full",
+    "query_skip_upper"
+  ],
+  "research_source_sha256": {
+    "analyze_matrix_consumer_value_61.py": "123c228cf5112878166e51ac6798e512be441ab277ef9233d557a4c927547bcc",
+    "check_matrix_consumer_value_61.py": "dcca7e99cc6e391ebad96c4b8139bfbb595b2e9f7cf84922e13cd087ea704919",
+    "encoder_fork.py": "188a1404ecf6540c5cf23d422bd058f845df6911a26f430bed9d5cd19badf06f",
+    "group_graphs.py": "00cca2ff6ae9469552d041b6632218f299bf66a7b559fdf5ab83b91c9938147c",
+    "kv_adaptive_context_lean.py": "f0fe9a1390de827719a7f1b3ffc870404273d0ea5e04b138741bf0f585a09375",
+    "kv_adaptive_refresh.py": "421cf57609254d64be02b0cce54b24c8a5f568b2fa7a1fd5bf235a6e04c85f7d",
+    "kv_checkpoint_cost_replay.py": "004e0f3505a75bc41a019c2dec2c19598717c4b93fdf263d16937454571222c7",
+    "kv_early_host_pipeline.py": "6556d9c384e3b037f40b9cfe34f9a92d431b4f1b36a2055467790ae97d7591a9",
+    "kv_lag_observer_v3.py": "e63e6e9008e4d2a195b79b4c219c8e02982a85d5d0db3413550ab416afd4e59f",
+    "kv_policy_v3_collect.py": "162b654ba9c6e6a34830f70fd458309780f1a692abc4a627cf6139eff96d50bf",
+    "kv_policy_v3_common.py": "e3349136fdb4584edde7ef4b616bff5aa6e4c209d6990c5ed608935df6ae6af3",
+    "kv_policy_v3_runtime.py": "fec873269ecb001804b64a627a483ae436435a15bd53474530fcd71480087a82",
+    "kv_policy_v3_suite.py": "da60cd3b601c24327ccc4ec692a8fb48ed36ae79c81bda849c3e071d3a36628a",
+    "kv_spec_signal_suite.py": "bb33816c1de810ad5477f1e4cca9f034c227b956803d5be603bc322cd818faab",
+    "kv_stage_observer.py": "62673feeee4f086c4ad48223e02fd12573fd0dffd9fd76d5e7d32d8588906713",
+    "kv_stage_v2_suite.py": "8ba06260973ec807ae63ca75b639c02fc8008f68ad8dba710fbbb656259d3c95",
+    "launch_facts.py": "8a214e1531312a2e6f5c58f7c1280717ea8930fe7d8da7d2acb39634999b5e56",
+    "long_state_stress.py": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+    "matrix_causal_wavefront_01.py": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+    "matrix_causal_wavefront_02.py": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+    "matrix_consumer_query_59_r1.py": "3fb11edace5b2250176437e6a0db496fc63f2d82768db28567945de6ccfc4250",
+    "matrix_consumer_value_61.py": "5eea9433b6c9882efe33e79988dd7efbe7f05b7917737e46f82cfef525816bac",
+    "online_wavefront.py": "cdfd080ede06e21adb686d72495caa79c57335f25b60e6bdcd038f30fea04660",
+    "probe_matrix_causal_wavefront_02.py": "b48d6242e2a28dc30694dba2d6842035535ea624776d0bdadaaed68c9aa2e36c",
+    "probe_matrix_consumer_value_61.py": "aab9cc442ede6fcf9988a7d88e382ba22a0891d7f96eac21e2a2780ae32fa174",
+    "rob_async_journal.py": "92013a96d1c7da5916aa355aee1602581c4828d61dd5a02296828d6a99967c15",
+    "rob_dit_headroom_suite_02.py": "2456463724fe8d27de9384fadfbe4f58ce8fe205fc74ee729e7d80a794404eea",
+    "rob_dit_headroom_suite_03.py": "f30b7399dc103a9040926f0f79d3e1dcd23283b2db97c51c1a60fe65fc5b7a2b",
+    "rob_multistep_journal.py": "0327992c9a5c3ff713dfb1fca456b9b147bda946001892a9dadec59ff64f4c12",
+    "rob_multistep_policy_journal.py": "8902b67c746dfbf1ce372e11def72f6897967577c19dd59f4b006987185e3933",
+    "rob_policy_journal.py": "04d180323e8d5c5d9aad599559283f856b0b842200852af7419fe73aa8c1c853",
+    "rob_pool_publish_v3.py": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+    "rob_publish_pipeline.py": "ed7aa3b14962a3eb5dc4a98e7429a65a5b0420ccc8eab4f40c97997d0097d363",
+    "rob_signal_pipeline.py": "b0085b686e0dbc56cf1b6b62c13e96fee1a138e5d673a8d0dd2ded103cb70ed6",
+    "run_matrix_consumer_value_61.py": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
+    "spec_signal_contract.py": "71b6f5431bf624daac2d067537120b6d309bdebca5772a78782357c23a7946c4",
+    "spec_signal_observer.py": "8f875d078c04614cb9fa63ed7ec29dc89c45b7b551af44f70e02418a6693ac8e",
+    "static_refinement_cache.py": "aa65f63593e3a7853590c868015687b8dd744b42a4c5de3b24d8375af8cde3ca",
+    "wavefront.py": "3018d7b2ef563f42b95c8569459251d59624d9fae34dfcfd6f496f1edd267b20"
+  },
+  "upstream_sha256": {
+    "matrix_game/inference/rtx5090/block.py": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+    "matrix_game/inference/rtx5090/block_graph.py": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+    "matrix_game/inference/rtx5090/causal_model.py": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+    "matrix_game/inference/rtx5090_sage/causal_model.py": "e5f1c90d8d82a17529987ef65f8cdda2175f0f51079a713339289cfcb6a0e7a5",
+    "matrix_game/inference/rtx5080/model.py": "bd5a01d774d1630896abc7193b3fdc0e26c4656852bd9680adbb3339e48c48d5",
+    "matrix_game/inference/rtx5080/linears.py": "6581d7dcd590852933639cf8a95e000e5ffb6ec21447342c0ff78e589556d11a",
+    "matrix_game/inference/rtx5080/text_attention.py": "14f2765b014ce1e17597432dea240f44c64c0649ab805c842f8f06dbb2e9fdf9",
+    "matrix_game/inference/rtx5080/self_attention.py": "d1a7ad3bd2a47d34e4b459d56c4c35cb113c86aac3eb1cfcd2473ce3957a9986",
+    "matrix_game/inference/rtx5090/kernels.py": "cf03eb03931971a7cd7365ee945328ece39dc47c8d993c1b394330d258fa63b3",
+    "matrix_game/inference/rtx5090/stream.py": "9764f3e4bf92f97c2b997dcf545210ace791649fc952b00ed1adfed1a1345768",
+    "matrix_game/inference/vae_graph.py": "0a4780534a5831c3b26c7def9986c288d9fc938e58393e319564b22b6e633509"
+  },
+  "CPU_checks_sha256": "086c2f337c43c22a28c8f5431c7a1379c369540acb523c014c8972bd9d009117",
+  "hypothesis": "At fixed parent state, actual already-arrived successor conditions change upper-clean maintenance value; sampled stale-parent query affinity distinguishes this value better than simple current-input controls.",
+  "variation": "For each common native parent, deliver cached four-frame RGB chunks beginning at parent+1+[0,4,8,12], then continue that recorded input sequence for24blocks. These are legal actual delivered inputs in a controlled replacement experiment, not naturally observed continuations or future-input predictions.",
+  "pairing": "All four conditions use the same model-position-indexed initial-noise sequence and full saved renoising-generator state. Every maintenance arm uses the identical condition, noise, complete pre-clean parent state and native1000,500 schedule (runtime warps preserved).",
+  "signal": {
+    "name": "sampled_stale_parent_history_affinity",
+    "layer": 20,
+    "query_spatial_positions": [
+      30,
+      37,
+      44,
+      51,
+      138,
+      145,
+      152,
+      159,
+      246,
+      253,
+      260,
+      267,
+      354,
+      361,
+      368,
+      375
+    ],
+    "keys": "The same16positions in each of19retained non-sink historical blocks, excluding the ring block the child is about to evict; parent is the final16keys.",
+    "formula": "Mean over24heads and16queries of softmax(Q*K^T/sqrt(128)) probability assigned to the16parent keys; FP32 calculation.",
+    "direction": "Lower score predicts lower cost of omitting upper parent maintenance.",
+    "excluded_information": [
+      "Completed upper-parent clean KV or its delta",
+      "Any alternative-maintenance outcome",
+      "Future not-yet-delivered inputs"
+    ],
+    "limitations": "Relative sampled-history affinity, not native full-window Sage attention mass. Sink/self excluded. One frozen score; no grid or threshold fitting."
+  },
+  "controls": [
+    "current-input last-frame downsampled RMS difference from parent input",
+    "current-input last-frame downsampled RMS",
+    "fixed first condition (parent-only scores tie within parent)",
+    "uniform random expected deviation",
+    "oracle minimum as an opportunity diagnostic only"
+  ],
+  "references": {
+    "native_full": "Original whole-stack parent clean and unmodified native child/continuation.",
+    "native_partial": "Independent eager clean20 which stops after layer19KV, then original whole-stack child/continuation.",
+    "query_full": "Qualified query cut with observer, then complete parent upper maintenance; entire continuation must equal native_full.",
+    "query_skip_upper": "Same query cut with parent upper omitted; entire continuation must equal native_partial."
+  },
+  "correctness": [
+    "Complete host backing-storage fork, metadata, codec, RNG and derived-state restoration equality before every arm.",
+    "Each query arm must exactly match corresponding independent reference for all24latent/RGBoutputs, full state afterfirstchild, and fullfinalrecordedstate.",
+    "Early query must match actual layer20query and query/key samples must match across full/skip arms before intervention.",
+    "Independent CPU rereads all raw outputs/sample tensors and recomputes hashes, score, deviations and matched-budget choices."
+  ],
+  "endpoints": {
+    "primary": "RMS pixel distance over96outputframes divided by255 from the matching native_full reference.",
+    "secondary": [
+      "Per-block RGB deviation",
+      "Per-block relative latent deviation",
+      "Unoptimized scorer GPU event and wall cost; not a deployment timing."
+    ]
+  },
+  "matched_budget": "Offline discriminatory screening only: choose one of four independent conditions for omission under each fixed parent. Same budget for query and simple rules. Comparing four variants is not a legal future-aware online policy or FPS result.",
+  "advance_gate": "Query mean RGB deviation must be strictly below0.99times the strongest simple aggregate control AND beat the best simple control within at least3of4fixedparentgroups. This is a finite screening criterion, not statistical significance or Q calibration.",
+  "stops": [
+    "Stop all jobs at first correctness failure; preserve sources/results and diagnose without silently altering this protocol.",
+    "If frozen score fails screening, stop that score on these outcomes; no threshold/grid followup.",
+    "Do not package new human review unless a concrete quality comparison changes the next decision."
+  ],
+  "exclusions": [
+    "No repeated adaptive omission",
+    "No end-to-end FPS/deadline claim",
+    "No inference that reference distance is humanQ",
+    "No independent ROB benefit from extracting this signal alone"
+  ],
+  "resources": {
+    "GPU_workers": 2,
+    "sequential": true,
+    "total_rollouts": 64,
+    "counterfactual_generated_blocks": 1536,
+    "prefix_blocks": 180,
+    "raw_output_budget_bytes": 6442450944,
+    "minimum_remote_free_bytes": 10737418240,
+    "model_download_bytes": 0,
+    "media_or_tensor_transfer_bytes": 0,
+    "host_snapshot": "Full CPU diagnostic fork, excluded from deployment and latency claims.",
+    "remote_free_bytes": 359326253056,
+    "available_RAM_bytes": 61017858048
+  }
+}

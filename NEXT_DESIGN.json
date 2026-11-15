@@ -1,11 +1,18 @@
 {
-  "status": "consumer_counterfactual60_inventory_complete",
-  "decision_document": "TideKV_Reflection_06.txt",
-  "current_GPU_job": null,
+  "status": "consumer_value61_GPU_running",
+  "decision_document": "TideKV_Consumer_Value_61_plan.txt",
+  "current_GPU_job": {
+    "pid": 1937018,
+    "start_ticks": "202196149",
+    "started_utc": "2026-11-15T17:25:37.655573+00:00",
+    "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
+    "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
+    "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
+  },
   "current_external_dependency": null,
   "full_goal_complete": false,
   "decision": "实际后继query可安全提前获取；完整分支多约1ms，固定省略机会约6.2ms，成本上有继续空间。下一步必须证明选择价值及质量。",
-  "next_action": "60远端CPU覆盖审查完成。先冻结仅使用实际已到达信息的query打分和同父后继变化方式，再重建完整原生前缀，配对完整/省略维护的两步后继与传播；旧59局部快照和137交替步数结果不能直接充当该对照。尚无新GPU协议或任务。",
+  "next_action": "61协调器与GPU子进程已核实存活。长时运行常规复查目标2026-11-15T17:55:38Z；故障/新输入可提前。完成后读取独立CPU审计，按冻结门槛反思信息价值，不用观察超时作为重启依据。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -134,34 +141,26 @@
     "dependency_summary": "TideKV_Dependency_02_summary.json"
   },
   "immediate_task": {
-    "status": "completed_GPU_and_independent_CPU_audit",
-    "summary": "Matrix_Consumer_Query_59_r1_summary.json",
-    "reflection": "TideKV_Reflection_05.txt",
-    "flow": "Matrix_Consumer_Query_59_flow.txt",
-    "failure_audit": "Matrix_Consumer_Query_59_failure_audit.json",
-    "raw_query_tensors_checked": 8,
-    "timed_pairs": 24,
-    "R1_total_pairs_including_reference_warmup": 42,
-    "full_query_penalty_ms": [
-      1.0227349999999973,
-      0.9089569999999938
-    ],
-    "fixed_skip_saving_ms": [
-      6.309693000000003,
-      6.215693000000002
-    ],
-    "conditional_zero_selector_cost_break_even_skip_fraction": [
-      0.1409379529046044,
-      0.12571909816000146
-    ],
-    "early_query_exact": true,
-    "full_modes_exact": true,
-    "skip_quality_evaluated": false,
-    "online_selector_implemented": false,
-    "end_to_end_FPS_measured": false,
-    "live_GPU_job": false,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
+    "status": "running_actual_GPU_counterfactuals",
+    "protocol": "Matrix_Consumer_Value_61_protocol.json",
+    "launch": {
+      "pid": 1937018,
+      "start_ticks": "202196149",
+      "started_utc": "2026-11-15T17:25:37.655573+00:00",
+      "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
+      "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
+      "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
+    },
+    "live_check": "Matrix_Consumer_Value_61_live_check.json",
+    "plan": "TideKV_Consumer_Value_61_plan.txt",
+    "independent_CPU_audit": "automatic_after_GPU_batch",
+    "cases": 16,
+    "rollouts": 64,
+    "counterfactual_blocks": 1536,
+    "prefix_blocks": 180,
+    "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
+    "information_value_result": null,
+    "human_Q_evaluated": false
   },
   "end_to_end_entry_conditions": [
     "natural task and fixed native model time",
@@ -171,7 +170,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T17:11:32.815697+00:00",
+  "updated_utc": "2026-11-15T17:30:43.975197+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -198,9 +197,9 @@
     "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   },
   "next_minimal_task": {
-    "status": "CPU_coverage_audit_complete_signal_and_variants_not_frozen",
+    "status": "frozen_and_running",
     "question": "At fixed parent state, do different already-arrived successor inputs change maintenance value, and can actual query information distinguish that value beyond simple current-input controls?",
-    "first_action": "Freeze one query score using only already available state, successor variations and simple controls. Reconstruct a complete compatible native prefix and validate whole-fork restoration before altered outcomes.",
+    "first_action": "61协调器与GPU子进程已核实存活。长时运行常规复查目标2026-11-15T17:55:38Z；故障/新输入可提前。完成后读取独立CPU审计，按冻结门槛反思信息价值，不用观察超时作为重启依据。",
     "comparison_axes": [
       "same parent with at least two legal actual successor conditions, no future-action prediction",
       "same successor input/noise under full and omitted parent upper maintenance",
@@ -226,7 +225,9 @@
       "Original two-step schedule, paired initial and re-noising RNG, complete codec state and propagation.",
       "Do not reuse alternating-step phase137 outcomes as two-step counterfactuals.",
       "Use a full diagnostic snapshot or qualified per-block journal chain; one compact write-set journal cannot restore a multi-block horizon."
-    ]
+    ],
+    "protocol": "Matrix_Consumer_Value_61_protocol.json",
+    "query_score_or_successor_variants_frozen": true
   },
   "consumer_query59": {
     "status": "completed_GPU_and_independent_CPU_audit",
@@ -269,5 +270,27 @@
     "full_prefix_regeneration_required": true,
     "current_external_dependency": null
   },
-  "previous_GPU_result": "Matrix_Consumer_Query_59_r1_summary.json"
+  "previous_GPU_result": "Matrix_Consumer_Query_59_r1_summary.json",
+  "consumer_value61": {
+    "status": "running_actual_GPU_counterfactuals",
+    "protocol": "Matrix_Consumer_Value_61_protocol.json",
+    "launch": {
+      "pid": 1937018,
+      "start_ticks": "202196149",
+      "started_utc": "2026-11-15T17:25:37.655573+00:00",
+      "protocol_sha256": "d07dd2da639f6400fedbcac7d0a991ef54bed4c3bd1947d050c7d2fece741d1c",
+      "source_sha256": "7936add87404c1e1daaae69be91238d452bab571c0b5a732138140d0cbcbfc86",
+      "run_path": "/home/ws/work/kv_video_exp/runs/matrix_consumer_value_61"
+    },
+    "live_check": "Matrix_Consumer_Value_61_live_check.json",
+    "plan": "TideKV_Consumer_Value_61_plan.txt",
+    "independent_CPU_audit": "automatic_after_GPU_batch",
+    "cases": 16,
+    "rollouts": 64,
+    "counterfactual_blocks": 1536,
+    "prefix_blocks": 180,
+    "earliest_routine_followup_utc": "2026-11-15T17:55:38+00:00",
+    "information_value_result": null,
+    "human_Q_evaluated": false
+  }
 }

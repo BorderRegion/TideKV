@@ -1,0 +1,33 @@
+{
+  "status": "running_consumer_value61_batch",
+  "pid": 1937018,
+  "active_scene": "ancient-egypt",
+  "child_pid": 1937019,
+  "child_start_ticks": "202196151",
+  "audit_pid": null,
+  "jobs": [],
+  "handles": {
+    "coordinator": {
+      "pid": 1937018,
+      "start_ticks": "202196149",
+      "same_process": true,
+      "state": "S"
+    },
+    "worker": {
+      "pid": 1937019,
+      "start_ticks": "202196151",
+      "same_process": true,
+      "state": "R"
+    }
+  },
+  "worker_progress": {
+    "status": "running_consumer_value61",
+    "phase": "counterfactual",
+    "anchor": 32,
+    "source_start": 41,
+    "mode": "native_partial",
+    "error": null
+  },
+  "completed_conditions": 2,
+  "checked_utc": "2026-11-15T17:28:56.620741+00:00"
+}
