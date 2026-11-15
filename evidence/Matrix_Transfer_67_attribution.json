@@ -1,0 +1,145 @@
+{
+  "schema": "tidekv_transfer67_independent_arithmetic/v1",
+  "checked_utc": "2026-11-15T19:38:21.008208+00:00",
+  "source_sha256": {
+    "Matrix_Transfer_67_analysis.json": "6f171e9214559e9754eed3e76fd5fad2af2658997c40069479ab72a2aa4f5f2b",
+    "Matrix_Transfer_67_runs.csv": "dd23101d889c942bc37a549685df9a6a3d0274d0c086f6e25a3d0c30617ff0ed"
+  },
+  "pairs": [
+    {
+      "episode": "ancient-egypt_tidekv67_e10",
+      "scene": "ancient-egypt",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 0.9975678223340223,
+        "borrowed_vs_old_journal": 0.41299506960115195,
+        "wavefront_vs_ordinary": 1.5840517769807771,
+        "borrowed_checkpoint_vs_wavefront": -0.6021127963498851
+      },
+      "ordinary_fps_median": 49.54615395212984,
+      "borrowed_fps_median": 50.05298433736508,
+      "allocated_saved_vs_old_bytes": [
+        298598400,
+        298739712,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511335424,
+        511194112,
+        511194112
+      ]
+    },
+    {
+      "episode": "racing_tidekv67_e10",
+      "scene": "racing",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 1.0636736243887057,
+        "borrowed_vs_old_journal": 0.4482412747410347,
+        "wavefront_vs_ordinary": 1.617531977592801,
+        "borrowed_checkpoint_vs_wavefront": -0.5336966495815942
+      },
+      "ordinary_fps_median": 49.54542247336866,
+      "borrowed_fps_median": 50.05916044528613,
+      "allocated_saved_vs_old_bytes": [
+        298598400,
+        298598400,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511773696,
+        511773696,
+        511632384
+      ]
+    },
+    {
+      "episode": "ancient-egypt_tidekv67_e11",
+      "scene": "ancient-egypt",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 1.021409650595606,
+        "borrowed_vs_old_journal": 0.4277002943187336,
+        "wavefront_vs_ordinary": 1.6242042234269283,
+        "borrowed_checkpoint_vs_wavefront": -0.6001802626994679
+      },
+      "ordinary_fps_median": 49.564987095465845,
+      "borrowed_fps_median": 50.07558285212727,
+      "allocated_saved_vs_old_bytes": [
+        298598400,
+        298598400,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511335424,
+        511335424,
+        511194112
+      ]
+    },
+    {
+      "episode": "racing_tidekv67_e11",
+      "scene": "racing",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 1.010781636454361,
+        "borrowed_vs_old_journal": 0.4511750517691482,
+        "wavefront_vs_ordinary": 1.603494117650861,
+        "borrowed_checkpoint_vs_wavefront": -0.5791034821576058
+      },
+      "ordinary_fps_median": 49.55989480065236,
+      "borrowed_fps_median": 50.049042267282815,
+      "allocated_saved_vs_old_bytes": [
+        298598400,
+        298598400,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511773696,
+        511773696,
+        511632384
+      ]
+    },
+    {
+      "episode": "ancient-egypt_tidekv67_e12",
+      "scene": "ancient-egypt",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 1.013623196496538,
+        "borrowed_vs_old_journal": 0.415302252272598,
+        "wavefront_vs_ordinary": 1.637544381728051,
+        "borrowed_checkpoint_vs_wavefront": -0.6092510719779232
+      },
+      "ordinary_fps_median": 49.52410250839996,
+      "borrowed_fps_median": 50.014129751484845,
+      "allocated_saved_vs_old_bytes": [
+        299804672,
+        298598400,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511194112,
+        511194112,
+        511194112
+      ]
+    },
+    {
+      "episode": "racing_tidekv67_e12",
+      "scene": "racing",
+      "gains_percent": {
+        "borrowed_net_vs_ordinary": 1.0552118064878435,
+        "borrowed_vs_old_journal": 0.45570033547446265,
+        "wavefront_vs_ordinary": 1.6079710917583867,
+        "borrowed_checkpoint_vs_wavefront": -0.5084642168575404
+      },
+      "ordinary_fps_median": 49.525672406035056,
+      "borrowed_fps_median": 50.05096770893364,
+      "allocated_saved_vs_old_bytes": [
+        298739712,
+        298598400,
+        298598400
+      ],
+      "allocated_extra_vs_ordinary_bytes": [
+        511632384,
+        511632384,
+        511632384
+      ]
+    }
+  ],
+  "integer_time_contrasts": 24,
+  "summary_array_order_note": "Original aggregate.episode_gain_percent is grouped by scenes, whereas episode_ids uses execution order. Use these explicitly keyed episode rows or analysis.episodes for joins. Original files preserved.",
+  "all_checks_passed": true
+}

@@ -1,0 +1,140 @@
+{
+  "schema": "matrix_transfer67/v1",
+  "status": "completed_independent_audit",
+  "checked_utc": "2026-11-15T19:35:31.035155+00:00",
+  "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+  "source_auditor_sha256": "82a44f73a2bd26d70af491edfd3990edd143e74bd00be2289a7bf079bd8d8731",
+  "new_input_episodes": 6,
+  "GPU_workers": 6,
+  "rollouts": 108,
+  "timed_rollouts": 72,
+  "forced_recoveries": 18,
+  "generated_blocks": 10512,
+  "all_outputs_and_complete_recorded_states_exact": true,
+  "journal_peak": {
+    "old_bytes": 807459840,
+    "borrowed_bytes": 508861440,
+    "saved_bytes": 298598400,
+    "saved_percent": 36.97996918335902
+  },
+  "aggregate": [
+    {
+      "comparison": "borrowed_net_vs_ordinary",
+      "episode_gain_percent": [
+        0.9975678223340001,
+        1.021409650595606,
+        1.013623196496538,
+        1.0636736243886835,
+        1.010781636454361,
+        1.0552118064878435
+      ],
+      "geometric_mean_gain_percent": 1.027041752215819,
+      "episode_bootstrap95": [
+        1.0116864972644832,
+        1.0398089330635505
+      ],
+      "four_contrast_Bonferroni95": [
+        1.0081480204693212,
+        1.0411293704685034
+      ],
+      "bootstrap_scope": "Exploratory finite six-episode estimate; 3 independent command/noise episodes per scene, not broad population or action-response confirmation.",
+      "positive_episodes": 6,
+      "scene_medians_percent": {
+        "ancient-egypt": 1.013623196496538,
+        "racing": 1.0552118064878435
+      }
+    },
+    {
+      "comparison": "borrowed_vs_old_journal",
+      "episode_gain_percent": [
+        0.41299506960115195,
+        0.42770029431871137,
+        0.415302252272598,
+        0.4482412747410569,
+        0.4511750517691482,
+        0.45570033547446265
+      ],
+      "geometric_mean_gain_percent": 0.4351842271684077,
+      "episode_bootstrap95": [
+        0.4315109486444722,
+        0.4395934810567093
+      ],
+      "four_contrast_Bonferroni95": [
+        0.4311054970559348,
+        0.440456297223669
+      ],
+      "bootstrap_scope": "Exploratory finite six-episode estimate; 3 independent command/noise episodes per scene, not broad population or action-response confirmation.",
+      "positive_episodes": 6,
+      "scene_medians_percent": {
+        "ancient-egypt": 0.415302252272598,
+        "racing": 0.4511750517691482
+      }
+    },
+    {
+      "comparison": "wavefront_vs_ordinary",
+      "episode_gain_percent": [
+        1.5840517769807771,
+        1.6242042234269283,
+        1.637544381728051,
+        1.617531977592801,
+        1.6034941176508832,
+        1.6079710917583867
+      ],
+      "geometric_mean_gain_percent": 1.6124648669408541,
+      "episode_bootstrap95": [
+        1.5976039613757704,
+        1.6237207591631628
+      ],
+      "four_contrast_Bonferroni95": [
+        1.5952646422201104,
+        1.6253144246508373
+      ],
+      "bootstrap_scope": "Exploratory finite six-episode estimate; 3 independent command/noise episodes per scene, not broad population or action-response confirmation.",
+      "positive_episodes": 6,
+      "scene_medians_percent": {
+        "ancient-egypt": 1.6242042234269283,
+        "racing": 1.6079710917583867
+      }
+    },
+    {
+      "comparison": "borrowed_checkpoint_vs_wavefront",
+      "episode_gain_percent": [
+        -0.6021127963498851,
+        -0.6001802626994679,
+        -0.6092510719779232,
+        -0.5336966495815942,
+        -0.5791034821576058,
+        -0.5084642168575404
+      ],
+      "geometric_mean_gain_percent": -0.5721419892131285,
+      "episode_bootstrap95": [
+        -0.5910453212525298,
+        -0.5564898389285042
+      ],
+      "four_contrast_Bonferroni95": [
+        -0.5926664466375758,
+        -0.5549772923636667
+      ],
+      "bootstrap_scope": "Exploratory finite six-episode estimate; 3 independent command/noise episodes per scene, not broad population or action-response confirmation.",
+      "positive_episodes": 0,
+      "scene_medians_percent": {
+        "ancient-egypt": -0.6021127963498851,
+        "racing": -0.5336966495815942
+      }
+    }
+  ],
+  "primary_corroboration_gate": true,
+  "decision": "corroborated_scoped_exact_execution_transfer",
+  "endpoint": "Unpaced L1 service, all maintenance and drain charged, 260 frames per timed run; no new native-time input delay or presentation measurement.",
+  "Q": "Exact preservation of per-episode native output only. No new human acceptance labels; do not transfer e08 clip labels.",
+  "new_model_download_bytes": 0,
+  "raw_network_transfer_bytes": 0,
+  "episode_ids": [
+    "ancient-egypt_tidekv67_e10",
+    "racing_tidekv67_e10",
+    "ancient-egypt_tidekv67_e11",
+    "racing_tidekv67_e11",
+    "ancient-egypt_tidekv67_e12",
+    "racing_tidekv67_e12"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "tidekv_current_results/v1",
+  "project_name": "TideKV",
+  "chinese_name": "朝汐",
+  "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
+  "updated_utc": "2026-11-15T19:41:07.562369+00:00",
+  "rows": [
+    {
+      "id": "lingbot_implementation",
+      "topic": "低成本版本隔离",
+      "model": "Lingbot",
+      "baseline": "旧ROB → 共享历史轻量ROB",
+      "result": "30.992→37.825 FPS（+22.05%）；ROB额外allocated峰值4.992→0.440 GiB（−91.19%）",
+      "quality": "实现等价性通过；原有运动画质问题未解决",
+      "scope": "FPS改善相对旧ROB。整路径allocated峰值13.293→8.741GiB，少4.552GiB；91.19%针对额外开销。",
+      "sources": [
+        "Lingbot_Shared_Prefix_01_summary.json"
+      ]
+    },
+    {
+      "id": "lingbot_strong",
+      "topic": "维护时机与新鲜度",
+      "model": "Lingbot",
+      "baseline": "同样优化后的强普通基线",
+      "result": "最长产出间隔−28.88%；平均输入状态年龄−11.81%；FPS−0.47%",
+      "quality": "时序收益成立；运动画质仍有问题",
+      "scope": "30Hz零重复时间戳回放；不是物理屏幕延迟。",
+      "sources": [
+        "Lingbot_Shared_Prefix_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_retirement",
+      "topic": "渐进提交与回收",
+      "model": "Waypoint",
+      "baseline": "原子ROB → 渐进ROB",
+      "result": "私有持有量63.397→39.397 MiB（−37.86%）；修正载荷48→12 MiB（−75%）",
+      "quality": "评审21六段全部满分、全部接受",
+      "scope": "私有版本开销，不是整卡显存；486块同可见语义参考精确一致。",
+      "sources": [
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_schedule",
+      "topic": "同预算执行调度",
+      "model": "Waypoint",
+      "baseline": "强普通P4",
+      "result": "主机P95出块间隔−13.25%～−13.36%；FPS−0.25%～−0.79%",
+      "quality": "同策略评审21接受；计时来自独立运行",
+      "scope": "同输出/同提交参考的最大间隔另降14.39%～14.52%；不转移逐帧评分。",
+      "sources": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_deadline",
+      "topic": "严重迟到控制",
+      "model": "Waypoint",
+      "baseline": "强普通P4",
+      "result": "200ms主机迟到115→40、95→60；分别−65.22%、−36.84%",
+      "quality": "两轨迹技术复测方向一致；旧时间配置",
+      "scope": "各2172次更新；主机就绪而非屏幕响应；模型时间比约0.64。",
+      "sources": [
+        "Waypoint_Confirmation_08_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_cancel",
+      "topic": "局部维护取消",
+      "model": "Waypoint",
+      "baseline": "继续全部修正 → 单次提前停止",
+      "result": "维护组128→120（−6.25%）",
+      "quality": "评审29四对八侧全部接受",
+      "scope": "有限局部决策，简单停止已等于本批事后选择；不推成连续策略或预测增量。",
+      "sources": [
+        "Waypoint_Review_29_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_budget",
+      "topic": "完整低频维护",
+      "model": "Waypoint",
+      "baseline": "完整P4 → 完整P8",
+      "result": "每轨迹维护组216→108（−50%）",
+      "quality": "评审31两配置均满分接受",
+      "scope": "普通基线共享的频率策略；不是总算力或FPS改善50%。",
+      "sources": [
+        "Waypoint_Review_31_Resolved_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_liveness",
+      "topic": "临时KV生命周期",
+      "model": "Waypoint FP8",
+      "baseline": "旧渐进ROB → 省去已失效保护拷贝",
+      "result": "任务+scratch峰值83.37→71.31 MiB（−14.46%）；维护耗时−1.57%",
+      "quality": "同进程输出/持久状态一致",
+      "scope": "整分配器峰值未降低；与review21的37.86%比较基数不同。",
+      "sources": [
+        "Waypoint_Liveness_48_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_freshness",
+      "topic": "原生60FPS候选分支",
+      "model": "Waypoint FP8",
+      "baseline": "强普通因果日历",
+      "result": "平均输入到携带帧提前约2.2ms；FPS−0.27%～−0.40%",
+      "quality": "评审50拒绝；普通三步/四步评审54也因模糊拒绝",
+      "scope": "该工作点未满足质量；52性能复现已取消。51约2.4ms界仅适用该工作点。",
+      "sources": [
+        "Waypoint_Freshness_Calendar_49_summary.json",
+        "Waypoint_Review_50_Resolved_01_summary.json",
+        "Waypoint_Review_54_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "speculative_increment",
+      "topic": "投机信息独立增量",
+      "model": "跨阶段",
+      "baseline": "同信息时刻的强简单规则",
+      "result": "父残差137、旧KV关注度61及首层直接变化64均未超过强简单对照",
+      "quality": "三个具体信号均停止；独立信息增量未成立",
+      "scope": "Matrix实际残差同预算选择137未胜最佳固定规则，Waypoint29/31简单规则已匹配有限选择空间；后继消费者候选未实现。",
+      "sources": [
+        "Research_Best_Evidence_47.txt",
+        "Matrix_Paired_KV_Budget_Selection_Decision_01.json"
+      ]
+    },
+    {
+      "id": "dependency02",
+      "topic": "版本保护必要性",
+      "model": "Waypoint缓存与版本池",
+      "baseline": "无保护／最小备份／现有池",
+      "result": "无保护15/19案例读取不匹配；最小备份和现有池均0；对齐成熟历史需18槽/36MiB",
+      "quality": "CPU读取语义验证",
+      "scope": "不重算、固定历史视图及排程的槽集合；非总显存下界",
+      "sources": [
+        "TideKV_Dependency_02_summary.json"
+      ]
+    },
+    {
+      "id": "last_reader55",
+      "topic": "分组结束提前回收",
+      "model": "Waypoint FP8",
+      "baseline": "已优化liveness48 ROB",
+      "result": "任务+scratch峰值71.314→59.314MiB（−16.83%）；维护均值约+0.05%",
+      "quality": "配对输出/状态一致；无新质量评审",
+      "scope": "单父诊断，allocator峰值不变；无稳定加速，不改变FP8质量拒绝",
+      "sources": [
+        "Waypoint_Last_Reader_55_summary.json"
+      ]
+    },
+    {
+      "id": "matrix_wavefront_history57",
+      "topic": "精确依赖双流计算",
+      "model": "Matrix",
+      "baseline": "强普通整栈输入准备并行",
+      "result": "完整流配对中位+1.512%/+1.519%；后续重复plain组+1.573%/+1.588%",
+      "quality": "输出和完整已记录端点状态等价；无新增绝对Q",
+      "scope": "两固定片段有限技术重复；未证明投机信息独立增量；原生40期限普通本来全达标",
+      "sources": [
+        "TideKV_Matrix_History_57_summary.json",
+        "TideKV_Matrix_History_57_metrics.json"
+      ]
+    },
+    {
+      "id": "matrix_recovery_history57",
+      "topic": "双槽恢复后的净收益",
+      "model": "Matrix",
+      "baseline": "无日志的强普通准备并行",
+      "result": "波前＋全接受检查点净FPS中位+0.554%/+0.506%；72次固定恢复正确",
+      "quality": "全部发布/丢弃输出与最终完整状态一致",
+      "scope": "检查点代价约1%；固定拒绝不是质量预测；不作新的真实显示期限或Q结论",
+      "sources": [
+        "TideKV_Matrix_History_57_summary.json",
+        "TideKV_Matrix_History_57_metrics.json"
+      ]
+    },
+    {
+      "id": "matrix_borrowed_storage58",
+      "topic": "借用已有历史版本",
+      "model": "Matrix",
+      "baseline": "旧双槽私有日志ROB",
+      "result": "日志峰值770.05→485.29MiB（−36.98%）；少284.77MiB",
+      "quality": "48回放/48恢复；输出及完整记录状态一致",
+      "scope": "全接受allocated峰值也少约285MiB；相对无日志普通仍增加约488MiB。保持原模型历史容量。",
+      "sources": [
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json"
+      ]
+    },
+    {
+      "id": "matrix_borrowed_performance58",
+      "topic": "降低保存成本后的净吞吐",
+      "model": "Matrix",
+      "baseline": "强普通整栈准备并行；另对旧ROB",
+      "result": "对强普通+1.051%/+0.997%；对旧ROB+0.442%/+0.386%",
+      "quality": "两场景各3个技术配对均正；无算术/质量策略变化",
+      "scope": "输入预先已知，全接受净服务成本。强制拒绝对旧ROB另+0.390%/+0.449%；无新增截止期/绝对Q证据。",
+      "sources": [
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json"
+      ]
+    },
+    {
+      "id": "matrix_consumer_query59",
+      "topic": "实际后继信息的成本资格",
+      "model": "Matrix",
+      "baseline": "强普通波前的父clean＋子首次去噪",
+      "result": "完整query分支多0.91–1.02ms；固定省略机会6.22–6.31ms",
+      "quality": "query与原算子一致；省略尚未质量评估",
+      "scope": "24计时计算对；不包含完整视频、在线判定及恢复。条件安全省略比例门槛约13–14%，不是已测安全率。",
+      "sources": [
+        "Matrix_Consumer_Query_59_r1_summary.json",
+        "TideKV_Reflection_05.txt"
+      ]
+    },
+    {
+      "id": "matrix_consumer_value61",
+      "topic": "实际后继信息的选择价值",
+      "model": "Matrix",
+      "baseline": "同父四选一维护预算；输入变化／固定首条件",
+      "result": "采样旧KV关注度参考偏差+28.46%；仅1/4组优于最佳简单规则",
+      "quality": "64回放精确；该信号停止，无新Q或FPS结论",
+      "scope": "受控条件替换与完整24块传播，离线区分能力筛查。oracle参考距离空间9.66%不等于性能收益。",
+      "sources": [
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Consumer_Value_61_attribution.json",
+        "TideKV_Reflection_07.txt"
+      ]
+    },
+    {
+      "id": "matrix_producer_boundary63",
+      "topic": "真实KV变化的成本资格",
+      "model": "Matrix",
+      "baseline": "query-only及强普通完整波前",
+      "result": "新增父前缀完整路径约+0.07ms；总信息路径+0.93–1.02ms；固定省略仍省约6.1ms",
+      "quality": "真实K/V与续算精确；未检验信息选择收益或省略Q",
+      "scope": "两个固定父子对、30技术计时对；不是端到端FPS",
+      "sources": [
+        "Matrix_Producer_Boundary_63_summary.json",
+        "TideKV_Reflection_08.txt"
+      ]
+    },
+    {
+      "id": "matrix_direct_change64",
+      "topic": "真实KV变化的选择价值",
+      "model": "Matrix",
+      "baseline": "同父四选一预算；当前输入/固定顺序/随机期望",
+      "result": "参考偏差相对最佳简单+28.46%；1/4组胜过该组最佳简单",
+      "quality": "完整状态与旧反事实兼容；冻结分数失败并停止",
+      "scope": "回顾性局部代理筛查，无Q/FPS结论",
+      "sources": [
+        "Matrix_Direct_Change_64_summary.json",
+        "TideKV_Reflection_09.txt"
+      ]
+    },
+    {
+      "id": "matrix_quality_bridge65",
+      "topic": "精确执行的既有质量来源",
+      "model": "Matrix",
+      "baseline": "旧40FPS评审原帧 → 第58轮48次精确输出",
+      "result": "racing两段均明确接受；Egypt两段勉强/拒绝",
+      "quality": "恢复旧标签来源，无新增评分；不外推到全片或实时呈现",
+      "scope": "两场景各两原片段，四标签及97块哈希桥重核",
+      "sources": [
+        "TideKV_Application_Closure_65_summary.json",
+        "TideKV_Reflection_10.txt"
+      ]
+    },
+    {
+      "id": "matrix_fresh_transfer67",
+      "topic": "六条新轨迹确认",
+      "model": "Matrix",
+      "baseline": "强普通准备并行；旧私有日志另作消融",
+      "result": "对强普通净+1.027%，六轨迹全正；对旧日志+0.435%；私有日志−36.98%",
+      "quality": "108回放/18恢复逐位一致；无新绝对Q或呈现测量",
+      "scope": "两场景各三新命令/噪声轨迹，L1完整周期服务，三次技术配对先按episode归并",
+      "sources": [
+        "Matrix_Transfer_67_summary.json",
+        "Matrix_Transfer_67_attribution.json",
+        "TideKV_Reflection_12.txt"
+      ]
+    }
+  ],
+  "sources_sha256": {
+    "Lingbot_Shared_Prefix_01_summary.json": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b",
+    "Research_Best_Evidence_47.txt": "7b65f91b137a5e4da3c7b71bfbb52433d123e79f7a4a1d566e1683ab27a85952",
+    "Waypoint_Confirmation_08_summary.json": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a",
+    "Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "Waypoint_Freshness_Calendar_49_summary.json": "c4be96ea25a88df376ebe67cd6381d80c675d74af92be11831f366e96dda10d9",
+    "Waypoint_Liveness_48_summary.json": "aaea6710e3752af678ad633e7fef982227ccaa53e3db5af109b04e15f315ad79",
+    "Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+    "Waypoint_Review_29_Verbal_01_summary.json": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+    "Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
+    "Waypoint_Review_50_Resolved_01_summary.json": "a7007a0086a17b739c2a96562a469dd7624e7d6a27d5c2d4db1b5c2faed4c27c",
+    "Waypoint_Review_54_Verbal_01_summary.json": "d745535339576b418c93fc8b720b66712af297b844fa3fcc9192e46287646c1d",
+    "TideKV_Dependency_02_summary.json": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+    "Waypoint_Last_Reader_55_summary.json": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5",
+    "TideKV_Matrix_History_57_summary.json": "b848f4e36128b877ad3b48db1146927a5de41af54ea61f1d25ad1d0b9d37b9b5",
+    "TideKV_Matrix_History_57_metrics.json": "3a87e3a26934ede69ea7c37890aa3462ded855afca66efd4a730f1b2b692ae7e",
+    "Matrix_Borrowed_Tail_58_summary.json": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef",
+    "Matrix_Borrowed_Tail_58_attribution.json": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
+    "Matrix_Paired_KV_Budget_Selection_Decision_01.json": "7b3896139d8030105a8ce49120c6623749fcfdc0ec7a9fcc2e83b0e9c8d7fa8a",
+    "Matrix_Consumer_Query_59_r1_summary.json": "fec55c4045770e0dd31fca67b334f0c3d9c1ecaac52e02fa9b888cc43fe49b6f",
+    "Matrix_Consumer_Value_61_summary.json": "fdf981ff19e7bbf18fcc8e7de202fd720fa42922f6569bb6041c5762535905b3"
+  },
+  "scientific_status": "已接受版本存储、维护尾部、Matrix精确执行与有限重复强基线吞吐正收益均保留；联合原生实时/Q/应用增量及独立内部信息价值未补齐。",
+  "new_experiments": {
+    "status": "completed_independent_audit",
+    "protocol": "Matrix_Transfer_67_protocol.json",
+    "protocol_sha256": "d6803c1c485010767f3642987fc30e48dc9e029f0b67b0ec3d4d55e8a8a66a7c",
+    "summary": "Matrix_Transfer_67_summary.json",
+    "analysis": "Matrix_Transfer_67_analysis.json",
+    "attribution": "Matrix_Transfer_67_attribution.json",
+    "reflection": "TideKV_Reflection_12.txt",
+    "fresh_episodes": 6,
+    "rollouts": 108,
+    "timed_rollouts": 72,
+    "forced_recoveries": 18,
+    "generated_blocks": 10512,
+    "outputs_and_complete_recorded_states_exact": true,
+    "net_gain_percent": 1.027041752215819,
+    "net_positive_episodes": 6,
+    "old_journal_gain_percent": 0.4351842271684077,
+    "owned_log_saved_bytes": 298598400,
+    "owned_log_saved_percent": 36.97996918335902,
+    "primary_gate_passed": true,
+    "new_human_Q": false,
+    "new_live_endpoint": false,
+    "all_processes_terminal": true,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_67",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Transfer_67"
+  }
+}

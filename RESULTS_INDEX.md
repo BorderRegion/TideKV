@@ -130,3 +130,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | requirements66 | H0–H8/E0–E7与交付核对 | 六新轨迹确认58列为下一项；未测呈现与已完成负信号分开 | evidence/TideKV_Requirements_66_summary.json |
 
 | transfer67 | 两场景六新原生轨迹、冻结58四路成本确认 | 已启动，结果未产生；非实时呈现或新质量实验 | sources/Matrix_Transfer_67_protocol.json；evidence/Matrix_Transfer_67_launch.json |
+
+| transfer67完成 | 六新输入确认与独立整数时间重算 | 净+1.027%/六轨迹全正；108回放/18恢复精确；owned日志−36.98% | evidence/Matrix_Transfer_67_summary.json；TideKV_Reflection_12.txt |
