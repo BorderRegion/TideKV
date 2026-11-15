@@ -1,0 +1,155 @@
+{
+  "status": "received_validated_pending_case01_CD_clarification",
+  "package_id": "653c9a34513479ecea0ebaf52cec8ab13f109f66607a26f431038fcb4684eff0",
+  "rows": [
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "A",
+      "arm": "full_P8",
+      "submitted_scores": {
+        "visual": 5,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 1,
+      "submitted_accept": "yes",
+      "resolved_accept": "yes",
+      "ambiguity": false,
+      "record_sha256": "3bfe0e984bf0ce9ba64e9b889d0324dce63ba45842a032b99df445bbc9799c56",
+      "video_sha256": "0cac12cf51344dd0657c056e5bb1f682e5195a5cc4b56af16b0060fb5dea26f6"
+    },
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "B",
+      "arm": "half_immediate_P4",
+      "submitted_scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 0.75,
+      "submitted_accept": "no",
+      "resolved_accept": "no",
+      "ambiguity": false,
+      "record_sha256": "b70e1d186a1f278beb7b810c359c0ff8d7ecb3520beb40c2db9bfc2788837739",
+      "video_sha256": "71424e0b8ffeb48678615b1b858cc2e0654bc29f6bb3bd7b51b18e5030ea8b0f"
+    },
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "C",
+      "arm": "half_progressive_P4",
+      "submitted_scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 0.75,
+      "submitted_accept": "no",
+      "resolved_accept": null,
+      "ambiguity": true,
+      "record_sha256": "ea00b06c044eb27405db1bb58df711cdefd66d23bcbe59932bc329224e45d222",
+      "video_sha256": "b20f923a9c4bea178629889be93aa2b40907ebf69cbdb39917719122dfef8b11"
+    },
+    {
+      "case": "case01",
+      "episode": 467,
+      "side": "D",
+      "arm": "full_P4",
+      "submitted_scores": {
+        "visual": 5,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 1,
+      "submitted_accept": "yes",
+      "resolved_accept": null,
+      "ambiguity": true,
+      "record_sha256": "bfb37d2dea840d20ec6efe1cd5f41a76e21d9deea76cdac3bb1a5225d1d189c5",
+      "video_sha256": "b70ef376903221c551fd705dbb45d4031dcc3aa5dc5cf2c24443577fa1465a7d"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "A",
+      "arm": "half_immediate_P4",
+      "submitted_scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 0.75,
+      "submitted_accept": "no",
+      "resolved_accept": "no",
+      "ambiguity": false,
+      "record_sha256": "92cda0e998f4d3e5c383b77d8bb10cbc68341048fb0318bd0bfb047b7d6b6227",
+      "video_sha256": "d3bca141522f95267acad0d9e5005fdf773c247cf28982be467120b400cc7f91"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "B",
+      "arm": "half_progressive_P4",
+      "submitted_scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 0.75,
+      "submitted_accept": "no",
+      "resolved_accept": "no",
+      "ambiguity": false,
+      "record_sha256": "c790dd90feef5a0ff777614075f9b70d4b8489ed47bdaf4fa4da7e3f6094b371",
+      "video_sha256": "c82a04859565180d55e7b0b7b273d20bdcb6412680351ccd450744df3946c194"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "C",
+      "arm": "full_P8",
+      "submitted_scores": {
+        "visual": 5,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 1,
+      "submitted_accept": "yes",
+      "resolved_accept": "yes",
+      "ambiguity": false,
+      "record_sha256": "95ba7dad1b68f8d5c1314c1c470f5c8788570dd0eb62e744645dd8eb42209c3d",
+      "video_sha256": "c3c01b77f105dccf74cc643dbd61ab17ab2e657a18624387eec5a4a43864cafc"
+    },
+    {
+      "case": "case02",
+      "episode": 466,
+      "side": "D",
+      "arm": "full_P4",
+      "submitted_scores": {
+        "visual": 5,
+        "temporal": 5,
+        "response": 5
+      },
+      "submitted_Q": 1,
+      "submitted_accept": "yes",
+      "resolved_accept": "yes",
+      "ambiguity": false,
+      "record_sha256": "94e3ef64e7fb4c408689a6480898a856fca84a94e790feb4cdfdd9a95ffd6b46",
+      "video_sha256": "0334b7649a3510c7a0eb2219adfcef1ee99226b8d5e8637f9549433fef38806d"
+    }
+  ],
+  "weights": {
+    "visual": 1,
+    "temporal": 1,
+    "response": 1
+  },
+  "source_receipt": "Waypoint_Review_31_Submitted_01_receipt.json",
+  "case01_conflict": "Notes say B,D blurry; table rejects B,C and accepts A,D. Preserve both, do not overwrite.",
+  "robust_to_CD_clarification": {
+    "full_P8_accepted_both": true,
+    "half_immediate_rejected_both": true,
+    "half_progressive_rejected_at_least_episode466": true
+  },
+  "interpretation": "Ordinary complete P8 is acceptable in both reviewed episodes at108groups; permanently omitting upper12clean corrections is not a feasible shared fixed policy because episode466 rejects both half methods. FullP4 and halfprogressive episode467 pending CD clarification. Q0.75 does not override explicit rejection."
+}

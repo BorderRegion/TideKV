@@ -1,0 +1,32 @@
+{
+  "status": "passed_complete_P8_schedule32",
+  "arms": [
+    {
+      "arm": "native_P8",
+      "blocks": 219,
+      "maintenance_groups": 108,
+      "full_refreshes": 27,
+      "tasks_drained": true
+    },
+    {
+      "arm": "private_progressive_P8",
+      "blocks": 219,
+      "maintenance_groups": 108,
+      "full_refreshes": 27,
+      "tasks_drained": true
+    },
+    {
+      "arm": "progressive_P8",
+      "blocks": 219,
+      "maintenance_groups": 108,
+      "full_refreshes": 27,
+      "tasks_drained": true
+    }
+  ],
+  "rejected_guards": [
+    "unknown_policy",
+    "undrained_task_at_inactive_phase"
+  ],
+  "source_sha256": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+  "scope": "CPU routing and full-coverage work equality only; no GPU execution, Q, FPS or realtime inference."
+}

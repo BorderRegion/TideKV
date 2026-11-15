@@ -1,0 +1,72 @@
+{
+  "schema": "waypoint_fixed_budget_review_31/v1",
+  "package_id": "653c9a34513479ecea0ebaf52cec8ab13f109f66607a26f431038fcb4684eff0",
+  "exported_at": "2026-11-15T06:13:49.275Z",
+  "weights": {
+    "visual": 1,
+    "temporal": 1,
+    "response": 1
+  },
+  "weights_valid": true,
+  "q_formula": "sum(w*(score-1)/4)/sum(w); missing or unjudgeable gives null",
+  "cases": [
+    {
+      "id": "case01",
+      "answers": {
+        "preference": "",
+        "notes": "B，D后续有严重的模糊。B更严重",
+        "A_visual": "5",
+        "A_temporal": "5",
+        "A_response": "5",
+        "A_accept": "yes",
+        "B_visual": "2",
+        "B_temporal": "5",
+        "B_response": "5",
+        "B_accept": "no",
+        "C_visual": "2",
+        "C_temporal": "5",
+        "C_response": "5",
+        "C_accept": "no",
+        "D_visual": "5",
+        "D_temporal": "5",
+        "D_response": "5",
+        "D_accept": "yes"
+      },
+      "derived_Q": {
+        "A": 1,
+        "B": 0.75,
+        "C": 0.75,
+        "D": 1
+      }
+    },
+    {
+      "id": "case02",
+      "answers": {
+        "preference": "",
+        "notes": "",
+        "A_visual": "2",
+        "A_temporal": "5",
+        "A_response": "5",
+        "A_accept": "no",
+        "B_visual": "2",
+        "B_temporal": "5",
+        "B_response": "5",
+        "B_accept": "no",
+        "C_visual": "5",
+        "C_temporal": "5",
+        "C_response": "5",
+        "C_accept": "yes",
+        "D_visual": "5",
+        "D_temporal": "5",
+        "D_response": "5",
+        "D_accept": "yes"
+      },
+      "derived_Q": {
+        "A": 0.75,
+        "B": 0.75,
+        "C": 1,
+        "D": 1
+      }
+    }
+  ]
+}

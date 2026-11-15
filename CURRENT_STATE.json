@@ -1,19 +1,19 @@
 {
-  "snapshot_utc": "2026-11-15T06:13:14.473770+00:00",
+  "snapshot_utc": "2026-11-15T06:24:36.330138+00:00",
   "goal_status": "active_not_complete",
-  "phase": "fixed_budget31_completed_CPU_audited_review31_delivered",
+  "phase": "review31_resolved_complete_P8_CPU_routing_prepared_GPU_not_launched",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T06:12:52.628494+00:00; r4 completed; main process absent; sampler null; CPU audit complete.",
+  "last_job_check": "2026-11-15T06:24:36.388638+00:00; completed31 process absent; no32GPU attempt; remoteCPU schedule check passed.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Ingest review31 acceptability when received, retaining null scores and batch identity. Compare fixed policies over both episodes; choose quality-feasible ordinary baselines before a minimal timing design. Do not ask for review29 again or rerun completed31.",
+  "next_action": "Implement and freeze one bounded complete-P8 GPU qualification/continuous diagnostic using the prepared32routing, then launch on5080 after actual idle/source/state verification. Do not rerun31 or ask for its labels again.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
-    "internal_signal": "In four29single-cancel contexts, always-stop120groups matches finite hindsight120 versusfull128. Zero incremental selection savings over strongest simple rule in this set.",
-    "Q": "review21 and review29 received and separately recorded. review29 all8acceptable, no preference, numericQnull. New review31 two4-way continuous comparisons pending; no old rating transfer.",
+    "internal_signal": "Simple fixed stopping matched hindsight in29; ordinary completeP8 matches finite policy-selection minimum in31. No observed extra selection savings in these sets; no new predictor.",
+    "Q": "review31 complete with correction: fullP4/fullP8 allaxes5 andaccepted in both; bothhalf-layer methods visual2/temporal5/response5 and rejected in both. Q0.75 never overrides rejection. review21/29 remain separate.",
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim.",
-    "continuous_budget31": "216to108 maintenance groups for all three budget policies; total layer-call count22320to21672, not FPS. Task-owned boundary and sampled peaks separated. Continuous acceptance pending review31."
+    "continuous_budget31": "Ordinary completeP8 accepted at108groups, versus216fullP4; both samebudgethalf-layer policies rejected. Credit ordinary frequency reduction. No new FPS result."
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -498,7 +498,7 @@
       },
       "amendment": "Waypoint_Fixed_Budget_31_prefix_amendment.json",
       "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4",
-      "quality_pending": true,
+      "quality_pending": false,
       "launch": {
         "status": "launched",
         "created_utc": "2026-11-15T05:51:51.611252+00:00",
@@ -590,7 +590,26 @@
       "no_new_graphs_after_warmup": true,
       "timing_trial": false,
       "performance_gain_measured": false,
-      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31"
+      "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31",
+      "quality_received": true,
+      "quality_summary": "Waypoint_Review_31_Resolved_01_summary.json",
+      "best_reviewed_fixed_policy": "full_P8",
+      "rejected_fixed_candidates": [
+        "half_immediate_P4",
+        "half_progressive_P4"
+      ]
+    },
+    "complete_p8_32": {
+      "status": "CPU_routing_qualified_GPU_not_implemented_or_launched",
+      "routing": "waypoint_complete_p8_32.py",
+      "CPU_check": "Waypoint_Complete_P8_32_CPU_check.json",
+      "design": "Research_Next_36_design.json",
+      "GPU_probe_implemented": false,
+      "GPU_protocol_frozen": false,
+      "GPU_launched": false,
+      "new_GPU_runs": 0,
+      "groups_per_219blocks": 108,
+      "requires_new_candidate_quality": true
     }
   },
   "review09": {
@@ -622,11 +641,11 @@
   },
   "next_entry_rule": "First qualify whether state-dependent maintenance choice has value over simple current-context policies. A local causal diagnostic may use existing non-realtime workpoint; a later application claim still requires a natural normal-time residual-cost workpoint.",
   "full_goal_open_items": [
-    "Q at any newly selected configuration; current reviewed21policy acceptability received, broader-scene/general confidence remains open",
+    "Qualify completeP8 progressive execution, then its own Q and same-budget cost relative to accepted ordinaryP8",
     "Independent value of internal speculation/verification information",
     "Normal-time realtime at a natural workpoint",
     "Independent scene/longtrace validation",
-    "Causal response at a named endpoint; host delivery and actual visible response distinguished, physical display supplementary unless explicitly required"
+    "Causal response at a named endpoint; host delivery and actual visible response distinguished"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -660,7 +679,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_completed_fixed31_raw_audit_review_delivery_and_reflection",
+  "last_turn_classification": "progress_review31_labels_resolved_mechanism_reflection_completeP8_CPU_prepared",
   "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1057,19 +1076,19 @@
     "evidence": "Presentation_Scope_25_status.json"
   },
   "latest_review_check": {
-    "checked_utc": "2026-11-15T05:13:11.736563+00:00",
-    "scope": "/home/ubuntu/ftp",
-    "metadata_files_scanned": 22925,
-    "new_or_review29_candidates": [],
-    "route": "IPv6 SSH, metadata only"
+    "batch": "review31",
+    "status": "complete",
+    "checked_utc": "2026-11-15T06:24:36.330138+00:00",
+    "remaining_required_labels_for_this_batch": 0
   },
   "blocking_condition_audit": {
-    "condition_id": "review31_continuous_acceptability_pending",
+    "condition_id": null,
     "consecutive_goal_turns_with_no_meaningful_progress": 0,
     "current_turn_progress": true,
     "blocked_threshold_met": false,
     "goal_service_status": "active",
-    "review29_resolved": true
+    "review29_resolved": true,
+    "review31_resolved": true
   },
   "continuation26": {
     "checks": "Research_Continuation_26_checks.json",
@@ -1150,7 +1169,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T06:13:14.473770+00:00",
+  "updated_utc": "2026-11-15T06:24:36.330138+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1305,7 +1324,7 @@
     },
     "amendment": "Waypoint_Fixed_Budget_31_prefix_amendment.json",
     "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4",
-    "quality_pending": true,
+    "quality_pending": false,
     "launch": {
       "status": "launched",
       "created_utc": "2026-11-15T05:51:51.611252+00:00",
@@ -1397,7 +1416,14 @@
     "no_new_graphs_after_warmup": true,
     "timing_trial": false,
     "performance_gain_measured": false,
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31"
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31",
+    "quality_received": true,
+    "quality_summary": "Waypoint_Review_31_Resolved_01_summary.json",
+    "best_reviewed_fixed_policy": "full_P8",
+    "rejected_fixed_candidates": [
+      "half_immediate_P4",
+      "half_progressive_P4"
+    ]
   },
   "reflection31": {
     "status": "checkpoint_archived_verified_trial_in_progress",
@@ -1421,7 +1447,7 @@
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Fixed31_Repeat_Scope_01"
   },
   "review31": {
-    "status": "delivered_pending_review31_feedback",
+    "status": "review31_complete_full_P8_accepted_both_half_layer_rejected_both",
     "package_id": "653c9a34513479ecea0ebaf52cec8ab13f109f66607a26f431038fcb4684eff0",
     "cases": 2,
     "unique_clips": 8,
@@ -1441,7 +1467,7 @@
       "frames": 876
     },
     "transferred": true,
-    "human_feedback_received": false,
+    "human_feedback_received": true,
     "checks": {
       "CPU_only": true,
       "all_frames_included": true,
@@ -1454,7 +1480,20 @@
     "delivery_receipt": "Waypoint_Review_31_AC6_Delivery_01.json",
     "UI_check": "Waypoint_Review_31_UI_check.json",
     "quality_request_sent": true,
-    "numeric_scores_required": false
+    "numeric_scores_required": false,
+    "feedback_receipt": "Waypoint_Review_31_Resolved_01_receipt.json",
+    "feedback_summary": "Waypoint_Review_31_Resolved_01_summary.json",
+    "numeric_scores_supplied": true,
+    "weights": {
+      "visual": 1,
+      "temporal": 1,
+      "response": 1
+    },
+    "accepted_sides": 4,
+    "rejected_sides": 4,
+    "clarification_resolved": true,
+    "private_mapping_opened_after_submission": true,
+    "quality_request_pending": false
   },
   "reflection35": {
     "status": "archived_verified",
@@ -1462,5 +1501,24 @@
     "next_design": "Research_Next_35_design.json",
     "receipt": "Research_Fixed31_Completion_01_receipt.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Fixed31_Completion_01"
+  },
+  "reflection36": {
+    "status": "archived_verified",
+    "receipt": "Research_Review31_Resolved_36_receipt.json",
+    "conclusion": "Research_Reflection_36.txt",
+    "next_design": "Research_Next_36_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Review31_Resolved_36"
+  },
+  "complete_p8_32": {
+    "status": "CPU_routing_qualified_GPU_not_implemented_or_launched",
+    "routing": "waypoint_complete_p8_32.py",
+    "CPU_check": "Waypoint_Complete_P8_32_CPU_check.json",
+    "design": "Research_Next_36_design.json",
+    "GPU_probe_implemented": false,
+    "GPU_protocol_frozen": false,
+    "GPU_launched": false,
+    "new_GPU_runs": 0,
+    "groups_per_219blocks": 108,
+    "requires_new_candidate_quality": true
   }
 }

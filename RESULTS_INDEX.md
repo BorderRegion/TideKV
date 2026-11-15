@@ -62,3 +62,6 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 
 | fixed_budget31_completed | 8条主轨迹完成，7008帧CPU核验，两个同进程重复通过；三个方案共享维护减半，层调用总预算-2.9032% | 新连续Q待review31；任务自有统计不等于整卡VRAM；无新FPS结论 | reports/Waypoint_Fixed_Budget_31；reports/Research_Fixed31_Completion_01 |
 | review31_delivery | 两组四侧、876帧/侧，全片IPv6直传ac6，144711759B，SHA一致 | 接受性可文字回复，评分可选；不转用review29标签 | /home/ubuntu/ftp/Waypoint_Fixed_Budget_Review_31.zip |
+
+| review31_resolved | 4侧接受、4侧拒绝；普通完整P8/完整P4均5分，两半层方法画面2分；原JSON+更正分开保留 | 普通P8预算优势已获本批接受性；不能归为ROB独有；无新FPS | reports/Waypoint_Review_31_Resolved_01 |
+| completeP8_32_preparation | 三条排程219块108组、27次完整刷新，CPU资格通过 | GPU探针/协议未完成、未启动；新渐进输出需独立Q | reports/Research_Review31_Resolved_36 |

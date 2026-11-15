@@ -1,65 +1,61 @@
 {
-  "status": "fixed_budget31_completed_CPU_audited_review31_delivered",
-  "decision_document": "Research_Reflection_35.txt",
-  "review29_resolved": true,
-  "review29_extra_selection_groups_over_simple": 0,
-  "compute_completed": true,
-  "CPU_analysis_completed": true,
-  "active_GPU_job": null,
-  "active_CPU_job": null,
-  "next_action": "Ingest review31 acceptability when received, retaining null scores and batch identity. Compare fixed policies over both episodes; choose quality-feasible ordinary baselines before a minimal timing design. Do not ask for review29 again or rerun completed31.",
-  "review31": {
-    "package_id": "653c9a34513479ecea0ebaf52cec8ab13f109f66607a26f431038fcb4684eff0",
-    "destination": "/home/ubuntu/ftp/Waypoint_Fixed_Budget_Review_31.zip",
-    "cases": 2,
-    "sides_per_case": 4,
-    "frames_per_clip": 876,
-    "model_seconds_per_clip": 14.6,
-    "delivery_receipt": "Waypoint_Review_31_AC6_Delivery_01.json",
-    "quality_received": false,
-    "async_question_sent": true,
-    "private_mapping_opened": false,
-    "numeric_scores_required": false,
-    "text_feedback_valid": true
+  "status": "review31_resolved_complete_P8_CPU_routing_prepared_GPU_not_launched",
+  "decision_document": "Research_Reflection_36.txt",
+  "review31_resolved": true,
+  "review31_summary": "Waypoint_Review_31_Resolved_01_summary.json",
+  "review31_additional_selection_saving_over_best_fixed": 0,
+  "best_reviewed_fixed_policy": "ordinary_complete_P8",
+  "stop_candidates": ["half_immediate_P4", "half_progressive_P4"],
+  "next_action": "Implement and freeze one bounded complete-P8 GPU qualification/continuous diagnostic using the prepared32routing, then launch on5080 after actual idle/source/state verification. Do not rerun31 or ask for its labels again.",
+  "causal_question": "When the accepted full-refresh policy uses108groups per219blocks, can incremental execution/publication lower output-gap tails relative to ordinary fusedP8 without unacceptable quality loss or excessive private memory/mean-time cost?",
+  "prepared": {
+    "routing": "waypoint_complete_p8_32.py",
+    "CPU_check_source": "check_waypoint_complete_p8_32.py",
+    "CPU_check_result": "Waypoint_Complete_P8_32_CPU_check.json",
+    "GPU_probe_implemented": false,
+    "GPU_protocol_frozen": false,
+    "GPU_launched": false,
+    "timing_protocol_frozen": false
   },
-  "evidence": {
-    "summary": "Waypoint_Fixed_Budget_31_summary.json",
-    "manifest": "Waypoint_Fixed_Budget_31_manifest.json",
-    "work_lifetime": "Waypoint_Fixed_Budget_31_work_lifetime.json",
-    "terminal": "Waypoint_Fixed_Budget_31_r4_terminal.json",
-    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4",
-    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31"
+  "qualification_design": {
+    "platform": "Existing pinned BF16 four-step Waypoint1024x512; no downloads or upstream model edits",
+    "normal_start": "Existing parent160 snapshots with already-computed complete clean correction reinstated as in31; validate original snapshots and full restored state",
+    "episodes": [466,467],
+    "range_blocks": [161,379],
+    "groups_per_trajectory": 108,
+    "arms": {
+      "native_P8": "Ordinary fused complete24-layer refresh at every eighth block; no pending ROB",
+      "progressive_P8": "Existing four6-layer groups executed and retired at parent,parent+1,parent+2,parent+3; start every eighth block",
+      "private_progressive_P8": "Same parent snapshot and exact same group publication boundaries as progressiveP8, all four groups computed at parent; execution reference, not an extra work-saving claim"
+    },
+    "scope": "Single pending parent; max_span4 is task lifetime, not4ROBentries; no action prediction",
+    "checks": [
+      "Identical complete initial state, actual inputs/noise and pre-first-maintenance output prefix",
+      "Progressive versus private-progressive output/finalstate equivalence under equal publication schedule",
+      "Within-process full-trajectory repeat checks; cross-process differences reported separately",
+      "Warm all existing input shapes, then restore full initial state; no new graphs in main comparison",
+      "Exact108groups, legal version ownership/retirement, final draining, CPU raw hash audit",
+      "Keep new failures; do not relax a numerical condition solely to continue"
+    ],
+    "raw_storage": "Primary native/progressive outputs on5080; execution-reference rows may use exact output hashes to avoid duplicate video tensors",
+    "review_reuse": "Reuse original31ordinaryP8 labels only if every new RGB/latent row is exactly identical to that rated output; otherwise new outputs need own review. Never transfer old fullP4 acceptance to new progressiveP8.",
+    "stop": "If semantic/lifecycle/equivalence qualification fails, preserve and isolate before any performance claim. If new progressiveP8 is rejected, stop that configuration."
   },
-  "feedback_rules": [
-    "Preserve exact user wording and identify this batch; do not transfer review21/29 scores.",
-    "Acceptability yes/borderline/no/unjudgeable remains independent of numeric quality and adjustable weights.",
-    "Missing scores and weights remain null; all acceptable does not imply5/5 or numerical equivalence.",
-    "Map anonymous sides only after feedback; report each fixed policy in both episodes.",
-    "A policy accepted in both reviewed episodes is feasible for this observed set, not a general quality guarantee.",
-    "Unknown or borderline is not automatically acceptable or unacceptable."
+  "later_timing_gate": [
+    "Qualify numerical/quality behavior first; compare same completeP8work budget",
+    "Use clean paired timing without raw saving/hashing; include strong ordinary fused baseline and generic shared optimizations",
+    "Report mean time/throughput, output-gap distribution and scoped task storage together",
+    "Do not reuse13.3percent oldP4tail improvement as a newP8measurement",
+    "Do not call BF16diagnostic deployment60FPS or actual visible-response improvement"
   ],
-  "branch_decisions": {
-    "ordinary_and_progressive_half_accepted": "Credit50percent maintenance saving to shared budget reduction; next distinguish tail timing and overhead against both ordinary same-budget alternatives, without asserting ROB-exclusive work saving.",
-    "only_progressive_half_accepted": "Record a within-batch quality/scheduling separation, inspect both contexts before choosing matched-quality cost reference; do not claim global superiority.",
-    "progressive_half_rejected": "Stop promoting the half-progressive configuration; retain any acceptable ordinary alternative and the previously accepted full-progressive result.",
-    "all_half_rejected": "Keep full maintenance for this workpoint; do not search a new threshold grid solely for a positive result.",
-    "unknown": "Preserve unknown; clarify only the missing distinction needed to decide the next experiment."
-  },
-  "next_timing_question": "At accepted quality and the same108maintenance-group budget, does progressive publication lower host-output gaps relative to the strongest ordinary policy, and what mean-time/task-memory cost buys that reduction?",
-  "timing_entry": [
-    "Require review31 for the evaluated configurations and an explicit comparison that can change the mechanism conclusion.",
-    "Freeze a minimal paired timing protocol only after policy selection; use identical initial state, actual inputs/noise, common generic optimizations and warmed graph shapes.",
-    "Independent raw/timing evidence, separate clean timing from output hashing and tensor saves; preserve repeats and failures.",
-    "A diagnostic timing result alone is not native60 or visible-response evidence. New live tests require measured application headroom beyond the ordinary baseline."
+  "quality_rules": [
+    "All31scores and explicit acceptability preserved; original conflicting note plus correction separately retained",
+    "Visual2/temporal5/response5 givesQ0.75 under supplied equal weights but is explicitly rejected",
+    "No inventedQcutoff or imputation; weights remain adjustable; batches stay separate"
   ],
-  "do_not_run": [
-    "Completed stage31 or previous failedattempts without a new causal question",
-    "New learned predictor when observed simple stopping already matches finite hindsight",
-    "Parameter or scene grids chosen only to produce a positive result",
-    "Repeated liveFP8three-step comparison where ordinaryFIFO4 already has zero repeat/drop and no new opportunity",
-    "Large downloads or extra media copies"
-  ],
-  "new_experiment_launched": false,
+  "no_new_predictor": "Finite observed selection headroom over ordinaryP8 is zero; no new threshold grid or model is justified here",
+  "current_GPU_job": null,
+  "current_external_dependency": null,
   "new_model_downloads": 0,
   "full_goal_complete": false
 }
