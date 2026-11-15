@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T14:16:34.855132+00:00",
+  "snapshot_utc": "2026-11-15T15:00:38.531052+00:00",
   "goal_status": "research_incomplete_historical_evidence_reconciled",
-  "phase": "historical_evidence_reconciled_paper_basis_restored",
+  "phase": "first_principles_review_complete_next_dependency_audit",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-15T14:16:34.408141+00:00;53terminal,52cancellednotlaunched,GPUidle,historyauditcomplete,no_new_GPU.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "先以BEST_EVIDENCE_LEDGER建立论文主张/证据矩阵：保留review21已接受的渐进生命周期结果、cost22同输出调度隔离、Lingbot强基线时序收益和旧实现开销下降。只选择直接补联合实时/质量缺口的一项验证；46原生质量参照是近期FP8分支候选诊断，当前不自动启动，不把它当首次质量可用性验证。",
+  "next_action": "先完成一次维护的最小版本必要性审计：复用冻结源码及已有读写/所有权事件，明确普通合法分组在哪里受阻、最少保护哪些旧KV及其最后消费者；与已有时序上限对齐。cost22/33、timebase11、workpoint23、46/49/51及source24/25不重复。只有自然工作点同时满足原生时间产能、质量依据和强普通调度后的应用机会，才冻结一项端到端运行；当前无新GPU启动。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -1692,7 +1692,13 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "先以BEST_EVIDENCE_LEDGER建立论文主张/证据矩阵：保留review21已接受的渐进生命周期结果、cost22同输出调度隔离、Lingbot强基线时序收益和旧实现开销下降。只选择直接补联合实时/质量缺口的一项验证；46原生质量参照是近期FP8分支候选诊断，当前不自动启动，不把它当首次质量可用性验证。",
+  "next_entry_rule": [
+    "natural task and fixed native model time",
+    "average service budget including all required work and drain",
+    "quality-supported configuration or minimal new qualification",
+    "legal version schedule and memory budget",
+    "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
+  ],
   "full_goal_open_items": [
     "Same qualified configuration combining native-time realtime operation, acceptableQ and strongest ordinary comparison",
     "Independent incremental value of causal speculative/validation information",
@@ -2227,7 +2233,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T14:16:34.855132+00:00",
+  "updated_utc": "2026-11-15T15:00:38.531052+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -3810,5 +3816,10 @@
   "chinese_project_name": "朝汐",
   "current_results_table": "CURRENT_RESULTS.txt",
   "current_results_data": "CURRENT_RESULTS.json",
-  "branding_updated_utc": "2026-11-15T14:41:58.438184+00:00"
+  "branding_updated_utc": "2026-11-15T14:41:58.438184+00:00",
+  "first_principles_review": {
+    "summary": "TideKV_First_Principles_01_analysis.json",
+    "completed_scope": "existing_evidence_review_and_plan_revision",
+    "new_dependency_audit_complete": false
+  }
 }

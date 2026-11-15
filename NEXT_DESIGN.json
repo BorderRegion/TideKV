@@ -1,11 +1,11 @@
 {
-  "status": "historical_evidence_reconciled_paper_basis_restored",
-  "decision_document": "Research_Reflection_47.txt",
+  "status": "first_principles_review_complete_next_dependency_audit",
+  "decision_document": "TideKV_First_Principles_01.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "decision": "GitHub历史与5080报告核查确认此前有更大收益和全接受质量点；恢复跨阶段证据账本，近期FP8失败仅限该分支。",
-  "next_action": "先以BEST_EVIDENCE_LEDGER建立论文主张/证据矩阵：保留review21已接受的渐进生命周期结果、cost22同输出调度隔离、Lingbot强基线时序收益和旧实现开销下降。只选择直接补联合实时/质量缺口的一项验证；46原生质量参照是近期FP8分支候选诊断，当前不自动启动，不把它当首次质量可用性验证。",
+  "decision": "保留历史收益；先界定版本隔离相对合法普通分组的必要性，再选择可兑现的实时工作点。",
+  "next_action": "先完成一次维护的最小版本必要性审计：复用冻结源码及已有读写/所有权事件，明确普通合法分组在哪里受阻、最少保护哪些旧KV及其最后消费者；与已有时序上限对齐。cost22/33、timebase11、workpoint23、46/49/51及source24/25不重复。只有自然工作点同时满足原生时间产能、质量依据和强普通调度后的应用机会，才冻结一项端到端运行；当前无新GPU启动。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -101,7 +101,7 @@
     "new_download_bytes": 0,
     "media_transfer_bytes": 0,
     "raw_tensor_transfer_bytes": 0,
-    "Git_fetch_and_small_metadata_only": true
+    "small_documentation_and_git_only": true
   },
   "goal_service_last_observed_status": "blocked",
   "goal_service_note": "Service old50blocked remains last observed;50and54feedback dependencies are resolved. No new human labels pending;this note does not change goal service status.",
@@ -118,5 +118,31 @@
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "current_results_table": "CURRENT_RESULTS.txt",
   "current_results_data": "CURRENT_RESULTS.json",
-  "branding_updated_utc": "2026-11-15T14:41:58.438184+00:00"
+  "branding_updated_utc": "2026-11-15T14:41:58.438184+00:00",
+  "first_principles_review": {
+    "summary": "TideKV_First_Principles_01_analysis.json",
+    "completed_scope": "existing_evidence_review_and_plan_revision",
+    "new_dependency_audit_complete": false
+  },
+  "immediate_task": {
+    "status": "designed_not_executed",
+    "question": "Which actual KV read/write conflict requires an extra version, and what is the minimum live protection set?",
+    "first_inputs": "existing frozen source, ownership events and same-visibility controls",
+    "outputs": [
+      "one exact dependency/lifetime diagram",
+      "legal plain split alternative and minimum protected bytes",
+      "claim/evidence/gap matrix with already completed experiments"
+    ],
+    "conditional_diagnostic": "Only if one necessary fact remains missing; prepare smallest diagnostic with explicit entry and stop conditions.",
+    "no_automatic_GPU_launch": true
+  },
+  "end_to_end_entry_conditions": [
+    "natural task and fixed native model time",
+    "average service budget including all required work and drain",
+    "quality-supported configuration or minimal new qualification",
+    "legal version schedule and memory budget",
+    "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
+  ],
+  "previous_decision_document": "Research_Reflection_47.txt",
+  "updated_utc": "2026-11-15T15:00:38.531052+00:00"
 }

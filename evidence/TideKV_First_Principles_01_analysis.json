@@ -1,0 +1,69 @@
+{
+  "schema": "tidekv_first_principles_review/v1",
+  "created_utc": "2026-11-15T15:00:38.531052+00:00",
+  "status": "review_and_plan_revision_only",
+  "source_sha256": {
+    "evidence/Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "sources/Waypoint_Cost_22_protocol.json": "660b8208d600ce48abb85ba6de7ab0cb6a5063c3461ff19d78bb5bc41baadc4e",
+    "sources/Waypoint_Continuation_21_protocol.json": "25f2e3ca2409d5521ac6e3ee94740a6d82ff6ab79b2b2fac2f7696efcf961b46",
+    "sources/waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "evidence/Waypoint_Timebase_11_conclusion.txt": "57b4f0521b4c2094706cdd6eca30e10d31fc72fd8180c851d0c105e2da4156fd",
+    "evidence/Waypoint_Workpoint_23_conclusion.txt": "32cf41556943a59392e61bf7a515ea618aa92b8a2b341272e5726a846fd00f55",
+    "evidence/Workload_Opportunity_24_conclusion.txt": "eb3a2fbe4789159d12ffe01db5299bb38289fd59b5155a204cbe8e08eceb1aa8",
+    "evidence/MinWM_Source_25_conclusion.txt": "82cf3cd0a33ab5bff4748b843eb7d6623b73eea24a60d59c020af35ed40e591f",
+    "evidence/Research_Reflection_37.txt": "4eaaececc6be47ca18cb74feec4de90a69bfffdd4112d8ce544071091a96c68d",
+    "evidence/Research_Reflection_41.txt": "7208c1a286539db511e64f6cc2dfeed4023acb5e5577f08f1b496f75db26a844",
+    "evidence/Waypoint_KV_ROB_Mechanism_51.txt": "dd3be6c943fbc13249e768583d64900c454a4966bc2c629936b67e937742d057",
+    "BEST_EVIDENCE_LEDGER.txt": "2867a8358c0922ac3ee7adcff48c1d70c27911afc7085f16a594fba5938f9d2e"
+  },
+  "existing_cost22_native_P4": {
+    "frames_per_block": 4,
+    "native_fps": 60,
+    "native_period_ms": 66.66666666666667,
+    "complete_block_ms": [
+      104.01106271875,
+      103.62604296875,
+      103.69413971875,
+      103.68274903125
+    ],
+    "service_fps": [
+      38.45744765454572,
+      38.60033525748214,
+      38.57498611637278,
+      38.57922400180959
+    ],
+    "service_demand_over_period": [
+      1.5601659407812498,
+      1.5543906445312499,
+      1.5554120957812498,
+      1.55524123546875
+    ],
+    "conclusion": "Measured mean service exceeds the native 60FPS period. A finite queue or equal-work single-stream reordering cannot remove that sustained deficit under unchanged costs."
+  },
+  "implementation_scope": {
+    "pending_parent_capacity": 1,
+    "groups": 4,
+    "layers_per_group": 6,
+    "single_CUDA_stream": true,
+    "multiple_parent_out_of_order_demonstrated": false,
+    "automatic_quality_confidence_policy_demonstrated": false
+  },
+  "established_controls_reused": {
+    "cost22": "same-visibility reference already isolates placement from publication/output semantics; do not repeat full timing matrix",
+    "timebase11": "native30 ordinary full maintenance fits the fixed period; no maintenance-induced admission backlog in those runs",
+    "workpoint23": "ordinary playback already absorbs bursts; conditional average opportunity below 0.7ms",
+    "source24_25": "previous heavier-model screening remains valid as historical decisions; no renewed download or selection claimed",
+    "calendar46_and_freshness49_51": "ordinary causal scheduling removes replay losses; about 2.2ms measured freshness gain and local conditional ceiling retained",
+    "quality21_31_32_50_54": "retain separate accepted, borderline and rejected batches"
+  },
+  "new_GPU_runs": 0,
+  "new_generated_frames": 0,
+  "model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0,
+  "unperformed": [
+    "minimum required version dependency counterexample audit",
+    "new joint quality/realtime trial",
+    "new speculation predictor",
+    "multi-parent ROB"
+  ]
+}

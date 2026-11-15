@@ -18,7 +18,7 @@
 4. `NEXT_DESIGN.json`：设计状态，不等于已实现、已批准科学结论或已执行。
 5. `RESULTS_INDEX.md` 与 `evidence/`：结果及适用范围。
 
-当前状态：GitHub历史与5080报告核查确认此前有更大收益和全接受质量点；恢复跨阶段证据账本，近期FP8失败仅限该分支。 当前GPU空闲；近期50/54已归档，旧21全接受等证据继续有效。总体汇报先读BEST_EVIDENCE_LEDGER.txt，完整研究目标未完成。
+当前状态：第一性原则复盘完成，历史正面证据保留。下一项先界定最小KV版本保护与合法普通分组之间的因果差别；当前未启动新GPU实验。详见CURRENT_DECISION.txt和NEXT_DESIGN.json。
 
 交付更新（2026-11-15）：用户指定的review21包已从5080通过IPv6直接传到ac6 `/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip`，83,159,808字节，源/目的SHA256一致。本机无媒体副本；本批质量反馈现已收到并单独归档。
 
