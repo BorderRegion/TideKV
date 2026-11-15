@@ -1,0 +1,124 @@
+{
+  "schema": "tidekv_application_gate/v1",
+  "created_utc": "2026-11-15T15:48:31.579806+00:00",
+  "status": "completed_source_execution_and_existing_measurement_audit",
+  "source_sha256": {
+    "TideKV_Dependency_02_sources/world_engine.py": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6",
+    "Waypoint_Asset_Manifest_01/config.yaml": "5f335e4a0e12aa0c99691214ff509fac69449087ae12c5d2073272de96815feb",
+    "Waypoint_Timebase_11_summary.json": "ea7d2f3d43ac7720af1c2af81a8f16150903435fc51778bbd88b7332f3192f61",
+    "Waypoint_Cost_P8_33_summary.json": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107"
+  },
+  "source_execution": {
+    "method": "Execute exactly three AST statements from the pinned constructor with scalar configuration only.",
+    "source_lines": [
+      96,
+      97,
+      98
+    ],
+    "statements": [
+      "latent_fps = self.model_cfg.inference_fps / self.model_cfg.temporal_compression",
+      "assert self.model_cfg.base_fps % latent_fps == 0",
+      "self.ts_mult = int(self.model_cfg.base_fps // latent_fps)"
+    ],
+    "checks": [
+      {
+        "requested_fps": 30,
+        "latent_fps": 7.5,
+        "passed": true,
+        "ts_mult": 2
+      },
+      {
+        "requested_fps": 40,
+        "latent_fps": 10.0,
+        "passed": false,
+        "exception": "AssertionError",
+        "ts_mult": null
+      },
+      {
+        "requested_fps": 60,
+        "latent_fps": 15.0,
+        "passed": true,
+        "ts_mult": 1
+      }
+    ],
+    "scope": "Constructor timebase gate only; not a full engine instantiation or quality qualification."
+  },
+  "existing_native60_P8": {
+    "budget_ms": 66.66666666666667,
+    "runs": [
+      {
+        "episode": 466,
+        "repeat": 0,
+        "complete_block_ms": 101.219627296875,
+        "service_fps": 39.51802735123778,
+        "mean_demand_over_native_budget": 1.518294409453125
+      },
+      {
+        "episode": 466,
+        "repeat": 1,
+        "complete_block_ms": 101.126271078125,
+        "service_fps": 39.554509004982535,
+        "mean_demand_over_native_budget": 1.5168940661718748
+      },
+      {
+        "episode": 467,
+        "repeat": 0,
+        "complete_block_ms": 101.0159196875,
+        "service_fps": 39.59771897711061,
+        "mean_demand_over_native_budget": 1.5152387953125
+      },
+      {
+        "episode": 467,
+        "repeat": 1,
+        "complete_block_ms": 101.04690421875,
+        "service_fps": 39.58557692515404,
+        "mean_demand_over_native_budget": 1.5157035632812499
+      }
+    ],
+    "decision": "Existing equal-work same-cost schedule cannot sustain native60."
+  },
+  "existing_native30_P4": {
+    "budget_ms": 133.33333333333334,
+    "runs": [
+      {
+        "ordinal": 0,
+        "model_fps": 30,
+        "ts_mult": 2,
+        "generation_host_mean_ms": 99.0448499132948,
+        "active_cycle_mean_ms": 105.09172168786127,
+        "active_cycle_max_ms": 122.612189,
+        "minimum_observed_headroom_ms": 10.721144333333342,
+        "all_observed_cycles_fit": true
+      },
+      {
+        "ordinal": 1,
+        "model_fps": 30,
+        "ts_mult": 2,
+        "generation_host_mean_ms": 99.38305068786127,
+        "active_cycle_mean_ms": 105.44890112138728,
+        "active_cycle_max_ms": 122.851628,
+        "minimum_observed_headroom_ms": 10.481705333333338,
+        "all_observed_cycles_fit": true
+      }
+    ],
+    "decision": "No maintenance-induced admission backlog at the measured fixed cadence; not a universal no-benefit theorem."
+  },
+  "candidate_native40_P16": {
+    "status": "rejected_before_GPU_launch",
+    "reason": "40FPS fails the pinned official timebase gate, independently of maintenance period.",
+    "P16_measured": false,
+    "guardrail": "Changing base_fps, bypassing the assertion or relabelling slow native60 as40 changes the time semantics and requires separate justification."
+  },
+  "first_principles": {
+    "capacity": "With unchanged serialized work and costs, finite buffering/reordering cannot repair mean service demand greater than the native block period.",
+    "opportunity": "After ordinary causal scheduling and buffering, an exposed urgent wait must remain for ROB timing to improve application deadlines or freshness.",
+    "quality": "AcceptedQ, native-time capacity and strong-baseline incremental value must be supported at the same configuration; historical accepted batches remain valid separately.",
+    "memory": "Last-reader55 removes transient overlapping lifetimes; unchanged arithmetic and copies explain lack of stable speedup.",
+    "speculation": "Internal information needs decision value beyond available masks, cadence and completion events; future user actions are never predicted."
+  },
+  "new_GPU_runs": 0,
+  "new_generated_frames": 0,
+  "new_model_download_bytes": 0,
+  "new_media_or_tensor_transfer_bytes": 0,
+  "next_GPU_gate": "A new natural workload or implementation change must alter the accepted-quality, feasible-capacity or exposed-critical-wait evidence before another paired application trial."
+}
