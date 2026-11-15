@@ -1,9 +1,9 @@
 {
-  "snapshot_utc": "2026-11-15T05:07:46.701339+00:00",
+  "snapshot_utc": "2026-11-15T05:13:55.964165+00:00",
   "goal_status": "active_not_complete",
   "phase": "value_choice29_complete_waiting_within_batch_acceptability",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T05:06:13.450000+00:00; both GPU attempts and samplers terminal; independent CPU audit and policy interpreter selfcheck complete.",
+  "last_job_check": "2026-11-15T05:13:55.964165+00:00; both stage29 attempts and both samplers absent; no live job wait; completed report SHA verified.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "next_action": "Ingest review29 within-batch acceptability (verbal valid) and compare four predeclared simple rules with finite hindsight selection. Do not infer quality from numeric differences or start a signal/deeperROB grid while this decision is unresolved.",
@@ -554,7 +554,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "bounded_causal_GPU_trial_completed_CPU_audited_review_delivered_reflected",
+  "last_turn_classification": "no_progress_review29_acceptability_missing",
   "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -951,20 +951,22 @@
     "evidence": "Presentation_Scope_25_status.json"
   },
   "latest_review_check": {
-    "checked_utc": "2026-11-14T21:23:37.775153+00:00",
-    "transport": "IPv6SSH",
-    "root": "/home/ubuntu/ftp",
-    "new_or_review21_label_candidates": [],
-    "metadata_only": true
+    "checked_utc": "2026-11-15T05:13:11.736563+00:00",
+    "scope": "/home/ubuntu/ftp",
+    "metadata_files_scanned": 22925,
+    "new_or_review29_candidates": [],
+    "route": "IPv6 SSH, metadata only"
   },
   "blocking_condition_audit": {
     "condition_id": "review29_acceptability_missing_after_completed_paired_diagnostic",
     "condition": "New continue/cancel branches need within-batch acceptability to determine finite information-selection headroom.",
-    "consecutive_goal_turns_with_no_meaningful_progress": 0,
-    "current_turn_progress": true,
+    "consecutive_goal_turns_with_no_meaningful_progress": 1,
+    "current_turn_progress": false,
     "blocked_threshold_met": false,
     "goal_service_status": "active",
-    "review21_resolved": true
+    "review21_resolved": true,
+    "latest_check": "Research_Continuation_30_checks.json",
+    "verified_live_job_wait": false
   },
   "continuation26": {
     "checks": "Research_Continuation_26_checks.json",
@@ -1009,7 +1011,7 @@
       "resolution": "User supplied complete verbal review21 feedback"
     }
   ],
-  "updated_utc": "2026-11-15T05:07:46.701339+00:00",
+  "updated_utc": "2026-11-15T05:13:55.964165+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
