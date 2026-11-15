@@ -1,0 +1,410 @@
+{
+  "status": "completed_history43",
+  "pid": 1920815,
+  "proc_start_ticks": "199075215",
+  "created_utc": "2026-11-15T08:45:29.881707+00:00",
+  "runs": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "denoise_model_calls_per_block": 3,
+      "cached_conditioning_unchanged": true,
+      "conditioning_sha256": "fb4fe433fdce2cc19948c9733f56093a68a09d1bb2c7bcc8c43e4fa37f96caef",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode466_frames.pt",
+        "bytes": 2359408179,
+        "sha256": "162e4e5c410682854369203083b756881e21b3e9c986b0eb6cb5c6a6a11fb9b4"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode466_prefix_state.pt",
+        "bytes": 1079755051,
+        "sha256": "ae7414fff13cfe1139b6c4b6c81c5ec40b2b10a89a94f75fc802f002eee98dd7"
+      },
+      "prefix_state_sha256": "ab45c6b99bb27393173dd7f6e4d5bfffcde960afd66bcc08934766a6b066a5c0",
+      "arm": "native_P8",
+      "history_checks": [
+        {
+          "frame": 256,
+          "layers": [
+            {
+              "layer": 0,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 1,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 2,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 3,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 4,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 5,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 6,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 7,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 8,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 9,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 10,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 11,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 12,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 13,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 14,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 15,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 16,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 17,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 18,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 19,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 20,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 21,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 22,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 23,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            }
+          ]
+        }
+      ],
+      "global_window": 256,
+      "protocol_sha256": "4bd988b801428e4f5f0e72fd3fe5e18a7cc60ea3d0fb1792bf0cd467918e68a1",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "source_pid": 1922772,
+      "consumer_pid": 1920815,
+      "source_metadata": {
+        "type": "ready",
+        "pid": 1922772,
+        "count": 1094,
+        "schedule_sha256": "79af3e2c22765116f83f1eb9d603f67b8b4a2d512fb2e51017a9372f64dd895b"
+      },
+      "origin_ns": 1991160766382223,
+      "clock_anchor": {
+        "perf_ns": 1991160746957054,
+        "unix_ns": 1794732736908929364
+      },
+      "quant": "fp8w8a8",
+      "finite_latent_checks": 375,
+      "final_KV_finite": true,
+      "input_audit": {
+        "events": 1094,
+        "eligible_updates": 1086,
+        "macro_events": 18,
+        "mouse_stops": 6,
+        "complete_ordered_event_consumption": true,
+        "actual_arrival_causality": true,
+        "coalesced_key_edges": [],
+        "opposite_mouse_contexts": [],
+        "visible_response_verified": false
+      },
+      "new_live_graphs": 0,
+      "tasks_drained": true,
+      "private_tasks_created": 0,
+      "prefill_seconds": 11.350538612,
+      "measured_wall_seconds": 24.995940406,
+      "measured_end_ns": 1991185762322629,
+      "drain_after_producer_ms": 0.0,
+      "final_frame_ts": 512,
+      "peak_allocated_GiB": 2.338486671447754,
+      "peak_reserved_GiB": 2.92578125
+    },
+    {
+      "ordinal": 1,
+      "episode": 467,
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "denoise_model_calls_per_block": 3,
+      "cached_conditioning_unchanged": true,
+      "conditioning_sha256": "fb4fe433fdce2cc19948c9733f56093a68a09d1bb2c7bcc8c43e4fa37f96caef",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode467_frames.pt",
+        "bytes": 2359408179,
+        "sha256": "d7accab384b8b70fc8eb5bf107e6f02d59227161e6dca3292b8145f71450792d"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode467_prefix_state.pt",
+        "bytes": 1079755051,
+        "sha256": "dee5ad55c536d27200905016d5cfdbf74fe09bbbacfa6f9b6c897266c1c1c2ee"
+      },
+      "prefix_state_sha256": "17e8b250bec390440cfc8d7ca21cac63c70d62f56c78101d4493d459d83b7c6c",
+      "arm": "native_P8",
+      "history_checks": [
+        {
+          "frame": 256,
+          "layers": [
+            {
+              "layer": 0,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 1,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 2,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 3,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 4,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 5,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 6,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 7,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 8,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 9,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 10,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 11,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 12,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 13,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 14,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 15,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 16,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 17,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 18,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 19,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            },
+            {
+              "layer": 20,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 21,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 22,
+              "persistent_blocks": 16,
+              "attended_including_tail": 16
+            },
+            {
+              "layer": 23,
+              "persistent_blocks": 32,
+              "attended_including_tail": 32
+            }
+          ]
+        }
+      ],
+      "global_window": 256,
+      "protocol_sha256": "4bd988b801428e4f5f0e72fd3fe5e18a7cc60ea3d0fb1792bf0cd467918e68a1",
+      "model_fps": 60,
+      "ts_mult": 1,
+      "source_pid": 1922785,
+      "consumer_pid": 1920815,
+      "source_metadata": {
+        "type": "ready",
+        "pid": 1922785,
+        "count": 1094,
+        "schedule_sha256": "e34ac1247798964c03e2938b739cb281a08b3caa54ca5b4008e6512bbc3ea0a8"
+      },
+      "origin_ns": 1991210589648809,
+      "clock_anchor": {
+        "perf_ns": 1991210567932477,
+        "unix_ns": 1794732786729905147
+      },
+      "quant": "fp8w8a8",
+      "finite_latent_checks": 375,
+      "final_KV_finite": true,
+      "input_audit": {
+        "events": 1094,
+        "eligible_updates": 1086,
+        "macro_events": 18,
+        "mouse_stops": 6,
+        "complete_ordered_event_consumption": true,
+        "actual_arrival_causality": true,
+        "coalesced_key_edges": [],
+        "opposite_mouse_contexts": [],
+        "visible_response_verified": false
+      },
+      "new_live_graphs": 0,
+      "tasks_drained": true,
+      "private_tasks_created": 0,
+      "prefill_seconds": 11.436226781,
+      "measured_wall_seconds": 24.996585128,
+      "measured_end_ns": 1991235586233937,
+      "drain_after_producer_ms": 0.0,
+      "final_frame_ts": 512,
+      "peak_allocated_GiB": 2.338486671447754,
+      "peak_reserved_GiB": 2.92578125
+    }
+  ],
+  "method": "native_P8",
+  "updated_utc": "2026-11-15T08:53:38.586633+00:00",
+  "sampler_pid": null,
+  "torch_version": "2.12.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "ts_mult": 1,
+  "model_fps": 60,
+  "playback_fps": 60,
+  "mode": "three",
+  "ordinal": 1,
+  "episode": 467,
+  "phase": "post_timing_audit",
+  "action": 511,
+  "cached_conditioning_unchanged": true,
+  "fourstep_schedule_restored": true,
+  "measurement_qualification": true
+}

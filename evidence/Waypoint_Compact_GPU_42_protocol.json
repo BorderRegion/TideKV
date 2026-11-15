@@ -1,0 +1,68 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T08:41:42.113891+00:00",
+  "question": "Does compact41 preserve GPU attention and permit one full-model encoded append with the same history256 workload?",
+  "design_sha256": "6995de2dcd3a954374186f4b371b10aee4be0571026c8f552020611f3bf75422",
+  "CPU_audit_sha256": "499d2d61d2c1de80f5301a0dd2e05c831d88cd133855c1ff44c361309c8050ef",
+  "adapter_sha256": "3af28e91fbbd578dfc8e56930e7a82ba982bb26e5326bcb67d20d4d4313bb9d4",
+  "settings": {
+    "global_window": 256,
+    "pinned_dilation": 8,
+    "actual_persistent_global_slots": 32,
+    "local_window": 16,
+    "quant": "fp8w8a8",
+    "KV_dtype": "bfloat16",
+    "resolution": [
+      1024,
+      512
+    ],
+    "inference_fps": 60,
+    "ts_mult": 1,
+    "compile_options": {
+      "max_autotune": true,
+      "coordinate_descent_tuning": true,
+      "triton.cudagraphs": true
+    }
+  },
+  "operator": {
+    "seed": 439,
+    "frames": [
+      0,
+      256
+    ],
+    "tokens_per_frame": 512,
+    "Q_heads": 32,
+    "KV_heads": 16,
+    "head_dim": 64,
+    "checks": [
+      "Exact ordered selected K/V and active logical persistent state vs upstream sparse cache onGPU",
+      "Finite compact flexattention output",
+      "Relative L2 <0.01 to dense FP32 MATH attention over only selected logical history"
+    ],
+    "tolerance_scope": "Operator smoke only, no human quality or exact RGB claim"
+  },
+  "model": {
+    "seed": 464,
+    "append_encoded_blocks": 1,
+    "generated_blocks": 0,
+    "three_step_inference_executed": false,
+    "checks": [
+      "All resolved config matches failed38 including logical history256",
+      "Install compact before any frame; six global layers,32buckets,pinned8",
+      "Actual KV tensor allocation1008MiB, BF16",
+      "Initial originalmodel encoded append completes; finiteKV,frame_ts1"
+    ]
+  },
+  "budget": {
+    "operator_processes": 1,
+    "conditional_model_processes": 1,
+    "new_model_generated_blocks": 0,
+    "performance_trials": 0,
+    "new_media_transfers": 0,
+    "new_downloads": 0,
+    "autotune_option_or_workload_grid": false
+  },
+  "stop": "On any failed numerical/runtime qualification preserve attempt and close this history-extension candidate; no further fullmodel retries here.",
+  "after_pass": "Freeze separate compact representation amendment to history38 ordinary qualification; no ROB or reviewpack yet.",
+  "attribution": "Generic allocation optimization shared by ordinary and ROB, same32live history. PriorCompact_Global_01 lineage. No speed/quality claim from this smoke."
+}

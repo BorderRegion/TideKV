@@ -1,0 +1,276 @@
+{
+  "status": "completed_uniform_deadline44_CPU_audit",
+  "created_utc": "2026-11-15T09:05:14.376911+00:00",
+  "results": [
+    {
+      "episode": 466,
+      "phase": 0,
+      "ordinary_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 62.804772675555554,
+          "min": 59.765345,
+          "max": 72.727527
+        }
+      },
+      "free_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 60.63349688444445,
+          "min": 59.718267,
+          "max": 61.699054
+        }
+      },
+      "oracle_admission_difference_ms": {
+        "count": 225,
+        "mean": 2.171275791111111,
+        "min": 0.0,
+        "max": 11.545959
+      },
+      "guarded_ordinary": null,
+      "guard_checks": {
+        "generation": true,
+        "complete_work": false,
+        "minimum_generation_slack_ms": 1.255499,
+        "minimum_complete_slack_ms": -3.468856
+      }
+    },
+    {
+      "episode": 466,
+      "phase": 0.008333333333333333,
+      "ordinary_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 62.80477267111111,
+          "min": 59.765345,
+          "max": 72.727528
+        }
+      },
+      "free_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 60.63349688444445,
+          "min": 59.718267,
+          "max": 61.699054
+        }
+      },
+      "oracle_admission_difference_ms": {
+        "count": 225,
+        "mean": 2.1712757866666665,
+        "min": 0.0,
+        "max": 11.545958
+      },
+      "guarded_ordinary": null,
+      "guard_checks": {
+        "generation": true,
+        "complete_work": false,
+        "minimum_generation_slack_ms": 1.255499,
+        "minimum_complete_slack_ms": -3.468856
+      }
+    },
+    {
+      "episode": 467,
+      "phase": 0,
+      "ordinary_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 63.73059819111111,
+          "min": 60.104786,
+          "max": 73.280044
+        }
+      },
+      "free_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 61.16693608888889,
+          "min": 60.104786,
+          "max": 62.008094
+        }
+      },
+      "oracle_admission_difference_ms": {
+        "count": 225,
+        "mean": 2.563662102222222,
+        "min": 0.0,
+        "max": 11.824326
+      },
+      "guarded_ordinary": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.047702364444444444,
+          "min": 0.0,
+          "max": 0.513026
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 68.5918518488889,
+          "min": 63.0,
+          "max": 78.433334
+        },
+        "earlier_admission_vs_free_oracle_ms": {
+          "count": 225,
+          "mean": 7.42491576,
+          "min": 2.604328,
+          "max": 17.179692
+        }
+      },
+      "guard_checks": {
+        "generation": true,
+        "complete_work": true,
+        "minimum_generation_slack_ms": 0.991906,
+        "minimum_complete_slack_ms": 1.143702
+      }
+    },
+    {
+      "episode": 467,
+      "phase": 0.008333333333333333,
+      "ordinary_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 63.73059818666667,
+          "min": 60.104786,
+          "max": 73.280044
+        }
+      },
+      "free_uniform": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 61.16693608888889,
+          "min": 60.104786,
+          "max": 62.008094
+        }
+      },
+      "oracle_admission_difference_ms": {
+        "count": 225,
+        "mean": 2.5636620977777778,
+        "min": 0.0,
+        "max": 11.824326
+      },
+      "guarded_ordinary": {
+        "slots": 900,
+        "repeated_slots": 0,
+        "dropped_frames": 0,
+        "peak_FIFO_frames": 4,
+        "output_staging_delay_ms": {
+          "count": 225,
+          "mean": 0.04770236,
+          "min": 0.0,
+          "max": 0.513025
+        },
+        "first_frame_age_from_admission_ms": {
+          "count": 225,
+          "mean": 68.5918518488889,
+          "min": 63.0,
+          "max": 78.433334
+        },
+        "earlier_admission_vs_free_oracle_ms": {
+          "count": 225,
+          "mean": 7.42491576,
+          "min": 2.604328,
+          "max": 17.179691
+        }
+      },
+      "guard_checks": {
+        "generation": true,
+        "complete_work": true,
+        "minimum_generation_slack_ms": 0.991906,
+        "minimum_complete_slack_ms": 1.143702
+      }
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_generated_frames": 0,
+  "new_Q_scores": 0,
+  "interpretation": "At fixed measured durations, ordinary serial work can satisfy the same uniform loss-free deadlines as zero maintenance, with earlier input admission. This is a stronger baseline question than the original fixed pacing.",
+  "scope": [
+    "Known-duration oracle is not deployable and uses future durations, never future user actions in the actual generator.",
+    "Fixed-guard starts use only a known periodic maintenance pattern and constants; actual runtime overhead, prediction error and control-dependent timing remain unmeasured.",
+    "Both paths use the same uniform deadlines, unlike43 headroom which preserved ordinary first-presentation times including missed-frame shifts.43resultsremainunchanged.",
+    "FIFO4 plus at most one produced CPU batch staged until after prior last-frame tick; no extra GPU KV or added display deadline latency. Staging runtime cost not measured.",
+    "Changed admissions change consumed inputs and future pixels: no transferred Q, visible-response or actual policy-performance claims.",
+    "Original43 gate failed strict improvement at both phases; this is CPU baseline diagnosis, no ROB promotion or candidate-positive reclassification."
+  ]
+}

@@ -78,3 +78,7 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | extended_history38 | 实际有效globalKV16→32通过CPU；原128→256全模型首次append编译失败 | 0生成/测量块；不能评价性能 | reports/Waypoint_Extended_History_38 |
 | attention39/model40 | 原/扩展独立注意力及写KV联合算子通过；新缓存整模型仍失败 | 故障根因未定，不继续原表示整段重跑 | reports/Waypoint_History_Attention_39; reports/Waypoint_History_Model_Smoke_40 |
 | compact41 | 1280次有序读/逻辑状态精确CPU等价；理论扩展KV3696→1008MiB | 通用共享表示，早期Compact_Global_01扩展；GPU/质量未验证 | research/Waypoint_Compact_History_41_CPU_audit.json |
+
+| compact42 | GPU有序KV/状态及注意力参考通过，紧凑初始append成功，实际KV1008MiB | 通用表示共用，无新吞吐/Q结论 | reports/Waypoint_Compact_GPU_42 |
+| history43 | 1044生成块，750计时块/3000RGB帧审计；约63FPS服务产能；相位0各28/900重复与28丢帧 | 另一固定相位零；自动ROB门槛失败，新增策略Q未评 | reports/Waypoint_Compact_History_43; reports/Waypoint_Compact_Headroom_43 |
+| uniform44 | 同均匀无损失期限：普通oracle也零损失；免维护准入差均值2.17—2.56ms，最大11.55—11.82ms | 已测时长不变的条件分析；固定守卫第1轨迹全量失败、第2通过，不改旧结论 | reports/Waypoint_Uniform_Deadline_44 |

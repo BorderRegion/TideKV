@@ -1,0 +1,30 @@
+{
+  "status": "frozen_before_CPU_trace_calculation",
+  "created_utc": "2026-11-15T09:05:14.219244+00:00",
+  "question": "Can stronger ordinary admission/staging meet identical uniform display deadlines, and what input-freshness opportunity remains?",
+  "source": "Existing43 two measured traces only",
+  "phases": [
+    0,
+    0.008333333333333333
+  ],
+  "uniform_deadlines": "origin + round((4*(j+1)/60 + phase)*1e9) for jth generated batch",
+  "steady_seconds": [
+    9,
+    24
+  ],
+  "fixed_guard_ms": {
+    "generation": 63,
+    "full_maintenance": 19,
+    "provisional": 0.3,
+    "bookkeeping": 0.1
+  },
+  "guard_selection": "Retrospective explicit conservative constants after reading43; not a held-out learned/prospective result. No guard grid.",
+  "scope": [
+    "Known-duration oracle is not deployable and uses future durations, never future user actions in the actual generator.",
+    "Fixed-guard starts use only a known periodic maintenance pattern and constants; actual runtime overhead, prediction error and control-dependent timing remain unmeasured.",
+    "Both paths use the same uniform deadlines, unlike43 headroom which preserved ordinary first-presentation times including missed-frame shifts.43resultsremainunchanged.",
+    "FIFO4 plus at most one produced CPU batch staged until after prior last-frame tick; no extra GPU KV or added display deadline latency. Staging runtime cost not measured.",
+    "Changed admissions change consumed inputs and future pixels: no transferred Q, visible-response or actual policy-performance claims.",
+    "Original43 gate failed strict improvement at both phases; this is CPU baseline diagnosis, no ROB promotion or candidate-positive reclassification."
+  ]
+}

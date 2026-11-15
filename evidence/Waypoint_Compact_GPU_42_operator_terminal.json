@@ -1,0 +1,32 @@
+{
+  "status": "passed_compact42_operator",
+  "mode": "operator",
+  "pid": 1919417,
+  "proc_start_ticks": "199052578",
+  "created_utc": "2026-11-15T08:41:43.501963+00:00",
+  "protocol_sha256": "5f46abb71647d9385461f2957519f430f4b397a5ad2177e4ec3efea3670743e5",
+  "result": {
+    "cases": [
+      {
+        "frame": 0,
+        "ordered_KV_exact": true,
+        "logical_state_exact": true,
+        "valid_tokens": 512,
+        "physical_tokens": 16896,
+        "relative_L2_to_FP32": 0.0022084550000727177,
+        "max_absolute": 0.001590728759765625
+      },
+      {
+        "frame": 256,
+        "ordered_KV_exact": true,
+        "logical_state_exact": true,
+        "valid_tokens": 16384,
+        "physical_tokens": 16896,
+        "relative_L2_to_FP32": 0.0017142920987680554,
+        "max_absolute": 0.008799076080322266
+      }
+    ],
+    "generated_model_blocks": 0
+  },
+  "updated_utc": "2026-11-15T08:41:46.494454+00:00"
+}

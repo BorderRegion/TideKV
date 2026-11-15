@@ -1,0 +1,26 @@
+{
+  "status": "passed_compact42_GPU_qualification",
+  "pid": 1919414,
+  "proc_start_ticks": "199052574",
+  "created_utc": "2026-11-15T08:41:41.948765+00:00",
+  "children": [
+    {
+      "mode": "operator",
+      "pid": 1919417,
+      "exit_code": 0
+    },
+    {
+      "mode": "model",
+      "pid": 1919551,
+      "exit_code": 0
+    }
+  ],
+  "selected_environment": {
+    "CUDA_LAUNCH_BLOCKING": "1",
+    "TORCHINDUCTOR_COMPILE_THREADS": "4",
+    "TORCHINDUCTOR_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/torchinductor-compact-qualification-42",
+    "TRITON_CACHE_DIR": "/home/ws/work/kv_video_exp/cache/triton-compact-qualification-42",
+    "PYTHONPATH": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01:/home/ws/work/kv_video_exp/research"
+  },
+  "updated_utc": "2026-11-15T08:43:49.729098+00:00"
+}

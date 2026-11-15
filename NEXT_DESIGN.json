@@ -1,53 +1,52 @@
 {
-  "status": "kernel37_closed_history38_compile_failed_compact41_CPU_qualified",
-  "decision_document": "Research_Reflection_39.txt",
+  "status": "compact42_passed_history43_measured_gate_failed_uniform44_strong_baseline_bound",
+  "decision_document": "Research_Reflection_40.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "next_action": "Qualify compact41 on GPU with the same actual32-block history: attention/reference smoke plus a single encoded model append. Only after it passes, freeze a separate compact-representation amendment to ordinary history38 qualification; no full38 retry or ROB run now.",
-  "established": [
-    "review32 all four borderline, no numeric scores; labels complete",
-    "kernel37 records actual selected configurations/binaries but failed savedK identity by one very small element; attribution stopped, no B",
-    "history38 source CPU audit confirms real16-to32 persistent global slots, not dummy VRAM",
-    "history38 first encoded append failed before any generated/timed blocks",
-    "direct128/256 and coupled256 attention smoke pass; full-model fresh-cache40 still fails",
-    "compact41 CPU exact ordered selected K/V and logical state across1280 upserts; GPU unqualified"
-  ],
+  "next_action": "Implement and CPU-audit a causal ordinary P8 calendar using fixed cost guards and known display deadlines, including bounded output staging. Then freeze a minimal same-process ordinary fixed-pacing/calendar comparison. Do not automatically promote43 into ROB or change history/precision/resolution/steps/power.",
+  "completed": {
+    "compact42": "GPU orderedKV/state and attention reference passed; original first encoded append passed,actualKV1008MiB",
+    "history43": "Two ordinary traces completed;1044totalgenerated,750timedblocks,3000rawRGBframes,2prefixes,2188eventsCPUaudited;newlivegraphs0",
+    "history43_gate": "Failed strict improvement in both fixed phases. Phase0has28/900repeatand28drops each;phase1/120zero. NoROB/newQ.",
+    "uniform44": "Both ordinary serial and free-maintenance can satisfy same uniformloss-free frame deadlines at held-fixed measured durations; mean later-admission space2.171to2.564ms,max11.546to11.824ms."
+  },
   "minimal_next_probe": {
     "implemented": false,
     "protocol_frozen": false,
     "GPU_launched": false,
-    "source_adapter": "waypoint_compact_history_41.py",
-    "CPU_audit": "Waypoint_Compact_History_41_CPU_audit.json",
-    "logical_workload": "global_window256, pinned8,32live global history blocks; FP8 three-step shared, full nativeP8,1024x512,native60,ts_mult1",
-    "GPU_checks": [
-      "Compare compact selected-history attention to independent FP32 reference at initial and populated masks; no quality inference from numeric tolerance",
-      "Install before any model frame, verify32buckets and real allocation; one encoded seed append only, all original compiler options",
-      "Do not modify upstream frozen files or use runtime packing/gather"
+    "purpose": "Test whether observed deadline loss is explained by ordinary clock-aware admission, and establish true input-freshness cost before any ROB comparison.",
+    "configuration": "Same compact32globalhistory,FP8three-step,completeP8,1024x512,native60,ts_mult1.",
+    "allowed_information": [
+      "Known frame index,completeP8maintenance calendar,displayclock andfixed budget constants",
+      "Only actualreceived user inputs at each admission; never future user controls",
+      "Record actualready/publication timestamps,all bookkeeping andstaging cost"
     ],
-    "stop": "If these bounded qualifications fail, close this history-extension candidate; no repeated full-model compile retries or option grid. No128-to256 neighboring workload search.",
-    "after_pass": "Freeze compact representation amendment to38: same2trajectories/fixed60Hz phases/FIFO4/steady9to24s. Need both average capacity and conditional free-maintenance improvement at both phases before actualROB pair.",
-    "claim_scope": "Allocation equivalence and runtime qualification first; no new FPS or humanQ claim"
+    "CPU_contract": [
+      "Period-eight closed calendar equals a finite recurrence withguardedcosts; generation+completework deadlines charged",
+      "No future-control source dependency; absolute clocks andlate wakeups handled",
+      "Bounded one produced CPUbatch staging, FIFO4 unchanged,uniform display deadlines unchanged",
+      "Retain44episode466fulltraceguardfailure caused byone-time7.995shistoryaudit; do not silently omit costs"
+    ],
+    "after_CPU_pass": "Freeze a minimal same-process ordinary fixed-pacing/calendar trial with two existing trajectories and balanced arm order; no new media before results, no ROIclaimfromoracle. Reuse existingprefixes/weights.",
+    "stop": "If implementation cannot preserve causal inputs,completework accounting orboundedstaging,fixcontract beforeGPU. If actualstrongordinarycoversopportunity,do not append workload/phase grids. Any laterROBtrial requires a newexplicit rationale and paired strongbaseline,not43gate reclassification."
   },
   "resource_constraints": {
-    "heavy_storage_and_compute": "5080",
-    "new_downloads": 0,
-    "planned_media_transfer_bytes": 0,
-    "necessary_large_transfer": "IPv6first",
-    "reuse_existing_weights_and_environment": true
+    "compute_and_raw_storage": "5080",
+    "model_downloads": 0,
+    "media_transfers": 0,
+    "necessary_large_transfers": "IPv6first"
   },
   "later_open_questions": [
-    "Natural realtime workload with enough mean capacity and real ordinary-baseline deadline loss",
-    "Same-policy actualROB contribution after costs and quality",
-    "Internal speculation/verification information beyond best simple fixed policy",
-    "Independent scenes, longer continuations, named visible response endpoint"
+    "Actual latency/freshness versus a causal strongordinaryclockpolicy at matchedQ anddeadlines",
+    "ROB increment includingrealversion/stagingcost,not justa weakpacing baseline",
+    "Internal speculative information incrementalvalue beyondfixedmaintenance policy",
+    "Generalization andhumanquality for any promoted newconfiguration"
   ],
-  "prior_related_candidate": {
-    "source": "waypoint_compact_global_01.py",
-    "conclusion": "Waypoint_Compact_Global_01_conclusion.txt",
-    "old_GPU_blocks": 184,
-    "old_status": "crossprocess identity check failed without causal attribution; original unmodified new process also failed",
-    "new_reason": "history256 full-model compilation failure; validate exact logical reads and compact allocation for same extended logical history",
-    "do_not_repeat": "Old184block crossprocess hash audit; do not infer accepted GPUmemory/quality from CPU logical equivalence"
-  }
+  "scope_notes": [
+    "Uniform44is conditional timing analysis, notnewGPU policyperformance orvisibleinputresponse",
+    "Fixedguards chosenretrospectively after43; notclaimedheldoutvalidation",
+    "CurrentROBcapacity1parent/four6-layergroups;nomultipleparentOOO",
+    "No newuserlabelrequest;review32completeallborderline"
+  ]
 }

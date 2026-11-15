@@ -1,0 +1,32 @@
+{
+  "status": "completed_uniform44_guard_violation_audit",
+  "runs": [
+    {
+      "episode": 466,
+      "violations": [
+        {
+          "index": 256,
+          "full_maintenance": true,
+          "relative_host_seconds": 7.995364713,
+          "generation_ms": 60.92384,
+          "maintenance_ms": 17.979145,
+          "row_bookkeeping_ms": 0.008386,
+          "after_row_housekeeping_ms": 6.657485,
+          "complete_ms": 85.568856,
+          "budget_ms": 82.1,
+          "history_audit_at_this_index": true,
+          "in_steady_window": false
+        }
+      ],
+      "source_sha256": "c3f9eeba285cb7b18790c5ab4594fc6ac8a6b3d958e8e74c0aa973abf9724475"
+    },
+    {
+      "episode": 467,
+      "violations": [],
+      "source_sha256": "5c42f2dacb013477952b8a67d929e84f1fa26f059e5932c1d0fb8fa7591ba1e9"
+    }
+  ],
+  "interpretation": "Retain44guardfailure. Do not remove one-time instrumentation cost from the measured trace. Report whether it lies outside the frozen steady window; this is explanatory only, not a reclassified pass.",
+  "new_GPU_runs": 0
+}
+
