@@ -46,3 +46,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 最新反馈更新：此前历史记录中的review21待评状态已解除，见Waypoint_Review_21_Verbal_01_receipt.json。完整研究未结束；NEXT_DESIGN.json已更新为27，无新GPU协议被选中。
 
 | readiness28 | 实际maintain21四路径CPU路由与远端精确重放；明确单父任务/固定四组；四步FP8免费维护界约58.2—58.3FPS | 控制流和既有数据审计，非GPU结果；未来GPU负载尚未选定 | reports/Research_Readiness_28；evidence/Research_Reflection_28_conclusion.txt |
+
+| core_question29 | 第一性问题与既有覆盖审查：等完整维护Q不证明选择性价值；同状态继续/取消的四对诊断已设计 | 理想选择增益未知；GPU驱动/执行协议未完成，无新运行；先简单规则、后信号、再ROB | reports/Research_Core_Question_29；evidence/Research_Core_Question_29.txt |

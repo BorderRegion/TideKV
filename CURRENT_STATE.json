@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T04:04:23.421737+00:00",
-  "goal_status": "not_complete_next_validation_prepared",
-  "phase": "readiness28_prepared_natural_workpoint_selection_remaining",
+  "snapshot_utc": "2026-11-15T04:35:54.917538+00:00",
+  "goal_status": "not_complete_core_diagnostic_prepared",
+  "phase": "core29_selective_maintenance_necessity_first",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-15T04:03:23.304354+00:00; no GPU compute process; independent CPU audit completed.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Select one natural residual-cost workpoint after an optimized ordinary baseline, then freeze only the corresponding task-order or internal-value contrast. Current workpoints do not qualify for another maintenance-only GPU grid. Review21 is complete.",
+  "next_action": "Implement and qualify the single same-state continue/cancel diagnostic from existing5080states; freeze GPU execution protocol before launch. Determine whether hindsight selection offers acceptable-quality work savings beyond predefined simple current-context rules before new predictors/models/deeperROB.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
@@ -514,7 +514,7 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "Natural residual application deadline or actual storage/offload cost after shared ordinary optimizations; a causal ready-task/value choice must exist before promoting a larger ROB or information policy.",
+  "next_entry_rule": "First qualify whether state-dependent maintenance choice has value over simple current-context policies. A local causal diagnostic may use existing non-realtime workpoint; a later application claim still requires a natural normal-time residual-cost workpoint.",
   "full_goal_open_items": [
     "Q at any newly selected configuration; current reviewed21policy acceptability received, broader-scene/general confidence remains open",
     "Independent value of internal speculation/verification information",
@@ -554,7 +554,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "goal_and_implementation_scope_reviewed_CPU_readiness_verified",
+  "last_turn_classification": "first_principles_causal_question_and_minimal_contrast_frozen_as_design",
   "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1009,7 +1009,7 @@
       "resolution": "User supplied complete verbal review21 feedback"
     }
   ],
-  "updated_utc": "2026-11-15T04:04:23.421737+00:00",
+  "updated_utc": "2026-11-15T04:35:54.917538+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1046,5 +1046,15 @@
     "multiple_parent_out_of_order": false,
     "quality_adaptive_stop": false,
     "completion_driven_publication_retirement": true
+  },
+  "core_question29": {
+    "status": "first_principles_priority_and_paired_diagnostic_designed_not_launched",
+    "conclusion": "Research_Core_Question_29.txt",
+    "evidence": "Research_Core_Question_29_evidence.json",
+    "next_design": "Research_Next_29_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Core_Question_29",
+    "GPU_driver_implemented": false,
+    "GPU_protocol_frozen": false,
+    "new_GPU_runs": 0
   }
 }
