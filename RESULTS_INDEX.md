@@ -126,3 +126,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | direct_change64 | 真实KV更新的采样输出变化信息筛查 | 精确兼容61，冻结分数未过门槛，停止 | evidence/Matrix_Direct_Change_64_summary.json；TideKV_Reflection_09.txt |
 
 | application_closure65 | 旧Matrix人评到58精确输出及原生40/60资格审计 | racing旧两段接受性恢复；40延迟无稳定增益、60平均工作仍不足，不重跑 | evidence/TideKV_Application_Closure_65_summary.json；TideKV_Reflection_10.txt |
+
+| requirements66 | H0–H8/E0–E7与交付核对 | 六新轨迹确认58列为下一项；未测呈现与已完成负信号分开 | evidence/TideKV_Requirements_66_summary.json |

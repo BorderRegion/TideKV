@@ -1,0 +1,195 @@
+{
+  "schema": "tidekv_requirements66_protocol/v1",
+  "created_utc": "2026-11-15T18:58:04.806298+00:00",
+  "source_sha256": {
+    "research/TideKV_Matrix_History_57_summary.json": "b848f4e36128b877ad3b48db1146927a5de41af54ea61f1d25ad1d0b9d37b9b5",
+    "research/Matrix_Borrowed_Tail_58_summary.json": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef",
+    "research/Matrix_Borrowed_Tail_58_attribution.json": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
+    "research/Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "research/Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "research/Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+    "research/Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
+    "research/TideKV_Dependency_02_summary.json": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+    "research/Waypoint_Last_Reader_55_summary.json": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5",
+    "research/Matrix_Consumer_Value_61_summary.json": "fdf981ff19e7bbf18fcc8e7de202fd720fa42922f6569bb6041c5762535905b3",
+    "research/Matrix_Direct_Change_64_summary.json": "0a922e02927b41bc50f3d07009c08204584f1ff48ecf2918aa633aaca076a42a",
+    "research/TideKV_Application_Closure_65_summary.json": "c13aa6969eb42542e71c464195c76da4b54482b73845413844edb927bf76d315",
+    "research/TideKV_Claim_Evidence_04.json": "32b26da0e3fefa1b873d1714f8811c97460cb479a9de0ed666159f2b26efe9d5",
+    "research/Local_Realtime_Completion_Gates_55.json": "b5fea1dea5dc069c047449a1a82d9657d7b3ae9a8bb3116d2c634a8c29e4a097",
+    "research/Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json": "67607924090aff70c2ff77f6b48a78af16589f7e1609d8a6d7647653e8cda768",
+    "research/Matrix_Owned_Experiments_Reproduce_01.md": "19c4011407aa885ce615c6e5124bfd91db691307a3d802d3b75d0673e55c27f7",
+    "research/Matrix_Borrowed_Tail_58_protocol.json": "04fb7f60bd0e47f85607793859e0b77d4092746942b5edb01fa50a6f78d7d6b5",
+    "research/Remaining_Experiment_Requirements_20261113_Phase137.json": "5c094d3132f4c95247b81fa5837be66cf14bbf92c14c899b9590ac0c3e8199a6",
+    "research/audit_tidekv_requirements_66.py": "ead7204552b1dc21bf26f223a5dcf7c67717a2555163463c4888ecb74ce2dde2",
+    "research/kv_policy_v3_protocol.json": "39af27001f1d2e9c5d4ee951fa3647b10f3d4ea13efa81c40174938bc6117833",
+    "research/capture_kv_policy_v3.py": "ca66d741aa4e8982fe316a4b4155737d8b2f8ac6f1934fbf74d2c812aa5ccaba"
+  },
+  "original_local_document": {
+    "path": "/home/jiu/Downloads/RTX5080_KV_Video_Experiment_Plan_v1.md",
+    "sha256": "c683750181f8ef2887e70e010bba5327eb48a41805a7996a0aec9ec00ac7221b"
+  },
+  "upstream_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "root_deliverables": [
+    "VERDICT.md",
+    "DECISIONS.md",
+    "SEMANTICS_AUDIT.md",
+    "ENVIRONMENT.json",
+    "MEMORY_BREAKDOWN.json",
+    "MEASUREMENT_CALIBRATION.md",
+    "run_manifest.jsonl",
+    "events.jsonl.gz",
+    "responses.jsonl",
+    "results.csv",
+    "json_results.csv.gz",
+    "REPRODUCE_DEVELOPMENT.md"
+  ],
+  "requirements": [
+    {
+      "id": "H0/E0",
+      "original": "Exposed KV dependency, optimized baseline, environment, measurement/calibration.",
+      "status": "completed_scoped_bottleneck_diagnoses",
+      "evidence": [
+        "TideKV_Matrix_History_57_summary.json",
+        "TideKV_Application_Closure_65_summary.json",
+        "ENVIRONMENT.json",
+        "SEMANTICS_AUDIT.md"
+      ],
+      "decision": "40FPS ordinary already meets tested host deadlines; full two-step60 exceeds average capacity. Local presentation and final observer-overhead calibration remain separate gaps."
+    },
+    {
+      "id": "H1/E1",
+      "original": "Exact DAG scheduling completion and net strong-baseline effect.",
+      "status": "positive_L1_cost_not_joint_response",
+      "evidence": [
+        "TideKV_Matrix_History_57_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "decision": "Native layer-producer dependencies and fullstream cost measured; holdout trajectories for latest58 are missing. Confirm frozen implementation once; do not resweep boundaries."
+    },
+    {
+      "id": "H2/E2",
+      "original": "Legal cancellation and recovery; preserve required history.",
+      "status": "completed_mechanism_boundary_and_directed_correctness",
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Forced rejection demonstrates recoverability, not frequency of useful online cancellation. Ordinary historical maintenance is not invalidated just by new input."
+    },
+    {
+      "id": "H3/E3",
+      "original": "Causal future-action speculation.",
+      "status": "superseded_by_explicit_user_no_action_prediction",
+      "evidence": [
+        "research_memory/REQUIREMENTS.md"
+      ],
+      "decision": "Do not implement future actions. Internal-generation-information availability/value handled in H4/H7; oracle timing remains diagnostic only."
+    },
+    {
+      "id": "H4/E3/E6",
+      "original": "Information gain beyond fixed/context/random at matched work.",
+      "status": "completed_negative_for_three_frozen_candidates",
+      "evidence": [
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json",
+        "TideKV_Claim_Evidence_04.json"
+      ],
+      "decision": "137 parent residual,61 old affinity,64 direct local change failed their controls. No required positive predictor outcome and no new grid."
+    },
+    {
+      "id": "H5/E4",
+      "original": "Bounded ROB/version lifetime, actual model isolation, long operation.",
+      "status": "supported_scoped_correctness_and_memory",
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Last_Reader_55_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Actual correctness including historical long cyclic qualification completed; current58 full joint quality-policy long run is not completed. No promise of arbitrary ROB depth."
+    },
+    {
+      "id": "H6/E2/E6",
+      "original": "Recover actual work with legal checkpoints; memory and cost.",
+      "status": "supported_finite_recovery_and_liveness",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "Waypoint_Continuation_21_summary.json"
+      ],
+      "decision": "Separate saved logging from pure wavefront and whole allocation. Latest58 independent input confirmation still needed for performance generalization."
+    },
+    {
+      "id": "H7/E5",
+      "original": "Continuous-KV approximation error, downstream effect, cost/Q.",
+      "status": "completed_diagnostics_no_independent_signal_success",
+      "evidence": [
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json"
+      ],
+      "decision": "Fixed complete P8 accepted in31, half-layer policies rejected. Reference distance is not human Q. Propagation and signal-cost tested; online extension is conditional and not automatically required."
+    },
+    {
+      "id": "H8/E7",
+      "original": "Stable native-time local correct-response/smoothness evidence on independent episodes.",
+      "status": "not_established_for_complete_joint_method",
+      "evidence": [
+        "TideKV_Application_Closure_65_summary.json",
+        "Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json"
+      ],
+      "decision": "Historical live/long runs and host timing are scoped. No intended local callback evidence for latest method; not a photon requirement. New L1 confirmation cannot close this."
+    },
+    {
+      "id": "Q",
+      "original": "Adjustable composite Q, weights/floors and explicit acceptance.",
+      "status": "implemented_review_scoring_and_batchwise_evidence_online_gate_unestablished",
+      "evidence": [
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json",
+        "TideKV_Application_Closure_65_summary.json"
+      ],
+      "decision": "Keep human acceptance separate and cohorts separate. No per-frame confidence inferred; existing racing40 clip acceptance applies only to identical original frames/cadence."
+    },
+    {
+      "id": "E6",
+      "original": "Discriminating ablation against strongest ordinary shared optimizations.",
+      "status": "completed_existing_workpoints_confirmation_pending",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "TideKV_Dependency_02_summary.json"
+      ],
+      "decision": "No-log ordinary preparation, plain wavefront, private and borrowed journal distinguish components. Fixed-minimal backup remains an ordinary alternative for known schedules."
+    },
+    {
+      "id": "E7/statistics",
+      "original": "Independent paired episodes, valid intervals, long trace and resource accounting.",
+      "status": "partially_complete_latest58_independent_inputs_missing",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Three repeats per scene are not six independent episodes. Minimum decisive confirmation now uses six new input/noise episodes, not original suggested full deployment confirmation matrix; report this scope explicitly."
+    },
+    {
+      "id": "Deliverables",
+      "original": "Verdict, decisions, semantics, environment, logs, CSV, code, reruns, figures, failures.",
+      "status": "historical_artifacts_exist_current_assembled_package_missing",
+      "evidence": [
+        "Matrix_Owned_Experiments_Reproduce_01.md",
+        "TideKV_Claim_Evidence_04.json"
+      ],
+      "decision": "Create current indexed result package after confirmation. Preserve exact endpoint names; mark unavailable current response plots, never invent response rows."
+    },
+    {
+      "id": "Operations",
+      "original": "Remote resources, metered network/IPv6, no action prediction, reflect.",
+      "status": "continuing_compliant",
+      "evidence": [],
+      "decision": "No new model, media transfer, new labels, human messaging or deletion. All new raw native fixtures stay on5080; only small records/source sync."
+    }
+  ]
+}
