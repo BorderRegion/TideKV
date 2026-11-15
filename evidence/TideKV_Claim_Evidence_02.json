@@ -1,0 +1,65 @@
+{
+  "schema": "tidekv_claim_evidence/v1",
+  "updated_utc": "2026-11-15T15:32:51.403733+00:00",
+  "claims": [
+    {
+      "claim": "固定父历史视图的版本必要性",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "TideKV_Dependency_02_CPU_audit.json"
+      ],
+      "result": "无保护15/19案例212次层读取不匹配；最小备份和现有池0不匹配",
+      "scope": "真实缓存/池CPU控制流，神经段观察器；固定语义，无新质量或性能",
+      "remaining": "允许其他质量/发布策略的普通方法仍需公平比较"
+    },
+    {
+      "claim": "固定排程的最小旧槽集合",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json"
+      ],
+      "result": "成熟P4/P8对齐排程18槽峰值，对应36MiB；现有池已达到",
+      "scope": "不重算、未压缩槽、精确父历史视图；非总内存下界",
+      "remaining": "更广任务/语义没有普遍最优性证明"
+    },
+    {
+      "claim": "更早回收减少瞬时共存",
+      "evidence": [
+        "Waypoint_Last_Reader_55_summary.json",
+        "Waypoint_Last_Reader_55_manifest.json"
+      ],
+      "result": "71.314→59.314MiB，-16.827%；配对输出/持久状态一致",
+      "scope": "单父任务，显式task+scratch；allocator峰值未降",
+      "remaining": "无FPS、响应或新质量收益；非全局最早释放实现"
+    },
+    {
+      "claim": "执行分散缩短主机尾间隔",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Cost_P8_33_summary.json"
+      ],
+      "result": "对普通P4/P8约13%P95改善；同可见语义对照约14%",
+      "scope": "已完成历史独立计时，非屏幕响应，质量批次分开",
+      "remaining": "原生实时质量合格点的应用净收益"
+    },
+    {
+      "claim": "历史质量接受性",
+      "evidence": [
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json"
+      ],
+      "result": "21六段满分接受；31完整P4/P8接受",
+      "scope": "各自配置与批内评审；不移用给55的FP8",
+      "remaining": "联合端到端证据需同工作点"
+    },
+    {
+      "claim": "投机信息及多父乱序",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "TideKV_Reflection_02.txt"
+      ],
+      "result": "确定读集合与完成边界已足以解释本轮收益",
+      "scope": "不预测未来用户输入；未实现新预测器/多父池",
+      "remaining": "简单规则之外的独立增量仍未证明"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "waypoint_last_reader55/v1",
+  "created_utc": "2026-11-15T15:22:34.315372+00:00",
+  "status": "frozen_before_GPU",
+  "purpose": "Test whether releasing exactly the consumed old history before correction allocation lowers simultaneous live storage without changing outputs or publication.",
+  "CPU_contract_sha256": "05757ff5f4363df18cb42ad9b6470be9d2cdf91887c266b40a374fc6194621c7",
+  "dependency_audit_sha256": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+  "candidate_sha256": "12a3be6b903e5f461e32efa7f5f7febae92cbe678cfd8755ea3f2c191b47cd4f",
+  "baseline_sha256": "ea792cdbe0aa825b425b76f3ce18b8ed6cc9f0ef83ef0d1e7c69c48d14c1f2ad",
+  "parent": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+    "bytes": 2159672715,
+    "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+  },
+  "configuration": "Unchanged FP8 three-step,compact32global/16local,P8,parent256; exact same-process intervention only, not a new quality-approved workload.",
+  "arms": [
+    "baseline_P8",
+    "early_release_P8"
+  ],
+  "intervention": "Drop only current six layers old history and parent written-mask references immediately after their segment returns; clear Python old/saved aliases; preserve scratch restoration, segment math, generation, corrections and publication.",
+  "qualification": {
+    "frames": [
+      256,
+      257,
+      258,
+      259,
+      260
+    ],
+    "warm_cycles_per_arm": 1,
+    "paired_output": "All RGB,latents,durable state,whole canonical state before maintenance,final physical state and retirement events exact.",
+    "memory": "Same explicit task+scratch accounting as48; compare allocator separately. Neural kernel workspace not included in explicit private accounting."
+  },
+  "cost": {
+    "repeats": 3,
+    "orders": [
+      [
+        "baseline_P8",
+        "early_release_P8"
+      ],
+      [
+        "early_release_P8",
+        "baseline_P8"
+      ],
+      [
+        "baseline_P8",
+        "early_release_P8"
+      ]
+    ],
+    "endpoint": "Sum synchronized maintenance256..259,all four groups complete; subsequent260 verifies drainage. Diagnostic accounting callbacks disabled for costs.",
+    "performance_scope": "Single parent microcosts; no FPS or input response claim."
+  },
+  "budget": {
+    "prewarm_generated_blocks": 22,
+    "arm_warm_generated_blocks": 10,
+    "qualification_generated_blocks": 10,
+    "cost_generated_blocks": 30,
+    "total_generated_blocks": 72,
+    "new_review_packages": 0
+  },
+  "stop": "Any exactness failure,new timed graph,undrained task,source mismatch or active unrelated GPU use stops promotion; preserve failed attempt, no automatic retry.",
+  "resources": {
+    "new_downloads": 0,
+    "media_transfers": 0,
+    "raw_tensor_transfers": 0,
+    "compute_and_new_artifacts": "5080only",
+    "reuse_saved_parent": true
+  }
+}

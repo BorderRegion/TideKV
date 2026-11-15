@@ -18,7 +18,7 @@
 4. `NEXT_DESIGN.json`：设计状态，不等于已实现、已批准科学结论或已执行。
 5. `RESULTS_INDEX.md` 与 `evidence/`：结果及适用范围。
 
-当前状态：第一性原则复盘完成，历史正面证据保留。下一项先界定最小KV版本保护与合法普通分组之间的因果差别；当前未启动新GPU实验。详见CURRENT_DECISION.txt和NEXT_DESIGN.json。
+当前状态：dependency02与last-reader55已完成并反思。版本保护有具体读写反事实；对已优化ROB再降12MiB显式瞬时峰值，配对输出/状态一致，未得到新吞吐加速。旧质量与时序证据继续保留；无待评审新视频。
 
 交付更新（2026-11-15）：用户指定的review21包已从5080通过IPv6直接传到ac6 `/home/ubuntu/ftp/Waypoint_Continuation_Review_21.zip`，83,159,808字节，源/目的SHA256一致。本机无媒体副本；本批质量反馈现已收到并单独归档。
 
@@ -43,5 +43,7 @@
 | 临时KV生命周期 | Waypoint FP8：旧渐进ROB → 省去已失效保护拷贝 | 任务+scratch峰值83.37→71.31 MiB（−14.46%）；维护耗时−1.57% | 同进程输出/持久状态一致 |
 | 原生60FPS候选分支 | Waypoint FP8：强普通因果日历 | 平均输入到携带帧提前约2.2ms；FPS−0.27%～−0.40% | 评审50拒绝；普通三步/四步评审54也因模糊拒绝 |
 | 投机信息独立增量 | 跨阶段：同信息时刻的强简单规则 | 尚未证明额外性能增益 | 待验证 |
+| 版本保护必要性 | Waypoint缓存与版本池：无保护／最小备份／现有池 | 无保护15/19案例读取不匹配；最小备份和现有池均0；对齐成熟历史需18槽/36MiB | CPU读取语义验证 |
+| 分组结束提前回收 | Waypoint FP8：已优化liveness48 ROB | 任务+scratch峰值71.314→59.314MiB（−16.83%）；维护均值约+0.05% | 配对输出/状态一致；无新质量评审 |
 
 详细端点、比较范围和可核对来源见 [CURRENT_RESULTS.json](CURRENT_RESULTS.json)；跨阶段有效证据见 [BEST_EVIDENCE_LEDGER.txt](BEST_EVIDENCE_LEDGER.txt)。

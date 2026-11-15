@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-15T14:41:58.438184+00:00",
+  "updated_utc": "2026-11-15T15:32:51.403733+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -128,6 +128,30 @@
       "sources": [
         "Research_Best_Evidence_47.txt"
       ]
+    },
+    {
+      "id": "dependency02",
+      "topic": "版本保护必要性",
+      "model": "Waypoint缓存与版本池",
+      "baseline": "无保护／最小备份／现有池",
+      "result": "无保护15/19案例读取不匹配；最小备份和现有池均0；对齐成熟历史需18槽/36MiB",
+      "quality": "CPU读取语义验证",
+      "scope": "不重算、固定历史视图及排程的槽集合；非总显存下界",
+      "sources": [
+        "TideKV_Dependency_02_summary.json"
+      ]
+    },
+    {
+      "id": "last_reader55",
+      "topic": "分组结束提前回收",
+      "model": "Waypoint FP8",
+      "baseline": "已优化liveness48 ROB",
+      "result": "任务+scratch峰值71.314→59.314MiB（−16.83%）；维护均值约+0.05%",
+      "quality": "配对输出/状态一致；无新质量评审",
+      "scope": "单父诊断，allocator峰值不变；无稳定加速，不改变FP8质量拒绝",
+      "sources": [
+        "Waypoint_Last_Reader_55_summary.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -142,8 +166,15 @@
     "Waypoint_Review_29_Verbal_01_summary.json": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
     "Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
     "Waypoint_Review_50_Resolved_01_summary.json": "a7007a0086a17b739c2a96562a469dd7624e7d6a27d5c2d4db1b5c2faed4c27c",
-    "Waypoint_Review_54_Verbal_01_summary.json": "d745535339576b418c93fc8b720b66712af297b844fa3fcc9192e46287646c1d"
+    "Waypoint_Review_54_Verbal_01_summary.json": "d745535339576b418c93fc8b720b66712af297b844fa3fcc9192e46287646c1d",
+    "TideKV_Dependency_02_summary.json": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+    "Waypoint_Last_Reader_55_summary.json": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5"
   },
   "scientific_status": "Mechanism, quality-accepted lifecycle and tail-control evidence established; unified native-time realtime/quality/strong-baseline evidence and independent speculative-information increment remain open.",
-  "new_experiments": false
+  "new_experiments": {
+    "CPU_dependency_cases": 76,
+    "GPU_attempts": 1,
+    "generated_blocks": 72,
+    "new_human_Q": 0
+  }
 }

@@ -103,3 +103,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | historical_reconciliation47 | 核对GitHub36次提交、9个历史证据文件及5080原报告，重算历史关键增益 | 已恢复Lingbot+22.05%/额外峰值-91.19%、强基线间隔-28.88%；Waypoint21全5/-37.86%、confirmation08迟到下降、31维护减半等 | BEST_EVIDENCE_LEDGER.txt；evidence/Research_Historical_Metric_Recompute_47.json |
 
 | TideKV_first_principles01 | 复用cost22、timebase11、23、24/25、37、41、51及历史账本 | 修订下一步为最小版本必要性审计；没有新增性能或质量结果 | evidence/TideKV_First_Principles_01.txt；evidence/TideKV_First_Principles_01_analysis.json |
+
+| dependency02_last_reader55 | CPU最小版本读集合反事实与单父GPU提前释放 | 无保护读错；必要旧槽36MiB；已优化ROB显式峰值71.314→59.314MiB，输出一致，微计时无稳定加速 | evidence/TideKV_Reflection_02.txt；evidence/TideKV_Claim_Evidence_02.json |

@@ -1,0 +1,38 @@
+{
+  "status": "completed_last_reader55",
+  "pid": 1933473,
+  "proc_start_ticks": "201463580",
+  "created_utc": "2026-11-15T15:23:33.505056+00:00",
+  "runs": [],
+  "method": "last_reader_old_KV_release_qualification",
+  "updated_utc": "2026-11-15T15:25:18.135618+00:00",
+  "sampler_pid": null,
+  "torch_version": "2.12.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "ts_mult": 1,
+  "model_fps": 60,
+  "playback_fps": 60,
+  "mode": "three",
+  "total_generated_blocks": 72,
+  "arm": "early_release_P8",
+  "repeat": 2,
+  "qualification_passed": true,
+  "same_visible_outputs_and_durable_states": true,
+  "cost_trials": 6,
+  "raw_artifacts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_last_reader_55/qualification_outputs.pt",
+      "bytes": 64232531,
+      "sha256": "361e395a99fa626cdbba3da66eeb16b38f0b3bac835d5f7ee76489ff59194fc8"
+    }
+  ],
+  "parent_source": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+    "bytes": 2159672715,
+    "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+  },
+  "cached_conditioning_unchanged": true,
+  "fourstep_schedule_restored": true,
+  "new_continuous_runs": 0,
+  "human_Q_pending": false
+}

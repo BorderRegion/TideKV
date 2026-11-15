@@ -1,0 +1,28 @@
+{
+  "status": "passed_last_reader55_CPU_contract",
+  "cases": [
+    {
+      "parent": 160,
+      "read_view_equal": true,
+      "persistent_proxy_equal": true
+    },
+    {
+      "parent": 165,
+      "read_view_equal": true,
+      "persistent_proxy_equal": true
+    },
+    {
+      "parent": 256,
+      "read_view_equal": true,
+      "persistent_proxy_equal": true
+    }
+  ],
+  "correction_allocations_checked": 144,
+  "CUDA_initialized": false,
+  "source_sha256": {
+    "waypoint_last_reader_pool_55.py": "12a3be6b903e5f461e32efa7f5f7febae92cbe678cfd8755ea3f2c191b47cd4f",
+    "check_waypoint_last_reader_55.py": "330cacbff4b7e5d598747bfe8e32707a3477b062ec9f36b5ff1d803ff6cf616f",
+    "audit_tidekv_dependency_02.py": "771d4e8801120d3f809e0615120043fd3f113ed9b728ef1997b63ba32e4b3be0"
+  },
+  "scope": "Neural segment replaced by read observer; exact cache behavior and release timing tested, not model quality or GPU allocator lifetime."
+}

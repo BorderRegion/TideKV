@@ -1,0 +1,47 @@
+{
+  "status": "frozen_before_remote_CPU_execution",
+  "created_utc": "2026-11-15T15:16:03.127099+00:00",
+  "question": "Which overwritten slots are still consumed by a delayed parent, and does a legal minimal-backup split match the existing version pool?",
+  "source_sha256": {
+    "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+    "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+    "/home/ws/work/kv_video_exp/research/waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3",
+    "/home/ws/work/kv_video_exp/research/audit_tidekv_dependency_02.py": "771d4e8801120d3f809e0615120043fd3f113ed9b728ef1997b63ba32e4b3be0"
+  },
+  "parents": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    140,
+    144,
+    160,
+    164,
+    165,
+    255,
+    256,
+    0,
+    4,
+    7,
+    8
+  ],
+  "arms": [
+    "existing",
+    "minimal",
+    "unprotected",
+    "upfront"
+  ],
+  "read_observer_only": true,
+  "expected_old_slot_bytes_at_native_shape": 2097152,
+  "stop": "Any mask mismatch, source mismatch, unexpected protected-read mismatch, undrained task, or CUDA initialization preserves failed attempt and stops; no automatic retry.",
+  "new_GPU_runs": 0,
+  "new_model_outputs": 0,
+  "performance_claim": false,
+  "quality_claim": false
+}

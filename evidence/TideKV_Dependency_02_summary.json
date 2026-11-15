@@ -1,0 +1,80 @@
+{
+  "status": "completed_CPU_dependency_counterfactual",
+  "created_utc": "2026-11-15T15:16:20.884278+00:00",
+  "protocol_sha256": "7d5dfb54f7230472963cdcf1d3a2ae4adaddbf24c0798299165b8b9d713e3231",
+  "source_sha256": {
+    "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+    "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+    "/home/ws/work/kv_video_exp/research/waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3",
+    "/home/ws/work/kv_video_exp/research/audit_tidekv_dependency_02.py": "771d4e8801120d3f809e0615120043fd3f113ed9b728ef1997b63ba32e4b3be0"
+  },
+  "arms": {
+    "existing": {
+      "cases": 19,
+      "mismatched_cases": 0,
+      "mismatched_layer_reads": 0,
+      "peak_old_slots": 21
+    },
+    "minimal": {
+      "cases": 19,
+      "mismatched_cases": 0,
+      "mismatched_layer_reads": 0,
+      "peak_old_slots": 21
+    },
+    "unprotected": {
+      "cases": 19,
+      "mismatched_cases": 15,
+      "mismatched_layer_reads": 212,
+      "peak_old_slots": 0
+    },
+    "upfront": {
+      "cases": 19,
+      "mismatched_cases": 0,
+      "mismatched_layer_reads": 0,
+      "peak_old_slots": 0
+    }
+  },
+  "actual_upstream_cache_upserts": 9120,
+  "maintenance_layer_read_checks": 1824,
+  "native_slot_bytes": 2097152,
+  "aligned_full_history": {
+    "minimum_peak_old_slots": 18,
+    "minimum_peak_old_payload_MiB": 36,
+    "old_slot_consumptions_per_parent": 26,
+    "old_payload_copied_over_parent_MiB": 52,
+    "immediate_group_correction_payload_MiB": 12,
+    "upfront_all_group_correction_payload_MiB": 48
+  },
+  "sample_counterexample": {
+    "layer": 6,
+    "parent": 160,
+    "at": 161,
+    "group": 1,
+    "mismatched_slots": [
+      {
+        "slot": 1,
+        "expected_marker": 60146.0,
+        "actual_marker": 60162.0
+      }
+    ]
+  },
+  "current_pool_is_slot_minimal_for_tested_warm_schedule": true,
+  "CUDA_initialized": false,
+  "new_GPU_runs": 0,
+  "new_model_outputs": 0,
+  "new_quality_labels": 0,
+  "scope": [
+    "True upstream cache/mask and existing pool control flow on reduced CPU tensors.",
+    "Neural segment replaced by read observer; persistent proxy equality is not full model equality.",
+    "Minimal old-slot set assumes fixed schedule, exact parent read view, no recomputation, and current uncompressed slot representation.",
+    "Native byte figures are shape-based projections, not new allocator or performance measurements.",
+    "A nonversioned alternative can finish reads before overwrite; it changes execution timing.",
+    "Different accepted publication/quality semantics may allow other tradeoffs; no universal necessity claim."
+  ],
+  "detail": {
+    "path": "/home/ws/work/kv_video_exp/reports/TideKV_Dependency_02/detail.json",
+    "sha256": "e60bdeee2ef25f9d2416782fc34901377ee59e51e94742f81f1011e1c2a7cf94"
+  }
+}
