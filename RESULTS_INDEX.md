@@ -91,3 +91,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | 49 | 同普通强日历的两轨迹反序实时输入对照 | 强普通与ROB两轨迹两相位均稳态无重复/丢帧；ROB平均携带输入帧提前约2.2ms、输入年龄降低1.84至1.87ms，P95输入延迟基本不变；服务FPS下降0.27至0.40%，allocator增加约21.25MiB。生命周期优化单独降低维护1.57%和显式任务+scratch峰值14.46%，整allocator峰值不降。新FP8质量待评审50，不沿用32。 | reports/Waypoint_Freshness_Calendar_49 |
 
 | bound51 | 现有49时序的五种同期限条件计算、逐块精确归因、双相位FIFO与暂存检查 | 51同期限条件核查：等工作理想维护拆分平均空间2.34至2.42ms，实际ROB维护成本吃掉0.07至0.14ms；双方固定守卫各有约5ms事后余量，ROB略多，未制造相对正收益。49约2.2ms携带帧实测保持；此工况的维护优化上限本来较小，新FP8接受性待50。 | reports/Waypoint_Freshness_Bound_51 |
+
+| repeat52_prepared | 冻结反序同配置复现，计时主体/metrics一致，89源核对和CPU检查通过 | 52固定配置反序复现已实现、冻结并通过5080 CPU预检查，计时主体与49一致，尚未启动GPU；当前性能结论不变，等待50的新FP8可接受性。 | research/Waypoint_Freshness_Repeat_52_protocol.json；GPU未启动 |

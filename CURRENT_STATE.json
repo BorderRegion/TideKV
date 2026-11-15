@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T11:06:27.899813+00:00",
+  "snapshot_utc": "2026-11-15T11:18:03.304389+00:00",
   "goal_status": "active_not_complete",
-  "phase": "bound51_mechanism_attributed_review50_pending",
+  "phase": "repeat52_prepared_CPU_qualified_review50_pending",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T11:06:27.880660+00:00;49GPUterminal,51CPUanalysiscomplete,GPUidle.",
+  "last_job_check": "2026-11-15T11:18:02.970379+00:00;49GPUterminal,52CPUpreflightcomplete,52notlaunched,GPUidle.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "接收review50并按本批接受性闭环：双方可接受则冻结一次不改参数的反序复现以核查稳定性；ROB单独不接受则先定位质量退化；双方不接受则停止当前FP8性能扩展。无需重评32或补数字；不继续对当前小空间做守卫/参数网格。",
+  "next_action": "接收review50文字或导出反馈，按package_id逐侧忠实记录并保留原始来源；若四侧为yes/borderline，写入实际反馈记录后运行launch_waypoint_freshness_repeat_52.py一次，再执行完整52原始输出审计与49/52联合汇总。若有不接受或无法判断，按43质量分支处理，不自动推断接受或启动复现。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -1622,9 +1622,38 @@
       "status": "delivered_pending_feedback",
       "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
       "ac6_archive": "/home/ubuntu/ftp/Waypoint_Freshness_Review_50.zip",
-      "receipt": "Waypoint_Review_50_AC6_Delivery_01.json",
+      "feedback_check": "Waypoint_Review_50_Feedback_Check_52.json",
       "numeric_scores_required": false,
-      "question_sent": true
+      "question_already_sent": true
+    },
+    "repeat52": {
+      "status": "prepared_not_launched",
+      "protocol": "Waypoint_Freshness_Repeat_52_protocol.json",
+      "protocol_sha256": "74e266713d1c05cd884999077f8f19e7415d9d548a7e3dc7a6bded17f11ebe1b",
+      "preflight": "Waypoint_Freshness_Repeat_52_preflight.json",
+      "readiness": "Waypoint_Freshness_Repeat_52_readiness.json",
+      "launch_script": "launch_waypoint_freshness_repeat_52.py",
+      "CPU_only_preflight": true,
+      "review50_eligible_at_check": false,
+      "run_order": [
+        [
+          467,
+          "ordinary"
+        ],
+        [
+          467,
+          "rob"
+        ],
+        [
+          466,
+          "rob"
+        ],
+        [
+          466,
+          "ordinary"
+        ]
+      ],
+      "new_GPU_runs": 0
     }
   },
   "review09": {
@@ -1654,11 +1683,11 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "接收review50并按本批接受性闭环：双方可接受则冻结一次不改参数的反序复现以核查稳定性；ROB单独不接受则先定位质量退化；双方不接受则停止当前FP8性能扩展。无需重评32或补数字；不继续对当前小空间做守卫/参数网格。",
+  "next_entry_rule": "接收review50文字或导出反馈，按package_id逐侧忠实记录并保留原始来源；若四侧为yes/borderline，写入实际反馈记录后运行launch_waypoint_freshness_repeat_52.py一次，再执行完整52原始输出审计与49/52联合汇总。若有不接受或无法判断，按43质量分支处理，不自动推断接受或启动复现。",
   "full_goal_open_items": [
-    "Review50 newFP8 acceptability",
-    "Conditional single fixedconfiguration replication if qualitysupports deploymentpoint",
-    "Final evidence scope: oneparentROB and knowninternal liveness vs unprovenlearnedprediction and multiworkload claims"
+    "Review50 acceptability before investing in preparedreplication",
+    "Exactlyone fixedconfiguration52timing replication ifqualitysupports workpoint",
+    "Final scoped conclusions; do not convert conditionaloracles or preparations into measuredperformance"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -1698,7 +1727,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_existing49_same_deadline_mechanism_bound51_completed",
+  "last_turn_classification": "progress_repeat52_sources_and_remote_CPU_preflight_completed",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2188,7 +2217,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T11:06:27.899813+00:00",
+  "updated_utc": "2026-11-15T11:18:03.304389+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -3241,9 +3270,9 @@
     "status": "delivered_pending_feedback",
     "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
     "ac6_archive": "/home/ubuntu/ftp/Waypoint_Freshness_Review_50.zip",
-    "receipt": "Waypoint_Review_50_AC6_Delivery_01.json",
+    "feedback_check": "Waypoint_Review_50_Feedback_Check_52.json",
     "numeric_scores_required": false,
-    "question_sent": true
+    "question_already_sent": true
   },
   "reflection42": {
     "status": "archived_verified",
@@ -3645,5 +3674,70 @@
     "conclusion": "Research_Reflection_43.txt",
     "next_design": "Research_Next_43_design.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Bound_43"
+  },
+  "repeat52": {
+    "status": "prepared_not_launched",
+    "protocol": "Waypoint_Freshness_Repeat_52_protocol.json",
+    "protocol_sha256": "74e266713d1c05cd884999077f8f19e7415d9d548a7e3dc7a6bded17f11ebe1b",
+    "preflight": "Waypoint_Freshness_Repeat_52_preflight.json",
+    "readiness": "Waypoint_Freshness_Repeat_52_readiness.json",
+    "launch_script": "launch_waypoint_freshness_repeat_52.py",
+    "CPU_only_preflight": true,
+    "review50_eligible_at_check": false,
+    "run_order": [
+      [
+        467,
+        "ordinary"
+      ],
+      [
+        467,
+        "rob"
+      ],
+      [
+        466,
+        "rob"
+      ],
+      [
+        466,
+        "ordinary"
+      ]
+    ],
+    "new_GPU_runs": 0
+  },
+  "reflection44": {
+    "status": "archived_verified",
+    "receipt": "Research_Prepare_44_receipt.json",
+    "conclusion": "Research_Reflection_44.txt",
+    "next_design": "Research_Next_44_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Prepare_44"
+  },
+  "repeat52_preparation": {
+    "status": "prepared_not_launched",
+    "protocol": "Waypoint_Freshness_Repeat_52_protocol.json",
+    "protocol_sha256": "74e266713d1c05cd884999077f8f19e7415d9d548a7e3dc7a6bded17f11ebe1b",
+    "preflight": "Waypoint_Freshness_Repeat_52_preflight.json",
+    "readiness": "Waypoint_Freshness_Repeat_52_readiness.json",
+    "launch_script": "launch_waypoint_freshness_repeat_52.py",
+    "CPU_only_preflight": true,
+    "review50_eligible_at_check": false,
+    "run_order": [
+      [
+        467,
+        "ordinary"
+      ],
+      [
+        467,
+        "rob"
+      ],
+      [
+        466,
+        "rob"
+      ],
+      [
+        466,
+        "ordinary"
+      ]
+    ],
+    "new_GPU_runs": 0
   }
 }

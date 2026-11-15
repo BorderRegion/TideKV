@@ -1,0 +1,87 @@
+{
+  "status": "passed_repeat52_CPU_contract",
+  "checks": [
+    "ordinary_full_cost_375blocks_184parts_1094events_bothphase_FIFO4",
+    "rob_full_cost_375blocks_184parts_1094events_bothphase_FIFO4",
+    "missing_part_rejected",
+    "wrong_retirement_rejected",
+    "publication_before_ready_rejected",
+    "unaccounted_submit_rejected"
+  ],
+  "contracts": {
+    "ordinary": {
+      "guard": {
+        "missed_deadlines": 0,
+        "playback": [
+          {
+            "phase": 0,
+            "repeat": 0,
+            "drop": 0,
+            "peak": 4
+          },
+          {
+            "phase": 0.008333333333333333,
+            "repeat": 0,
+            "drop": 0,
+            "peak": 4
+          }
+        ]
+      },
+      "disturbance": {
+        "missed_deadlines": 24,
+        "playback": [
+          {
+            "phase": 0,
+            "repeat": 6,
+            "drop": 6,
+            "peak": 4
+          },
+          {
+            "phase": 0.008333333333333333,
+            "repeat": 4,
+            "drop": 4,
+            "peak": 4
+          }
+        ]
+      }
+    },
+    "rob": {
+      "guard": {
+        "missed_deadlines": 0,
+        "playback": [
+          {
+            "phase": 0,
+            "repeat": 0,
+            "drop": 0,
+            "peak": 4
+          },
+          {
+            "phase": 0.008333333333333333,
+            "repeat": 0,
+            "drop": 0,
+            "peak": 4
+          }
+        ]
+      },
+      "disturbance": {
+        "missed_deadlines": 48,
+        "playback": [
+          {
+            "phase": 0,
+            "repeat": 6,
+            "drop": 6,
+            "peak": 4
+          },
+          {
+            "phase": 0.008333333333333333,
+            "repeat": 6,
+            "drop": 6,
+            "peak": 4
+          }
+        ]
+      }
+    }
+  },
+  "GPU_runs": 0,
+  "future_input_access": false
+}
