@@ -1,0 +1,51 @@
+{
+  "schema": "tidekv_next_design/v18",
+  "status": "immediate70_complete_browser71_running",
+  "updated_utc": "2026-11-15T20:16:36.198985+00:00",
+  "decision_document": "TideKV_Reflection_14.txt",
+  "previous_design": "TideKV_Next_Design_17.json",
+  "immediate_task": {
+    "status": "completed_and_audited",
+    "protocol": "Matrix_Immediate_70_protocol.json",
+    "summary": "Matrix_Immediate_70_summary.json",
+    "reflection": "TideKV_Reflection_14.txt",
+    "rollouts": 12,
+    "published_chunks": 1164,
+    "fixed_recoveries": 6,
+    "pending_clean_publications": 390,
+    "exact_frozen67_reference": true,
+    "new_Q": false,
+    "new_performance": false
+  },
+  "next_action": "完成已冻结71六次实际本机浏览器接入/端点测量并核验，按原生容量和强基线作有限裁决；不调参或新增模型/大传输。",
+  "current_GPU_job": {
+    "pid": 1941478,
+    "start_ticks": "203211793",
+    "launch_utc": "2026-11-15T20:14:54.306336+00:00",
+    "upload_payload_bytes": 14427,
+    "raw_media_bytes": 0,
+    "remote_root": "/home/ws/work/kv_video_exp/runs/matrix_browser_71",
+    "protocol": "Matrix_Browser_71_protocol.json",
+    "status": "running_at_launch_not_final",
+    "trials": 6
+  },
+  "current_CPU_job": null,
+  "full_goal_complete": false,
+  "next_minimal_task": {
+    "question": "Can qualified immediate publication preserve behavior at actual local callback endpoint?",
+    "protocol": "Matrix_Browser_71_protocol.json",
+    "new_GPU_run_now": true,
+    "new_human_review_now": false
+  },
+  "remaining_scope": [
+    "Finish six frozen71 runtime trials and audit; no efficacy tuning.",
+    "Actual first-correct-image response remains unlabelled; metadata is a proxy.",
+    "Apply conditional scientific stop rules after endpoint result, preserving accepted prior evidence."
+  ],
+  "stops": [
+    "No future action prediction.",
+    "No post-result seed expansion, favorable repeats or parameter sweep.",
+    "No reopening137/61/64 scores.",
+    "No new model download."
+  ]
+}

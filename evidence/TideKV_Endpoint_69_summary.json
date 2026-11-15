@@ -1,0 +1,868 @@
+{
+  "schema": "tidekv_endpoint69/v1",
+  "status": "completed_existing_runtime_coverage_audit",
+  "checked_utc": "2026-11-15T20:02:27.115030+00:00",
+  "protocol_sha256": "e64487c0fce257eeb0f2faaa7da61d5e7a636db7574d82f208b8d7cee5fab11b",
+  "source_sha256": {
+    "runs/online_two_step_refresh_pilot_01/status.json": "602bfdffd4126a8ad4c511519abf7ca65a51fdb5c1c7fdb736af741cc424810d",
+    "runs/online_two_step_refresh_pilot_01/protocol.json": "037420814ac8f3633dbde733146c7dd65851f613342bf00d1d18dabf5d78159b",
+    "runs/online_two_step_refresh_pilot_01/audit.json": "0765463ba380e8c4c0fa835e05a10316489b52eae5e0d1a198575bbdd5fd2f5f",
+    "research/audit_tidekv_endpoint_69.py": "c50cc21a029163fc8e779b6df32b378bd1b911aaa696610a4dc2185dbb29f340"
+  },
+  "old_runtime_sources_unchanged": {
+    "serve_online_two_step_refresh.py": "ab4a5501bd20670337d3c223943391ff3e18f9935608b369d0d497ca5855b8b6",
+    "run_online_two_step_refresh_pilot.py": "b18008018bed8dccac94d9c3769a2de66f897533f6dfd6c58c668fa0ab97eedd",
+    "kv_checkpoint_cost_replay.py": "004e0f3505a75bc41a019c2dec2c19598717c4b93fdf263d16937454571222c7",
+    "browser_quality_record.py": "7f17b49782e2abab8ccd41b746c53c828208754b1be0851525fc470461b854e6",
+    "analyze_browser.py": "aa7444922db3c46f1e416fc632516dea1c5438c87ef36239b6dc27edef82dfd5",
+    "analyze_long_baseline.py": "39831e45c08e90a32e301328affe97a2afe7848c21e0034ef68037d35159f0b8",
+    "analyze_browser_quality.py": "68063a4d92ce2f1debf1380c449ff202a74027715b139d683338b656755c3a2f"
+  },
+  "runs": [
+    {
+      "run_id": "online_two_step_refresh_racing_baseline_pilot_01",
+      "scene": "racing",
+      "policy": "baseline",
+      "raw_sha256": "e3aa7e8d42ce30d5d0fee9e35bdc68f9b4f1c9a1313faf996302382af1e4f402",
+      "raw_bytes": 22345369,
+      "browser_version": "156.0.8078.4",
+      "browser_headless": true,
+      "browser_on_model_host": true,
+      "transport_endpoint": "http://127.0.0.1:8025/",
+      "model_steps_raw": [
+        1000,
+        500
+      ],
+      "actual_model_steps": [
+        1000.0,
+        833.3333129882812
+      ],
+      "ROB_enabled": false,
+      "Q_gate_enabled": false,
+      "event_counts": {
+        "playback_quality": 94,
+        "input_send": 362,
+        "server_message": 4530,
+        "rtc_inbound_video_stats": 92,
+        "frame_present": 2320,
+        "input_inject": 6
+      },
+      "callback_meta_numeric_field_counts": {
+        "expectedDisplayTime": 2320,
+        "height": 2320,
+        "mediaTime": 2320,
+        "presentationTime": 2320,
+        "presentedFrames": 2320,
+        "processingDuration": 2320,
+        "receiveTime": 2320,
+        "rtpTimestamp": 2320,
+        "width": 2320
+      },
+      "callbacks": 2320,
+      "unique_callback_RTP_ids": 2320,
+      "callbacks_with_metadata": 2319,
+      "unmatched_callbacks": 1,
+      "per_phase_clock_intersections": {
+        "before": {
+          "samples": 12,
+          "offset_lower_ns": 1281132146606513.0,
+          "offset_upper_ns": 1281132146969713.8,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.36320075,
+          "sample_half_RTT_ms_min": 0.1148145,
+          "sample_half_RTT_ms_max": 1.934713,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_1": {
+          "samples": 12,
+          "offset_lower_ns": 1281132146670245.0,
+          "offset_upper_ns": 1281132146890509.8,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.22026475,
+          "sample_half_RTT_ms_min": 0.0735855,
+          "sample_half_RTT_ms_max": 4.265243,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_2": {
+          "samples": 12,
+          "offset_lower_ns": 1281132146612120.8,
+          "offset_upper_ns": 1281132146906210.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.29408925,
+          "sample_half_RTT_ms_min": 0.0936895,
+          "sample_half_RTT_ms_max": 3.7017715,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_3": {
+          "samples": 12,
+          "offset_lower_ns": 1281132146695300.0,
+          "offset_upper_ns": 1281132146927331.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.232031,
+          "sample_half_RTT_ms_min": 0.0782345,
+          "sample_half_RTT_ms_max": 2.1854475,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "after": {
+          "samples": 12,
+          "offset_lower_ns": 1281132146690116.0,
+          "offset_upper_ns": 1281132146889585.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.199469,
+          "sample_half_RTT_ms_min": 0.0660415,
+          "sample_half_RTT_ms_max": 0.1006675,
+          "browser_rounding_allowance_ms": 0.1
+        }
+      },
+      "all_phase_clock_intersection": {
+        "samples": 60,
+        "offset_lower_ns": 1281132146695300.0,
+        "offset_upper_ns": 1281132146889585.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.194285,
+        "sample_half_RTT_ms_min": 0.0660415,
+        "sample_half_RTT_ms_max": 4.265243,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "clock_observation_within_1ms": true,
+      "conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "edge": "keydown",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "edge": "keydown",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "edge": "keyup",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "edge": "keydown",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "edge": "keyup",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "edge": "keyup",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        }
+      ],
+      "correct_visual_response_labels": 0,
+      "retained_artifact_names": [
+        "browser_quality_summary.json",
+        "conditioned_frame_proxies.json",
+        "final.png",
+        "integration_validation.json",
+        "long_summary.json",
+        "observation_summary.json",
+        "raw.json"
+      ],
+      "scope": "Actual loopback native-engine/model/WebRTC/headless-browser runtime. Callback timestamps, not physical scanout. Controls/watermarks do not certify visual action correctness."
+    },
+    {
+      "run_id": "online_two_step_refresh_racing_period4_pilot_01",
+      "scene": "racing",
+      "policy": "period4",
+      "raw_sha256": "b40147f898d9cfd9e72e143ff77216bdd110bf2052aaf884b788ebf7757f4bc7",
+      "raw_bytes": 26259777,
+      "browser_version": "156.0.8078.4",
+      "browser_headless": true,
+      "browser_on_model_host": true,
+      "transport_endpoint": "http://127.0.0.1:8025/",
+      "model_steps_raw": [
+        1000,
+        500
+      ],
+      "actual_model_steps": [
+        1000.0,
+        833.3333129882812
+      ],
+      "ROB_enabled": false,
+      "Q_gate_enabled": false,
+      "event_counts": {
+        "playback_quality": 94,
+        "input_send": 362,
+        "server_message": 5374,
+        "frame_present": 4199,
+        "rtc_inbound_video_stats": 92,
+        "input_inject": 6
+      },
+      "callback_meta_numeric_field_counts": {
+        "expectedDisplayTime": 4199,
+        "height": 4199,
+        "mediaTime": 4199,
+        "presentationTime": 4199,
+        "presentedFrames": 4199,
+        "processingDuration": 4199,
+        "receiveTime": 4199,
+        "rtpTimestamp": 4199,
+        "width": 4199
+      },
+      "callbacks": 4199,
+      "unique_callback_RTP_ids": 4199,
+      "callbacks_with_metadata": 4199,
+      "unmatched_callbacks": 0,
+      "per_phase_clock_intersections": {
+        "before": {
+          "samples": 12,
+          "offset_lower_ns": 1281275894017531.2,
+          "offset_upper_ns": 1281275894321406.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.30387475,
+          "sample_half_RTT_ms_min": 0.10732,
+          "sample_half_RTT_ms_max": 1.332467,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_1": {
+          "samples": 12,
+          "offset_lower_ns": 1281275894068084.2,
+          "offset_upper_ns": 1281275894313840.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.24575575,
+          "sample_half_RTT_ms_min": 0.0792765,
+          "sample_half_RTT_ms_max": 0.398587,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_2": {
+          "samples": 12,
+          "offset_lower_ns": 1281275894056550.0,
+          "offset_upper_ns": 1281275894342629.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.286079,
+          "sample_half_RTT_ms_min": 0.0955325,
+          "sample_half_RTT_ms_max": 4.420425,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_3": {
+          "samples": 12,
+          "offset_lower_ns": 1281275894031877.0,
+          "offset_upper_ns": 1281275894310992.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.279115,
+          "sample_half_RTT_ms_min": 0.093604,
+          "sample_half_RTT_ms_max": 0.3352655,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "after": {
+          "samples": 12,
+          "offset_lower_ns": 1281275894071730.0,
+          "offset_upper_ns": 1281275894271249.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.199519,
+          "sample_half_RTT_ms_min": 0.070249,
+          "sample_half_RTT_ms_max": 0.136992,
+          "browser_rounding_allowance_ms": 0.1
+        }
+      },
+      "all_phase_clock_intersection": {
+        "samples": 60,
+        "offset_lower_ns": 1281275894071730.0,
+        "offset_upper_ns": 1281275894271249.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.199519,
+        "sample_half_RTT_ms_min": 0.070249,
+        "sample_half_RTT_ms_max": 4.420425,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "clock_observation_within_1ms": true,
+      "conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "edge": "keydown",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.900000095367432,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "edge": "keydown",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.0,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "edge": "keyup",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 2.299999952316284,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "edge": "keydown",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 13.099999904632568,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "edge": "keyup",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.0,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "edge": "keyup",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.0,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        }
+      ],
+      "correct_visual_response_labels": 0,
+      "retained_artifact_names": [
+        "browser_quality_summary.json",
+        "conditioned_frame_proxies.json",
+        "final.png",
+        "integration_validation.json",
+        "long_summary.json",
+        "observation_summary.json",
+        "raw.json"
+      ],
+      "scope": "Actual loopback native-engine/model/WebRTC/headless-browser runtime. Callback timestamps, not physical scanout. Controls/watermarks do not certify visual action correctness."
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_baseline_pilot_01",
+      "scene": "ancient-egypt",
+      "policy": "baseline",
+      "raw_sha256": "197a14f7e2efa3b01222ffca391cf5af4fe81d35d8bd31b32e5280a2167224a5",
+      "raw_bytes": 5161392,
+      "browser_version": "156.0.8078.4",
+      "browser_headless": true,
+      "browser_on_model_host": true,
+      "transport_endpoint": "http://127.0.0.1:8025/",
+      "model_steps_raw": [
+        1000,
+        500
+      ],
+      "actual_model_steps": [
+        1000.0,
+        833.3333129882812
+      ],
+      "ROB_enabled": false,
+      "Q_gate_enabled": false,
+      "event_counts": {
+        "playback_quality": 96,
+        "input_send": 362,
+        "server_message": 4567,
+        "rtc_inbound_video_stats": 92,
+        "frame_present": 2580,
+        "input_inject": 6
+      },
+      "callback_meta_numeric_field_counts": {
+        "expectedDisplayTime": 2580,
+        "height": 2580,
+        "mediaTime": 2580,
+        "presentationTime": 2580,
+        "presentedFrames": 2580,
+        "processingDuration": 2580,
+        "receiveTime": 2580,
+        "rtpTimestamp": 2580,
+        "width": 2580
+      },
+      "callbacks": 2580,
+      "unique_callback_RTP_ids": 2580,
+      "callbacks_with_metadata": 2580,
+      "unmatched_callbacks": 0,
+      "per_phase_clock_intersections": {
+        "before": {
+          "samples": 12,
+          "offset_lower_ns": 1281420579230796.0,
+          "offset_upper_ns": 1281420579505323.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.274527,
+          "sample_half_RTT_ms_min": 0.0984835,
+          "sample_half_RTT_ms_max": 1.491501,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_1": {
+          "samples": 12,
+          "offset_lower_ns": 1281420579284929.0,
+          "offset_upper_ns": 1281420579478761.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.193832,
+          "sample_half_RTT_ms_min": 0.073105,
+          "sample_half_RTT_ms_max": 0.68533,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_2": {
+          "samples": 12,
+          "offset_lower_ns": 1281420579277623.0,
+          "offset_upper_ns": 1281420579508095.2,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.23047225,
+          "sample_half_RTT_ms_min": 0.0736455,
+          "sample_half_RTT_ms_max": 4.824743,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_3": {
+          "samples": 12,
+          "offset_lower_ns": 1281420579287148.0,
+          "offset_upper_ns": 1281420579537957.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.250809,
+          "sample_half_RTT_ms_min": 0.079547,
+          "sample_half_RTT_ms_max": 1.1610895,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "after": {
+          "samples": 12,
+          "offset_lower_ns": 1281420579255650.0,
+          "offset_upper_ns": 1281420579482316.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.226666,
+          "sample_half_RTT_ms_min": 0.0681,
+          "sample_half_RTT_ms_max": 0.1581675,
+          "browser_rounding_allowance_ms": 0.1
+        }
+      },
+      "all_phase_clock_intersection": {
+        "samples": 60,
+        "offset_lower_ns": 1281420579287148.0,
+        "offset_upper_ns": 1281420579478761.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.191613,
+        "sample_half_RTT_ms_min": 0.0681,
+        "sample_half_RTT_ms_max": 4.824743,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "clock_observation_within_1ms": true,
+      "conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "edge": "keydown",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 5.799999952316284,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "edge": "keydown",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 3.4000000953674316,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "edge": "keyup",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 5.099999904632568,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "edge": "keydown",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 6.099999904632568,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "edge": "keyup",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 3.4000000953674316,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "edge": "keyup",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 10.900000095367432,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        }
+      ],
+      "correct_visual_response_labels": 0,
+      "retained_artifact_names": [
+        "browser_quality_summary.json",
+        "conditioned_frame_proxies.json",
+        "final.png",
+        "integration_validation.json",
+        "long_summary.json",
+        "observation_summary.json",
+        "raw.json"
+      ],
+      "scope": "Actual loopback native-engine/model/WebRTC/headless-browser runtime. Callback timestamps, not physical scanout. Controls/watermarks do not certify visual action correctness."
+    },
+    {
+      "run_id": "online_two_step_refresh_ancient-egypt_period4_pilot_01",
+      "scene": "ancient-egypt",
+      "policy": "period4",
+      "raw_sha256": "fd3e6f2d01ccc55657cb05e89511c21711714371f1641b869e8810b94be3806b",
+      "raw_bytes": 6305720,
+      "browser_version": "156.0.8078.4",
+      "browser_headless": true,
+      "browser_on_model_host": true,
+      "transport_endpoint": "http://127.0.0.1:8025/",
+      "model_steps_raw": [
+        1000,
+        500
+      ],
+      "actual_model_steps": [
+        1000.0,
+        833.3333129882812
+      ],
+      "ROB_enabled": false,
+      "Q_gate_enabled": false,
+      "event_counts": {
+        "playback_quality": 96,
+        "input_send": 362,
+        "server_message": 5495,
+        "rtc_inbound_video_stats": 92,
+        "frame_present": 3763,
+        "input_inject": 6
+      },
+      "callback_meta_numeric_field_counts": {
+        "expectedDisplayTime": 3763,
+        "height": 3763,
+        "mediaTime": 3763,
+        "presentationTime": 3763,
+        "presentedFrames": 3763,
+        "processingDuration": 3763,
+        "receiveTime": 3763,
+        "rtpTimestamp": 3763,
+        "width": 3763
+      },
+      "callbacks": 3763,
+      "unique_callback_RTP_ids": 3763,
+      "callbacks_with_metadata": 3763,
+      "unmatched_callbacks": 0,
+      "per_phase_clock_intersections": {
+        "before": {
+          "samples": 12,
+          "offset_lower_ns": 1281563906218399.0,
+          "offset_upper_ns": 1281563906681625.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.463226,
+          "sample_half_RTT_ms_min": 0.1667035,
+          "sample_half_RTT_ms_max": 1.365751,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_1": {
+          "samples": 12,
+          "offset_lower_ns": 1281563906253776.0,
+          "offset_upper_ns": 1281563906718543.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.464767,
+          "sample_half_RTT_ms_min": 0.1352235,
+          "sample_half_RTT_ms_max": 0.5546755,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_2": {
+          "samples": 12,
+          "offset_lower_ns": 1281563906278730.0,
+          "offset_upper_ns": 1281563906638619.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.359889,
+          "sample_half_RTT_ms_min": 0.1017595,
+          "sample_half_RTT_ms_max": 4.072069,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "during_3": {
+          "samples": 12,
+          "offset_lower_ns": 1281563906344880.0,
+          "offset_upper_ns": 1281563906583060.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.23818,
+          "sample_half_RTT_ms_min": 0.0662115,
+          "sample_half_RTT_ms_max": 4.0273835,
+          "browser_rounding_allowance_ms": 0.1
+        },
+        "after": {
+          "samples": 12,
+          "offset_lower_ns": 1281563906351710.0,
+          "offset_upper_ns": 1281563906612840.0,
+          "common_offset_intersection_valid": true,
+          "width_ms": 0.26113,
+          "sample_half_RTT_ms_min": 0.0720525,
+          "sample_half_RTT_ms_max": 0.1379135,
+          "browser_rounding_allowance_ms": 0.1
+        }
+      },
+      "all_phase_clock_intersection": {
+        "samples": 60,
+        "offset_lower_ns": 1281563906351710.0,
+        "offset_upper_ns": 1281563906583060.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.23135,
+        "sample_half_RTT_ms_min": 0.0662115,
+        "sample_half_RTT_ms_max": 4.072069,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "clock_observation_within_1ms": true,
+      "conditioned_callback_proxies": [
+        {
+          "event_id": 0,
+          "edge": "keydown",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 8.700000047683716,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 1,
+          "edge": "keydown",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 3.0,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 2,
+          "edge": "keyup",
+          "code": "KeyD",
+          "input_sequence": null,
+          "injection_jitter_ms": 3.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 3,
+          "edge": "keydown",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 4.799999952316284,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 4,
+          "edge": "keyup",
+          "code": "KeyA",
+          "input_sequence": null,
+          "injection_jitter_ms": 5.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        },
+        {
+          "event_id": 5,
+          "edge": "keyup",
+          "code": "KeyW",
+          "input_sequence": null,
+          "injection_jitter_ms": 3.1000001430511475,
+          "send_to_conditioned_callback_ms": null,
+          "injected_to_conditioned_callback_ms": null,
+          "first_RTP_timestamp": null,
+          "first_condition_frame": null,
+          "semantic_image_status": "unresolved"
+        }
+      ],
+      "correct_visual_response_labels": 0,
+      "retained_artifact_names": [
+        "browser_quality_summary.json",
+        "conditioned_frame_proxies.json",
+        "final.png",
+        "integration_validation.json",
+        "long_summary.json",
+        "observation_summary.json",
+        "raw.json"
+      ],
+      "scope": "Actual loopback native-engine/model/WebRTC/headless-browser runtime. Callback timestamps, not physical scanout. Controls/watermarks do not certify visual action correctness."
+    }
+  ],
+  "received_label_schema_audit": [
+    {
+      "path": "/home/ws/work/kv_video_exp/reviews/composite_q_human_received_01/composite_q_development_labels_v2_received.csv",
+      "sha256": "82261e8d47a00f87e7be246ba0b9dffbd4e82c58fc064bf99a8d9443fd3ec5ff",
+      "bytes": 6904,
+      "headers": [
+        "id",
+        "A",
+        "T",
+        "S",
+        "V",
+        "acceptable",
+        "notes",
+        "reviewed_at",
+        "rubric_version"
+      ],
+      "rows": 64,
+      "image_response_frame_or_time_fields": [],
+      "populated_response_cells": 0,
+      "no_quality_to_latency_conversion": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/reviews/composite_q_confirmation_received_01/composite_q_policy_v3_confirmation_labels.csv",
+      "sha256": "b4ad08180114dee16cfe43a452e04bbdd7c8c528d482df093b9555e6bd4e150b",
+      "bytes": 3912,
+      "headers": [
+        "id",
+        "A",
+        "T",
+        "S",
+        "V",
+        "acceptable",
+        "notes",
+        "reviewed_at",
+        "rubric_version"
+      ],
+      "rows": 36,
+      "image_response_frame_or_time_fields": [],
+      "populated_response_cells": 0,
+      "no_quality_to_latency_conversion": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/received_reviews/self_refinement_quality_01/e9a3f76b8f6f11d3/self_refinement_quality_01_labels.csv",
+      "sha256": "e9a3f76b8f6f11d355738e44ea4425673ddf2dbc2a5e6520aea805a5791312be",
+      "bytes": 2652,
+      "headers": [
+        "id",
+        "A",
+        "T",
+        "S",
+        "V",
+        "acceptable",
+        "notes",
+        "reviewed_at",
+        "rubric_version"
+      ],
+      "rows": 24,
+      "image_response_frame_or_time_fields": [],
+      "populated_response_cells": 0,
+      "no_quality_to_latency_conversion": true
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_human_labels": 0,
+  "raw_network_bytes": 0,
+  "conclusions": {
+    "actual_local_software_runtime_exists": true,
+    "old_renderer_is_headless_not_intended_physical_scanout": true,
+    "original_requires_photon_instrumentation": false,
+    "absence_of_personal_desktop_is_not_proof_no_callback_measurement_possible": true,
+    "old_controls_are_latest_TideKV67": false,
+    "latest67_online_borrowed_recovery_with_callback_measured": false,
+    "correct_response_labels_for_old_native_pilot": false,
+    "all_actual_clock_samples_recomputed": true,
+    "do_not_replace_missing_runtime_or_labels_with_review_UI": true,
+    "label_scan_scope": "Only the listed received-review folders and returned CSV schemas; no claim about every folder or host."
+  }
+}

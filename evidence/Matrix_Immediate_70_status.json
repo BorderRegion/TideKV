@@ -1,0 +1,54 @@
+{
+  "status": "completed",
+  "pid": 1941263,
+  "started_utc": "2026-11-15T20:10:06.284580+00:00",
+  "start_ticks": "203183008",
+  "jobs": [
+    {
+      "scene": "ancient-egypt",
+      "status_sha256": "55c7762bf2bbe2e2ca45bed501f6aef338ba596797ad8cc2c7f7eddc6b45c27b",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_immediate_70.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "ancient-egypt",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_immediate_70/ancient-egypt"
+      ]
+    },
+    {
+      "scene": "racing",
+      "status_sha256": "b2605a435bea2dda6f62e0068b2d211f2ef87515a3f275b241ad5fd771bfb8cf",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_immediate_70.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "racing",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_immediate_70/racing"
+      ]
+    }
+  ],
+  "active_scene": null,
+  "child_pid": null,
+  "summary_sha256": "a6bae4d80464e8c171de7719fa68281c88d8ccdbe91109760568ba0a3ed4d337",
+  "ended_utc": "2026-11-15T20:14:08.865019+00:00"
+}
