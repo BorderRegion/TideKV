@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续画面审阅 · 31</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:auto;padding:22px;max-width:1700px;background:#111923;color:#ecf0f6;line-height:1.65}
+section,article{background:#1c2938;border-radius:10px;padding:16px;margin:14px 0}h1,h2{line-height:1.3}
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.videos article{margin:0;min-width:0}video{width:100%;background:#000}
+label{display:block;margin:8px 0}button,select,input{font:inherit;padding:6px;border-radius:4px}button{margin:4px;cursor:pointer}
+select{max-width:100%}.scores label{display:flex;justify-content:space-between;gap:10px}.muted{color:#b8c7d9}.q{font-weight:650;color:#b7dbff}
+textarea{width:98%;min-height:72px;font:inherit}#frame{width:65%}.weights{display:flex;gap:18px;flex-wrap:wrap}.weights input{width:65px}
+@media(max-width:1000px){.videos{grid-template-columns:1fr}.scores{display:flex;flex-wrap:wrap;gap:12px}.scores label{display:block}}
+</style>
+<h1>连续画面、动作与接受性</h1>
+<section>
+<p>本批两组，每组有 A、B、C、D 四条视频，使用相同输入与随机数。顺序已随机排列，没有预设的正确答案。请在本批内比较，保留与以前各批不同的评分标准。</p>
+<p>每条视频包含全部 876 帧，按原生 60 FPS 播放，共 14.6 秒，未挑选片段。这里评估画面与响应行为，不代表实机生成速度或毫秒级输入延迟。请看完整段，特别留意后半段是否逐渐破损、快速转向和重新移动时是否异常。可接受性最重要；数值评分可选，不需要为了选出优劣而勉强区分。</p>
+<details open><summary><strong>分数越高越好：1 最差，5 最好</strong></summary>
+<ul>
+<li><strong>画面完整性：</strong>1 严重破损；2 明显伪影妨碍观看；3 有瑕疵但能理解；4 只有轻微瑕疵；5 清晰完整、无明显异常。</li>
+<li><strong>时序一致性：</strong>1 严重跳变；2 频繁闪烁或形变；3 有明显变化但能跟随；4 轻微问题；5 连续稳定。自然的运动不扣分。</li>
+<li><strong>动作响应：</strong>1 明显不响应或方向错误；2 经常不跟随；3 能跟随但程度不太合理；4 基本符合预期；5 持续跟随、程度合理。松开 W 不要求马上停止，没有标定目标角度，转得少也不自动更好。</li>
+<li><strong>可接受性单独评价：</strong>可接受＝愿意继续交互；勉强可接受＝能继续但希望改善；不可接受＝妨碍使用；无法判断＝证据不足。</li>
+</ul>
+<p>分数和可接受性都可以选“无法判断”，无需勉强给分。</p></details>
+</section>
+<section>
+<label>选择组 <select id="case"></select></label>
+<div class="videos">
+<article><h2>A</h2><video id="A" muted playsinline controls preload="metadata"></video><div id="A_scores" class="scores"></div><p id="A_q" class="q"></p></article>
+<article><h2>B</h2><video id="B" muted playsinline controls preload="metadata"></video><div id="B_scores" class="scores"></div><p id="B_q" class="q"></p></article>
+<article><h2>C</h2><video id="C" muted playsinline controls preload="metadata"></video><div id="C_scores" class="scores"></div><p id="C_q" class="q"></p></article>
+<article><h2>D</h2><video id="D" muted playsinline controls preload="metadata"></video><div id="D_scores" class="scores"></div><p id="D_q" class="q"></p></article>
+</div>
+<p><button id="play">从同一位置播放</button><button id="pause">全部暂停</button><button id="prev">上一帧</button><button id="next">下一帧</button><input id="frame" type="range" min="0" step="1" value="0" aria-label="视频帧位置"></p>
+<p id="position"></p><p class="muted">播放时以 A 的位置显示控制提示。浏览器可能丢播放帧或产生不同步；精细比较请全部暂停，再使用逐帧按钮。可用视频自带按钮全屏观看。</p>
+<label>总体偏好 <select id="preference"><option value="">未评</option><option value="A">A 更好</option><option value="B">B 更好</option><option value="C">C 更好</option><option value="D">D 更好</option><option value="similar">都差不多</option><option value="unjudgeable">无法判断</option></select></label>
+<label>备注 <textarea id="notes" placeholder="可记录 UI、转向幅度、异常帧号，或只有两条相近等情况"></textarea></label>
+</section>
+<section>
+<h2>复合 Q 的辅助汇总</h2>
+<p>可调整各项权重，默认相等。Q = Σ[权重 × (分数−1)/4] / Σ权重，范围 0–1，越高越好；全为 1 分对应 0，全为 5 分对应 1。任一分项未评或无法判断时不计算 Q。权重必须非负且总和大于零。</p>
+<div class="weights"><label>画面权重 <input id="w_visual" type="number" min="0" step="0.1" value="1"></label><label>时序权重 <input id="w_temporal" type="number" min="0" step="0.1" value="1"></label><label>响应权重 <input id="w_response" type="number" min="0" step="0.1" value="1"></label></div>
+<p id="weight_status"></p><p>Q 仅汇总本批分项，不会替你判断“可接受”，也不自动宣布达到某个质量门槛。导出时会同时保存原始分项、可接受性和使用的权重。</p>
+</section>
+<button id="export">导出本批评分 JSON</button><p id="saved" role="status"></p>
+<script>
+const DATA=__DATA__,KEY='waypoint_fixed_budget_review_31_'+DATA.package_id;
+const $=id=>document.getElementById(id),SIDES=['A','B','C','D'],AXES=['visual','temporal','response'],videos=SIDES.map($);
+const scale='<option value="">未评</option>'+[1,2,3,4,5].map(x=>`<option value="${x}">${x}</option>`).join('')+'<option value="unjudgeable">无法判断</option>';
+const accept='<option value="">未评</option><option value="yes">可接受</option><option value="borderline">勉强可接受</option><option value="no">不可接受</option><option value="unjudgeable">无法判断</option>';
+const fields=['preference','notes'];
+for(const side of SIDES){for(const [axis,label] of [['visual','画面完整性'],['temporal','时序一致性'],['response','动作响应'],['accept','可接受性']]){
+ const id=side+'_'+axis;fields.push(id);$(side+'_scores').insertAdjacentHTML('beforeend',`<label>${label}<select id="${id}">${axis==='accept'?accept:scale}</select></label>`);
+}}
+let answers={},current=0;
+try{const old=JSON.parse(localStorage.getItem(KEY)||'{}');if(old.package_id===DATA.package_id){answers=old.answers||{};for(const a of AXES){if(old.weights&&old.weights[a]!==undefined)$('w_'+a).value=old.weights[a]}}}catch(e){}
+for(const c of DATA.cases){const option=document.createElement('option');option.value=c.id;option.textContent=c.id;$('case').append(option)}
+function weights(){return Object.fromEntries(AXES.map(a=>[a,$('w_'+a).value===''?NaN:Number($('w_'+a).value)]))}
+function validWeights(w){return AXES.every(a=>Number.isFinite(w[a])&&w[a]>=0)&&AXES.reduce((s,a)=>s+w[a],0)>0}
+function composite(a,side,w){if(!validWeights(w))return null;const values=AXES.map(k=>a[side+'_'+k]);if(!values.every(v=>['1','2','3','4','5'].includes(v)))return null;
+ return AXES.reduce((s,k,i)=>s+w[k]*(Number(values[i])-1)/4,0)/AXES.reduce((s,k)=>s+w[k],0)}
+function currentAnswers(){return Object.fromEntries(fields.map(f=>[f,$(f).value]))}
+function updateQ(){const w=weights(),a=currentAnswers();$('weight_status').textContent=validWeights(w)?'权重有效。':'请使用非负权重，且总和大于零。';
+ for(const side of SIDES){const q=composite(a,side,w);$(side+'_q').textContent=q===null?'Q：待完成分项或修正权重':`Q：${q.toFixed(3)} · 可接受性单独记录`}}
+function persist(){answers[DATA.cases[current].id]=currentAnswers();updateQ();
+ try{localStorage.setItem(KEY,JSON.stringify({package_id:DATA.package_id,answers,weights:weights()}));$('saved').textContent='已暂存在本浏览器；完成后请导出评分文件。'}catch(e){$('saved').textContent='浏览器不能暂存，请及时导出评分文件。'}}
+function pause(){for(const v of videos)v.pause()}
+function position(frame){const c=DATA.cases[current];frame=Math.max(0,Math.min(c.frames-1,frame));$('frame').value=frame;
+ const a=c.controls[Math.floor(frame/4)];$('position').textContent=`帧 ${frame} / ${c.frames-1} · W ${a.buttons.includes(87)?'按住':'松开/中性'} · 本块鼠标 Δx=${a.mouse_dx} · ${(frame/60).toFixed(2)} / 14.60 秒`;return frame}
+function seek(frame){pause();const f=position(frame);for(const v of videos)v.currentTime=(f+.25)/60}
+function load(index){pause();current=index;const c=DATA.cases[current];$('case').value=c.id;$('frame').max=c.frames-1;
+ for(const side of SIDES){$(side).src=c[side];$(side).load()}for(const f of fields)$(f).value=(answers[c.id]||{})[f]||'';position(0);updateQ()}
+for(const f of fields)$(f).addEventListener(f==='notes'?'input':'change',persist);
+for(const a of AXES)$('w_'+a).addEventListener('input',persist);
+$('case').onchange=()=>{persist();load(DATA.cases.findIndex(c=>c.id===$('case').value))};
+$('pause').onclick=pause;$('prev').onclick=()=>seek(Number($('frame').value)-1);$('next').onclick=()=>seek(Number($('frame').value)+1);$('frame').oninput=()=>seek(Number($('frame').value));
+$('play').onclick=async()=>{if($('A').ended)seek(0);const t=$('A').currentTime;for(const v of videos)v.currentTime=t;
+ try{await Promise.all(videos.map(v=>v.play()))}catch(e){$('saved').textContent='播放未启动，请确认完整解压后使用支持 MP4 的浏览器。'}};
+if('requestVideoFrameCallback' in $('A')){const tick=(now,meta)=>{if(!$('A').paused)position(Math.floor(meta.mediaTime*60+1e-6));$('A').requestVideoFrameCallback(tick)};$('A').requestVideoFrameCallback(tick)}
+else $('A').ontimeupdate=()=>{if(!$('A').paused)position(Math.floor($('A').currentTime*60))};$('A').onended=pause;
+function exportPayload(){persist();const w=weights();return {schema:'waypoint_fixed_budget_review_31/v1',package_id:DATA.package_id,exported_at:new Date().toISOString(),
+ weights:w,weights_valid:validWeights(w),q_formula:'sum(w*(score-1)/4)/sum(w); missing or unjudgeable gives null',
+ cases:DATA.cases.map(c=>({id:c.id,answers:answers[c.id]||{},derived_Q:Object.fromEntries(SIDES.map(side=>[side,composite(answers[c.id]||{},side,w)]))}))}}
+$('export').onclick=()=>{const payload=exportPayload();const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='waypoint_fixed_budget_review_31_labels.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+load(0);
+</script></html>

@@ -1,0 +1,65 @@
+{
+  "status": "fixed_budget31_completed_CPU_audited_review31_delivered",
+  "decision_document": "Research_Reflection_35.txt",
+  "review29_resolved": true,
+  "review29_extra_selection_groups_over_simple": 0,
+  "compute_completed": true,
+  "CPU_analysis_completed": true,
+  "active_GPU_job": null,
+  "active_CPU_job": null,
+  "next_action": "Ingest review31 acceptability when received, retaining null scores and batch identity. Compare fixed policies over both episodes; choose quality-feasible ordinary baselines before a minimal timing design. Do not ask for review29 again or rerun completed31.",
+  "review31": {
+    "package_id": "653c9a34513479ecea0ebaf52cec8ab13f109f66607a26f431038fcb4684eff0",
+    "destination": "/home/ubuntu/ftp/Waypoint_Fixed_Budget_Review_31.zip",
+    "cases": 2,
+    "sides_per_case": 4,
+    "frames_per_clip": 876,
+    "model_seconds_per_clip": 14.6,
+    "delivery_receipt": "Waypoint_Review_31_AC6_Delivery_01.json",
+    "quality_received": false,
+    "async_question_sent": true,
+    "private_mapping_opened": false,
+    "numeric_scores_required": false,
+    "text_feedback_valid": true
+  },
+  "evidence": {
+    "summary": "Waypoint_Fixed_Budget_31_summary.json",
+    "manifest": "Waypoint_Fixed_Budget_31_manifest.json",
+    "work_lifetime": "Waypoint_Fixed_Budget_31_work_lifetime.json",
+    "terminal": "Waypoint_Fixed_Budget_31_r4_terminal.json",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Fixed_Budget_31"
+  },
+  "feedback_rules": [
+    "Preserve exact user wording and identify this batch; do not transfer review21/29 scores.",
+    "Acceptability yes/borderline/no/unjudgeable remains independent of numeric quality and adjustable weights.",
+    "Missing scores and weights remain null; all acceptable does not imply5/5 or numerical equivalence.",
+    "Map anonymous sides only after feedback; report each fixed policy in both episodes.",
+    "A policy accepted in both reviewed episodes is feasible for this observed set, not a general quality guarantee.",
+    "Unknown or borderline is not automatically acceptable or unacceptable."
+  ],
+  "branch_decisions": {
+    "ordinary_and_progressive_half_accepted": "Credit50percent maintenance saving to shared budget reduction; next distinguish tail timing and overhead against both ordinary same-budget alternatives, without asserting ROB-exclusive work saving.",
+    "only_progressive_half_accepted": "Record a within-batch quality/scheduling separation, inspect both contexts before choosing matched-quality cost reference; do not claim global superiority.",
+    "progressive_half_rejected": "Stop promoting the half-progressive configuration; retain any acceptable ordinary alternative and the previously accepted full-progressive result.",
+    "all_half_rejected": "Keep full maintenance for this workpoint; do not search a new threshold grid solely for a positive result.",
+    "unknown": "Preserve unknown; clarify only the missing distinction needed to decide the next experiment."
+  },
+  "next_timing_question": "At accepted quality and the same108maintenance-group budget, does progressive publication lower host-output gaps relative to the strongest ordinary policy, and what mean-time/task-memory cost buys that reduction?",
+  "timing_entry": [
+    "Require review31 for the evaluated configurations and an explicit comparison that can change the mechanism conclusion.",
+    "Freeze a minimal paired timing protocol only after policy selection; use identical initial state, actual inputs/noise, common generic optimizations and warmed graph shapes.",
+    "Independent raw/timing evidence, separate clean timing from output hashing and tensor saves; preserve repeats and failures.",
+    "A diagnostic timing result alone is not native60 or visible-response evidence. New live tests require measured application headroom beyond the ordinary baseline."
+  ],
+  "do_not_run": [
+    "Completed stage31 or previous failedattempts without a new causal question",
+    "New learned predictor when observed simple stopping already matches finite hindsight",
+    "Parameter or scene grids chosen only to produce a positive result",
+    "Repeated liveFP8three-step comparison where ordinaryFIFO4 already has zero repeat/drop and no new opportunity",
+    "Large downloads or extra media copies"
+  ],
+  "new_experiment_launched": false,
+  "new_model_downloads": 0,
+  "full_goal_complete": false
+}

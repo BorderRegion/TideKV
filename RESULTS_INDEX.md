@@ -59,3 +59,6 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | fixed_budget31_r3 | 补齐按钮张量0/1等基数的预热；同一连续设计重跑，要求旧219参考行精确重放 | r2在新图检查停止且原始输出保留；r3当前运行状态见CURRENT_STATE | runs/waypoint_fixed_budget_31_r3 |
 
 | fixed_budget31_r4 | r3跨进程219行RGB/latent不全同，但输入/噪声/工作全同；新增同进程完整219参考重复，主四策略设计不变 | 跨进程差异原因未隔离；r2/r3为失败且保留；r4运行中待原始审计 | runs/waypoint_fixed_budget_31_r4 |
+
+| fixed_budget31_completed | 8条主轨迹完成，7008帧CPU核验，两个同进程重复通过；三个方案共享维护减半，层调用总预算-2.9032% | 新连续Q待review31；任务自有统计不等于整卡VRAM；无新FPS结论 | reports/Waypoint_Fixed_Budget_31；reports/Research_Fixed31_Completion_01 |
+| review31_delivery | 两组四侧、876帧/侧，全片IPv6直传ac6，144711759B，SHA一致 | 接受性可文字回复，评分可选；不转用review29标签 | /home/ubuntu/ftp/Waypoint_Fixed_Budget_Review_31.zip |

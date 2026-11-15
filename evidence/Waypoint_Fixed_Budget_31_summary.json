@@ -1,0 +1,370 @@
+{
+  "status": "completed_fixed_budget31_independent_CPU_analysis",
+  "checks": {
+    "raw_blocks_verified": 1752,
+    "raw_RGB_frames_verified": 7008,
+    "raw_bytes": 11252285448
+  },
+  "generated_blocks": 2090,
+  "primary_branches": 8,
+  "matched_normal_starts": 2,
+  "common_input_noise": true,
+  "common_first4_blocks_exact": true,
+  "exact_repeat_prefix_blocks": 35,
+  "exact_full_reference_repeat_blocks": 219,
+  "all_tasks_drained": true,
+  "no_new_graphs_after_warmup": true,
+  "CUDA_initialized": false,
+  "half_qualification": {
+    "checks": [
+      {
+        "parent": 164,
+        "layers": [
+          {
+            "layer": 0,
+            "exact": false,
+            "relative_L2": 6.575589213753119e-05,
+            "max_abs": 0.015625
+          },
+          {
+            "layer": 1,
+            "exact": false,
+            "relative_L2": 0.002274542348459363,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 2,
+            "exact": false,
+            "relative_L2": 0.004873774014413357,
+            "max_abs": 0.046875
+          },
+          {
+            "layer": 3,
+            "exact": false,
+            "relative_L2": 0.006838536821305752,
+            "max_abs": 0.048828125
+          },
+          {
+            "layer": 4,
+            "exact": false,
+            "relative_L2": 0.0069368924014270306,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 5,
+            "exact": false,
+            "relative_L2": 0.008355623111128807,
+            "max_abs": 0.09375
+          },
+          {
+            "layer": 6,
+            "exact": false,
+            "relative_L2": 0.009058777242898941,
+            "max_abs": 0.09375
+          },
+          {
+            "layer": 7,
+            "exact": false,
+            "relative_L2": 0.00943219568580389,
+            "max_abs": 0.0859375
+          },
+          {
+            "layer": 8,
+            "exact": false,
+            "relative_L2": 0.008566191419959068,
+            "max_abs": 0.2265625
+          },
+          {
+            "layer": 9,
+            "exact": false,
+            "relative_L2": 0.009600424207746983,
+            "max_abs": 0.2109375
+          },
+          {
+            "layer": 10,
+            "exact": false,
+            "relative_L2": 0.009730424731969833,
+            "max_abs": 0.25
+          },
+          {
+            "layer": 11,
+            "exact": false,
+            "relative_L2": 0.015138649381697178,
+            "max_abs": 0.828125
+          }
+        ],
+        "eager_outer_prefix_exact": true,
+        "eager_outer_hashes": {
+          "full": [
+            "b85a715af4c9ef4de7b8138390cffb674d5d1bf4b2d5a4dcdb8529bcc9cb82e5",
+            "355d51114f2a0c33e7b545cfb2ccd1c50f9780ed53b0492321a70192ec268de9",
+            "8845ed1ee33007cbf00cf82d480c28996d6132857c4ecd8de7720626aee576f7",
+            "9e26e584ed7652254a736046f5fb69b6d9a1838dc569fb5cf6b402779931f157",
+            "ca1db8af3903cf5812f7bf5efc729957230e92a6d44995297474525c546bf6dc",
+            "4d3954171beed62d550557c69353a3f3debe4a17b1a64ba8d5a26efc3b5c6e76",
+            "c454d58bd7788a84de58e64e0543e7d86e8e9176b2ee4b866ea4c1a6a3d0669c",
+            "e1a291d1c6ef0ff39c307da9555d40efa963a666d3977aaa4c786fa9448a2888",
+            "59bfe0f27db367ea3e98cf4f723af1f25c1d2762b1234ac9295ffd26e9c9aa6e",
+            "3e34b67bd5b45ba24981d522040464cefca151ff86fa98d75b4c5c5f40d7d207",
+            "e1903ae56245faac0eb6fd68880ec8399e47195b171c1d3aff01ed7d652d4bfd",
+            "9100b3f32e4f214247a3541b47e26c965d6db7e27091a00fc148c92ce5bf5254"
+          ],
+          "prefix": [
+            "b85a715af4c9ef4de7b8138390cffb674d5d1bf4b2d5a4dcdb8529bcc9cb82e5",
+            "355d51114f2a0c33e7b545cfb2ccd1c50f9780ed53b0492321a70192ec268de9",
+            "8845ed1ee33007cbf00cf82d480c28996d6132857c4ecd8de7720626aee576f7",
+            "9e26e584ed7652254a736046f5fb69b6d9a1838dc569fb5cf6b402779931f157",
+            "ca1db8af3903cf5812f7bf5efc729957230e92a6d44995297474525c546bf6dc",
+            "4d3954171beed62d550557c69353a3f3debe4a17b1a64ba8d5a26efc3b5c6e76",
+            "c454d58bd7788a84de58e64e0543e7d86e8e9176b2ee4b866ea4c1a6a3d0669c",
+            "e1a291d1c6ef0ff39c307da9555d40efa963a666d3977aaa4c786fa9448a2888",
+            "59bfe0f27db367ea3e98cf4f723af1f25c1d2762b1234ac9295ffd26e9c9aa6e",
+            "3e34b67bd5b45ba24981d522040464cefca151ff86fa98d75b4c5c5f40d7d207",
+            "e1903ae56245faac0eb6fd68880ec8399e47195b171c1d3aff01ed7d652d4bfd",
+            "9100b3f32e4f214247a3541b47e26c965d6db7e27091a00fc148c92ce5bf5254"
+          ]
+        },
+        "old_1percent_guard_passed": false,
+        "all_finite": true,
+        "no_pending_task": true,
+        "RNG_unchanged": true,
+        "upper_provisional_published": true
+      },
+      {
+        "parent": 168,
+        "layers": [
+          {
+            "layer": 0,
+            "exact": false,
+            "relative_L2": 4.506309051066637e-05,
+            "max_abs": 0.015625
+          },
+          {
+            "layer": 1,
+            "exact": false,
+            "relative_L2": 0.0016616345383226871,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 2,
+            "exact": false,
+            "relative_L2": 0.004514796659350395,
+            "max_abs": 0.046875
+          },
+          {
+            "layer": 3,
+            "exact": false,
+            "relative_L2": 0.006563966162502766,
+            "max_abs": 0.0625
+          },
+          {
+            "layer": 4,
+            "exact": false,
+            "relative_L2": 0.006686273030936718,
+            "max_abs": 0.09375
+          },
+          {
+            "layer": 5,
+            "exact": false,
+            "relative_L2": 0.008124493062496185,
+            "max_abs": 0.078125
+          },
+          {
+            "layer": 6,
+            "exact": false,
+            "relative_L2": 0.008912908844649792,
+            "max_abs": 0.125
+          },
+          {
+            "layer": 7,
+            "exact": false,
+            "relative_L2": 0.009699326939880848,
+            "max_abs": 0.1015625
+          },
+          {
+            "layer": 8,
+            "exact": false,
+            "relative_L2": 0.008347711525857449,
+            "max_abs": 0.154052734375
+          },
+          {
+            "layer": 9,
+            "exact": false,
+            "relative_L2": 0.009990490972995758,
+            "max_abs": 0.203125
+          },
+          {
+            "layer": 10,
+            "exact": false,
+            "relative_L2": 0.009976070374250412,
+            "max_abs": 0.421875
+          },
+          {
+            "layer": 11,
+            "exact": false,
+            "relative_L2": 0.018201345577836037,
+            "max_abs": 1.630859375
+          }
+        ],
+        "eager_outer_prefix_exact": true,
+        "eager_outer_hashes": {
+          "full": [
+            "d022f2ed1c0801de1813ef8ba4a1ae01dc1605164a16a439dcfdf32d9e6601f5",
+            "674471cb0aa275674a97a2a3180a2d7c1d5fb0a5675fef69dbcac35155133d34",
+            "d41b6988b60ca630f4e4d0503497b1707a1c9ee3aa60758880c168ca87ba96b5",
+            "bc3fa73d5dcc92bded4c393c7e38c9d0975af1ca25914cd50d3818bfbaf0095d",
+            "b43dbd2f21ebbf0ba3726aa1cca31f92dbaddc91ada03bf7945c16087d78b572",
+            "852e040ae255eafbada500b4af31a72dcdb7d94570bc3161ac2f27ac517dc1c8",
+            "da1d552d49ed2f77a5ac4ec24298e844550663f4af0a25675557351f4d04d140",
+            "927650dacb08e5f9969325b7e4debacf3dbc2bcc5581323c21c8bc8205c484e4",
+            "b6c862069eee8b4134f6583f67c32e2751d2e9df1e5be621f02ad125d6623532",
+            "38091a42bc5ecee01d6267a8d7a226087c3b869da0f861c4237c237c63a6847c",
+            "a249538b7c58f17b79e352bb132953276a43966388db58d918ffaff1342d0425",
+            "ebc3e4c33cfe2659a3d11552665c9f32d23d7ef516678341aaa21fb49c7cdf1e"
+          ],
+          "prefix": [
+            "d022f2ed1c0801de1813ef8ba4a1ae01dc1605164a16a439dcfdf32d9e6601f5",
+            "674471cb0aa275674a97a2a3180a2d7c1d5fb0a5675fef69dbcac35155133d34",
+            "d41b6988b60ca630f4e4d0503497b1707a1c9ee3aa60758880c168ca87ba96b5",
+            "bc3fa73d5dcc92bded4c393c7e38c9d0975af1ca25914cd50d3818bfbaf0095d",
+            "b43dbd2f21ebbf0ba3726aa1cca31f92dbaddc91ada03bf7945c16087d78b572",
+            "852e040ae255eafbada500b4af31a72dcdb7d94570bc3161ac2f27ac517dc1c8",
+            "da1d552d49ed2f77a5ac4ec24298e844550663f4af0a25675557351f4d04d140",
+            "927650dacb08e5f9969325b7e4debacf3dbc2bcc5581323c21c8bc8205c484e4",
+            "b6c862069eee8b4134f6583f67c32e2751d2e9df1e5be621f02ad125d6623532",
+            "38091a42bc5ecee01d6267a8d7a226087c3b869da0f861c4237c237c63a6847c",
+            "a249538b7c58f17b79e352bb132953276a43966388db58d918ffaff1342d0425",
+            "ebc3e4c33cfe2659a3d11552665c9f32d23d7ef516678341aaa21fb49c7cdf1e"
+          ]
+        },
+        "old_1percent_guard_passed": false,
+        "all_finite": true,
+        "no_pending_task": true,
+        "RNG_unchanged": true,
+        "upper_provisional_published": true
+      }
+    ],
+    "threshold": {
+      "reference": "At both previously fixed parent164/168, compare official24-layer versus12-layer outer eager execution with the same sparse compiled attention. Require exact first12 tail tensors, finite state, unchanged RNG, correct provisional publication, restoration of original24-layer module list. Keep compiled numeric differences and old1%pass/fail in evidence without converting them to Q.",
+      "scope": "Numerical operation semantics qualification; not humanQ or compiled-output identity",
+      "compiled_differences": "Report all layers and original1%test result; no new relaxed numeric threshold",
+      "failure": "Stop and preserve any semantic/state/lifecycle failure"
+    }
+  },
+  "arms": [
+    {
+      "name": "466_full_P4",
+      "episode": 466,
+      "arm": "full_P4",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 216,
+      "sampled_private_owned_peak_bytes": 41310742,
+      "sampled_scratch_peak_bytes": 38082560,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/466_full_P4.pt",
+        "bytes": 1406535621,
+        "sha256": "87c32ed0c3a66a585eea6242f9ff1063b373521e3e2ba28e55c5bd8fe3cd21f1"
+      }
+    },
+    {
+      "name": "466_half_immediate_P4",
+      "episode": 466,
+      "arm": "half_immediate_P4",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/466_half_immediate_P4.pt",
+        "bytes": 1406535701,
+        "sha256": "ef9d42164b9bc54ea4c847c175df11d7ed6658a4a7c47782a376f22a001d0e78"
+      }
+    },
+    {
+      "name": "466_full_P8",
+      "episode": 466,
+      "arm": "full_P8",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/466_full_P8.pt",
+        "bytes": 1406535621,
+        "sha256": "23cec6122db4958caa095dce47eede36e16f745185479758266d546c567a41a8"
+      }
+    },
+    {
+      "name": "466_half_progressive_P4",
+      "episode": 466,
+      "arm": "half_progressive_P4",
+      "normal_start_sha256": "bd1b856046ee50a9482508fd06dec0ec609360f7a1bbe2e5ab9c266d628f728b",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 35019286,
+      "sampled_scratch_peak_bytes": 21305344,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/466_half_progressive_P4.pt",
+        "bytes": 1406535781,
+        "sha256": "22fe22b0bd54f62e379a158760c0b014a9c0a3f2031d6cbc6db590de3012b3e5"
+      }
+    },
+    {
+      "name": "467_half_progressive_P4",
+      "episode": 467,
+      "arm": "half_progressive_P4",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 35019286,
+      "sampled_scratch_peak_bytes": 21305344,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/467_half_progressive_P4.pt",
+        "bytes": 1406535781,
+        "sha256": "238cb4abe6a158bf92388b85c0cafe7fd92ba213798eb6d00391ff837ddfbe56"
+      }
+    },
+    {
+      "name": "467_full_P8",
+      "episode": 467,
+      "arm": "full_P8",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/467_full_P8.pt",
+        "bytes": 1406535621,
+        "sha256": "0ee7c898ba0f1b4299bc2a4bf89f8a155f1487f4086b6569370ef15e0639c5c1"
+      }
+    },
+    {
+      "name": "467_half_immediate_P4",
+      "episode": 467,
+      "arm": "half_immediate_P4",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 108,
+      "sampled_private_owned_peak_bytes": 0,
+      "sampled_scratch_peak_bytes": 0,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/467_half_immediate_P4.pt",
+        "bytes": 1406535701,
+        "sha256": "0fab62f089735d15d12045ee0b7327552532edbc79993f88deb6c68f6d602165"
+      }
+    },
+    {
+      "name": "467_full_P4",
+      "episode": 467,
+      "arm": "full_P4",
+      "normal_start_sha256": "c23a6e7ae78fd329258ec394b54a5d5310b82dd8c50c8935937643738e68b527",
+      "total_clean_groups": 216,
+      "sampled_private_owned_peak_bytes": 41310742,
+      "sampled_scratch_peak_bytes": 38082560,
+      "raw": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r4/467_full_P4.pt",
+        "bytes": 1406535621,
+        "sha256": "578f6773485ccff222d6d70b3ff1f95293a272e33ef4e7c774868f3a053d228a"
+      }
+    }
+  ],
+  "quality_received": false,
+  "interpretation": "Measured maintenance group count halves for each budget arm. New continuous acceptability is pending. Diagnostics are not deployment FPS or realtime evidence; ordinary same-budget baselines receive full credit."
+}
