@@ -1,0 +1,75 @@
+{
+  "status": "local_four_group_choices_means_gate_recomputed",
+  "checked_utc": "2026-11-15T18:39:32.613381+00:00",
+  "groups": [
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "loss": {
+        "direct_change": 0.10531695217395923,
+        "old_affinity": 0.10531695217395923,
+        "input_delta": 0.08961729392432694,
+        "input_rms": 0.0946485159864733,
+        "fixed_first": 0.08961729392432694,
+        "oracle": 0.08961729392432694,
+        "random_expectation": 0.10167939012813783
+      },
+      "win": false
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "loss": {
+        "direct_change": 0.11279481816020859,
+        "old_affinity": 0.11279481816020859,
+        "input_delta": 0.0769293931371014,
+        "input_rms": 0.11279481816020859,
+        "fixed_first": 0.0769293931371014,
+        "oracle": 0.06406465080475153,
+        "random_expectation": 0.08890048054962019
+      },
+      "win": false
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "loss": {
+        "direct_change": 0.06274604686654875,
+        "old_affinity": 0.06274604686654875,
+        "input_delta": 0.03550790810013568,
+        "input_rms": 0.074164467629448,
+        "fixed_first": 0.03550790810013568,
+        "oracle": 0.03550790810013568,
+        "random_expectation": 0.05690614395264263
+      },
+      "win": false
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "loss": {
+        "direct_change": 0.046793545210081416,
+        "old_affinity": 0.046793545210081416,
+        "input_delta": 0.05300413271228217,
+        "input_rms": 0.05300413271228217,
+        "fixed_first": 0.05300413271228217,
+        "oracle": 0.041218831210319586,
+        "random_expectation": 0.04802999066303639
+      },
+      "win": true
+    }
+  ],
+  "means": {
+    "direct_change": 0.08191284060269949,
+    "old_affinity": 0.08191284060269949,
+    "input_delta": 0.06376468196846155,
+    "input_rms": 0.08365298362210302,
+    "fixed_first": 0.06376468196846155,
+    "oracle": 0.057602171009883435,
+    "random_expectation": 0.07387900132335926
+  },
+  "strongest_simple": "input_delta",
+  "gate_passed": false,
+  "summary_sha256": "0a922e02927b41bc50f3d07009c08204584f1ff48ecf2918aa633aaca076a42a",
+  "raw_tensor_audit_remote": true
+}

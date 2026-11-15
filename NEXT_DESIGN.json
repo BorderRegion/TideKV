@@ -1,11 +1,11 @@
 {
-  "status": "producer_boundary63_qualified",
-  "decision_document": "TideKV_Reflection_08.txt",
+  "status": "direct_change64_complete_information_branch_stopped",
+  "decision_document": "TideKV_Reflection_09.txt",
   "current_GPU_job": null,
   "current_external_dependency": null,
   "full_goal_complete": false,
-  "decision": "真实layer20 K/V可在上层维护前精确取得；新增前缀成本很小，固定省略仍约6.1ms机会。下一项验证直接变化信息是否胜过简单规则。",
-  "next_action": "冻结单一直接KV变化分数，并复用61反事实做严格兼容性筛查；只重生成原生前缀与首后继，不重跑长视频。当前64尚未冻结或运行。",
+  "decision": "真实KV变化取得便宜，但首层采样输出变化仍未超过简单规则。研究主线回到已成立的版本生命周期和执行调度；信息收益不作已有贡献。",
+  "next_action": "整合版本生命周期/维护执行主线的已验证强基线贡献与实时应用缺口；先确定最小联合确认是否值得运行。停止137/61/64三个具体信号，不自动追加层号/阈值/采样搜索。当前无GPU任务或新标签需求。",
   "review50": {
     "status": "resolved_all_four_unacceptable",
     "source": "Waypoint_Review_50_User_Export_01.json",
@@ -128,37 +128,27 @@
     "dependency_summary": "TideKV_Dependency_02_summary.json"
   },
   "immediate_task": {
-    "status": "completed_GPU_and_independent_native_KV_cost_audit",
-    "summary": "Matrix_Producer_Boundary_63_summary.json",
-    "reflection": "TideKV_Reflection_08.txt",
-    "protocol": "Matrix_Producer_Boundary_63_protocol.json",
-    "timed_pairs": 30,
-    "total_pairs": 58,
-    "raw_tensors_checked": 32,
-    "raw_artifacts_checked": 10,
-    "producer_clean_KV_exact": true,
-    "all_continuations_exact": true,
-    "child_query_exact": true,
-    "full_producer_increment_ms": [
-      0.06710899999999498,
-      0.06828900000000004
-    ],
-    "full_penalty_vs_wavefront_ms": [
-      0.9310490000000016,
-      1.0152010000000047
-    ],
-    "fixed_skip_saving_ms": [
-      6.116794999999996,
-      6.064675999999999
-    ],
-    "conditional_zero_score_cost_break_even": [
-      0.13210408743439864,
-      0.14151716793089256
-    ],
+    "status": "completed_independent_audit_direct_change_score_stopped",
+    "summary": "Matrix_Direct_Change_64_summary.json",
+    "analysis": "Matrix_Direct_Change_64_analysis.json",
+    "reflection": "TideKV_Reflection_09.txt",
+    "protocol": "Matrix_Direct_Change_64_protocol.json",
+    "conditions": 16,
+    "parents": 4,
+    "prefix_blocks": 180,
+    "first_child_blocks": 32,
+    "raw_artifacts_checked": 36,
+    "raw_tensors_checked": 168,
+    "complete_compatibility61": true,
+    "direct_change_mean_rgb_deviation": 0.08191284060269949,
+    "best_simple_mean_rgb_deviation": 0.06376468196846155,
+    "direct_change_vs_simple_percent": 28.461145063366168,
+    "better_groups": 1,
+    "retrospective_screen_passed": false,
     "human_Q_evaluated": false,
     "online_selector": false,
     "end_to_end_FPS_measured": false,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63"
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
   },
   "end_to_end_entry_conditions": [
     "natural task and fixed native model time",
@@ -168,7 +158,7 @@
     "residual application opportunity after ordinary frequency/scheduling/buffering optimizations"
   ],
   "previous_decision_document": "Research_Reflection_47.txt",
-  "updated_utc": "2026-11-15T18:25:25.081470+00:00",
+  "updated_utc": "2026-11-15T18:39:32.613381+00:00",
   "application_gate56": {
     "status": "completed_without_GPU_run",
     "summary": "TideKV_Application_Gate_56_summary.json",
@@ -195,13 +185,17 @@
     "distinct_unimplemented_candidate": "Matrix_Consumer_KV_Feasibility_01.json"
   },
   "next_minimal_task": {
-    "status": "direct_change64_preparation_not_frozen",
-    "question": "Does actual KV replacement output change discriminate downstream maintenance value beyond simple controls?",
-    "reuse": "61 outcomes are already inspected: retrospective screening only; full fork, parent call, query/key and first-child full state must match.",
+    "status": "claim_consolidation_and_minimum_application_gap_audit",
+    "question": "Which already-supported version-lifetime/scheduling claim needs one decisive joint native-time application confirmation?",
+    "requirements": [
+      "Retain accepted21/31quality separately from later rejectedFP8 branch.",
+      "Strong ordinary baseline shares maintenance frequency, generic memory and preparation improvements.",
+      "Same quality target and native input time; report average service cost, tail interval and age separately.",
+      "No newGPUrun until its exact claim gap and residual opportunity are identified."
+    ],
     "stops": [
-      "Any compatibility failure stops reuse.",
-      "One frozen score, no threshold/grid followup.",
-      "Positive information findings require separate conditions."
+      "No more137/61/64signal retuning on inspected outcomes.",
+      "Do not require a learned/speculative selector or a guaranteed positive speedup to finish the evidence audit."
     ]
   },
   "consumer_query59": {
@@ -323,5 +317,28 @@
     "online_selector": false,
     "end_to_end_FPS_measured": false,
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63"
+  },
+  "direct_change64": {
+    "status": "completed_independent_audit_direct_change_score_stopped",
+    "summary": "Matrix_Direct_Change_64_summary.json",
+    "analysis": "Matrix_Direct_Change_64_analysis.json",
+    "reflection": "TideKV_Reflection_09.txt",
+    "protocol": "Matrix_Direct_Change_64_protocol.json",
+    "conditions": 16,
+    "parents": 4,
+    "prefix_blocks": 180,
+    "first_child_blocks": 32,
+    "raw_artifacts_checked": 36,
+    "raw_tensors_checked": 168,
+    "complete_compatibility61": true,
+    "direct_change_mean_rgb_deviation": 0.08191284060269949,
+    "best_simple_mean_rgb_deviation": 0.06376468196846155,
+    "direct_change_vs_simple_percent": 28.461145063366168,
+    "better_groups": 1,
+    "retrospective_screen_passed": false,
+    "human_Q_evaluated": false,
+    "online_selector": false,
+    "end_to_end_FPS_measured": false,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
   }
 }

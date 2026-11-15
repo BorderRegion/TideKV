@@ -122,3 +122,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | attention_value62 | 同父query关注度不足的数学反例、producer前缀源码切口 | CPU审查完成；0新GPU；候选尚无精确性/成本/Q结果，等待61 | evidence/TideKV_Attention_Value_62_analysis.json；TideKV_Attention_Value_62_reasoning.txt |
 
 | producer_boundary63 | 真实父KV前缀的精确性与成本 | 新增完整路径约0.07ms，固定省略仍约6.1ms；选择价值待验证 | evidence/Matrix_Producer_Boundary_63_summary.json；TideKV_Reflection_08.txt |
+
+| direct_change64 | 真实KV更新的采样输出变化信息筛查 | 精确兼容61，冻结分数未过门槛，停止 | evidence/Matrix_Direct_Change_64_summary.json；TideKV_Reflection_09.txt |

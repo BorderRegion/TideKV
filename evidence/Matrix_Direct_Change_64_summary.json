@@ -1,0 +1,131 @@
+{
+  "schema": "matrix_direct_change64/v1",
+  "status": "passed_independent_compatibility_and_score_audit",
+  "created_utc": "2026-11-15T18:37:41.405155+00:00",
+  "protocol_sha256": "21ad1547ef63163e5cf2e14c9d7b960ea45e9f53bb946151a1ff04ea7af1bb7e",
+  "auditor_sha256": "cead8e2ef272e1e83a0b652373e7020f91c64ad91b4bbcbaadeffa8c4910ad58",
+  "conditions": 16,
+  "parents": 4,
+  "prefix_blocks": 180,
+  "first_child_blocks": 32,
+  "native_parent_clean_references": 4,
+  "raw_artifacts_checked": 36,
+  "raw_tensors_checked": 168,
+  "complete_fork_and_first_child_match61": true,
+  "samples_equal_across_maintenance_arms": true,
+  "numpy_torch_score_match": true,
+  "retrospective_screen_passed": false,
+  "groups": [
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "loss": {
+        "direct_change": 0.10531695217395923,
+        "old_affinity": 0.10531695217395923,
+        "input_delta": 0.08961729392432694,
+        "input_rms": 0.0946485159864733,
+        "fixed_first": 0.08961729392432694,
+        "oracle": 0.08961729392432694,
+        "random_expectation": 0.10167939012813783
+      },
+      "selected_source": {
+        "direct_change": 45,
+        "old_affinity": 45,
+        "input_delta": 33,
+        "input_rms": 41,
+        "fixed_first": 33,
+        "oracle": 33
+      },
+      "direct_change_beats_best_simple": false
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "loss": {
+        "direct_change": 0.11279481816020859,
+        "old_affinity": 0.11279481816020859,
+        "input_delta": 0.0769293931371014,
+        "input_rms": 0.11279481816020859,
+        "fixed_first": 0.0769293931371014,
+        "oracle": 0.06406465080475153,
+        "random_expectation": 0.08890048054962019
+      },
+      "selected_source": {
+        "direct_change": 69,
+        "old_affinity": 69,
+        "input_delta": 57,
+        "input_rms": 69,
+        "fixed_first": 57,
+        "oracle": 61
+      },
+      "direct_change_beats_best_simple": false
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "loss": {
+        "direct_change": 0.06274604686654875,
+        "old_affinity": 0.06274604686654875,
+        "input_delta": 0.03550790810013568,
+        "input_rms": 0.074164467629448,
+        "fixed_first": 0.03550790810013568,
+        "oracle": 0.03550790810013568,
+        "random_expectation": 0.05690614395264263
+      },
+      "selected_source": {
+        "direct_change": 41,
+        "old_affinity": 41,
+        "input_delta": 33,
+        "input_rms": 45,
+        "fixed_first": 33,
+        "oracle": 33
+      },
+      "direct_change_beats_best_simple": false
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "loss": {
+        "direct_change": 0.046793545210081416,
+        "old_affinity": 0.046793545210081416,
+        "input_delta": 0.05300413271228217,
+        "input_rms": 0.05300413271228217,
+        "fixed_first": 0.05300413271228217,
+        "oracle": 0.041218831210319586,
+        "random_expectation": 0.04802999066303639
+      },
+      "selected_source": {
+        "direct_change": 61,
+        "old_affinity": 61,
+        "input_delta": 57,
+        "input_rms": 57,
+        "fixed_first": 57,
+        "oracle": 69
+      },
+      "direct_change_beats_best_simple": true
+    }
+  ],
+  "matched_budget_mean_rgb_deviation": {
+    "direct_change": 0.08191284060269949,
+    "old_affinity": 0.08191284060269949,
+    "input_delta": 0.06376468196846155,
+    "input_rms": 0.08365298362210302,
+    "fixed_first": 0.06376468196846155,
+    "oracle": 0.057602171009883435,
+    "random_expectation": 0.07387900132335926
+  },
+  "strongest_simple": "input_delta",
+  "direct_change_better_groups": 1,
+  "direct_change_vs_best_simple_percent": 28.461145063366168,
+  "decision": "Stop this sampled direct-change score on these outcomes; no threshold/grid followup.",
+  "limitations": [
+    "61 outcomes were already inspected: retrospective mechanism screening, not held-out validation.",
+    "Sampled ordinary-softmax history only: sink/self excluded; not native full-window quantized Sage or Q bound.",
+    "Actual first omitted layer update alone does not cover all ten omitted layers or long-term propagation.",
+    "Same offline one-of-four budget; not a future-aware online policy, safe skip rate, repeated omission or FPS result.",
+    "CPU float64 score and evidence copies are untimed diagnostics; deployment scorer cost not measured.",
+    "Reference RGB deviation lower means closer to native full maintenance, not higher human acceptability."
+  ],
+  "new_model_download_bytes": 0,
+  "media_or_tensor_transfer_bytes": 0
+}

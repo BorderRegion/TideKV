@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-15T18:25:25.081470+00:00",
+  "updated_utc": "2026-11-15T18:39:32.613381+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -122,8 +122,8 @@
       "topic": "投机信息独立增量",
       "model": "跨阶段",
       "baseline": "同信息时刻的强简单规则",
-      "result": "父残差137与旧KV关注度61均未超过强简单对照",
-      "quality": "独立信息收益尚未成立；已停止这两个具体信号",
+      "result": "父残差137、旧KV关注度61及首层直接变化64均未超过强简单对照",
+      "quality": "三个具体信号均停止；独立信息增量未成立",
       "scope": "Matrix实际残差同预算选择137未胜最佳固定规则，Waypoint29/31简单规则已匹配有限选择空间；后继消费者候选未实现。",
       "sources": [
         "Research_Best_Evidence_47.txt",
@@ -245,6 +245,19 @@
         "Matrix_Producer_Boundary_63_summary.json",
         "TideKV_Reflection_08.txt"
       ]
+    },
+    {
+      "id": "matrix_direct_change64",
+      "topic": "真实KV变化的选择价值",
+      "model": "Matrix",
+      "baseline": "同父四选一预算；当前输入/固定顺序/随机期望",
+      "result": "参考偏差相对最佳简单+28.46%；1/4组胜过该组最佳简单",
+      "quality": "完整状态与旧反事实兼容；冻结分数失败并停止",
+      "scope": "回顾性局部代理筛查，无Q/FPS结论",
+      "sources": [
+        "Matrix_Direct_Change_64_summary.json",
+        "TideKV_Reflection_09.txt"
+      ]
     }
   ],
   "sources_sha256": {
@@ -272,36 +285,26 @@
   },
   "scientific_status": "已接受版本存储、维护尾部、Matrix精确执行与有限重复强基线吞吐正收益均保留；联合原生实时/Q/应用增量及独立内部信息价值未补齐。",
   "new_experiments": {
-    "status": "completed_GPU_and_independent_native_KV_cost_audit",
-    "summary": "Matrix_Producer_Boundary_63_summary.json",
-    "reflection": "TideKV_Reflection_08.txt",
-    "protocol": "Matrix_Producer_Boundary_63_protocol.json",
-    "timed_pairs": 30,
-    "total_pairs": 58,
-    "raw_tensors_checked": 32,
-    "raw_artifacts_checked": 10,
-    "producer_clean_KV_exact": true,
-    "all_continuations_exact": true,
-    "child_query_exact": true,
-    "full_producer_increment_ms": [
-      0.06710899999999498,
-      0.06828900000000004
-    ],
-    "full_penalty_vs_wavefront_ms": [
-      0.9310490000000016,
-      1.0152010000000047
-    ],
-    "fixed_skip_saving_ms": [
-      6.116794999999996,
-      6.064675999999999
-    ],
-    "conditional_zero_score_cost_break_even": [
-      0.13210408743439864,
-      0.14151716793089256
-    ],
+    "status": "completed_independent_audit_direct_change_score_stopped",
+    "summary": "Matrix_Direct_Change_64_summary.json",
+    "analysis": "Matrix_Direct_Change_64_analysis.json",
+    "reflection": "TideKV_Reflection_09.txt",
+    "protocol": "Matrix_Direct_Change_64_protocol.json",
+    "conditions": 16,
+    "parents": 4,
+    "prefix_blocks": 180,
+    "first_child_blocks": 32,
+    "raw_artifacts_checked": 36,
+    "raw_tensors_checked": 168,
+    "complete_compatibility61": true,
+    "direct_change_mean_rgb_deviation": 0.08191284060269949,
+    "best_simple_mean_rgb_deviation": 0.06376468196846155,
+    "direct_change_vs_simple_percent": 28.461145063366168,
+    "better_groups": 1,
+    "retrospective_screen_passed": false,
     "human_Q_evaluated": false,
     "online_selector": false,
     "end_to_end_FPS_measured": false,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63"
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
   }
 }

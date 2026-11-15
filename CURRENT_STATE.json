@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T18:25:25.081470+00:00",
+  "snapshot_utc": "2026-11-15T18:39:32.613381+00:00",
   "goal_status": "active",
-  "phase": "producer_boundary63_complete_and_reflected",
+  "phase": "direct_change64_complete_and_reflected",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T18:23:15.211634+00:00",
+  "last_job_check": "2026-11-15T18:38:56.523812+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "冻结单一直接KV变化分数，并复用61反事实做严格兼容性筛查；只重生成原生前缀与首后继，不重跑长视频。当前64尚未冻结或运行。",
+  "next_action": "整合版本生命周期/维护执行主线的已验证强基线贡献与实时应用缺口；先确定最小联合确认是否值得运行。停止137/61/64三个具体信号，不自动追加层号/阈值/采样搜索。当前无GPU任务或新标签需求。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -24,7 +24,8 @@
     "matrix_signal137": "实际父细化残差同预算选择两场景未胜固定后一次，既有停止决定保持；不同的后继消费候选未实现。",
     "consumer_query59": "Actual child query exact before upper parent maintenance; full branch +0.909–1.023ms, fixed omission opportunity6.216–6.310ms in pair, no selector/Q/newFPS claim.",
     "consumer_value61": "Complete same-parent counterfactuals exact; stale-parent affinity failed frozen screen (+28.46%reference distance vsbest simple,1/4wins). NoQ/FPSclaim.",
-    "producer_boundary63": "Actual clean K/V exact; low exposed producer increment, fixed omission opportunity remains. No information/quality/FPS claim."
+    "producer_boundary63": "Actual clean K/V exact; low exposed producer increment, fixed omission opportunity remains. No information/quality/FPS claim.",
+    "direct_change64": "Exact compatibility with61, frozen actual first-layer KV output-change score failed retrospective discrimination gate; stopped. No newQ/FPS."
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -1804,6 +1805,29 @@
       "online_selector": false,
       "end_to_end_FPS_measured": false,
       "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63"
+    },
+    "direct_change64": {
+      "status": "completed_independent_audit_direct_change_score_stopped",
+      "summary": "Matrix_Direct_Change_64_summary.json",
+      "analysis": "Matrix_Direct_Change_64_analysis.json",
+      "reflection": "TideKV_Reflection_09.txt",
+      "protocol": "Matrix_Direct_Change_64_protocol.json",
+      "conditions": 16,
+      "parents": 4,
+      "prefix_blocks": 180,
+      "first_child_blocks": 32,
+      "raw_artifacts_checked": 36,
+      "raw_tensors_checked": 168,
+      "complete_compatibility61": true,
+      "direct_change_mean_rgb_deviation": 0.08191284060269949,
+      "best_simple_mean_rgb_deviation": 0.06376468196846155,
+      "direct_change_vs_simple_percent": 28.461145063366168,
+      "better_groups": 1,
+      "retrospective_screen_passed": false,
+      "human_Q_evaluated": false,
+      "online_selector": false,
+      "end_to_end_FPS_measured": false,
+      "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
     }
   },
   "review09": {
@@ -1890,7 +1914,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "completed_producer_boundary63_exactness_cost_and_reflection",
+  "last_turn_classification": "completed_direct_change64_compatibility_information_screen_and_reflection",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2381,7 +2405,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T18:25:25.081470+00:00",
+  "updated_utc": "2026-11-15T18:39:32.613381+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4082,7 +4106,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_ProducerBoundary63_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_DirectChange64_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4131,7 +4155,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "producer_boundary63_complete_and_reflected",
+  "current_phase": "direct_change64_complete_and_reflected",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4164,5 +4188,28 @@
     "online_selector": false,
     "end_to_end_FPS_measured": false,
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_producer_boundary_63"
+  },
+  "direct_change64": {
+    "status": "completed_independent_audit_direct_change_score_stopped",
+    "summary": "Matrix_Direct_Change_64_summary.json",
+    "analysis": "Matrix_Direct_Change_64_analysis.json",
+    "reflection": "TideKV_Reflection_09.txt",
+    "protocol": "Matrix_Direct_Change_64_protocol.json",
+    "conditions": 16,
+    "parents": 4,
+    "prefix_blocks": 180,
+    "first_child_blocks": 32,
+    "raw_artifacts_checked": 36,
+    "raw_tensors_checked": 168,
+    "complete_compatibility61": true,
+    "direct_change_mean_rgb_deviation": 0.08191284060269949,
+    "best_simple_mean_rgb_deviation": 0.06376468196846155,
+    "direct_change_vs_simple_percent": 28.461145063366168,
+    "better_groups": 1,
+    "retrospective_screen_passed": false,
+    "human_Q_evaluated": false,
+    "online_selector": false,
+    "end_to_end_FPS_measured": false,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_direct_change_64"
   }
 }

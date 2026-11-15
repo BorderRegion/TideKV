@@ -1,0 +1,455 @@
+{
+  "summary": {
+    "schema": "matrix_direct_change64/v1",
+    "status": "passed_independent_compatibility_and_score_audit",
+    "created_utc": "2026-11-15T18:37:41.405155+00:00",
+    "protocol_sha256": "21ad1547ef63163e5cf2e14c9d7b960ea45e9f53bb946151a1ff04ea7af1bb7e",
+    "auditor_sha256": "cead8e2ef272e1e83a0b652373e7020f91c64ad91b4bbcbaadeffa8c4910ad58",
+    "conditions": 16,
+    "parents": 4,
+    "prefix_blocks": 180,
+    "first_child_blocks": 32,
+    "native_parent_clean_references": 4,
+    "raw_artifacts_checked": 36,
+    "raw_tensors_checked": 168,
+    "complete_fork_and_first_child_match61": true,
+    "samples_equal_across_maintenance_arms": true,
+    "numpy_torch_score_match": true,
+    "retrospective_screen_passed": false,
+    "groups": [
+      {
+        "scene": "ancient-egypt",
+        "anchor": 32,
+        "loss": {
+          "direct_change": 0.10531695217395923,
+          "old_affinity": 0.10531695217395923,
+          "input_delta": 0.08961729392432694,
+          "input_rms": 0.0946485159864733,
+          "fixed_first": 0.08961729392432694,
+          "oracle": 0.08961729392432694,
+          "random_expectation": 0.10167939012813783
+        },
+        "selected_source": {
+          "direct_change": 45,
+          "old_affinity": 45,
+          "input_delta": 33,
+          "input_rms": 41,
+          "fixed_first": 33,
+          "oracle": 33
+        },
+        "direct_change_beats_best_simple": false
+      },
+      {
+        "scene": "ancient-egypt",
+        "anchor": 56,
+        "loss": {
+          "direct_change": 0.11279481816020859,
+          "old_affinity": 0.11279481816020859,
+          "input_delta": 0.0769293931371014,
+          "input_rms": 0.11279481816020859,
+          "fixed_first": 0.0769293931371014,
+          "oracle": 0.06406465080475153,
+          "random_expectation": 0.08890048054962019
+        },
+        "selected_source": {
+          "direct_change": 69,
+          "old_affinity": 69,
+          "input_delta": 57,
+          "input_rms": 69,
+          "fixed_first": 57,
+          "oracle": 61
+        },
+        "direct_change_beats_best_simple": false
+      },
+      {
+        "scene": "racing",
+        "anchor": 32,
+        "loss": {
+          "direct_change": 0.06274604686654875,
+          "old_affinity": 0.06274604686654875,
+          "input_delta": 0.03550790810013568,
+          "input_rms": 0.074164467629448,
+          "fixed_first": 0.03550790810013568,
+          "oracle": 0.03550790810013568,
+          "random_expectation": 0.05690614395264263
+        },
+        "selected_source": {
+          "direct_change": 41,
+          "old_affinity": 41,
+          "input_delta": 33,
+          "input_rms": 45,
+          "fixed_first": 33,
+          "oracle": 33
+        },
+        "direct_change_beats_best_simple": false
+      },
+      {
+        "scene": "racing",
+        "anchor": 56,
+        "loss": {
+          "direct_change": 0.046793545210081416,
+          "old_affinity": 0.046793545210081416,
+          "input_delta": 0.05300413271228217,
+          "input_rms": 0.05300413271228217,
+          "fixed_first": 0.05300413271228217,
+          "oracle": 0.041218831210319586,
+          "random_expectation": 0.04802999066303639
+        },
+        "selected_source": {
+          "direct_change": 61,
+          "old_affinity": 61,
+          "input_delta": 57,
+          "input_rms": 57,
+          "fixed_first": 57,
+          "oracle": 69
+        },
+        "direct_change_beats_best_simple": true
+      }
+    ],
+    "matched_budget_mean_rgb_deviation": {
+      "direct_change": 0.08191284060269949,
+      "old_affinity": 0.08191284060269949,
+      "input_delta": 0.06376468196846155,
+      "input_rms": 0.08365298362210302,
+      "fixed_first": 0.06376468196846155,
+      "oracle": 0.057602171009883435,
+      "random_expectation": 0.07387900132335926
+    },
+    "strongest_simple": "input_delta",
+    "direct_change_better_groups": 1,
+    "direct_change_vs_best_simple_percent": 28.461145063366168,
+    "decision": "Stop this sampled direct-change score on these outcomes; no threshold/grid followup.",
+    "limitations": [
+      "61 outcomes were already inspected: retrospective mechanism screening, not held-out validation.",
+      "Sampled ordinary-softmax history only: sink/self excluded; not native full-window quantized Sage or Q bound.",
+      "Actual first omitted layer update alone does not cover all ten omitted layers or long-term propagation.",
+      "Same offline one-of-four budget; not a future-aware online policy, safe skip rate, repeated omission or FPS result.",
+      "CPU float64 score and evidence copies are untimed diagnostics; deployment scorer cost not measured.",
+      "Reference RGB deviation lower means closer to native full maintenance, not higher human acceptability."
+    ],
+    "new_model_download_bytes": 0,
+    "media_or_tensor_transfer_bytes": 0
+  },
+  "conditions": [
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "source": 33,
+      "source_shift": 0,
+      "direct_change": {
+        "score": 0.5778399087798318,
+        "value_term_rms": 0.5712046597305624,
+        "key_term_rms": 0.14369489126957877,
+        "old_output_rms": 0.7360044247913384,
+        "new_output_rms": 0.7187185383997299
+      },
+      "features": {
+        "input_delta": 0.17713795602321625,
+        "input_rms": 0.5019440054893494,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5948255062103271,
+      "rgb_rmse": 0.08961729392432694
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "source": 37,
+      "source_shift": 4,
+      "direct_change": {
+        "score": 0.4939863987128059,
+        "value_term_rms": 0.48731616682769563,
+        "key_term_rms": 0.12545426756880854,
+        "old_output_rms": 0.7036100583026168,
+        "new_output_rms": 0.6895835869253557
+      },
+      "features": {
+        "input_delta": 0.22321516275405884,
+        "input_rms": 0.5021498799324036,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5000122785568237,
+      "rgb_rmse": 0.11713479842779186
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "source": 41,
+      "source_shift": 8,
+      "direct_change": {
+        "score": 0.4778981088554007,
+        "value_term_rms": 0.46609208424261195,
+        "key_term_rms": 0.12495926137115633,
+        "old_output_rms": 0.6797806168125891,
+        "new_output_rms": 0.6697966994574391
+      },
+      "features": {
+        "input_delta": 0.2671188414096832,
+        "input_rms": 0.49388906359672546,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.48860058188438416,
+      "rgb_rmse": 0.0946485159864733
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 32,
+      "source": 45,
+      "source_shift": 12,
+      "direct_change": {
+        "score": 0.4762851914154086,
+        "value_term_rms": 0.46854630260306246,
+        "key_term_rms": 0.13431463783262912,
+        "old_output_rms": 0.6703613200925406,
+        "new_output_rms": 0.6652731536183795
+      },
+      "features": {
+        "input_delta": 0.24071304500102997,
+        "input_rms": 0.49703338742256165,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.48653942346572876,
+      "rgb_rmse": 0.10531695217395923
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "source": 57,
+      "source_shift": 0,
+      "direct_change": {
+        "score": 0.5999773001756075,
+        "value_term_rms": 0.6156525991338611,
+        "key_term_rms": 0.1665505873827676,
+        "old_output_rms": 0.7747909391820098,
+        "new_output_rms": 0.7509695110585389
+      },
+      "features": {
+        "input_delta": 0.18953001499176025,
+        "input_rms": 0.4922521710395813,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5968966484069824,
+      "rgb_rmse": 0.0769293931371014
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "source": 61,
+      "source_shift": 4,
+      "direct_change": {
+        "score": 0.5334776685711041,
+        "value_term_rms": 0.5252719236540799,
+        "key_term_rms": 0.1441993493019809,
+        "old_output_rms": 0.7114246242136837,
+        "new_output_rms": 0.6911957785483807
+      },
+      "features": {
+        "input_delta": 0.2802795469760895,
+        "input_rms": 0.48841673135757446,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5297979116439819,
+      "rgb_rmse": 0.06406465080475153
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "source": 65,
+      "source_shift": 8,
+      "direct_change": {
+        "score": 0.5260552312815491,
+        "value_term_rms": 0.5156458741122708,
+        "key_term_rms": 0.14619285254110123,
+        "old_output_rms": 0.7059801827710847,
+        "new_output_rms": 0.6864851680219033
+      },
+      "features": {
+        "input_delta": 0.27551165223121643,
+        "input_rms": 0.4724195897579193,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5170137882232666,
+      "rgb_rmse": 0.10181306009641926
+    },
+    {
+      "scene": "ancient-egypt",
+      "anchor": 56,
+      "source": 69,
+      "source_shift": 12,
+      "direct_change": {
+        "score": 0.4828638164741359,
+        "value_term_rms": 0.4749717054922319,
+        "key_term_rms": 0.12910914358164072,
+        "old_output_rms": 0.6759050463408623,
+        "new_output_rms": 0.669316005170044
+      },
+      "features": {
+        "input_delta": 0.32549262046813965,
+        "input_rms": 0.46754688024520874,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.46558326482772827,
+      "rgb_rmse": 0.11279481816020859
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "source": 33,
+      "source_shift": 0,
+      "direct_change": {
+        "score": 0.4443012958598917,
+        "value_term_rms": 0.46287418632137,
+        "key_term_rms": 0.13454212372864943,
+        "old_output_rms": 0.6105510652718067,
+        "new_output_rms": 0.5895948272411093
+      },
+      "features": {
+        "input_delta": 0.13275490701198578,
+        "input_rms": 0.1979599893093109,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5416650772094727,
+      "rgb_rmse": 0.03550790810013568
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "source": 37,
+      "source_shift": 4,
+      "direct_change": {
+        "score": 0.37915545341733514,
+        "value_term_rms": 0.38820353113934575,
+        "key_term_rms": 0.10183213265003287,
+        "old_output_rms": 0.562670605073801,
+        "new_output_rms": 0.5526805167920933
+      },
+      "features": {
+        "input_delta": 0.16881954669952393,
+        "input_rms": 0.19539237022399902,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.46058520674705505,
+      "rgb_rmse": 0.05520615321443809
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "source": 41,
+      "source_shift": 8,
+      "direct_change": {
+        "score": 0.35544214760925247,
+        "value_term_rms": 0.36292498730628187,
+        "key_term_rms": 0.0940323017739881,
+        "old_output_rms": 0.5372832864829475,
+        "new_output_rms": 0.5281729957552292
+      },
+      "features": {
+        "input_delta": 0.20600606501102448,
+        "input_rms": 0.20310978591442108,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.4347778260707855,
+      "rgb_rmse": 0.06274604686654875
+    },
+    {
+      "scene": "racing",
+      "anchor": 32,
+      "source": 45,
+      "source_shift": 12,
+      "direct_change": {
+        "score": 0.3693040278325922,
+        "value_term_rms": 0.3779825678922188,
+        "key_term_rms": 0.09858273320061628,
+        "old_output_rms": 0.5454672588773747,
+        "new_output_rms": 0.5352784087285862
+      },
+      "features": {
+        "input_delta": 0.20758181810379028,
+        "input_rms": 0.18841740489006042,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.4515802264213562,
+      "rgb_rmse": 0.074164467629448
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "source": 57,
+      "source_shift": 0,
+      "direct_change": {
+        "score": 0.43637522913907945,
+        "value_term_rms": 0.42263150267732535,
+        "key_term_rms": 0.11001595002328694,
+        "old_output_rms": 0.6163564589090101,
+        "new_output_rms": 0.5664253435216722
+      },
+      "features": {
+        "input_delta": 0.14492526650428772,
+        "input_rms": 0.182892844080925,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.5603046417236328,
+      "rgb_rmse": 0.05300413271228217
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "source": 61,
+      "source_shift": 4,
+      "direct_change": {
+        "score": 0.3668795678592477,
+        "value_term_rms": 0.3392421753961463,
+        "key_term_rms": 0.10406275042787835,
+        "old_output_rms": 0.5462544276255381,
+        "new_output_rms": 0.506284315851028
+      },
+      "features": {
+        "input_delta": 0.20591117441654205,
+        "input_rms": 0.1876857578754425,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.4617852568626404,
+      "rgb_rmse": 0.046793545210081416
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "source": 65,
+      "source_shift": 8,
+      "direct_change": {
+        "score": 0.36979769098707743,
+        "value_term_rms": 0.34624228635660176,
+        "key_term_rms": 0.10102047664853904,
+        "old_output_rms": 0.5387011643469546,
+        "new_output_rms": 0.49869132669601884
+      },
+      "features": {
+        "input_delta": 0.21797454357147217,
+        "input_rms": 0.18650422990322113,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.46590667963027954,
+      "rgb_rmse": 0.05110345351946238
+    },
+    {
+      "scene": "racing",
+      "anchor": 56,
+      "source": 69,
+      "source_shift": 12,
+      "direct_change": {
+        "score": 0.3791527198641663,
+        "value_term_rms": 0.3572633886520725,
+        "key_term_rms": 0.10083125478899907,
+        "old_output_rms": 0.5482233428998814,
+        "new_output_rms": 0.5041955445653141
+      },
+      "features": {
+        "input_delta": 0.23188377916812897,
+        "input_rms": 0.21194779872894287,
+        "parent_only_constant": 0.0
+      },
+      "old_affinity": 0.47567591071128845,
+      "rgb_rmse": 0.041218831210319586
+    }
+  ]
+}
