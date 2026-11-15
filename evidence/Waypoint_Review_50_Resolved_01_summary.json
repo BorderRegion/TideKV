@@ -1,0 +1,106 @@
+{
+  "schema": "waypoint_review50_resolved/v1",
+  "status": "resolved_all_four_unacceptable",
+  "resolved_utc": "2026-11-15T13:21:40.036126+00:00",
+  "source_kind": "user_export",
+  "source_records": [
+    {
+      "path": "Waypoint_Review_50_User_Export_01.json",
+      "sha256": "a03ad472a2cacc16b0697023b1cdd7fe12b99362280fb9d08b9e5921dc54c52f"
+    }
+  ],
+  "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
+  "mapping_source": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Freshness_Review_50_private_mapping.json",
+  "mapping_sha256": "4110c4cd20477edc046ea49e51d846b973f48ea17127b23c2ed4364f1ef4d0bb",
+  "source_audit_sha256": "44828db78832cf7aa2c02276e325f6a5ccdf7eaebe55a608551818e632c975b2",
+  "weights": {
+    "visual": 1,
+    "temporal": 1,
+    "response": 1
+  },
+  "scores_recomputed": true,
+  "rows": [
+    {
+      "case": "case01",
+      "side": "A",
+      "episode": 466,
+      "policy": "rob",
+      "scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "Q_recomputed": 0.75,
+      "accept": "no",
+      "notes": "",
+      "preference": ""
+    },
+    {
+      "case": "case01",
+      "side": "B",
+      "episode": 466,
+      "policy": "ordinary",
+      "scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "Q_recomputed": 0.75,
+      "accept": "no",
+      "notes": "",
+      "preference": ""
+    },
+    {
+      "case": "case02",
+      "side": "A",
+      "episode": 467,
+      "policy": "ordinary",
+      "scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "Q_recomputed": 0.75,
+      "accept": "no",
+      "notes": "",
+      "preference": ""
+    },
+    {
+      "case": "case02",
+      "side": "B",
+      "episode": 467,
+      "policy": "rob",
+      "scores": {
+        "visual": 2,
+        "temporal": 5,
+        "response": 5
+      },
+      "Q_recomputed": 0.75,
+      "accept": "no",
+      "notes": "",
+      "preference": ""
+    }
+  ],
+  "acceptance": {
+    "ordinary": {
+      "yes": 0,
+      "borderline": 0,
+      "no": 2
+    },
+    "rob": {
+      "yes": 0,
+      "borderline": 0,
+      "no": 2
+    }
+  },
+  "numeric_Q_does_not_override_explicit_rejection": true,
+  "quality_cause": "Not isolated; both policies rejected on visual adequacy. Blank user notes preserved.",
+  "performance_scope": "49 measured mean carrying-frame latency reduction remains 2.2035/2.1988ms on outputs rejected in review50; not acceptable-quality application gain.",
+  "repeat52": {
+    "status": "cancelled_before_launch_quality_rejected",
+    "launched": false,
+    "prepared_sources_preserved": true
+  },
+  "review32_labels_not_reused": true,
+  "full_goal_complete": false
+}

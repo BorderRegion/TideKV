@@ -1,0 +1,124 @@
+{
+  "status": "completed_quality53_CPU_audit",
+  "protocol_sha256": "3c1df9a70b837ce43d6d29d7e7a103088478b4e23419a8aada7e5a197eae77ed",
+  "raw_RGB_frames_hashchecked": 3600,
+  "runs": [
+    {
+      "ordinal": 0,
+      "episode": 466,
+      "mode": "three",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run0_episode466_three_frames.pt",
+        "bytes": 1415647728,
+        "sha256": "fdbf25bc681ed2278548c6967e6299a4db3416bbc90d2dec3889088c8005a33a"
+      },
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "new_graphs": 0,
+      "comparison49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    },
+    {
+      "ordinal": 1,
+      "episode": 466,
+      "mode": "four",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run1_episode466_four_frames.pt",
+        "bytes": 1415647497,
+        "sha256": "7c040d0be418a569e39f692859b0f446b005ac1a71cbee7212e28792fbb5bef3"
+      },
+      "effective_sigmas": [
+        1.0,
+        0.8984375,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "new_graphs": 0,
+      "comparison49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    },
+    {
+      "ordinal": 2,
+      "episode": 467,
+      "mode": "four",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run2_episode467_four_frames.pt",
+        "bytes": 1415647497,
+        "sha256": "80752ec11e23a0c8d5bb507198ed32bf9a6e1d953459a4fbc7b20683beab28a8"
+      },
+      "effective_sigmas": [
+        1.0,
+        0.8984375,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "new_graphs": 0,
+      "comparison49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    },
+    {
+      "ordinal": 3,
+      "episode": 467,
+      "mode": "three",
+      "raw_frames": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run3_episode467_three_frames.pt",
+        "bytes": 1415647728,
+        "sha256": "92644f05e1dc8edefff8b0fbb52ad82854a5a7649827df7fc2ed3e27c015a870"
+      },
+      "effective_sigmas": [
+        1.0,
+        0.75,
+        0.30078125,
+        0.0
+      ],
+      "new_graphs": 0,
+      "comparison49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "episode": 466,
+      "paired_input_noise_blocks": 375,
+      "identical_initial_state": true,
+      "RGB_three_vs_four_equal_blocks": 0,
+      "three_vs_original49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    },
+    {
+      "episode": 467,
+      "paired_input_noise_blocks": 375,
+      "identical_initial_state": true,
+      "RGB_three_vs_four_equal_blocks": 0,
+      "three_vs_original49": {
+        "rgb_equal": 0,
+        "rng_equal": 375,
+        "total": 375
+      }
+    }
+  ],
+  "human_quality_pending": true,
+  "live_performance_trial": false,
+  "scope": "Within-process three versus four steps only; no human quality inferred from output differences; no deadline or throughput claim."
+}

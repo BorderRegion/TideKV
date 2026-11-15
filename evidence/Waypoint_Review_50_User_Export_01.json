@@ -1,0 +1,52 @@
+{
+  "schema": "waypoint_freshness_review_50/v1",
+  "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
+  "exported_at": "2026-11-15T13:14:39.957Z",
+  "weights": {
+    "visual": 1,
+    "temporal": 1,
+    "response": 1
+  },
+  "weights_valid": true,
+  "q_formula": "sum(w*(score-1)/4)/sum(w); missing or unjudgeable gives null",
+  "cases": [
+    {
+      "id": "case01",
+      "answers": {
+        "preference": "",
+        "notes": "",
+        "A_visual": "2",
+        "A_temporal": "5",
+        "A_response": "5",
+        "A_accept": "no",
+        "B_visual": "2",
+        "B_temporal": "5",
+        "B_response": "5",
+        "B_accept": "no"
+      },
+      "derived_Q": {
+        "A": 0.75,
+        "B": 0.75
+      }
+    },
+    {
+      "id": "case02",
+      "answers": {
+        "preference": "",
+        "notes": "",
+        "A_visual": "2",
+        "A_temporal": "5",
+        "A_response": "5",
+        "A_accept": "no",
+        "B_visual": "2",
+        "B_temporal": "5",
+        "B_response": "5",
+        "B_accept": "no"
+      },
+      "derived_Q": {
+        "A": 0.75,
+        "B": 0.75
+      }
+    }
+  ]
+}

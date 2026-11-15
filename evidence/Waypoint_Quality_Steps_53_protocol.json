@@ -1,0 +1,230 @@
+{
+  "schema": "waypoint_quality_steps53/v1",
+  "status": "frozen_before_GPU",
+  "created_utc": "2026-11-15T13:23:41.946669+00:00",
+  "question": "Does restoring the original four-step Euler schedule improve the rejected FP8 ordinary output when controls, initial state, noise, history and complete P8 maintenance are fixed?",
+  "source_feedback": "Waypoint_Review_50_Resolved_01_summary.json",
+  "sources": {
+    "waypoint_freshness_calendar_49.py": "11840b14d038dd2a842fadc019430710a2b6a36e148f36cce763f65ef36a9cd9",
+    "probe_waypoint_freshness_calendar_49.py": "8225f6ccc21cbecdb7292509cc9daccc9d6e51c3dac232e9a1f1bf491e65162f",
+    "analyze_waypoint_freshness_calendar_49.py": "fdea576463d0e26265a9831c2f9080067ed5ddee399175c625f9bb7adbadb313",
+    "check_waypoint_freshness_calendar_49.py": "7b8c3ab2053f2aac18fc86c112ade03f62fd57f8172be956a051d3b765c1ba1c",
+    "preflight_waypoint_freshness_calendar_49.py": "94ef3b28c5023db6b6e447ef8cebb313633a08034cee363fe3f452572e930028",
+    "launch_waypoint_freshness_calendar_49.py": "1fe9a2e6115afd7ac29406f10126c6bac948c322dcc7e7fadee982777fbb9224",
+    "Waypoint_Freshness_Calendar_49_protocol.json": "7bf2a6e2cf9849f73f23ab1ba982e2abd1083099f37b57f6d689851eacd2bf41",
+    "Waypoint_Freshness_Calendar_49_CPU_audit.json": "21b3f77e13f9470afa259e8e4dab0218a3d266ac1edc3de1a85d5f265886d353",
+    "check_waypoint_ordinary_calendar_46.py": "820731139a11af7f287c906c860ec38513dc29eec2beeda35190357fe7c62898",
+    "check_waypoint_calendar_accounting_46.py": "3a58c7fe47830640c02b98665924d271e1feeffc68c0a88e6f07310954eced7e",
+    "probe_waypoint_ordinary_calendar_46.py": "9fcee666067cf8e73f07ab81f7805218eb72ce5b758cbf9be7189a2f3214ce50",
+    "analyze_waypoint_ordinary_calendar_46.py": "346d65240c406904b19275031df6c6fbbb95fb8dbf438596bbf7adbafc2845e5",
+    "preflight_waypoint_ordinary_calendar_46.py": "ffc4d36c1a67d3715de2e8616229aa25d0a32d7ff59de98e215471f3a68c506d",
+    "launch_waypoint_ordinary_calendar_46.py": "ad1f45568caeaaac300d070aa32bc9e6ab16ba56ac010750365db975f4f0c8c4",
+    "Waypoint_Ordinary_Calendar_46_protocol.json": "a4cdb05f846b82ab18e9b73dabaec37a1288613193b110ce6dff531a465de755",
+    "Waypoint_Ordinary_Calendar_46_CPU_audit.json": "fa968c0779b9276521a9f26cc5ae615f31f23897f088cd529d370de5c8cf3373",
+    "waypoint_ordinary_calendar_45.py": "af7537ae0a1a2443e0d5acc1d4e990e1e4157f8e1275ec5b9bd547a366ff2dde",
+    "check_waypoint_ordinary_calendar_45.py": "82c7c3489a25423f126fe7b72ab4750e360386e89d1fefc3deacbab625211f09",
+    "check_waypoint_calendar_accounting_45.py": "cede51afa6f53a597ebf9e92a986a11bd52d7a28b8eda4706d3c785b8e25a8d4",
+    "probe_waypoint_ordinary_calendar_45.py": "557d560f77ddfea9d9009a057d2562fc03049c5bde278a505aa506cd6c0ffff7",
+    "analyze_waypoint_ordinary_calendar_45.py": "667952762b8829a78b9708462842c028a028e41d91ab078e83b45aaf0ad774e2",
+    "preflight_waypoint_ordinary_calendar_45.py": "66cbf1a8ddef3ddf6e6b8b7bc057cf08348c2a012d09d62ea3bb1f5a39b8861c",
+    "launch_waypoint_ordinary_calendar_45.py": "17424b6a03240010dbbdca8576d3759509f7c37bdffda2cda279c5c78a423134",
+    "Waypoint_Ordinary_Calendar_45_protocol.json": "464119fd141e251882672fcf56fcee9e2be2e756ca2c2d7746bc6dd8323741e7",
+    "Waypoint_Ordinary_Calendar_45_CPU_audit.json": "d9ae51435e8e48d76d1173c26f1075ca9016013b4d358ecabf7fa90f41adae53",
+    "probe_waypoint_compact_history_43.py": "094e3b43b678889fc93e4653e3df1754b994ea5ecab713a1bb691c9a3e7db1fa",
+    "analyze_waypoint_compact_history_43.py": "d2aefc7ee02c61e9a9f710fe30dd0cd0663c673e8f3c6eab5664e91bf1817430",
+    "check_waypoint_compact_history_43.py": "437b993a6b635926046c433288b3a30d79936b6f32def2296602abfbd954293a",
+    "Waypoint_Compact_History_43_protocol.json": "4bd988b801428e4f5f0e72fd3fe5e18a7cc60ea3d0fb1792bf0cd467918e68a1",
+    "waypoint_euler_subset_23.py": "f01e825dbdd9e8bf052a75e4e6030711c3aeafd55dfa39c6d3d28ebfa5fd0fdb",
+    "audit_waypoint_euler_23.py": "22310e24f36a3c71481210447930b1ca767898b4332dfff13efcd0a44bed6b40",
+    "Waypoint_Euler_23_CPU_audit.json": "b69ca0d12c320ab60e82e36f339783225b269ec4d311694ab24b49de47ee630c",
+    "analyze_waypoint_compact_headroom_43.py": "e76aedf1bff27e4b23fd581bdc0bdf220052ed976cde801056f4f84d8e4feeae",
+    "waypoint_compact_history_41.py": "3af28e91fbbd578dfc8e56930e7a82ba982bb26e5326bcb67d20d4d4313bb9d4",
+    "Waypoint_Compact_GPU_42_summary.json": "bbe3befadc066ba907dcf9980b610d0deb57cfb764c1fedc9134419753a31056",
+    "audit_waypoint_extended_history_38.py": "d55677b84a347ff5e5faa4eb4a46ae6b49a15a028eca1b3eea2904052a6cf431",
+    "Waypoint_Extended_History_38_CPU_audit.json": "7865e719bce86c3005163d8f08d783ccb988e7711f90989dc61ebe721e67044e",
+    "launch_waypoint_compact_history_43.py": "9f330720c68300632fcbca89faf8d4a3529787bc2410a14b17265086268170c8",
+    "preflight_waypoint_compact_history_43.py": "dbbad1dc9719b71b6e1de8eb0471b666758481cd97cf9964167a2bb1bc991bc4",
+    "probe_waypoint_consumer_deferral_19.py": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70",
+    "waypoint_process_inputs_10.py": "0a10414cd9a73b042de3bae3e27755ec51a3bb57d3bbe35c885c92f22b756532",
+    "waypoint_timed_inputs_08.py": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385",
+    "Waypoint_Next_08_protocol.json": "b90c1794d76b5e430bad24c5815cec0163b039f1c46351c49e56355c683b0f1b",
+    "waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+    "waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+    "probe_waypoint_confirmation_08.py": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f",
+    "probe_waypoint_masked_live_04.py": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27",
+    "probe_waypoint_official_g0_01.py": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e",
+    "waypoint_timed_inputs_02.py": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb",
+    "analyze_lingbot_continuous_playout_01.py": "101b280fefde158717e4d2a276ddd17b81d2de642f636025c7af29abc8bbcba7",
+    "analyze_lingbot_continuous_control_01.py": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8",
+    "lingbot_continuous_control_01.py": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03",
+    "probe_waypoint_liveness_48.py": "2701ee13034b0857f59e8035ceaaa3e5beec50d023a0d80c83d1894ee18c8e30",
+    "check_waypoint_liveness_48.py": "10a772cb8c6f0ec0052d6543a7633c00e7319172bb4c980a89945118fef80840",
+    "waypoint_liveness_pool_48.py": "ea792cdbe0aa825b425b76f3ce18b8ed6cc9f0ef83ef0d1e7c69c48d14c1f2ad",
+    "preflight_waypoint_liveness_48.py": "741b7a1d2ae691f8808ec3edbf587d23a28a037f20910491dbc716b46fff6480",
+    "launch_waypoint_liveness_48.py": "307268ca5be8a837dd117365830ca91f24c90e4734ac3859c71328f735fa4cf1",
+    "Waypoint_Liveness_48_protocol.json": "6beafdb4d819343eaf2e5124b5728e09e59cf3dc3a1b31b99c002e539fecb116",
+    "Waypoint_Liveness_48_CPU_audit.json": "885f53a1163a0834779697c90fc677cb3eca32cb7d78d1f14274939a9575811f",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "check_waypoint_progressive_pool_20.py": "9d62753086cfb502835e64907982f0188441c0943f9924aca92f40a0281aa494",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "waypoint_complete_p8_32.py": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "check_waypoint_complete_p8_32.py": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c",
+    "probe_waypoint_segmented_fp8_47_r1.py": "edc06efeddc118e06e3e4acd8a548a253582ab44024267a1d0c7b653a70bb068",
+    "check_waypoint_segmented_fp8_47.py": "71862c9dad68f2de94468cd1db6990fe08006b0acfd025e874fb221679ee6b69",
+    "preflight_waypoint_segmented_fp8_47_r1.py": "7858ced3669e457ae475b45720f407746385a8d5078d582cdec16df037a4cd3a",
+    "launch_waypoint_segmented_fp8_47_r1.py": "5dee20a303e62a788f909d5223f43ac26620b396b4960ff5e3dcbba2a35e171b",
+    "Waypoint_Segmented_FP8_47_r1_protocol.json": "0fa1c334584744ce96a3ffae28bb8f11819ad98c0b3b11087e696e9615f5964d",
+    "Waypoint_Segmented_FP8_47_CPU_audit.json": "938591119163e2b6b94afa11b31445f0477267521ce89b3f0b128ae141aeb23c",
+    "probe_waypoint_segmented_fp8_47.py": "f50415ca5c6b75770186c58790b4d29807b053b4519beca6de975eced05cb00f",
+    "preflight_waypoint_segmented_fp8_47.py": "6233d5eaefc174d3462f9617f89204434c29376c58e5da627c43d4222a202c20",
+    "launch_waypoint_segmented_fp8_47.py": "406d814ecb8eabc0d3f54c3e117da41232f5d71757688f5a2a41e0549ddb678b",
+    "Waypoint_Segmented_FP8_47_protocol.json": "a82c29de5e00e0fbea8fa50645ea897b6db3de266460a3d5c3d962e3280c53d3",
+    "analyze_waypoint_segmented_fp8_47_r1.py": "17fc1ca29587ba9507e135e2af4fa4ac46454a52137ab9f334e6ad6d2c115657",
+    "Waypoint_Freshness_Calendar_49_preparation.json": "706b5ae4f79825da992b0e6b03b59d0b378fa9e15c687d290183a24575de71a9",
+    "probe_waypoint_quality_steps_53.py": "28e62cd0ba60c05c4008d22ecf0b1ff1b98ffb82e510031d6bf6605efc9bd9bc",
+    "Waypoint_Review_50_Resolved_01_summary.json": "a7007a0086a17b739c2a96562a469dd7624e7d6a27d5c2d4db1b5c2faed4c27c"
+  },
+  "external_sources": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/run0.json",
+      "bytes": 1236654,
+      "sha256": "03c5dbc147a349d2530defce10ae459e4c5825219e8d2efc46ed9d536b647e0e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/run0.json",
+      "bytes": 1084128,
+      "sha256": "c3f9eeba285cb7b18790c5ab4594fc6ac8a6b3d958e8e74c0aa973abf9724475"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode466_prefix_state.pt",
+      "bytes": 1079755051,
+      "sha256": "ae7414fff13cfe1139b6c4b6c81c5ec40b2b10a89a94f75fc802f002eee98dd7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/run3.json",
+      "bytes": 1236542,
+      "sha256": "a6fb7c16c3ffbd0ddb2b66d457152b94e30d6df802a17f1fdcf0465e5d694816"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/run1.json",
+      "bytes": 1084004,
+      "sha256": "5c42f2dacb013477952b8a67d929e84f1fa26f059e5932c1d0fb8fa7591ba1e9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode467_prefix_state.pt",
+      "bytes": 1079755051,
+      "sha256": "dee5ad55c536d27200905016d5cfdbf74fe09bbbacfa6f9b6c897266c1c1c2ee"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/resolved_config.json",
+      "bytes": 1263,
+      "sha256": "3fe4da26532b77e3c93aa636d4aca6f6c70a5e2ff8404bcba38c5aad7463481c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/runtime.json",
+      "bytes": 2221,
+      "sha256": "1b84966480d355b037dad5b0601bcf38be9f86e4789065be41acc9a7748fdeb1"
+    }
+  ],
+  "episodes": {
+    "466": {
+      "ordinary49": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/run0.json",
+        "bytes": 1236654,
+        "sha256": "03c5dbc147a349d2530defce10ae459e4c5825219e8d2efc46ed9d536b647e0e"
+      },
+      "source43": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/run0.json",
+        "bytes": 1084128,
+        "sha256": "c3f9eeba285cb7b18790c5ab4594fc6ac8a6b3d958e8e74c0aa973abf9724475"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode466_prefix_state.pt",
+        "bytes": 1079755051,
+        "sha256": "ae7414fff13cfe1139b6c4b6c81c5ec40b2b10a89a94f75fc802f002eee98dd7"
+      }
+    },
+    "467": {
+      "ordinary49": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_freshness_calendar_49/run3.json",
+        "bytes": 1236542,
+        "sha256": "a6fb7c16c3ffbd0ddb2b66d457152b94e30d6df802a17f1fdcf0465e5d694816"
+      },
+      "source43": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/run1.json",
+        "bytes": 1084004,
+        "sha256": "5c42f2dacb013477952b8a67d929e84f1fa26f059e5932c1d0fb8fa7591ba1e9"
+      },
+      "prefix_state": {
+        "path": "/home/ws/work/kv_video_exp/runs/waypoint_compact_history_43/episode467_prefix_state.pt",
+        "bytes": 1079755051,
+        "sha256": "dee5ad55c536d27200905016d5cfdbf74fe09bbbacfa6f9b6c897266c1c1c2ee"
+      }
+    }
+  },
+  "order": [
+    [
+      466,
+      "three"
+    ],
+    [
+      466,
+      "four"
+    ],
+    [
+      467,
+      "four"
+    ],
+    [
+      467,
+      "three"
+    ]
+  ],
+  "frames": [
+    137,
+    511
+  ],
+  "capture_frames": [
+    271,
+    495
+  ],
+  "only_intervention": "Effective Euler integration schedule three [1,.75,.30078125,0] versus original four [1,.8984375,.75,.30078125,0]. Cached model conditioning stays original in both.",
+  "fixed": {
+    "quantization": "FP8 W8A8; BF16 KV",
+    "resolution": [
+      1024,
+      512
+    ],
+    "history": "global_window256, pinned dilation8, all32 reachable global buckets; local16",
+    "prefix": "Existing43 four-step fully-maintained state after136",
+    "maintenance": "ordinary complete P8,184 six-layer-group equivalents per375block trajectory",
+    "noise": "Full initial RNG restored before each arm; record and compare every noise tensor hash",
+    "inputs": "Actual recorded ordinary49 controls replayed per frame, identical between paired arms; no action prediction",
+    "ts_mult": 1,
+    "model_fps": 60
+  },
+  "scope": "Offline quality diagnosis only. Videos use native60 model-time. No live input-age, deadline or wallFPS result; no new ROB arm or52 replication.",
+  "endpoints": [
+    "Explicit paired human acceptability and visual/temporal/response ratings if supplied",
+    "375 per-block input/noise identities per pair",
+    "Capture900RGB frames per side, matching the previous review window in frame indices",
+    "Cross-process three-step RGB match to49 reported but not required to define human quality"
+  ],
+  "decision": {
+    "if_four_better": "Step reduction contributes at this fixed FP8/history/prefix/input workpoint; evaluate whether a quality-qualified configuration has realtime headroom before new ROB timing.",
+    "if_both_rejected": "Do not retune schedules or run a grid; reflect on common precision/history/input conditions and alternative workpoint feasibility before another experiment.",
+    "if_both_accepted": "Report within-batch result; investigate replay/previous display and run-context differences before transferring prior49 performance claims.",
+    "no_automatic_followup": true
+  },
+  "resources": {
+    "expected_raw_bytes_approx": 5700000000,
+    "new_model_download_bytes": 0,
+    "raw_tensor_transfer_bytes": 0,
+    "heavy_compute_and_storage": "5080",
+    "necessary_media_transfer": "One review package toac6 byIPv6 after successful CPU raw audit; do not copy local"
+  },
+  "total_generated_blocks": 1522,
+  "pairing_checks_required": true
+}

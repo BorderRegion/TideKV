@@ -1,0 +1,78 @@
+{
+  "status": "existing_configuration_comparison_complete",
+  "source_sha256": {
+    "Waypoint_Complete_P8_32_protocol.json": "bc5aec42b2454aeb1c3e8c128071c7af4d8d69585f521b2b1f8217d16fae4f63",
+    "probe_waypoint_complete_p8_32.py": "feb888cf922f1b4f62a9b33af5abc62029ea5981231cd0884d9cf59478270cf3",
+    "Waypoint_Freshness_Calendar_49_protocol.json": "7bf2a6e2cf9849f73f23ab1ba982e2abd1083099f37b57f6d689851eacd2bf41",
+    "probe_waypoint_freshness_calendar_49.py": "8225f6ccc21cbecdb7292509cc9daccc9d6e51c3dac232e9a1f1bf491e65162f",
+    "waypoint_compact_history_41.py": "3af28e91fbbd578dfc8e56930e7a82ba982bb26e5326bcb67d20d4d4313bb9d4",
+    "Waypoint_Review_50_Source_Audit_01.json": "44828db78832cf7aa2c02276e325f6a5ccdf7eaebe55a608551818e632c975b2"
+  },
+  "comparisons": [
+    {
+      "axis": "Weight/activation precision",
+      "review32": "BF16",
+      "review50": "FP8 W8A8"
+    },
+    {
+      "axis": "Effective Euler steps",
+      "review32": 4,
+      "review50": 3
+    },
+    {
+      "axis": "KV dtype",
+      "review32": "BF16",
+      "review50": "BF16"
+    },
+    {
+      "axis": "Logical global window",
+      "review32": 128,
+      "review50": 256
+    },
+    {
+      "axis": "Reachable pinned global buckets",
+      "review32": 16,
+      "review50": 32
+    },
+    {
+      "axis": "Local window",
+      "review32": 16,
+      "review50": 16
+    },
+    {
+      "axis": "Complete clean maintenance",
+      "review32": "P8",
+      "review50": "P8"
+    },
+    {
+      "axis": "Frame interval in review",
+      "review32": [
+        161,
+        379
+      ],
+      "review50": [
+        271,
+        495
+      ]
+    },
+    {
+      "axis": "Input admission",
+      "review32": "Frozen recorded per-frame controls from08",
+      "review50": "Independent process, actual current input admission varies slightly by policy"
+    },
+    {
+      "axis": "Prefix",
+      "review32": "BF16 parent160 corrected, derived from19",
+      "review50": "FP8 fourstep prefix136 with full maintenance, derived from43"
+    }
+  ],
+  "compaction": "Only unreachable allocation slots removed;32 stored global frames retain256-step logical horizon under dilation8. Not a reduction of usable historical frames versus32.",
+  "prior_quality": {
+    "review32": "all4 borderline; no numeric scores",
+    "review50": "all4 no; visual2 temporal5 response5; Q0.75"
+  },
+  "causal_limit": "Multiple configuration, input and temporal-window changes; cannot assign visual rejection to FP8, Euler steps, history, ROB, or user standards from old-versus-new batch alone.",
+  "selected_next_test": "quality53 same-process ordinary3vs4 with identical frozen prefix, input, noise, history andP8; only effective schedule changes; new within-batch acceptance required.",
+  "new_model_download_bytes": 0,
+  "raw_tensor_transfer_bytes": 0
+}
