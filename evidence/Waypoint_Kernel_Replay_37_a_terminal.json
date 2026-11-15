@@ -1,0 +1,12 @@
+{
+  "status": "failed_kernel37",
+  "pid": 1916696,
+  "created_utc": "2026-11-15T08:01:48.372759+00:00",
+  "replica": "a",
+  "generated_model_blocks": 0,
+  "performance_trial": false,
+  "sampler_pid": null,
+  "updated_utc": "2026-11-15T08:01:50.916018+00:00",
+  "repeat": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_kernel_replay_37.py\", line 92, in main\n    configs={name:launcher_signature(kernel) for name,kernel in kernels.items()}\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_kernel_replay_37.py\", line 25, in launcher_signature\n    binary=launch.bin\n           ^^^^^^^^^^\nAttributeError: 'function' object has no attribute 'bin'\n"
+}

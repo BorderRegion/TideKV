@@ -1,0 +1,53 @@
+{
+  "status": "kernel37_closed_history38_compile_failed_compact41_CPU_qualified",
+  "decision_document": "Research_Reflection_39.txt",
+  "current_GPU_job": null,
+  "current_external_dependency": null,
+  "full_goal_complete": false,
+  "next_action": "Qualify compact41 on GPU with the same actual32-block history: attention/reference smoke plus a single encoded model append. Only after it passes, freeze a separate compact-representation amendment to ordinary history38 qualification; no full38 retry or ROB run now.",
+  "established": [
+    "review32 all four borderline, no numeric scores; labels complete",
+    "kernel37 records actual selected configurations/binaries but failed savedK identity by one very small element; attribution stopped, no B",
+    "history38 source CPU audit confirms real16-to32 persistent global slots, not dummy VRAM",
+    "history38 first encoded append failed before any generated/timed blocks",
+    "direct128/256 and coupled256 attention smoke pass; full-model fresh-cache40 still fails",
+    "compact41 CPU exact ordered selected K/V and logical state across1280 upserts; GPU unqualified"
+  ],
+  "minimal_next_probe": {
+    "implemented": false,
+    "protocol_frozen": false,
+    "GPU_launched": false,
+    "source_adapter": "waypoint_compact_history_41.py",
+    "CPU_audit": "Waypoint_Compact_History_41_CPU_audit.json",
+    "logical_workload": "global_window256, pinned8,32live global history blocks; FP8 three-step shared, full nativeP8,1024x512,native60,ts_mult1",
+    "GPU_checks": [
+      "Compare compact selected-history attention to independent FP32 reference at initial and populated masks; no quality inference from numeric tolerance",
+      "Install before any model frame, verify32buckets and real allocation; one encoded seed append only, all original compiler options",
+      "Do not modify upstream frozen files or use runtime packing/gather"
+    ],
+    "stop": "If these bounded qualifications fail, close this history-extension candidate; no repeated full-model compile retries or option grid. No128-to256 neighboring workload search.",
+    "after_pass": "Freeze compact representation amendment to38: same2trajectories/fixed60Hz phases/FIFO4/steady9to24s. Need both average capacity and conditional free-maintenance improvement at both phases before actualROB pair.",
+    "claim_scope": "Allocation equivalence and runtime qualification first; no new FPS or humanQ claim"
+  },
+  "resource_constraints": {
+    "heavy_storage_and_compute": "5080",
+    "new_downloads": 0,
+    "planned_media_transfer_bytes": 0,
+    "necessary_large_transfer": "IPv6first",
+    "reuse_existing_weights_and_environment": true
+  },
+  "later_open_questions": [
+    "Natural realtime workload with enough mean capacity and real ordinary-baseline deadline loss",
+    "Same-policy actualROB contribution after costs and quality",
+    "Internal speculation/verification information beyond best simple fixed policy",
+    "Independent scenes, longer continuations, named visible response endpoint"
+  ],
+  "prior_related_candidate": {
+    "source": "waypoint_compact_global_01.py",
+    "conclusion": "Waypoint_Compact_Global_01_conclusion.txt",
+    "old_GPU_blocks": 184,
+    "old_status": "crossprocess identity check failed without causal attribution; original unmodified new process also failed",
+    "new_reason": "history256 full-model compilation failure; validate exact logical reads and compact allocation for same extended logical history",
+    "do_not_repeat": "Old184block crossprocess hash audit; do not infer accepted GPUmemory/quality from CPU logical equivalence"
+  }
+}

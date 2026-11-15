@@ -73,3 +73,8 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 
 | group_provenance36 | 35共有冻结源、记录runtime/启动配置一致 | 旧记录无每进程编译/算子输入指纹 | reports/Waypoint_Group_Provenance_36 |
 | group_attribution36 | 两进程184块；首次差异在segment6内部；输入/KV相同，150编译源相同 | 实际launcher未录，调优原因仍是假说；无新FPS/Q；原始组张量留5080 | reports/Waypoint_Group_Attribution_36 |
+
+| kernel37 | 实际launcher/二进制记录；3重复exact，距旧A的K差1极小元素 | 因果归因停止，无B、无FPS/Q | reports/Waypoint_Kernel_Replay_37 |
+| extended_history38 | 实际有效globalKV16→32通过CPU；原128→256全模型首次append编译失败 | 0生成/测量块；不能评价性能 | reports/Waypoint_Extended_History_38 |
+| attention39/model40 | 原/扩展独立注意力及写KV联合算子通过；新缓存整模型仍失败 | 故障根因未定，不继续原表示整段重跑 | reports/Waypoint_History_Attention_39; reports/Waypoint_History_Model_Smoke_40 |
+| compact41 | 1280次有序读/逻辑状态精确CPU等价；理论扩展KV3696→1008MiB | 通用共享表示，早期Compact_Global_01扩展；GPU/质量未验证 | research/Waypoint_Compact_History_41_CPU_audit.json |

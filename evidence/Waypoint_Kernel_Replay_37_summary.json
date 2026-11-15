@@ -1,0 +1,79 @@
+{
+  "status": "completed_kernel37_CPU_audit",
+  "replicas": {
+    "a": {
+      "reference_reproduced": false,
+      "record": {
+        "repeat": 0,
+        "outputs": {
+          "norm": "75d5f7da8cfebce68fe36f39373564409ad327b9da829becea34789f4b7fdbd6",
+          "qkv": "297855f0d088a7281c2cb3b91e2d414475ae86061b7ef9ec6e2f79632bc243ba",
+          "k_float": "10c83195cfd45674496a348faa0bdb5bb69a400ac5eec4043d22a05a3a742d14",
+          "k": "70432e9d4807f1afd47d0adc24dbb39f3d92026c225dfaf755d4964635f88ece"
+        },
+        "launchers": {
+          "norm": {
+            "kwargs": {
+              "XBLOCK": 1,
+              "R0_BLOCK": 2048
+            },
+            "num_warps": 4,
+            "num_stages": 1,
+            "found_by_coordesc": true,
+            "cache_hash": "SJAUH5B57UYEDCROMOXQQNKZUEY3L56T77REDCQPWEXWTPUECQVQ",
+            "cubin_sha256": "1bd4f5078fa06a4ae9ef356bc5d024333a01b258b8fe9c7d3c72dfb0168da8a4",
+            "ptx_sha256": "9fff3c99c93d8251ddcab00207408695ce5be0578c2b18cf97550806cc516797"
+          },
+          "qkv": {
+            "kwargs": {},
+            "num_warps": 8,
+            "num_stages": 3,
+            "found_by_coordesc": false,
+            "cache_hash": "FP3IWKUVPZ4JILAVFQUXYZA6WFWPDAUTQCB3AVBPRV7WGWCSAOFQ",
+            "cubin_sha256": "474a450399310afe5698c3504d53be1560e664b5738b8e2bc8e11e61118dd370",
+            "ptx_sha256": "e08d29d417d576b079ada4c9201c4f7afba0d05c8220317837635f74210094bf"
+          },
+          "k_transform": {
+            "kwargs": {
+              "XBLOCK": 8
+            },
+            "num_warps": 1,
+            "num_stages": 1,
+            "found_by_coordesc": true,
+            "cache_hash": "AL6LZW7ET6TP6LJ3GHXHAYLRO62YXGGRDW3Z4HMDSUTZRRNHU77A",
+            "cubin_sha256": "8d97744320a3fbbeead391c05d8e42a3296c1c9f714936f84734006be0abf24d",
+            "ptx_sha256": "e43f1e5b539c9550de2854e9eb98c6d57d34bf5d71056c46b0e7a12e9dd8c973"
+          }
+        },
+        "saved_K_exact": {
+          "a": false,
+          "b": false
+        }
+      },
+      "raw_bytes": 9439453,
+      "reference_numerical_differences": {
+        "a": {
+          "changed_elements": 1,
+          "elements": 524288,
+          "MAE": 1.4210854715202004e-14,
+          "max_absolute": 7.450580596923828e-09,
+          "relative_L2": 1.0289643269378868e-11
+        },
+        "b": {
+          "changed_elements": 52,
+          "elements": 524288,
+          "MAE": 1.946027623489499e-07,
+          "max_absolute": 0.015625,
+          "relative_L2": 3.3575022825971246e-05
+        }
+      }
+    }
+  },
+  "crossprocess": null,
+  "model_generated_blocks": 0,
+  "sameprocess_repeats_exact": true,
+  "CUDA_initialized": false,
+  "binaries_verified_and_frozen": 3,
+  "new_media_transfer_bytes": 0,
+  "interpretation": "Kernelreplay qualifies by savedK identity; actual selectedlaunchers andbinarySHA recorded. A matchinghistorical output doesnot recover that historicalprocess config. Any configcounterfactual needs directly observed differences, no grid."
+}

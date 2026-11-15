@@ -1,0 +1,12 @@
+{
+  "status": "failed_kernel37",
+  "pid": 1916832,
+  "created_utc": "2026-11-15T08:03:22.606329+00:00",
+  "replica": "a",
+  "generated_model_blocks": 0,
+  "performance_trial": false,
+  "sampler_pid": null,
+  "updated_utc": "2026-11-15T08:03:25.138769+00:00",
+  "repeat": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_kernel_replay_37_r1.py\", line 102, in main\n    configs={name:launcher_signature(kernel) for name,kernel in kernels.items()}\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_kernel_replay_37_r1.py\", line 29, in launcher_signature\n    path=Path(binary.cubin_path)\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/pathlib.py\", line 1162, in __init__\n    super().__init__(*args)\n  File \"/home/ws/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/pathlib.py\", line 373, in __init__\n    raise TypeError(\nTypeError: argument should be a str or an os.PathLike object where __fspath__ returns a str, not 'NoneType'\n"
+}

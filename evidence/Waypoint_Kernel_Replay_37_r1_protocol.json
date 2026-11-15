@@ -1,0 +1,102 @@
+{
+  "status": "frozen_before_kernel_GPU_replay",
+  "created_utc": "2026-11-15T08:03:21.595691+00:00",
+  "question": "Can the frozen firstlayer normalization/QKV/K kernels reproduce savedlayer6K, and what actual runtime launcher configs and binaries accompany the result?",
+  "sources": {
+    "probe_waypoint_kernel_replay_37_r1.py": "86d0ffebd39018c40435381de9bb0f056c178f8014758874b08751c5c57dc0ff"
+  },
+  "expected_files": {
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/__init__.py": "1aeb0b53082c6f6c9e1e6c44705de9ae1abc1a93a71b9b76008675501bdff5fb",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae.py": "0e8affd3ee1e06b854a168bd1d09ca24aca08fdb3328b490f30a33cf470afa4e",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/ae_nn.py": "2e9da3cbef71db0ed9df330cc015dfafd9ed472ade548d96d3a6197c2f0cce45",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/__init__.py": "52294836fbf58982de7bc055bb67ed130a636f5bbb0f878316a6aa79db8f07fb",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/base_model.py": "a5d01e8b2551fa79b54dd1724d5ad24b224b1cd9c6bf45a266c9bdfcf9d63261",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/nn.py": "f10e0482ed7dd713df45bdc280925b9ce05930bed832673c7a0d320daa042477",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/world_model.py": "f5945cdb91ca5d0671bab7804a50b50bf1e9b2ef7d19103b0c9c7b97b033905a",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/patch_model.py": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/quantize.py": "314ee81a85f0e5f37e26f5b20b6bc0d60aeee2be5cd90965fa16ec7130d2f24f",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/world_engine.py": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6",
+    "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/taehv.py": "9abeedb3a6ce4904cce5160d54b89809d36c2a4560eaddaf9dad7f7eacb9b2ab",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_consumer_deferral_19.py": "f8a0bee64d46db6872ce817730699fccbe21d3fd6086603f8d97a3e4bb880c70",
+    "/home/ws/work/kv_video_exp/research/analyze_waypoint_consumer_deferral_19.py": "48de297226e1b2de25945d8e8b052098129213daa9960b2eb4e7ff6ae36abff4",
+    "/home/ws/work/kv_video_exp/research/launch_waypoint_consumer_deferral_19.py": "ac5d708c40c3910bfb0862b7d1ed122514264a7ea5cefe234e6c9abd56b73756",
+    "/home/ws/work/kv_video_exp/research/waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+    "/home/ws/work/kv_video_exp/research/waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_confirmation_08.py": "9f2cbe80e0cf7fd7d9c055951faa36e53fdf0739f1f871ac2a9743d8ba26c15f",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_masked_live_04.py": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_official_g0_01.py": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e",
+    "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_02.py": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb",
+    "/home/ws/work/kv_video_exp/research/waypoint_timed_inputs_08.py": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385",
+    "/home/ws/work/kv_video_exp/research/analyze_lingbot_continuous_control_01.py": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8",
+    "/home/ws/work/kv_video_exp/research/lingbot_continuous_control_01.py": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03",
+    "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/dit/model.safetensors": "b872ad07968bae082a120a29072e61a13565086f042384ad7fdb79a7b0c50994",
+    "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/dit/config.yaml": "5f335e4a0e12aa0c99691214ff509fac69449087ae12c5d2073272de96815feb",
+    "/home/ws/work/kv_video_exp/resources/waypoint_local_realtime_01/codec/taehv1_5.pth": "806f78a06266ba58bb982d8680add1a249aefcc96237e8a0aa60298617744682",
+    "/home/ws/work/kv_video_exp/research/waypoint_complete_p8_32.py": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "/home/ws/work/kv_video_exp/research/check_waypoint_complete_p8_32.py": "a5769f772fc3d9beba63d4e6d7fdf122d5b9d1d7b37e1fca19b0069146ddb37c",
+    "/home/ws/work/kv_video_exp/research/waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "/home/ws/work/kv_video_exp/research/check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "/home/ws/work/kv_video_exp/research/waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_value_choice_29_r1.py": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3",
+    "/home/ws/work/kv_video_exp/research/waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "/home/ws/work/kv_video_exp/research/check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "/home/ws/work/kv_video_exp/research/probe_waypoint_group_attribution_36.py": "7074a5d3c3523a28bee4087d6541d0c947b97c9504dedf0c1f4a3c1b6d5eede9",
+    "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/parameter_fingerprints.json": "7f7b15ed8328ada6fdfb7280fe039f59b6a2eea290fd20e2b04b8a716b0526e6",
+    "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/runtime.json": "9df185aa5ea357f75a68525c5091c96b8dafc77ba43ef0a505cb36e6023674a3",
+    "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/compiled_sources/246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7.py": "246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7",
+    "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/group_tensors.pt": "fc8f412c6fcefc415ba3f93a2c607879096df4b5c1240336af0cc3a9a699258c",
+    "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_b/group_tensors.pt": "11e5ebcbff518d802ad3adefb3eadd6566de9c4492a3190a0e64608652e996d6"
+  },
+  "compiled_path": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/compiled_sources/246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7.py",
+  "compiled_sha256": "246ce0faf38d2e69b0a9b28c898721869a8fd7580ad045349bd3cf05e821eaa7",
+  "runtime_path": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/runtime.json",
+  "parameter_fingerprint_path": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/parameter_fingerprints.json",
+  "raw_paths": {
+    "a": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_a/group_tensors.pt",
+    "b": "/home/ws/work/kv_video_exp/runs/waypoint_group_attribution_36_b/group_tensors.pt"
+  },
+  "kernel_names": {
+    "norm": "triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_0",
+    "qkv": "triton_tem_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mm_mul_select_t_unbind_unsqueeze_view_where_1",
+    "k_transform": "triton_per_fused__fused_rms_norm__unsafe_view_add_cat_mul_split_with_sizes_sub_transpose_unbind_unfold_view_3"
+  },
+  "mapping": {
+    "layer_index": 6,
+    "compiled_partition": "partition_0 firstnormalization/QKV/Ktransformation calls lines4703through4728",
+    "arg4_1": "saved beforesegment6 x",
+    "arg0_1": "saved cond",
+    "arg1_1": "layer6.cond_head.lut",
+    "arg2_1": "layer6.cond_head.oob",
+    "arg3_1": "layer6.cond_head.cache",
+    "arg5_1": "layer6.attn.qkv_proj.weight original[4096,2048],compiledGEMM transposedstrides[1,2048]",
+    "arg8_1": "savedrope[0]",
+    "arg9_1": "savedrope[1]",
+    "output": "Kfloat cast tobf16 matches storekernel; compare savedlayer6tail[0]",
+    "basis": "Compiledformalargument graphfragments andofficialMergedQKVAttn/WorldDiTBlock operations. Notassigning model layer fromAOTID."
+  },
+  "budget": {
+    "processes_at_most": 2,
+    "repeated_kernel_triplets_per_process": 3,
+    "generated_model_blocks": 0,
+    "model_downloads": 0,
+    "media_or_raw_transfer_bytes": 0
+  },
+  "gates": [
+    "Verify source/raw/model hashes andloadedqkvweight/cachedconditioning fingerprints",
+    "ExactsavedK reproduction inA beforeB allowed",
+    "Sameprocess outputs andselectedlauncherconfig exact across3repeats",
+    "No broadconfiggrid; retainstop if reference cannotbereproduced",
+    "Only observedconfiguration differences canjustify pinnedconfigcounterfactual"
+  ],
+  "performance_trial": false,
+  "human_quality_inferred": false,
+  "prior_failed_attempt": {
+    "root": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_a",
+    "reason": "Static launcher has no .bin attribute; metadata extraction failed afterfirsttriplet",
+    "repair": "Read boundstatic runner kernel cubin_path or regularlauncher bin from actual generatedlauncher globals; no numericaloperator change",
+    "retained": true
+  }
+}

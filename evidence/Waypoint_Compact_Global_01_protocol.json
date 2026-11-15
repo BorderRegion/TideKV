@@ -1,0 +1,9 @@
+{
+  "question": "Can unreachable global-ring allocation be removed while preserving all canonical state and generated outputs?",
+  "source_fact": "Pinned official LayerKVCache uses num_buckets=(L/tpf)/pinned_dilation. For each of six global layers L=128 frames,dilation8,only16 ring frame slots are ever addressed; tail remains separate. Local layers unaffected.",
+  "change": "Allocate16 physical global ring frames, preserve original num_buckets16, dilation8, all timestamps, logical128-frame horizon, same mask/attention operations, separate tail. No eviction of any accessible history and no reduced context or KV precision.",
+  "expected_tensor_saving": "Six layers*(128-16)*2MiB=1344MiB=1.3125GiB. Original KV2.109375GiB becomes0.796875GiB. This is static allocation accounting, not yet a measured peak result.",
+  "gpu_audit": "Reuse exact officialG0 controls/seed/184blocks; cold plus2warm. Compare every RGB/RNG hash and all end-state KV buffers expanded into original layout against originalG0 trial1. On any mismatch, stop and retain data; no equality claim. Independent process so original CUDA graph cache cannot inflate compact peak.",
+  "attribution": "Ordinary baseline representation improvement, not evidence for ROB or a learned predictor. Common to all subsequent method arms. No new model/scene downloads.",
+  "scope": "No new quality grid or user review. Equal outputs inherit original visual artifacts and limits. Full native4steps/P1 compute unchanged."
+}

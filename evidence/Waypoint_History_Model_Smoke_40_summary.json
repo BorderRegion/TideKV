@@ -1,0 +1,27 @@
+{
+  "status": "completed_history40_failure_audit",
+  "model_generated_blocks": 0,
+  "performance_measurement": false,
+  "resolved_config_exact_to38": true,
+  "fresh_compiler_caches": true,
+  "synchronous_CUDA_errors": true,
+  "result": "First encoded append still fails with illegal CUDA access during full-model compile/autotune. Fresh caches are not a sufficient fix; exact faulty operator/path remains unknown.",
+  "files": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_history_model_smoke_40/status.json",
+      "bytes": 4818,
+      "sha256": "9f122ebbd0adc8254f06f9ef7513091c3d0502576557b8d19b503025c3e3d9ff"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_history_model_smoke_40.log",
+      "bytes": 19127,
+      "sha256": "63c10d8cfc0c11fb21a7bf9ae012f25728e8b752f8e950674494b8f511cf123c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/probe_waypoint_history_model_smoke_40.py",
+      "bytes": 3085,
+      "sha256": "a0444ac160ab0155abddaac4de2a0117dc91cdf47dc525d094d09aaa4ffeaa9e"
+    }
+  ],
+  "all_processes_terminal": true
+}

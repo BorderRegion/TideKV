@@ -1,0 +1,47 @@
+{
+  "status": "passed_compact41_CPU_logical_equivalence",
+  "created_utc": "2026-11-15T08:33:53.720509+00:00",
+  "results": [
+    {
+      "global_window": 128,
+      "persistent_slots": 16,
+      "actual_attention_reads_exact": 640,
+      "whole_logical_state_exact": true,
+      "original_capacity": 16512,
+      "compact_capacity": 2176
+    },
+    {
+      "global_window": 256,
+      "persistent_slots": 32,
+      "actual_attention_reads_exact": 640,
+      "whole_logical_state_exact": true,
+      "original_capacity": 32896,
+      "compact_capacity": 4224
+    }
+  ],
+  "CUDA_initialized": false,
+  "model_generated_blocks": 0,
+  "all_model_KV_MiB": {
+    "128_original": 2160,
+    "128_compact": 816,
+    "256_original": 3696,
+    "256_compact": 1008
+  },
+  "sources": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/audit_waypoint_compact_history_41.py",
+      "sha256": "7aae5575dcee99a78d0d8efeeec358fb8a70a1d0c1b8291400f6349f825dae83"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/waypoint_compact_history_41.py",
+      "sha256": "3af28e91fbbd578dfc8e56930e7a82ba982bb26e5326bcb67d20d4d4313bb9d4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28"
+    }
+  ],
+  "claim": "Exact ordered selected K/V tensors and persistent logical state, actual CPU upstream implementation. No attention output/GPU runtime/performance/quality qualification.",
+  "attribution": "Generic allocation improvement shared by strong ordinary baseline and ROB. No inference-time packing or gather in the implementation; audit gather is CPU reference only.",
+  "GPU_installation_tested": false
+}

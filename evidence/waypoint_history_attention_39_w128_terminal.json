@@ -1,0 +1,66 @@
+{
+  "status": "passed_direct_attention39",
+  "pid": 1917981,
+  "window": 128,
+  "proc_start_ticks": "198963567",
+  "created_utc": "2026-11-15T08:26:53.400704+00:00",
+  "cases": [
+    {
+      "frame": 0,
+      "valid_tokens": 512,
+      "Q_shape": [
+        1,
+        32,
+        512,
+        64
+      ],
+      "Q_stride": [
+        1048576,
+        64,
+        2048,
+        1
+      ],
+      "K_shape": [
+        1,
+        16,
+        66048,
+        64
+      ],
+      "relative_L2_to_FP32_math": 0.0022084550000727177,
+      "max_absolute": 0.001590728759765625,
+      "finite": true
+    },
+    {
+      "frame": 256,
+      "valid_tokens": 8192,
+      "Q_shape": [
+        1,
+        32,
+        512,
+        64
+      ],
+      "Q_stride": [
+        1048576,
+        64,
+        2048,
+        1
+      ],
+      "K_shape": [
+        1,
+        16,
+        66048,
+        64
+      ],
+      "relative_L2_to_FP32_math": 0.0017214762046933174,
+      "max_absolute": 0.01219034194946289,
+      "finite": true
+    }
+  ],
+  "source_sha256": "da7d9087816dcc9c52b695247def364dc67fd91b3a6839c8dfdeb9d903da17b4",
+  "generated_model_blocks": 0,
+  "performance_measurement": false,
+  "phase": "compiled_flex_call",
+  "frame": 256,
+  "valid_tokens": 8192,
+  "updated_utc": "2026-11-15T08:26:56.616669+00:00"
+}

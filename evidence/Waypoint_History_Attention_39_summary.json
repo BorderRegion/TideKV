@@ -1,0 +1,183 @@
+{
+  "status": "completed_bounded_attention39_audit",
+  "results": [
+    {
+      "name": "waypoint_history_attention_39_w128",
+      "status": "passed_direct_attention39",
+      "window": 128,
+      "cases": [
+        {
+          "frame": 0,
+          "valid_tokens": 512,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            66048,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0022084550000727177,
+          "max_absolute": 0.001590728759765625,
+          "finite": true
+        },
+        {
+          "frame": 256,
+          "valid_tokens": 8192,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            66048,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0017214762046933174,
+          "max_absolute": 0.01219034194946289,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "name": "waypoint_history_attention_39_w256",
+      "status": "passed_direct_attention39",
+      "window": 256,
+      "cases": [
+        {
+          "frame": 0,
+          "valid_tokens": 512,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            131584,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0022084550000727177,
+          "max_absolute": 0.001590728759765625,
+          "finite": true
+        },
+        {
+          "frame": 256,
+          "valid_tokens": 16384,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            131584,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0017142920987680554,
+          "max_absolute": 0.008799076080322266,
+          "finite": true
+        }
+      ]
+    },
+    {
+      "name": "waypoint_history_coupled_39_w256",
+      "status": "passed_coupled_attention39",
+      "window": 256,
+      "cases": [
+        {
+          "frame": 0,
+          "valid_tokens": 512,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            131584,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0022084550000727177,
+          "max_absolute": 0.001590728759765625,
+          "finite": true
+        },
+        {
+          "frame": 256,
+          "valid_tokens": 16384,
+          "Q_shape": [
+            1,
+            32,
+            512,
+            64
+          ],
+          "Q_stride": [
+            1048576,
+            64,
+            2048,
+            1
+          ],
+          "K_shape": [
+            1,
+            16,
+            131584,
+            64
+          ],
+          "relative_L2_to_FP32_math": 0.0017142920987680554,
+          "max_absolute": 0.008799076080322266,
+          "finite": true
+        }
+      ]
+    }
+  ],
+  "new_generated_model_blocks": 0,
+  "no_performance_measurement": true,
+  "all_processes_terminal": true,
+  "independent_reference": "Dense FP32 math SDPA over exactly the mask-selected KV tokens; predeclared relative L2 <0.01 is an operator smoke criterion, not human quality.",
+  "source_scope": "Random fixed-seed Q/KV, actual upstream cache and masks, original compiler options, fresh isolated compilation cache and synchronous errors. Does not reproduce full-model FP8/projection/fusion.",
+  "interpretation": "Larger physical shape and coupled cache write/attention work in these smoke cases. Full-model first-append failure remains unlocalized; no compiler-cache root cause inferred.",
+  "new_media_transfer_bytes": 0
+}

@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_r2_a/status.json",
+      "sha256": "a8d4b8a841c80a822ef44094b40022476ba6274cd5d5e21308aa3b0884d13c34"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_r2_a/summary.json",
+      "sha256": "5693e78c8fc922c06afc2eb85707a3770664429b933022369379c90929d797c5"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_r2_a/sources/Waypoint_Kernel_Replay_37_r2_protocol.json",
+      "sha256": "152a6db1794c8ddf835382b869aee67e097b6c614d69c142affe0805c6526013"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_r2_a/input_fingerprints.json",
+      "sha256": "e07a04cfce9293e23cb5a9e77d899ab532dc6e080b7fcb46f0293a553a303353"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_kernel_replay_37_r2_a/outputs.pt",
+      "bytes": 9439453,
+      "sha256": "2a2366aecf92c2d001c159f67124d8500558738d31ec32d07b03e356747843ed"
+    }
+  ],
+  "binaries": [
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01/SJAUH5B57UYEDCROMOXQQNKZUEY3L56T77REDCQPWEXWTPUECQVQ/triton_red_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mul_select_unbind_unsqueeze_view_where_0.cubin",
+      "sha256": "1bd4f5078fa06a4ae9ef356bc5d024333a01b258b8fe9c7d3c72dfb0168da8a4",
+      "role": "norm",
+      "replica": "a",
+      "frozen_copy": "/home/ws/work/kv_video_exp/reports/Waypoint_Kernel_Replay_37/binaries/1bd4f5078fa06a4ae9ef356bc5d024333a01b258b8fe9c7d3c72dfb0168da8a4.cubin"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01/FP3IWKUVPZ4JILAVFQUXYZA6WFWPDAUTQCB3AVBPRV7WGWCSAOFQ/triton_tem_fused__fused_rms_norm__to_copy_add_bitwise_and_ge_index_mm_mul_select_t_unbind_unsqueeze_view_where_1.cubin",
+      "sha256": "474a450399310afe5698c3504d53be1560e664b5738b8e2bc8e11e61118dd370",
+      "role": "qkv",
+      "replica": "a",
+      "frozen_copy": "/home/ws/work/kv_video_exp/reports/Waypoint_Kernel_Replay_37/binaries/474a450399310afe5698c3504d53be1560e664b5738b8e2bc8e11e61118dd370.cubin"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/triton-waypoint-official-01/AL6LZW7ET6TP6LJ3GHXHAYLRO62YXGGRDW3Z4HMDSUTZRRNHU77A/triton_per_fused__fused_rms_norm__unsafe_view_add_cat_mul_split_with_sizes_sub_transpose_unbind_unfold_view_3.cubin",
+      "sha256": "8d97744320a3fbbeead391c05d8e42a3296c1c9f714936f84734006be0abf24d",
+      "role": "k_transform",
+      "replica": "a",
+      "frozen_copy": "/home/ws/work/kv_video_exp/reports/Waypoint_Kernel_Replay_37/binaries/8d97744320a3fbbeead391c05d8e42a3296c1c9f714936f84734006be0abf24d.cubin"
+    }
+  ]
+}

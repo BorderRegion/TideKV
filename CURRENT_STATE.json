@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T07:56:39.878435+00:00",
+  "snapshot_utc": "2026-11-15T08:38:11.950821+00:00",
   "goal_status": "active_not_complete",
-  "phase": "group36_completed_divergence_localized_inside_second_group_next_kernel_replay",
+  "phase": "kernel37_closed_history38_compile_failed_compact41_CPU_qualified",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T07:56:39.811969+00:00;36A/Bcompleted andGPUidle.",
+  "last_job_check": "2026-11-15T08:38:12.441763+00:00;all37/38/39/40GPUprocessesterminal,CPU41complete,GPUidle.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Use saved36operator inputs to prepare a bounded kernel-only attribution probe for the first layer of segmentstart6. Inspect frozen compiled argument mapping before GPU use; record actual Triton launcher configs and postload parameter/conditioning fingerprints. Do not regenerate longtrajectories or ask forreview32 again.",
+  "next_action": "Qualify compact41 on GPU with the same actual32-block history: attention/reference smoke plus a single encoded model append. Only after it passes, freeze a separate compact-representation amendment to ordinary history38 qualification; no full38 retry or ROB run now.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -14,7 +14,8 @@
     "Q": "review32allfourborderline,axes/Q/weightsnull; no31numerictransfer. Ordinary32/33exact; progressive57of64rowsdifferent. Withinprocess35collectioncontracts and repeats exact; rootcausecrossprocessunresolved.",
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim.",
     "continuous_budget31": "Ordinary completeP8 accepted at108groups, versus216fullP4; both samebudgethalf-layer policies rejected. Credit ordinary frequency reduction. No new FPS result.",
-    "numerical_attribution": "Group36sameprocess observer/repeat exact; crossprocess firstdivergence inside segment6 despite identical explicitinputs/KV and150compiledPython sources. Actualruntime launch configs notcaptured; no cause guessed."
+    "numerical_attribution": "37actual configs/binaries captured, savedK notexact by1tiny element; bounded attribution stopped without B. Cause remains unknown, sameprocess performance evidence retained.",
+    "history_candidate": "38real global slots16to32CPUproven, full-model compile failed beforegeneration; independent/coupled39operatorspass,fresh-cache40fullmodelstillfails.41compact orderedread/state exactCPU1280cases, GPUunqualified; oldCompact_Global_01lineage, sharedordinarybaseline."
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -800,6 +801,61 @@
       "first_divergent_segment_start": 6,
       "compiled_python_sources_exact": 150,
       "actual_runtime_launcher_choice_recorded": false
+    },
+    "kernel37": {
+      "status": "stopped_kernel37_reference_not_reproduced",
+      "summary": "Waypoint_Kernel_Replay_37_summary.json",
+      "manifest": "Waypoint_Kernel_Replay_37_manifest.json",
+      "reference_A_changed_elements": 1,
+      "reference_A_max_absolute": 7.450580596923828e-09,
+      "replica_B_launched": false,
+      "actual_launchers_and_binaries_captured": true,
+      "generated_model_blocks": 0,
+      "failed_metadata_attempts_preserved": 2,
+      "processes_terminal": true,
+      "reference_cause_attributed": false
+    },
+    "history38": {
+      "status": "failed_history38_before_model_generation",
+      "protocol": "Waypoint_Extended_History_38_protocol.json",
+      "protocol_sha256": "25dafae5d685717f999a6d1aa5ccd1416a75893001df773feceb1beea4baf949",
+      "launch": "Waypoint_Extended_History_38_launch.json",
+      "checkpoint": "Waypoint_Extended_History_38_checkpoint.json",
+      "source_audit": "Waypoint_Extended_History_38_CPU_audit.json",
+      "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_extended_history_38",
+      "GPU_process_live": false,
+      "review_needed": false,
+      "generated_model_blocks": 0,
+      "timed_runs": 0,
+      "terminal": "Waypoint_Extended_History_38_terminal.json",
+      "summary": "Waypoint_Extended_History_38_summary.json",
+      "manifest": "Waypoint_Extended_History_38_manifest.json",
+      "processes_terminal": true
+    },
+    "attention39": {
+      "status": "completed_bounded_attention39_audit",
+      "summary": "Waypoint_History_Attention_39_summary.json",
+      "manifest": "Waypoint_History_Attention_39_manifest.json",
+      "new_model_generated_blocks": 0,
+      "operator_cases": 6,
+      "all_processes_terminal": true
+    },
+    "model_smoke40": {
+      "status": "failed_history40_first_append",
+      "summary": "Waypoint_History_Model_Smoke_40_summary.json",
+      "terminal": "Waypoint_History_Model_Smoke_40_terminal.json",
+      "new_model_generated_blocks": 0,
+      "all_processes_terminal": true,
+      "fresh_cache_fixed_failure": false
+    },
+    "compact41": {
+      "status": "passed_compact41_CPU_logical_equivalence",
+      "summary": "Waypoint_Compact_History_41_CPU_audit.json",
+      "implementation": "waypoint_compact_history_41.py",
+      "CPU_exact_ordered_KV_reads": 1280,
+      "GPU_qualified": false,
+      "generic_shared_baseline_optimization": true,
+      "prior_related_candidate": "Waypoint_Compact_Global_01_conclusion.txt"
     }
   },
   "review09": {
@@ -829,12 +885,13 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "First qualify whether state-dependent maintenance choice has value over simple current-context policies. A local causal diagnostic may use existing non-realtime workpoint; a later application claim still requires a natural normal-time residual-cost workpoint.",
+  "next_entry_rule": "Qualify compact41 on GPU with the same actual32-block history: attention/reference smoke plus a single encoded model append. Only after it passes, freeze a separate compact-representation amendment to ordinary history38 qualification; no full38 retry or ROB run now.",
   "full_goal_open_items": [
-    "Natural native60 workpoint with adequateaveragecapacity and actualordinary-baseline deadline deficit",
-    "Internal speculation/verification information beyond bestsimplefixedpolicy",
-    "Independent scenes/longcontinuations and causalactionresponse at a named endpoint",
-    "Bounded numericalkernel attribution then sameprocess quality/performance linkage"
+    "Natural realtime workload with enough mean capacity and real ordinary-baseline deadline loss",
+    "Same-policy actualROB contribution after costs and quality",
+    "Internal speculation/verification information beyond best simple fixed policy",
+    "Independent scenes, longer continuations, named visible response endpoint",
+    "Bounded compact41 GPU qualification before any new history256 full performance run"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -845,7 +902,10 @@
     "QwenextraROB withoutnew exposedcost",
     "Lingbotfastmotion qualification grid",
     "packedFLASH commonbackend candidate or its conditionalnative60 livequalifications",
-    "workpoint23 completed once; no adjacentgrid/newQpack torescue tinyapplicationheadroom"
+    "workpoint23 completed once; no adjacentgrid/newQpack torescue tinyapplicationheadroom",
+    "37failedr0/r1 andstoppedr2/Bnotallowed",
+    "Originalhistory38 orfresh-cache40 full-model attempt withoutnewqualifiedrepair",
+    "OldCompact_Global_01 184block crossprocessidentity audit"
   ],
   "storage": {
     "remote_root": "/home/ws/work/kv_video_exp",
@@ -868,7 +928,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_group36_localized_first_divergence_inside_second_group",
+  "last_turn_classification": "progress_bounded_kernel_stop_real_history_audit_and_compact_logical_equivalence",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1357,7 +1417,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T07:56:39.878435+00:00",
+  "updated_utc": "2026-11-15T08:38:11.950821+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1953,5 +2013,67 @@
     "conclusion": "Research_Reflection_38.txt",
     "next_design": "Research_Next_38_design.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_GroupAttribution_38"
+  },
+  "kernel37": {
+    "status": "stopped_kernel37_reference_not_reproduced",
+    "summary": "Waypoint_Kernel_Replay_37_summary.json",
+    "manifest": "Waypoint_Kernel_Replay_37_manifest.json",
+    "reference_A_changed_elements": 1,
+    "reference_A_max_absolute": 7.450580596923828e-09,
+    "replica_B_launched": false,
+    "actual_launchers_and_binaries_captured": true,
+    "generated_model_blocks": 0,
+    "failed_metadata_attempts_preserved": 2,
+    "processes_terminal": true,
+    "reference_cause_attributed": false
+  },
+  "history38": {
+    "status": "failed_history38_before_model_generation",
+    "protocol": "Waypoint_Extended_History_38_protocol.json",
+    "protocol_sha256": "25dafae5d685717f999a6d1aa5ccd1416a75893001df773feceb1beea4baf949",
+    "launch": "Waypoint_Extended_History_38_launch.json",
+    "checkpoint": "Waypoint_Extended_History_38_checkpoint.json",
+    "source_audit": "Waypoint_Extended_History_38_CPU_audit.json",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_extended_history_38",
+    "GPU_process_live": false,
+    "review_needed": false,
+    "generated_model_blocks": 0,
+    "timed_runs": 0,
+    "terminal": "Waypoint_Extended_History_38_terminal.json",
+    "summary": "Waypoint_Extended_History_38_summary.json",
+    "manifest": "Waypoint_Extended_History_38_manifest.json",
+    "processes_terminal": true
+  },
+  "attention39": {
+    "status": "completed_bounded_attention39_audit",
+    "summary": "Waypoint_History_Attention_39_summary.json",
+    "manifest": "Waypoint_History_Attention_39_manifest.json",
+    "new_model_generated_blocks": 0,
+    "operator_cases": 6,
+    "all_processes_terminal": true
+  },
+  "model_smoke40": {
+    "status": "failed_history40_first_append",
+    "summary": "Waypoint_History_Model_Smoke_40_summary.json",
+    "terminal": "Waypoint_History_Model_Smoke_40_terminal.json",
+    "new_model_generated_blocks": 0,
+    "all_processes_terminal": true,
+    "fresh_cache_fixed_failure": false
+  },
+  "compact41": {
+    "status": "passed_compact41_CPU_logical_equivalence",
+    "summary": "Waypoint_Compact_History_41_CPU_audit.json",
+    "implementation": "waypoint_compact_history_41.py",
+    "CPU_exact_ordered_KV_reads": 1280,
+    "GPU_qualified": false,
+    "generic_shared_baseline_optimization": true,
+    "prior_related_candidate": "Waypoint_Compact_Global_01_conclusion.txt"
+  },
+  "reflection39": {
+    "status": "archived_verified",
+    "receipt": "Research_History_39_receipt.json",
+    "conclusion": "Research_Reflection_39.txt",
+    "next_design": "Research_Next_39_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_History_39"
   }
 }
