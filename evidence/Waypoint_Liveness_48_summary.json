@@ -1,0 +1,292 @@
+{
+  "status": "completed_liveness48_CPU_audit",
+  "protocol_sha256": "6beafdb4d819343eaf2e5124b5728e09e59cf3dc3a1b31b99c002e539fecb116",
+  "generated_blocks": 82,
+  "RGB_frames_hashchecked": 60,
+  "latents_hashchecked": 15,
+  "same_visible_outputs_and_durable_states": true,
+  "full_state_reconverges_before_next_maintenance": true,
+  "costs": {
+    "progressive_P8": {
+      "maintenance256to259_ms": {
+        "count": 3,
+        "min": 22.300153,
+        "mean": 22.309995666666666,
+        "median": 22.305394,
+        "max": 22.32444
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 5.757888,
+          "mean": 5.770729,
+          "median": 5.767917,
+          "max": 5.786382
+        },
+        "257": {
+          "count": 3,
+          "min": 5.574177,
+          "mean": 5.584683333333333,
+          "median": 5.588624,
+          "max": 5.591249
+        },
+        "258": {
+          "count": 3,
+          "min": 5.289392,
+          "mean": 5.295440666666667,
+          "median": 5.289423,
+          "max": 5.307507
+        },
+        "259": {
+          "count": 3,
+          "min": 5.651595,
+          "mean": 5.659142666666667,
+          "median": 5.660011,
+          "max": 5.665822
+        },
+        "260": {
+          "count": 3,
+          "min": 0.185455,
+          "mean": 0.18686033333333335,
+          "median": 0.186456,
+          "max": 0.18867
+        }
+      },
+      "allocator_baseline_bytes": [
+        2404913152
+      ],
+      "allocator_peak_bytes": [
+        2532398080
+      ]
+    },
+    "liveness_P8": {
+      "maintenance256to259_ms": {
+        "count": 3,
+        "min": 21.891904,
+        "mean": 21.960397333333333,
+        "median": 21.956827,
+        "max": 22.032460999999998
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 5.623191,
+          "mean": 5.654761,
+          "median": 5.67019,
+          "max": 5.670902
+        },
+        "257": {
+          "count": 3,
+          "min": 5.491669,
+          "mean": 5.498291333333333,
+          "median": 5.496688,
+          "max": 5.506517
+        },
+        "258": {
+          "count": 3,
+          "min": 5.205422,
+          "mean": 5.208477666666667,
+          "median": 5.205511,
+          "max": 5.2145
+        },
+        "259": {
+          "count": 3,
+          "min": 5.571622,
+          "mean": 5.598867333333333,
+          "median": 5.575449,
+          "max": 5.649531
+        },
+        "260": {
+          "count": 3,
+          "min": 0.179092,
+          "mean": 0.18307666666666667,
+          "median": 0.181046,
+          "max": 0.189092
+        }
+      },
+      "allocator_baseline_bytes": [
+        2404913152
+      ],
+      "allocator_peak_bytes": [
+        2532398080
+      ]
+    }
+  },
+  "paired_costs": [
+    {
+      "repeat": 0,
+      "old_ms": 22.305394,
+      "new_ms": 22.032460999999998,
+      "saved_ms": 0.27293300000000187,
+      "reduction_pct": 1.223618825114687
+    },
+    {
+      "repeat": 1,
+      "old_ms": 22.32444,
+      "new_ms": 21.891904,
+      "saved_ms": 0.4325359999999989,
+      "reduction_pct": 1.9374998880151033
+    },
+    {
+      "repeat": 2,
+      "old_ms": 22.300153,
+      "new_ms": 21.956827,
+      "saved_ms": 0.34332600000000113,
+      "reduction_pct": 1.5395679123815926
+    }
+  ],
+  "mean_saved_maintenance_ms": 0.34959833333333395,
+  "mean_paired_reduction_pct": 1.5668955418371275,
+  "memory": {
+    "private_progressive_P8": {
+      "memory_trace": {
+        "peak_task_plus_scratch_bytes": 66405910,
+        "peak": {
+          "task_owned_bytes": 53685782,
+          "scratch_bytes": 12720128,
+          "combined_bytes": 66405910,
+          "latest": 255,
+          "next_part": 3,
+          "correction_bytes": 50331648,
+          "old_slot_bytes": 0,
+          "caller": "advance"
+        },
+        "samples": 43,
+        "scope": "Simultaneously live explicit task and scratch tensors after correction allocations and account calls; excludes globalmodel/canonicalKV/compiledkernelworkspace. Cost trials uninstrumented; allocator peaks separate."
+      },
+      "max_owned_bytes": 50332182,
+      "max_scratch_bytes": 12720128,
+      "max_correction_bytes": 50331648,
+      "elided_tail_scratch_bytes": 0,
+      "elided_mask_scratch_bytes": 0
+    },
+    "progressive_P8": {
+      "memory_trace": {
+        "peak_task_plus_scratch_bytes": 87421462,
+        "peak": {
+          "task_owned_bytes": 53746198,
+          "scratch_bytes": 33675264,
+          "combined_bytes": 87421462,
+          "latest": 258,
+          "next_part": 2,
+          "correction_bytes": 12582912,
+          "old_slot_bytes": 37748736,
+          "caller": "advance"
+        },
+        "samples": 43,
+        "scope": "Simultaneously live explicit task and scratch tensors after correction allocations and account calls; excludes globalmodel/canonicalKV/compiledkernelworkspace. Cost trials uninstrumented; allocator peaks separate."
+      },
+      "max_owned_bytes": 41163286,
+      "max_scratch_bytes": 37885952,
+      "max_correction_bytes": 12582912,
+      "elided_tail_scratch_bytes": 0,
+      "elided_mask_scratch_bytes": 0
+    },
+    "liveness_P8": {
+      "memory_trace": {
+        "peak_task_plus_scratch_bytes": 74778134,
+        "peak": {
+          "task_owned_bytes": 53746198,
+          "scratch_bytes": 21031936,
+          "combined_bytes": 74778134,
+          "latest": 258,
+          "next_part": 2,
+          "correction_bytes": 12582912,
+          "old_slot_bytes": 37748736,
+          "caller": "advance_after_publication"
+        },
+        "samples": 43,
+        "scope": "Simultaneously live explicit task and scratch tensors after correction allocations and account calls; excludes globalmodel/canonicalKV/compiledkernelworkspace. Cost trials uninstrumented; allocator peaks separate."
+      },
+      "max_owned_bytes": 41163286,
+      "max_scratch_bytes": 25234432,
+      "max_correction_bytes": 12582912,
+      "elided_tail_scratch_bytes": 50331648,
+      "elided_mask_scratch_bytes": 258048
+    }
+  },
+  "memory_comparison": {
+    "old_progressive_MiB": 83.37160301208496,
+    "liveness_MiB": 71.31398582458496,
+    "upfront_private_MiB": 63.32961082458496,
+    "liveness_vs_old_reduction_pct": 14.462498922747368,
+    "liveness_vs_upfront_increase_pct": 12.607648927633099,
+    "note": "Explicit task+scratch diagnostic payload peak; separate from retained task counters, allocator/workspace, or whole GPU board usage."
+  },
+  "feasibility": {
+    "G_ms": 63,
+    "book_ms": 0.1,
+    "margin_per_part_ms": 0.24238050000000033,
+    "ordinary_cycle_ms": 525.9,
+    "scope": "In-sample one-parent maintenance calibration with unchanged ordinary46 guards; not measured continuous input-response improvement.",
+    "progressive_P8": {
+      "part_guards_ms": [
+        6.0287625,
+        5.833629500000001,
+        5.5498875000000005,
+        5.908202500000001
+      ],
+      "feasible": true,
+      "cycle_ms": 529.320483,
+      "latest_admission_vs_ordinary_ms": {
+        "count": 384,
+        "min": -6.59172,
+        "mean": 1.735067375,
+        "median": 4.0,
+        "max": 6.379517
+      }
+    },
+    "liveness_P8": {
+      "part_guards_ms": [
+        5.9132825,
+        5.7488975,
+        5.4568805000000005,
+        5.8919115
+      ],
+      "feasible": true,
+      "cycle_ms": 529.010972,
+      "latest_admission_vs_ordinary_ms": {
+        "count": 384,
+        "min": -6.39769,
+        "mean": 1.8910862500000003,
+        "median": 4.0,
+        "max": 6.689028
+      }
+    },
+    "liveness_vs_old_admission_ms": {
+      "count": 384,
+      "min": 0.0,
+      "mean": 0.156018875,
+      "median": 0.15166400000000002,
+      "max": 0.309511
+    },
+    "eligible_for_one_frozen_live_comparison": true
+  },
+  "parent_source": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+    "bytes": 2159672715,
+    "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+  },
+  "raw_artifacts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_liveness_48/qualification_outputs.pt",
+      "bytes": 96348097,
+      "sha256": "e71c1f91efe5de307fa2a65471d618b8e25cc2358343ca035504ed17dd5e1b49"
+    }
+  ],
+  "new_raw_bytes": 96348097,
+  "first_parent_crossprocess_bridge": {
+    "current_rgb_sha256": "12e51a8622f3f0c242e729430c0b07e20a639448882e9e669e4a1e9b1d682858",
+    "prior_rgb_sha256": "1bfb0e0bb886c8af77637345dca32de88022e138a5235ee211d90bafeed3854b",
+    "exact": false
+  },
+  "new_continuous_runs": 0,
+  "new_human_Q": 0,
+  "CUDA_initialized": false,
+  "scope": [
+    "Only already-consumed temporary self-KV/mask scratch is elided; unconsumed tails remain protected.",
+    "One parent and finite follow-up outputs qualify mechanism; no future user input prediction.",
+    "No whole-allocator peak improvement observed; upfront-private task+scratch peak remains smaller.",
+    "Native-versus-segmented numerical difference in47 predates versioning and remains ungraded; no quality transfer from32."
+  ]
+}

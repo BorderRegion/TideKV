@@ -1,0 +1,67 @@
+{
+  "status": "frozen_freshness49_decision",
+  "created_utc": "2026-11-15T10:44:11.431658+00:00",
+  "summary_sha256": "c4be96ea25a88df376ebe67cd6381d80c675d74af92be11831f366e96dda10d9",
+  "frozen_rule": "Both trajectories and phases preserve strongordinary steady smoothness and improve pairedmean carryingframe latency AND admissionage; no retuned guards.",
+  "both_policies_both_trajectories_both_phases_steady_lossless": true,
+  "all_four_paired_mean_endpoints_improve": true,
+  "all_new_chunk_publication_deadlines_met": false,
+  "eligible_for_new_FP8_review": true,
+  "pairs": [
+    {
+      "episode": 466,
+      "phases": [
+        {
+          "phase": 0,
+          "ordinary_repeat": 0,
+          "rob_repeat": 0,
+          "ordinary_drop": 0,
+          "rob_drop": 0,
+          "rob_minus_ordinary_mean_admission_age_ms": -1.8426736222222218,
+          "rob_minus_ordinary_mean_arrival_to_carrying_frame_ms": -2.203517432780842,
+          "rob_minus_ordinary_p95_arrival_to_carrying_frame_ms": -0.020591749999994136
+        },
+        {
+          "phase": 0.008333333333333333,
+          "ordinary_repeat": 0,
+          "rob_repeat": 0,
+          "ordinary_drop": 0,
+          "rob_drop": 0,
+          "rob_minus_ordinary_mean_admission_age_ms": -1.8426736222222218,
+          "rob_minus_ordinary_mean_arrival_to_carrying_frame_ms": -2.203517432780856,
+          "rob_minus_ordinary_p95_arrival_to_carrying_frame_ms": -0.020592000000021926
+        }
+      ],
+      "rob_service_fps_percent": -0.39931657506810936
+    },
+    {
+      "episode": 467,
+      "phases": [
+        {
+          "phase": 0,
+          "ordinary_repeat": 0,
+          "rob_repeat": 0,
+          "ordinary_drop": 0,
+          "rob_drop": 0,
+          "rob_minus_ordinary_mean_admission_age_ms": -1.8690048444444471,
+          "rob_minus_ordinary_mean_arrival_to_carrying_frame_ms": -2.1987618084714597,
+          "rob_minus_ordinary_p95_arrival_to_carrying_frame_ms": -0.019347750000008546
+        },
+        {
+          "phase": 0.008333333333333333,
+          "ordinary_repeat": 0,
+          "rob_repeat": 0,
+          "ordinary_drop": 0,
+          "rob_drop": 0,
+          "rob_minus_ordinary_mean_admission_age_ms": -1.869004844444433,
+          "rob_minus_ordinary_mean_arrival_to_carrying_frame_ms": -2.1987618112338936,
+          "rob_minus_ordinary_p95_arrival_to_carrying_frame_ms": -0.019348000000007914
+        }
+      ],
+      "rob_service_fps_percent": -0.2718589841782193
+    }
+  ],
+  "action": "prepare_one_new_FP8_quality_review",
+  "no_new_Q_received": true,
+  "scope": "Finite two trajectorypairs, not stability proof or measured visible action response; Q outstanding only if promoted."
+}

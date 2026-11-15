@@ -1,0 +1,11 @@
+{
+  "live": false,
+  "status": "failed",
+  "checked_utc": "2026-11-15T09:59:28.427357+00:00",
+  "pid": 1924648,
+  "proc_start_ticks": "199508222",
+  "sampler_pid": null,
+  "run_count": 0,
+  "status_sha256": "588e9519d2542c1150a08d6fb9a121dccde75b3833494adeb22ae76da95dcb44",
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_segmented_fp8_47.py\", line 136, in main\n    check=subprocess.run([os.sys.executable,str(B/'sources/check_waypoint_segmented_fp8_47.py')],\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/home/ws/work/kv_video_exp/envs/world-engine-waypoint-01/bin/python', '/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47/sources/check_waypoint_segmented_fp8_47.py']' returned non-zero exit status 1.\n"
+}

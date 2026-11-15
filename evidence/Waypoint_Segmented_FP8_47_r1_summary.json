@@ -1,0 +1,341 @@
+{
+  "status": "completed_segmented47_CPU_audit",
+  "protocol_sha256": "0fa1c334584744ce96a3ffae28bb8f11819ad98c0b3b11087e696e9615f5964d",
+  "qualification_passed": true,
+  "generated_blocks": 212,
+  "complete_parent_states": 1,
+  "parent_before_after_snapshots_audited": 2,
+  "RGB_frames_hashchecked": 36,
+  "correction_tensors_hashchecked": 96,
+  "same_visibility": {
+    "rows": true,
+    "correction_hashes": true,
+    "final": true,
+    "events": true
+  },
+  "private_isolation_checks": 8,
+  "scoped_publication_checks": 8,
+  "GPU_negative_guards": 3,
+  "native_correction_differences": {
+    "raw_split": {
+      "differing_elements": 24316184,
+      "total_elements": 25165824,
+      "max_abs": 30.25,
+      "max_layer_relative_L2": 0.34361982345581055
+    },
+    "private_progressive_P8": {
+      "differing_elements": 24316184,
+      "total_elements": 25165824,
+      "max_abs": 30.25,
+      "max_layer_relative_L2": 0.34361982345581055
+    },
+    "progressive_P8": {
+      "differing_elements": 24316184,
+      "total_elements": 25165824,
+      "max_abs": 30.25,
+      "max_layer_relative_L2": 0.34361982345581055
+    }
+  },
+  "costs": {
+    "native_P8": {
+      "total_maintenance_ms": {
+        "count": 3,
+        "min": 18.608855000000002,
+        "mean": 18.613203,
+        "median": 18.614777,
+        "max": 18.615976999999997
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 17.990141,
+          "mean": 18.005046333333333,
+          "median": 17.99452,
+          "max": 18.030478
+        },
+        "257": {
+          "count": 3,
+          "min": 0.205082,
+          "mean": 0.21563233333333331,
+          "median": 0.213308,
+          "max": 0.228507
+        },
+        "258": {
+          "count": 3,
+          "min": 0.194161,
+          "mean": 0.19762466666666667,
+          "median": 0.19873,
+          "max": 0.199983
+        },
+        "259": {
+          "count": 3,
+          "min": 0.186256,
+          "mean": 0.19489966666666667,
+          "median": 0.191767,
+          "max": 0.206676
+        }
+      },
+      "max_owned_bytes": 0,
+      "max_scratch_bytes": 0,
+      "max_correction_bytes": 0,
+      "max_old_slots": 0
+    },
+    "private_progressive_P8": {
+      "total_maintenance_ms": {
+        "count": 3,
+        "min": 20.529307,
+        "mean": 20.577752,
+        "median": 20.574623000000003,
+        "max": 20.629326
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 19.728405,
+          "mean": 19.774803,
+          "median": 19.774412,
+          "max": 19.821592
+        },
+        "257": {
+          "count": 3,
+          "min": 0.27182,
+          "mean": 0.27371666666666666,
+          "median": 0.272381,
+          "max": 0.276949
+        },
+        "258": {
+          "count": 3,
+          "min": 0.266079,
+          "mean": 0.2676986666666667,
+          "median": 0.267712,
+          "max": 0.269305
+        },
+        "259": {
+          "count": 3,
+          "min": 0.259216,
+          "mean": 0.26153366666666666,
+          "median": 0.262312,
+          "max": 0.263073
+        }
+      },
+      "max_owned_bytes": 50332182,
+      "max_scratch_bytes": 12720128,
+      "max_correction_bytes": 50331648,
+      "max_old_slots": 0
+    },
+    "progressive_P8": {
+      "total_maintenance_ms": {
+        "count": 3,
+        "min": 22.597237,
+        "mean": 22.611071,
+        "median": 22.616305,
+        "max": 22.619671
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 5.819485,
+          "mean": 5.831962,
+          "median": 5.829113,
+          "max": 5.847288
+        },
+        "257": {
+          "count": 3,
+          "min": 5.716328,
+          "mean": 5.7273586666666665,
+          "median": 5.723351,
+          "max": 5.742397
+        },
+        "258": {
+          "count": 3,
+          "min": 5.353524,
+          "mean": 5.358647333333334,
+          "median": 5.358754,
+          "max": 5.363664
+        },
+        "259": {
+          "count": 3,
+          "min": 5.689025,
+          "mean": 5.693103,
+          "median": 5.691249,
+          "max": 5.699035
+        }
+      },
+      "max_owned_bytes": 41163286,
+      "max_scratch_bytes": 37885952,
+      "max_correction_bytes": 12582912,
+      "max_old_slots": 18
+    },
+    "raw_split": {
+      "total_maintenance_ms": {
+        "count": 3,
+        "min": 18.584066,
+        "mean": 18.620666333333332,
+        "median": 18.625646,
+        "max": 18.652287
+      },
+      "boundary_ms": {
+        "256": {
+          "count": 3,
+          "min": 18.584066,
+          "mean": 18.620666333333332,
+          "median": 18.625646,
+          "max": 18.652287
+        }
+      },
+      "max_owned_bytes": 0,
+      "max_scratch_bytes": 0,
+      "max_correction_bytes": 0,
+      "max_old_slots": 0
+    }
+  },
+  "component_diagnostics": [
+    {
+      "arm": "raw_split",
+      "spans": [
+        {
+          "label": "prepare",
+          "frame": 256,
+          "host_enqueue_ms": 0.288472,
+          "GPU_span_ms": 0.31939199566841125
+        },
+        {
+          "label": "segment_0",
+          "frame": 256,
+          "host_enqueue_ms": 0.437527,
+          "GPU_span_ms": 4.667007923126221
+        },
+        {
+          "label": "segment_1",
+          "frame": 256,
+          "host_enqueue_ms": 0.485337,
+          "GPU_span_ms": 4.643519878387451
+        },
+        {
+          "label": "segment_2",
+          "frame": 256,
+          "host_enqueue_ms": 0.392781,
+          "GPU_span_ms": 4.235263824462891
+        },
+        {
+          "label": "segment_3",
+          "frame": 256,
+          "host_enqueue_ms": 0.341262,
+          "GPU_span_ms": 4.6387200355529785
+        }
+      ],
+      "scope": "Nested GPU/host enqueue spans; do not add overlapping levels or call this live performance."
+    },
+    {
+      "arm": "progressive_P8",
+      "spans": [
+        {
+          "label": "prepare",
+          "frame": 256,
+          "host_enqueue_ms": 0.294783,
+          "GPU_span_ms": 0.325408011674881
+        },
+        {
+          "label": "segment_0",
+          "frame": 256,
+          "host_enqueue_ms": 0.452696,
+          "GPU_span_ms": 4.690720081329346
+        },
+        {
+          "label": "maintenance",
+          "frame": 256,
+          "host_enqueue_ms": 1.738153,
+          "GPU_span_ms": 5.8718719482421875
+        },
+        {
+          "label": "segment_1",
+          "frame": 257,
+          "host_enqueue_ms": 0.474757,
+          "GPU_span_ms": 5.106560230255127
+        },
+        {
+          "label": "maintenance",
+          "frame": 257,
+          "host_enqueue_ms": 1.153515,
+          "GPU_span_ms": 5.701024055480957
+        },
+        {
+          "label": "segment_2",
+          "frame": 258,
+          "host_enqueue_ms": 0.423309,
+          "GPU_span_ms": 4.64572811126709
+        },
+        {
+          "label": "maintenance",
+          "frame": 258,
+          "host_enqueue_ms": 1.138356,
+          "GPU_span_ms": 5.306943893432617
+        },
+        {
+          "label": "segment_3",
+          "frame": 259,
+          "host_enqueue_ms": 0.375728,
+          "GPU_span_ms": 5.000800132751465
+        },
+        {
+          "label": "maintenance",
+          "frame": 259,
+          "host_enqueue_ms": 1.069335,
+          "GPU_span_ms": 5.651936054229736
+        }
+      ],
+      "scope": "Nested GPU/host enqueue spans; do not add overlapping levels or call this live performance."
+    }
+  ],
+  "feasibility": {
+    "native_guards_hold_in_cost_trials": true,
+    "native_full_max_ms": 18.030478,
+    "native_provisional_max_ms": 0.228507,
+    "G_ms": 63,
+    "bookkeeping_ms": 0.1,
+    "ordinary_full_guard_ms": 19,
+    "inactive_guard_ms": 0.3,
+    "eligible_for_freezing_live_comparison": true,
+    "full_guard_margin_per_part_ms": 0.24238050000000033,
+    "progressive_part_guards_ms": [
+      6.0896685,
+      5.984777500000001,
+      5.6060445,
+      5.941415500000001
+    ],
+    "ordinary_cycle_ms": 525.9,
+    "progressive_cycle_ms": 529.621906,
+    "progressive_calendar_feasible": true,
+    "later_admission_ms": {
+      "count": 384,
+      "min": -6.832238,
+      "mean": 1.576646,
+      "median": 4.0,
+      "max": 6.078094
+    }
+  },
+  "new_continuous_runs": 0,
+  "new_human_Q": 0,
+  "raw_artifacts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+      "bytes": 2159672715,
+      "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/qualification_raw.pt",
+      "bytes": 259164683,
+      "sha256": "2f731df6728ee141209fa93ea1f31349370f420ca718765ad72e0dc2511fde7a"
+    }
+  ],
+  "raw_bytes": 2418837398,
+  "CUDA_initialized": false,
+  "scope": [
+    "Single full-history parent, qualification/calibration not liveFPS/latency or quality.",
+    "All maintenance costs include publication/bookkeeping and final synchronization; separate componentGPUspans contain GPUidle/launchgap too, notpurekernelcompute.",
+    "Raw splitting skips version protection/publication and is computational attribution only.",
+    "Progressive vs samevisibilityprivate equality is oneprocessmechanismcontrol; native differences are reported and not assignedhumanQ.",
+    "Frozen feasibility rule uses in-sample worst costs; a future paired actualdeadline/freshness trial is still required.",
+    "Native43bothphasepromotiongate remains failed; this is the new46strongbaseline freshness question."
+  ]
+}

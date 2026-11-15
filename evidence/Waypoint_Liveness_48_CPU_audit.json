@@ -1,0 +1,12 @@
+{
+  "status": "passed_liveness48_CPU_contract",
+  "actual_upsert_poison_cases": 32,
+  "rejected": [
+    "unconsumed_parent_tail",
+    "wrong_next_boundary",
+    "previous_boundary"
+  ],
+  "P8_routing_equal_blocks": 219,
+  "CUDA_initialized": false,
+  "scope": "Actual upstream upsert overwrites selftail/mask before its returned read; current publication must already have consumed the previous tail. Persistent ring/history is not dead."
+}

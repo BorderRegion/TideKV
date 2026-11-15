@@ -1,0 +1,75 @@
+{
+  "schema": "waypoint_segmented_fp8_47/v1",
+  "created_utc": "2026-11-15T09:56:33.415497+00:00",
+  "purpose": "Bounded FP8 segmented maintenance qualification and real cost attribution before a strongordinary/ROB freshness trial.",
+  "CPU_contract_sha256": "938591119163e2b6b94afa11b31445f0477267521ce89b3f0b128ae141aeb23c",
+  "configuration": "Identical46: FP8W8A8, BF16KV,1024x512,three-step,native60,ts_mult1,compact32global+16local,completeP8.",
+  "parent": {
+    "episode": 466,
+    "frame": 256,
+    "source": "43existingcompleteprefix136",
+    "derive": "Neutral actual generation137to256; ordinarycompleteP8through255; save genuine before/after256 state; no ledger rewind.",
+    "timing": "Restore exact before256 state, execute real parent generation, checkparentRGB/latent/RNG, immediately measure maintenance. Subsequent child generation isheldW/+1mouse currentcontrol only; nofuturecontrolinputs to maintenance."
+  },
+  "paths": [
+    "native_P8",
+    "raw_split",
+    "private_progressive_P8",
+    "progressive_P8"
+  ],
+  "raw_split": "Direct identicalcompiledprepare+four6layersegments, retainedoutputs, no pendingversion backups or publication; computational reference, not standalone realtimepolicy.",
+  "qualification": [
+    "CPUactual lifecycle atcompact32global/16local +samecompleteP8routing",
+    "GPUfourprivateadvance andfourgroupretire boundaries each forprivate/progressive: exactprotectedstate checks",
+    "Samepublication reference/progressive RGB,latent,corrections,finalstate,events equality inoneprocess; a mechanism control, nothumanQrequirement",
+    "Native vssegmented correction differences reported, nothidden; finite values required",
+    "GPUunfinished/supersededowner/duplicateretirement rejected before mutation",
+    "Cost traces no new compilation and matchqualified generation outputs"
+  ],
+  "cost": {
+    "repeats": 3,
+    "rotating_orders": [
+      [
+        "native_P8",
+        "private_progressive_P8",
+        "progressive_P8"
+      ],
+      [
+        "progressive_P8",
+        "native_P8",
+        "private_progressive_P8"
+      ],
+      [
+        "private_progressive_P8",
+        "progressive_P8",
+        "native_P8"
+      ]
+    ],
+    "raw_split_trials": 3,
+    "endpoint": "Host elapsed fullysynchronized maintenance; generation/prefixrestore excluded; threeprovisional/retirement boundaries included incycle total.",
+    "instrumentation": "Separate extra raw/progressive cycle with nestedCUDA spans forprepare/segment/maintenance; do not addoverlapping spans or callGPUelapsed purekernelcompute."
+  },
+  "feasibility_rule": {
+    "G_ms": 63,
+    "native_full_guard_ms": 19,
+    "inactive_guard_ms": 0.3,
+    "bookkeeping_ms": 0.1,
+    "group_guard": "maxobservedprogressivecost_for_part+(19-maxobservednative_full)/4; only if nativefull<=19 and maxnativeprovisional<=.3",
+    "solver": "Same period8 latest causalcalendar using guardedcosts anduniform60Hzfirstframedue times. Requires cyclecost<8*66.666667ms and positive mean later admission vsordinary46guardcalendar.",
+    "interpretation": "In-sample bounded cost qualification only; no realdeadline/FPS/Q orpredictorbenefitclaim.",
+    "stop": "If guardedcosts leave no netfuture-admission room, stopthisworkpoint. No cost/history/precision/phase grid."
+  },
+  "scope": {
+    "ROB_capacity": "oneparent/fourgroups overfourblocks",
+    "new_continuous_runs": 0,
+    "new_human_scores": 0,
+    "prior43_gate": "failed unchanged; thistestsadmissionfreshnessmechanism afterstrongordinary46, not automatic43promotion",
+    "further": "Only a separate frozen sameprocessordinarycalendar/progressivecalendar trial may establishrealincrement."
+  },
+  "resources": {
+    "downloads": 0,
+    "media_transfers": 0,
+    "raw": "5080only",
+    "necessary_large_transfers": "IPv6first"
+  }
+}

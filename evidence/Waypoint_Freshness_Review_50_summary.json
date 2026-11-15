@@ -1,0 +1,62 @@
+{
+  "status": "built_freshness_review50",
+  "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
+  "cases": 2,
+  "unique_clips": 4,
+  "frames_per_clip": 900,
+  "fps": 60,
+  "seconds_per_clip": 15.0,
+  "archive": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Freshness_Review_50.zip",
+  "archive_bytes": 117853219,
+  "archive_sha256": "21e4935618674b6dad7d3539890161f882b4eff38b701aba1c244532b99714fb",
+  "directory": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Freshness_Review_50",
+  "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Freshness_Review_50_private_mapping.json",
+  "encoding": {
+    "codec": "libx264",
+    "crf": 18,
+    "pixel_format": "yuv420p",
+    "fps": 60,
+    "frames": 900
+  },
+  "transferred": false,
+  "human_feedback_received": false,
+  "checks": {
+    "CPU_only": true,
+    "all_prespecified_window_slots_included": true,
+    "media_probe": true,
+    "archive_CRC": true,
+    "public_hashes": true,
+    "private_mapping_excluded": true
+  },
+  "metadata_correction": {
+    "created_utc": "2026-11-15T10:48:38.024104+00:00",
+    "original_summary_sha256": "951d26dfe776952135ad7d1a0ae0bf6cf1a6380e371e2ef54bc9c602a889de8b",
+    "field": "frames_per_clip",
+    "old_value": 876,
+    "new_value": 900,
+    "basis": "All4independentffprobes and selecteddisplaykey counts agree900; encodedmedia/HTML/archive unchanged.",
+    "script_sha256": "0da899e6a7976ef91864dd1965e172264d6a1090450c60c442ff3421ee5223e7",
+    "clips": [
+      {
+        "name": "case01_A.mp4",
+        "frames": 900,
+        "sha256": "00a1df5eb92b967fd18ff7ecb3c7ae575581566875a628db64d4ea1a1ae9bf4b"
+      },
+      {
+        "name": "case01_B.mp4",
+        "frames": 900,
+        "sha256": "61635fcebcb7e3c185cce1d09cb33b12a79cf9f54356c00c3b9b81ef3ee071f0"
+      },
+      {
+        "name": "case02_A.mp4",
+        "frames": 900,
+        "sha256": "6fb4524e91911c748f48f40ed3545bf7cea3d3df733e6ecbc20789a32a431698"
+      },
+      {
+        "name": "case02_B.mp4",
+        "frames": 900,
+        "sha256": "c54fbc5565ed76fcccda5a4439e07439988138fb1c1bf1653260e037703d99c3"
+      }
+    ]
+  }
+}

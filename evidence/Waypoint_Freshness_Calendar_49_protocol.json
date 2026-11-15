@@ -1,0 +1,87 @@
+{
+  "schema": "waypoint_freshness_calendar49/v1",
+  "created_utc": "2026-11-15T10:39:25.368280+00:00",
+  "CPU_contract_sha256": "21b3f77e13f9470afa259e8e4dab0218a3d266ac1edc3de1a85d5f265886d353",
+  "scheduler_sha256": "11840b14d038dd2a842fadc019430710a2b6a36e148f36cce763f65ef36a9cd9",
+  "qualification_parent": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+    "bytes": 2159672715,
+    "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+  },
+  "qualification48_sha256": "aaea6710e3752af678ad633e7fef982227ccaa53e3db5af109b04e15f315ad79",
+  "purpose": "Measure actual input freshness at equal smooth60Hz deadlines and completeP8 work versus strong ordinary46 causal calendar.",
+  "configuration": "Unchanged FP8three-step BF16KV,1024x512,compact32global/16local,native60,ts_mult1,completeP8.",
+  "order": [
+    [
+      466,
+      "ordinary"
+    ],
+    [
+      466,
+      "rob"
+    ],
+    [
+      467,
+      "rob"
+    ],
+    [
+      467,
+      "ordinary"
+    ]
+  ],
+  "blocks_per_run": 375,
+  "steady_seconds": [
+    9,
+    24
+  ],
+  "input_source": "Existing independent120Hz process10; only actually received controls admitted. No future user actions or measured-cost lookahead.",
+  "policies": {
+    "ordinary": "Exactly ordinary46 calendar plus shared oneCPUbatch publisher,FIFO4.",
+    "rob": "Same causal calendar solver, fixed48 per-part guards, oneparent fourgroups, maintain48 consumed-tail elision."
+  },
+  "guards": {
+    "G_ms": 63,
+    "full_ms": 19,
+    "inactive_ms": 0.3,
+    "book_ms": 0.1,
+    "rob_parts_ms": [
+      5.9132825,
+      5.7488975,
+      5.4568805000000005,
+      5.8919115
+    ],
+    "common_margin_per_part_ms": 0.24238050000000033,
+    "guard_search": false
+  },
+  "startup": "Restored prefix136 is fully maintained, so initial137..139 have no pendingROB groups; calendar conservatively charges recurring phases. Actual startup lateness retained.",
+  "shared": [
+    "Sameexisting43fullprefix pertrajectory restored beforeeacharm",
+    "Full184groups for46parents per375blocks; no skippedwork",
+    "SameCPUstagingreleasewindows andbothfixeddisplayphases0/1/120",
+    "Outputslot wait onlybeforeCPUcopy, afterGPUdecode launch",
+    "Allwarmsegmentedgraphs completed beforeeither timedarm; no livecompilation allowed",
+    "Retain one-timeframe256historyaudit and all charged costs"
+  ],
+  "endpoints": [
+    "Steadyrepeat/drop atbothphases, latepublicationcounts",
+    "Arrival tofirstcarryingframe mean/P95, displayframeinputage",
+    "Active serviceFPS versuswallFPS",
+    "Generation/maintenance/bookkeeping costs andguardviolations",
+    "Realpoolownership/retirementevents, allocator/board memory separately"
+  ],
+  "decision": "Only if both trajectories and phases preserve strongordinary smoothness and pairedmean carrying-frame latency and admissionage improve, prepare one necessary newFP8 review. Otherwise stop this workpoint and reflect. No automatic guard/history/phase grid.",
+  "limitations": [
+    "Two trajectorypairs finite evidence, not statisticalstability",
+    "Carryingframe timestamp proxy isnot verifiedvisibleaction response",
+    "No native/segmented bitwise identity required;47numericaldifference disclosed,32qualitynottransferred",
+    "No learnedpredictor increment assumed"
+  ],
+  "resources": {
+    "new_downloads": 0,
+    "media_transfers": 0,
+    "raw_tensor_transfer_bytes": 0,
+    "newraw_estimate_GiB": 9,
+    "raw_data": "5080only",
+    "necessary_large_transfers": "IPv6first"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "waypoint_liveness48/v1",
+  "created_utc": "2026-11-15T10:28:22.491152+00:00",
+  "CPU_contract_sha256": "885f53a1163a0834779697c90fc677cb3eca32cb7d78d1f14274939a9575811f",
+  "purpose": "Elide only consumed temporaryselfKV/mask scratch; establish actual totalprivate+scratch memory and maintenancecost increment.",
+  "source47": "902b583428325e71ae8511447b38b06e370299188361051aa7ead4ecf0dbe666",
+  "parent": {
+    "path": "/home/ws/work/kv_video_exp/runs/waypoint_segmented_fp8_47_r1/parent256.pt",
+    "bytes": 2159672715,
+    "sha256": "67df2890c75ae6c410fe550231c2f4f375597a685c3130ea052d96f57db153a4"
+  },
+  "configuration": "Exactly47/46 FP8three-step,native60,compact32global/16local,completeP8; no weights/history/quality-policy change.",
+  "implementation_sha256": "ea792cdbe0aa825b425b76f3ce18b8ed6cc9f0ef83ef0d1e7c69c48d14c1f2ad",
+  "liveness_contract": [
+    "Only maintain48 immediately afterpublish_provisional calls advance_after_publication, onegroup perboundary; pendingparent capacity1.",
+    "Pinned upstream upsert overwrites complete selftail andmask before attention; t.corrections captured before futureoverwrite.",
+    "Unconsumed tails retain ordinary advance behavior. Persistent history, writtenmetadata, oldversions andretirements protected.",
+    "Changed deadselftail/mask allowed betweenmaintenance andnextgeneration; all outputs/durablestate exact, wholecanonicalstate reconverges bynextmaintenance."
+  ],
+  "arms": [
+    "private_progressive_P8",
+    "progressive_P8",
+    "liveness_P8"
+  ],
+  "qualification": {
+    "warm_cycles": 3,
+    "one_same_parent": 256,
+    "indices": [
+      256,
+      257,
+      258,
+      259,
+      260
+    ],
+    "next_generation_after_drain_included": true,
+    "comparison": "SameprocessRGB/latent,wholecanonicalstate beforeeachmaintenance,durablestate aftereachmaintenance,finalstate/events allmatchprivate reference; no crossprocessidentityqualitygate.",
+    "memory": "Diagnostic corrections-dict callbacks aftereachallocation plus accountpoints capture simultaneous task+scratch. No interpreter/model tracing; costtrials callbacks disabled. Allocatorpeaks separate."
+  },
+  "cost": {
+    "repeats": 3,
+    "orders": [
+      [
+        "progressive_P8",
+        "liveness_P8"
+      ],
+      [
+        "liveness_P8",
+        "progressive_P8"
+      ],
+      [
+        "progressive_P8",
+        "liveness_P8"
+      ]
+    ],
+    "endpoint": "Sum synchronized maintenance256to259;260extra generation verifies postdrainstate. No skipped maintenance.",
+    "native_full_guard_ms": 19,
+    "G_ms": 63,
+    "inactive_ms": 0.3,
+    "bookkeeping_ms": 0.1,
+    "common_margin_per_part_ms": 0.24238050000000033,
+    "feasibility": "Sameperiod8 causalcalendar, eachpartmaxobservedcost pluscommon47margin; unchangedordinaryguards. Report old/new without budgetsearch; this remainscostqualification notliverealtimeperformance."
+  },
+  "scope": [
+    "47rawsplit/private/progressive corrections identical; numerical differencevsnative precedesversionmanagement, not newlivenesschange. Nativevssegmentqualitystillrequiresnewfeedbackifpromoted.",
+    "Previous retainedtaskmetric isnot taskplusscratch transientpeak; audit both beforememoryclaim.",
+    "No trainedpredictor orfutureactionprediction; exploitknowninternal data-lifetime afterprovisionalpublish.",
+    "47in-sampleestimatedlatestadmission+1.576646ms isnot anactualresponsegain."
+  ],
+  "resources": {
+    "new_downloads": 0,
+    "media_transfers": 0,
+    "raw_data": "5080only",
+    "reuse_parent": true,
+    "necessary_large_transfers": "IPv6first"
+  }
+}

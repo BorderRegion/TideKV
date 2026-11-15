@@ -1,0 +1,110 @@
+{
+  "status": "passed_segmented47_CPU_contract",
+  "global_buckets": 32,
+  "local_buckets": 16,
+  "lifecycle": {
+    "status": "passed_CPU_progressive_lifecycle20",
+    "guards": [
+      {
+        "name": "unfinished",
+        "error": "Cannot retire an unfinished group"
+      },
+      {
+        "name": "atomic_bypass",
+        "error": "Progressive tasks require ordered retire_group calls"
+      },
+      {
+        "name": "foreign_lease",
+        "error": "Stale, cancelled or foreign task lease"
+      },
+      {
+        "name": "wrong_order",
+        "error": "Nonsequential or duplicate group retirement"
+      },
+      {
+        "name": "wrong_boundary",
+        "error": "Outside the agreed group boundary"
+      },
+      {
+        "name": "missing_last_copy",
+        "error": "Incomplete or incompatible correction group"
+      },
+      {
+        "name": "last_copy_layout",
+        "error": "Incomplete or incompatible correction group"
+      },
+      {
+        "name": "last_owner_superseded",
+        "error": "Correction slot was superseded by a newer version"
+      },
+      {
+        "name": "duplicate",
+        "error": "Nonsequential or duplicate group retirement"
+      },
+      {
+        "name": "cancelled",
+        "error": "Stale, cancelled or foreign task lease"
+      },
+      {
+        "name": "completed_lease",
+        "error": "Stale, cancelled or foreign task lease"
+      },
+      {
+        "name": "reset_epoch",
+        "error": "Stale, cancelled or foreign task lease"
+      }
+    ],
+    "checks": [
+      "only_completed_group_parent_slots_changed",
+      "private_copies_released",
+      "partial_cancel_preserves_visible_prefix",
+      "global_nonwrite_ceil_backup_retained",
+      "global_nonwrite_corrections_not_published",
+      "four_groups_drain",
+      "one_group_correction_highwater",
+      "reset_clears_state_and_epoch"
+    ],
+    "sources": {
+      "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+      "check_waypoint_progressive_pool_20.py": "9d62753086cfb502835e64907982f0188441c0943f9924aca92f40a0281aa494",
+      "waypoint_masked_pool_04.py": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+      "waypoint_versioned_pool_03.py": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7"
+    },
+    "CUDA_initialized": false,
+    "scope": "Tiny CPU tensors; completion injected; real model, GPU lifetime and speed not tested."
+  },
+  "schedule": {
+    "status": "passed_complete_P8_schedule32",
+    "arms": [
+      {
+        "arm": "native_P8",
+        "blocks": 219,
+        "maintenance_groups": 108,
+        "full_refreshes": 27,
+        "tasks_drained": true
+      },
+      {
+        "arm": "private_progressive_P8",
+        "blocks": 219,
+        "maintenance_groups": 108,
+        "full_refreshes": 27,
+        "tasks_drained": true
+      },
+      {
+        "arm": "progressive_P8",
+        "blocks": 219,
+        "maintenance_groups": 108,
+        "full_refreshes": 27,
+        "tasks_drained": true
+      }
+    ],
+    "rejected_guards": [
+      "unknown_policy",
+      "undrained_task_at_inactive_phase"
+    ],
+    "source_sha256": "4eb2bfaf88321c0f5a63882f12333e88fd578cdff201e7603b8ea59895425ec0",
+    "scope": "CPU routing and full-coverage work equality only; no GPU execution, Q, FPS or realtime inference."
+  },
+  "CUDA_initialized": false,
+  "scope": "Actual lifecycle/routing methods with small CPU tensors; no FP8 numerical or GPU performance claim."
+}
