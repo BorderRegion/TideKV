@@ -1,0 +1,97 @@
+{
+  "schema": "waypoint_review54_resolved/v1",
+  "status": "resolved_all_four_unacceptable_blur",
+  "package_id": "b7c322518ffd931ad3aa172666ccc3ce4fb516ca6fe38ea44be1ed817be986fc",
+  "source_kind": "user_verbal_feedback",
+  "source_records": [
+    {
+      "path": "Waypoint_Review_54_Verbal_01_source.json",
+      "sha256": "1593b330e958a8c1e8ee5f0ae54de742ff95ef3bbfc85be9d69199d633e48f97"
+    }
+  ],
+  "mapping_source": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Quality_Steps_Review_54_private_mapping.json",
+  "mapping_sha256": "c8bae6835ffb0e024e7d640831bdc62e2c8cc10b44b26fe32c849280991702d3",
+  "source_audit_sha256": "b5463fd21e933459dde82ee0f12f88a7160a50ac5e8aa3b8c4e402b19b5d648e",
+  "rows": [
+    {
+      "case": "case01",
+      "episode": 466,
+      "side": "A",
+      "mode": "three",
+      "policy": "ordinary_P8_no_ROB",
+      "accept": "no",
+      "visual_comment": "画面糊",
+      "other_aspects_comment": "除了画面糊以外都完全没问题",
+      "visual_score": null,
+      "temporal_score": null,
+      "response_score": null,
+      "Q": null,
+      "preference": null
+    },
+    {
+      "case": "case01",
+      "episode": 466,
+      "side": "B",
+      "mode": "four",
+      "policy": "ordinary_P8_no_ROB",
+      "accept": "no",
+      "visual_comment": "画面糊",
+      "other_aspects_comment": "除了画面糊以外都完全没问题",
+      "visual_score": null,
+      "temporal_score": null,
+      "response_score": null,
+      "Q": null,
+      "preference": null
+    },
+    {
+      "case": "case02",
+      "episode": 467,
+      "side": "A",
+      "mode": "four",
+      "policy": "ordinary_P8_no_ROB",
+      "accept": "no",
+      "visual_comment": "画面糊",
+      "other_aspects_comment": "除了画面糊以外都完全没问题",
+      "visual_score": null,
+      "temporal_score": null,
+      "response_score": null,
+      "Q": null,
+      "preference": null
+    },
+    {
+      "case": "case02",
+      "episode": 467,
+      "side": "B",
+      "mode": "three",
+      "policy": "ordinary_P8_no_ROB",
+      "accept": "no",
+      "visual_comment": "画面糊",
+      "other_aspects_comment": "除了画面糊以外都完全没问题",
+      "visual_score": null,
+      "temporal_score": null,
+      "response_score": null,
+      "Q": null,
+      "preference": null
+    }
+  ],
+  "weights": null,
+  "numeric_Q": null,
+  "numeric_scores_not_imputed": true,
+  "prior_batch_scores_not_reused": true,
+  "acceptance_by_mode": {
+    "three": {
+      "yes": 0,
+      "borderline": 0,
+      "no": 2
+    },
+    "four": {
+      "yes": 0,
+      "borderline": 0,
+      "no": 2
+    }
+  },
+  "supported_conclusion": "Restoring the original four-step Euler schedule is insufficient to reach this reviewer acceptance at the fixed FP8/history/input/P8 workpoint. Both arms use ordinary maintenance with noROB.",
+  "causal_limit": "This does not show steps have zero visual effect or identify quantization, maintenance frequency, history, VAE, encoding, or base-model quality as the cause. Other aspects were qualitatively acceptable in offline playback; no numeric5 or measured live latency implied.",
+  "decision": "Close the schedule-restoration branch. Keep52cancelled; no additional step/guard/compiler grid. Resolve all pending54 feedback.",
+  "no_more_labels_required_for_this_batch": true
+}

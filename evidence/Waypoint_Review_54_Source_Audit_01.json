@@ -1,0 +1,109 @@
+{
+  "checked_utc": "2026-11-15T13:59:46.595028+00:00",
+  "mapping_source": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Quality_Steps_Review_54_private_mapping.json",
+  "mapping_sha256": "c8bae6835ffb0e024e7d640831bdc62e2c8cc10b44b26fe32c849280991702d3",
+  "package_id": "b7c322518ffd931ad3aa172666ccc3ce4fb516ca6fe38ea44be1ed817be986fc",
+  "identity": {
+    "summary_sha256": "24edeae7e89e3d651c15835895059168430f59862f367e61ade91c8bb844ea3b",
+    "builder_sha256": "d3de391567a343a0245448391d3cb9e41e2820bdc3c7e7b2e9514bf75509eb24",
+    "template_sha256": "24abc099514acaa78137ffa6c45a3501f8cb34c5fa2a5a290652cd5e3bee569d",
+    "encoding": {
+      "codec": "libx264",
+      "crf": 18,
+      "pixel_format": "yuv420p",
+      "fps": 60,
+      "frames": 900
+    }
+  },
+  "cases": [
+    {
+      "id": "case01",
+      "episode": 466,
+      "mapping": {
+        "A": "three",
+        "B": "four"
+      },
+      "proofs": [
+        {
+          "side": "A",
+          "record_sha256": "b72c46fa362309926bdfe629173408e49861449fff1f738a6a81555a0ba29c49",
+          "raw": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run0_episode466_three_frames.pt",
+            "bytes": 1415647728,
+            "sha256": "fdbf25bc681ed2278548c6967e6299a4db3416bbc90d2dec3889088c8005a33a"
+          },
+          "video_sha256": "fdb983906daebd8e99a412ccc02f52931e05f0f35d7c5c9278592bad880a86db",
+          "probe": {
+            "width": 1024,
+            "height": 512,
+            "r_frame_rate": "60/1",
+            "nb_frames": "900"
+          }
+        },
+        {
+          "side": "B",
+          "record_sha256": "a80b283e79f6d4c303d8900eb15af7ab23e1cda326b2e20727689037ad87e2b1",
+          "raw": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run1_episode466_four_frames.pt",
+            "bytes": 1415647497,
+            "sha256": "7c040d0be418a569e39f692859b0f446b005ac1a71cbee7212e28792fbb5bef3"
+          },
+          "video_sha256": "defb5b7aa3e96f3c06fb88c1e4b7344019509c5f96f65c2202f18ae5bc33a866",
+          "probe": {
+            "width": 1024,
+            "height": 512,
+            "r_frame_rate": "60/1",
+            "nb_frames": "900"
+          }
+        }
+      ]
+    },
+    {
+      "id": "case02",
+      "episode": 467,
+      "mapping": {
+        "A": "four",
+        "B": "three"
+      },
+      "proofs": [
+        {
+          "side": "A",
+          "record_sha256": "31647fd244541c1749b3dd4513d2ff850be85941324512b0a5ffc9e3dd3e240a",
+          "raw": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run2_episode467_four_frames.pt",
+            "bytes": 1415647497,
+            "sha256": "80752ec11e23a0c8d5bb507198ed32bf9a6e1d953459a4fbc7b20683beab28a8"
+          },
+          "video_sha256": "72f9b3690a9188b930b8c9f7fa74bb57d79015de96822556a96dbf02c62cc7e2",
+          "probe": {
+            "width": 1024,
+            "height": 512,
+            "r_frame_rate": "60/1",
+            "nb_frames": "900"
+          }
+        },
+        {
+          "side": "B",
+          "record_sha256": "626fb58c9246363b0e03f75d30ffbb064f950b5addf776a4a1de5690b7b7246c",
+          "raw": {
+            "path": "/home/ws/work/kv_video_exp/runs/waypoint_quality_steps_53/run3_episode467_three_frames.pt",
+            "bytes": 1415647728,
+            "sha256": "92644f05e1dc8edefff8b0fbb52ad82854a5a7649827df7fc2ed3e27c015a870"
+          },
+          "video_sha256": "691c6c8b43cd3c102fa985b763025f3cbffab9393c6381903578dc6097df726f",
+          "probe": {
+            "width": 1024,
+            "height": 512,
+            "r_frame_rate": "60/1",
+            "nb_frames": "900"
+          }
+        }
+      ]
+    }
+  ],
+  "quality53_status": "completed_quality53",
+  "quality53_PID_exists": false,
+  "sampler_pid": null,
+  "GPU_pids": "",
+  "repeat52_launched": false
+}

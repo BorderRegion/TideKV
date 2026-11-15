@@ -1,0 +1,19 @@
+{
+  "status": "source_feasibility_audit_only",
+  "source_sha256": {
+    "probe_waypoint_official_g0_01.py": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e",
+    "Waypoint_Quality_Steps_53_protocol.json": "3c1df9a70b837ce43d6d29d7e7a103088478b4e23419a8aada7e5a197eae77ed",
+    "Waypoint_Review_50_Configuration_Comparison_01.json": "e5dff15fd395209261e119850e61f6b85af28c74af6459ffd4609f703e9daf87",
+    "Waypoint_Review_54_Source_Audit_01.json": "b5463fd21e933459dde82ee0f12f88a7160a50ac5e8aa3b8c4e402b19b5d648e"
+  },
+  "native_source_facts": {
+    "quant": null,
+    "clean_maintenance": "engine._cache_pass after each generation",
+    "historical_end_block": 184,
+    "historical_controls": "short fixed W/turn script, not49inputtrace"
+  },
+  "new_run_executed": false,
+  "reuse_previous_quality_labels": false,
+  "why_new_prefix": "Existing53prefix generated underFP8;would retain inherited errors inBF16continuation.",
+  "why_not_single_precision_test": "P8andextendedhistory shared by rejectedarms; nativeanchor answers task feasibility before separate attribution."
+}
