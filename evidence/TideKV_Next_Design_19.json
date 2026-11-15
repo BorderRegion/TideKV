@@ -158,7 +158,7 @@
     ],
     "completion_basis": "Original plan permits narrow GO/NO-GO/INCONCLUSIVE and asks for evidence-backed continue/stop decisions, not a guaranteed-positive full product. Current finite authorized experiments and necessary endpoint implementation are completed; unavailable semantic labels are explicitly inconclusive.",
     "main_package": "/home/ws/work/kv_video_exp/deliverables/TideKV_Evidence_68",
-    "addendum": "/home/ws/work/kv_video_exp/deliverables/TideKV_Closure_72_r1",
+    "addendum": "/home/ws/work/kv_video_exp/deliverables/TideKV_Closure_72",
     "active_GPU_jobs": [],
     "new_model_download_bytes": 0,
     "raw_media_network_bytes": 0,
@@ -168,8 +168,7 @@
       "Matrix_Browser_71_r1_summary.json": "356615e1e2da8d3e1f9fd7eed9fa7897a78fc43b36a1db039de6c4210e327fd3",
       "Matrix_Browser_71_r1_resources.json": "5f4390352eb88e6fc1b0e466930f8152f89713fda34fcd36a2ab5beaac891624",
       "TideKV_Endpoint_69_r1_summary.json": "53cc649e497ed61e6c00abd55d03801af05fb361b38d6d1c78fcba94c6cf3ea2"
-    },
-    "supersedes_document_package": "TideKV_Closure_72"
+    }
   },
   "next_action": "当前固定实验系列结束，整理为版本生命周期/精确恢复机制论文主线；未来实验须有新的机制机会和独立预注册，不重开当前失败工作点。",
   "current_GPU_job": null,
@@ -187,19 +186,5 @@
     "Native-time acceptedQ and final correct-visible-response improvement in the same strong-baseline comparison.",
     "Independent useful prediction/signal contribution beyond simple policies.",
     "Broad model/scene generalization or arbitrary deep ROB gains."
-  ],
-  "verified_addendum": {
-    "status": "created_and_hash_verified",
-    "created_utc": "2026-11-15T20:40:27.001569+00:00",
-    "root": "/home/ws/work/kv_video_exp/deliverables/TideKV_Closure_72_r1",
-    "files": 105,
-    "bytes": 655415,
-    "raw_indexes": 96,
-    "raw_bytes_copied": 0,
-    "manifest_sha256": "f2eff2e1acd0e05c182a2a4693ce2b4b22d70d84d91015c23c428f363636cbd5",
-    "base_manifest_sha256": "de987488741f64feed434a44e587f925491220457e1b6ae855e8b3448fb5a055",
-    "protocol_sha256": "c2be6457f5399618c2d62e141abbd26efe72998699c9f3e7547faccbca1cce26",
-    "upload_payload_bytes": 31448,
-    "media_or_model_transfer_bytes": 0
-  }
+  ]
 }
