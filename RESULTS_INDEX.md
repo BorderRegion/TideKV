@@ -48,3 +48,6 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | readiness28 | 实际maintain21四路径CPU路由与远端精确重放；明确单父任务/固定四组；四步FP8免费维护界约58.2—58.3FPS | 控制流和既有数据审计，非GPU结果；未来GPU负载尚未选定 | reports/Research_Readiness_28；evidence/Research_Reflection_28_conclusion.txt |
 
 | core_question29 | 第一性问题与既有覆盖审查：等完整维护Q不证明选择性价值；同状态继续/取消的四对诊断已设计 | 理想选择增益未知；GPU驱动/执行协议未完成，无新运行；先简单规则、后信号、再ROB | reports/Research_Core_Question_29；evidence/Research_Core_Question_29.txt |
+
+| value_choice29 | 385块、四对精确决策状态、两次精确重放；32→30维护组，决策点私有状态21.397MiB→0 | 整段私有峰值未变；局部诊断，无FPS/实时/人类Q新结论；首次inference-mode失败保留 | reports/Waypoint_Value_Choice_29；runs/waypoint_value_choice_29_r1 |
+| review29 | 四组A/B，八段完整140帧短视频；12项UI检查和包完整性通过；15.79MB已IPv6交付ac6 | 本批待接受性；与review21分开；原始1.798GB留5080 | review_packages/Waypoint_Value_Choice_Review_29.zip；evidence/Waypoint_Review_29_AC6_Delivery_01.json |

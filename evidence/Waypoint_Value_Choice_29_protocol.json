@@ -1,0 +1,144 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T04:48:02.564443+00:00",
+  "design": "Research_Next_29_design.json",
+  "question": "Does a matched continue/cancel decision have acceptable-quality work-saving headroom beyond simple current-context rules?",
+  "sources": {
+    "waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "probe_waypoint_value_choice_29.py": "770a2dad1974b62025cc0ef202d267216e8ec674382e5748d8b84d5c28bc39db",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5"
+  },
+  "parent_states": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "48ca5aa645bea475e19cf95c4962e9f20736aad1338d4950e51d66e81994c491"
+    }
+  ],
+  "metadata_sha256": {
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent.json": "bb12fef1c0119a579c7f399f85f21d7ea140d482d2bd6fe6a7b3bfd8d1a56614",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent.json": "4a7b0a04036fcabab362c458e269d552871fe67fc581839b12b8de02dcb7d061",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/runtime.json": "5fa32fbc8626fe358af8f017adfdc2550888bd72e79af1a9b51a50d2e37b2a61"
+  },
+  "controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "fixed": {
+    "engine": "existing original BF16 Waypoint fourstep1024x512 native60 modelclock",
+    "constructor_seed": 464,
+    "target_parent": 164,
+    "decision_after": 165,
+    "published_groups_at_decision": 2,
+    "children": [
+      166,
+      195
+    ],
+    "common_future_controls": "episode466 recorded166..195",
+    "common_future_noise": "CPU/CUDA RNG after165 in one neutral466 full warmup, restored at165 for every branch",
+    "input_visibility": "Offline causal interventions. No selector receives future controls/noise. This is not live timing or action prediction."
+  },
+  "budget": {
+    "engines": 1,
+    "warmup_blocks": 35,
+    "contexts": 4,
+    "primary_branches": 8,
+    "repeat_branches": 2,
+    "common_prefix_blocks_per_branch": 5,
+    "descendant_blocks_per_branch": 30,
+    "total_generated_blocks": 385,
+    "raw_primary_files": 8,
+    "expected_raw_bytes_approx": 1900000000
+  },
+  "order": {
+    "466": [
+      {
+        "context": "neutral",
+        "action": "F"
+      },
+      {
+        "context": "neutral",
+        "action": "S"
+      },
+      {
+        "context": "neutral",
+        "action": "F",
+        "repeat": true
+      },
+      {
+        "context": "mouse_plus12",
+        "action": "F"
+      },
+      {
+        "context": "mouse_plus12",
+        "action": "S"
+      }
+    ],
+    "467": [
+      {
+        "context": "neutral",
+        "action": "S"
+      },
+      {
+        "context": "neutral",
+        "action": "F"
+      },
+      {
+        "context": "neutral",
+        "action": "F",
+        "repeat": true
+      },
+      {
+        "context": "mouse_plus12",
+        "action": "S"
+      },
+      {
+        "context": "mouse_plus12",
+        "action": "F"
+      }
+    ]
+  },
+  "primary_checks": [
+    "Complete identical predecision state and firstfive outputblocks within each pair",
+    "Decision never modifies canonical model/KV/decoder/RNG/owners; published prefix retained",
+    "All contexts share future controls/noise and consume frames166..195",
+    "F uses32 six-layer groups across161..195, S30; futureparents each28groups total and unchanged schedule",
+    "Two neutralF repeats exact RGB/latent/RNG/correction/events/finalstate",
+    "All tasks drained; independent CPU raw-content/hash review"
+  ],
+  "analysis": {
+    "primary": "Humanacceptability and raw quality axes, no proxy Q; missing remains unknown",
+    "hindsight": "Finite-context/action diagnostic vs four predefined simple rules; not deployable policy or universal bound",
+    "timing": "No deployment FPS/deadline claim; instrumentation includes hashes and state audits",
+    "memory": "Task-owned instantaneous/highwater separate from diagnostic allocator and board samples",
+    "stop": "Preserve first failure. Fix only a diagnosed implementation issue with an explicit amendment; do not change state/control/action/seed/horizon to seek positive results."
+  },
+  "review": {
+    "clips": 8,
+    "frames_each": 140,
+    "fps": 60,
+    "common_prefix_frames": 20,
+    "postdecision_frames": 120,
+    "full_clips_no_selection": true,
+    "old_review21_scores_not_transferred": true,
+    "media_transfer": "None automatically; package remains5080"
+  },
+  "periodic_reflection": "After qualification, after completed branch audit, and after human feedback; each checkpoint states what was answered and whether next mechanism is justified."
+}

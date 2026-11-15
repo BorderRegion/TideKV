@@ -1,17 +1,17 @@
 {
-  "snapshot_utc": "2026-11-15T04:35:54.917538+00:00",
-  "goal_status": "not_complete_core_diagnostic_prepared",
-  "phase": "core29_selective_maintenance_necessity_first",
+  "snapshot_utc": "2026-11-15T05:07:46.701339+00:00",
+  "goal_status": "active_not_complete",
+  "phase": "value_choice29_complete_waiting_within_batch_acceptability",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T04:03:23.304354+00:00; no GPU compute process; independent CPU audit completed.",
+  "last_job_check": "2026-11-15T05:06:13.450000+00:00; both GPU attempts and samplers terminal; independent CPU audit and policy interpreter selfcheck complete.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Implement and qualify the single same-state continue/cancel diagnostic from existing5080states; freeze GPU execution protocol before launch. Determine whether hindsight selection offers acceptable-quality work savings beyond predefined simple current-context rules before new predictors/models/deeperROB.",
+  "next_action": "Ingest review29 within-batch acceptability (verbal valid) and compare four predeclared simple rules with finite hindsight selection. Do not infer quality from numeric differences or start a signal/deeperROB grid while this decision is unresolved.",
   "method_evidence": {
     "ROB": "cost22:13.3percent smallerP95/maxhostgaps versusnative,0.25to0.79percent lowerthroughput; sameoutputreference14.4percent smallerhostgaps. No stable speedgainoveroldatomicROB.",
     "KV_storage": "Completed-group retirement reduces correction payload48to12MiB and sampled private owned63.397to39.397MiB versusatomicROB, in short qualification and both continuous trajectories. This is task ownership, not wholeboard VRAM.",
-    "internal_signal": "Actual completion controls publication and retirement without extra model forward. Measured driver has one pending parent and fixed four-group schedule; multiple-parent out-of-order selection and Q-based stopping are not implemented in this path.",
-    "Q": "Review21 user verbal feedback: all six clips accepted, all18axes5/5, no clear preference. Within batch only; reviewed continuous progressive policy is acceptable. No calibrated confidence or exact timed22output ratings inferred.",
+    "internal_signal": "Value29 establishes a legal continue/cancel contrast and real work/lifetime savings. Finite hindsight/signal value is unknown until new acceptability; no predictor or quality-adaptive policy fitted.",
+    "Q": "review21 full-budget continuous policies accepted. review29 contains new same-state continue/cancel windows and is pending; old scores not transferred.",
     "realtime": "Three-stepFP8native60 meanworkfits, butordinaryFIFO4already0repeat/drop. Conditionalfreemaintenancegain inlatestadmission only0.55to0.61ms mean; noROBapplicationgainclaim."
   },
   "latest_stages": {
@@ -554,7 +554,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "first_principles_causal_question_and_minimal_contrast_frozen_as_design",
+  "last_turn_classification": "bounded_causal_GPU_trial_completed_CPU_audited_review_delivered_reflected",
   "previous_goal_turn_classification": "no_progress: thirdconsecutiveverifiedabsenceofreview21feedback; goalservicenowblocked",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -958,13 +958,13 @@
     "metadata_only": true
   },
   "blocking_condition_audit": {
-    "condition_id": "review21_quality_direction_missing_after_bounded_independent_work",
-    "status": "resolved_by_user_feedback",
+    "condition_id": "review29_acceptability_missing_after_completed_paired_diagnostic",
+    "condition": "New continue/cancel branches need within-batch acceptability to determine finite information-selection headroom.",
     "consecutive_goal_turns_with_no_meaningful_progress": 0,
     "current_turn_progress": true,
     "blocked_threshold_met": false,
-    "goal_service_last_observed_status": "blocked",
-    "goal_service_note": "Service status observed before ingestion; this is not a current missing-label condition. No goal status mutation performed."
+    "goal_service_status": "active",
+    "review21_resolved": true
   },
   "continuation26": {
     "checks": "Research_Continuation_26_checks.json",
@@ -1009,7 +1009,7 @@
       "resolution": "User supplied complete verbal review21 feedback"
     }
   ],
-  "updated_utc": "2026-11-15T04:35:54.917538+00:00",
+  "updated_utc": "2026-11-15T05:07:46.701339+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -1024,7 +1024,7 @@
     "batch_independent": true,
     "archive_status": "archived_verified"
   },
-  "goal_service_last_observed_status": "blocked",
+  "goal_service_last_observed_status": "active",
   "readiness28": {
     "status": "preparation_complete_existing_CPU_audit_verified_GPU_workload_not_selected",
     "summary": "Research_Readiness_28_summary.json",
@@ -1045,7 +1045,8 @@
     "layers_per_group": 6,
     "multiple_parent_out_of_order": false,
     "quality_adaptive_stop": false,
-    "completion_driven_publication_retirement": true
+    "completion_driven_publication_retirement": true,
+    "fixed_intervention_cancel_tested": true
   },
   "core_question29": {
     "status": "first_principles_priority_and_paired_diagnostic_designed_not_launched",
@@ -1056,5 +1057,86 @@
     "GPU_driver_implemented": false,
     "GPU_protocol_frozen": false,
     "new_GPU_runs": 0
+  },
+  "value_choice29": {
+    "status": "completed_GPU_and_independent_CPU_quality_pending",
+    "summary": "Waypoint_Value_Choice_29_summary.json",
+    "manifest": "Waypoint_Value_Choice_29_manifest.json",
+    "conclusion": "Waypoint_Value_Choice_29_conclusion.txt",
+    "protocol": "Waypoint_Value_Choice_29_r1_protocol.json",
+    "amendment": "Waypoint_Value_Choice_29_inference_amendment.json",
+    "receipt": "Research_Reflection_29_receipt.json",
+    "remote_root": "/home/ws/work/kv_video_exp/runs/waypoint_value_choice_29_r1",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Waypoint_Value_Choice_29",
+    "attempts": 2,
+    "initial_failure_outputs": 0,
+    "completed_GPU_runs": 1,
+    "checks": {
+      "total_generated_blocks": 385,
+      "warmup_blocks": 35,
+      "main_and_repeat_blocks": 350,
+      "paired_contexts": 4,
+      "primary_raw_blocks_verified": 280,
+      "raw_RGB_frames_verified": 1120,
+      "predecision_exact_pairs": 4,
+      "exact_finish_repeats": 2,
+      "common_future_controls_noise_all11": true,
+      "primary_raw_files": 8,
+      "all_tasks_drained": true,
+      "no_new_graphs_after_warmup": true,
+      "CUDA_initialized": false
+    },
+    "raw_artifact_bytes": 1798324040,
+    "total_clean_groups": {
+      "F": 32,
+      "S": 30
+    },
+    "target_parent_groups": {
+      "F": 4,
+      "S": 2
+    },
+    "postdecision_owned_bytes": {
+      "F": 22436374,
+      "S": 0
+    },
+    "sampled_private_peak_bytes": {
+      "F": 41310742,
+      "S": 41310742
+    },
+    "quality_received": false,
+    "oracle_gain": null,
+    "all_processes_terminal": true
+  },
+  "review29": {
+    "status": "built_value_choice_review29",
+    "package_id": "63ffbfb92cf62e4153822a762d0772a50fb4a947073c7b312d48035116fec269",
+    "cases": 4,
+    "unique_clips": 8,
+    "frames_per_clip": 140,
+    "fps": 60,
+    "seconds_per_clip": 2.3333333333333335,
+    "archive": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Value_Choice_Review_29.zip",
+    "archive_bytes": 15790621,
+    "archive_sha256": "a67bd0c745477a4563c90111ef2f255c8d8f3f5921acb4299db6d356d2bd27bb",
+    "private_mapping": "/home/ws/work/kv_video_exp/review_packages/Waypoint_Value_Choice_Review_29_private_mapping.json",
+    "transferred": true,
+    "human_feedback_received": false,
+    "checks": {
+      "all_frames_included": true,
+      "media_probe": true,
+      "archive_CRC": true,
+      "public_hashes": true,
+      "private_mapping_excluded": true
+    },
+    "ac6_archive": "/home/ubuntu/ftp/Waypoint_Value_Choice_Review_29.zip",
+    "delivery_receipt": "Waypoint_Review_29_AC6_Delivery_01.json",
+    "UI_check": "Waypoint_Review_29_UI_check.json",
+    "quality_request_sent": true
+  },
+  "reflection29": {
+    "status": "archived_verified",
+    "receipt": "Research_Reflection_29_receipt.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Reflection_29",
+    "next_design": "Research_Next_30_design.json"
   }
 }
