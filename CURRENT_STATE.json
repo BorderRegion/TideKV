@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T10:52:06.425806+00:00",
+  "snapshot_utc": "2026-11-15T11:06:27.899813+00:00",
   "goal_status": "active_not_complete",
-  "phase": "freshness49_positive_increment_review50_delivered_pending",
+  "phase": "bound51_mechanism_attributed_review50_pending",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T10:52:06.623858+00:00;47r1/48/49GPUterminal,CPUanalysescomplete,GPUidle.",
+  "last_job_check": "2026-11-15T11:06:27.880660+00:00;49GPUterminal,51CPUanalysiscomplete,GPUidle.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "先基于49现有时序做同期限的CPU成本上界/归因，区分分段维护增量和普通守卫余量，不新增GPU或重调参数；等待已送达50质量反馈后，结合结果确定论文可支持范围和唯一必要的后续验证。",
+  "next_action": "接收review50并按本批接受性闭环：双方可接受则冻结一次不改参数的反序复现以核查稳定性；ROB单独不接受则先定位质量退化；双方不接受则停止当前FP8性能扩展。无需重评32或补数字；不继续对当前小空间做守卫/参数网格。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -18,7 +18,8 @@
     "history_candidate": "Compact42passedGPU;43ordinaryreal32history mean63to64ms,phase0loss28of900,otherphasezero;bothphasegatefailed,noROB/newQ. Uniform44ordinarycalendaroraclezero-loss;remainingconditionaladmissiongap2.17to2.56msmean,11.55to11.82msmax.",
     "strong_ordinary_calendar": "45/46因果普通日历实测可将偏移0的28/900重复和28丢帧降为零，两固定相位均平稳。修正46的同样平稳相位下，事件到携带帧均值增加6.164/6.525ms、输入年龄增加4.646/4.615ms；没有稳定吞吐收益。ROB下一项必须证明同期限、同维护量下输入更新的净增量，43原自动门槛失败保持不变。",
     "liveness48": "Consumed-tail scratch elision: sameprocess outputs exact; maintenance1.5669percent lower; explicit task+scratch83.37to71.31MiB, allocator unchanged; upfront63.33MiB remains smaller.",
-    "freshness49": "强普通与ROB两轨迹两相位均稳态无重复/丢帧；ROB平均携带输入帧提前约2.2ms、输入年龄降低1.84至1.87ms，P95输入延迟基本不变；服务FPS下降0.27至0.40%，allocator增加约21.25MiB。生命周期优化单独降低维护1.57%和显式任务+scratch峰值14.46%，整allocator峰值不降。新FP8质量待评审50，不沿用32。"
+    "freshness49": "强普通与ROB两轨迹两相位均稳态无重复/丢帧；ROB平均携带输入帧提前约2.2ms、输入年龄降低1.84至1.87ms，P95输入延迟基本不变；服务FPS下降0.27至0.40%，allocator增加约21.25MiB。生命周期优化单独降低维护1.57%和显式任务+scratch峰值14.46%，整allocator峰值不降。新FP8质量待评审50，不沿用32。",
+    "same_deadline_bound51": "51同期限条件核查：等工作理想维护拆分平均空间2.34至2.42ms，实际ROB维护成本吃掉0.07至0.14ms；双方固定守卫各有约5ms事后余量，ROB略多，未制造相对正收益。49约2.2ms携带帧实测保持；此工况的维护优化上限本来较小，新FP8接受性待50。"
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -1229,6 +1230,401 @@
         "no_new_Q_received": true,
         "scope": "Finite two trajectorypairs, not stability proof or measured visible action response; Q outstanding only if promoted."
       }
+    },
+    "bound51": {
+      "status": "completed_freshness_bound51_CPU_audit",
+      "summary": "Waypoint_Freshness_Bound_51_summary.json",
+      "manifest": "Waypoint_Freshness_Bound_51_manifest.json",
+      "new_GPU_runs": 0,
+      "results": [
+        {
+          "episode": 466,
+          "matched_display_blocks": 225,
+          "matched_display_frames": 900,
+          "differences_ms": {
+            "actual_ROB_minus_actual_ordinary": {
+              "count": 225,
+              "min": -7.024138,
+              "mean": 1.8426736222222222,
+              "median": 4.714736,
+              "max": 7.426672
+            },
+            "frozen_guard_ROB_minus_ordinary": {
+              "count": 225,
+              "min": -6.39769,
+              "mean": 1.9124104266666668,
+              "median": 5.633333,
+              "max": 6.689028
+            },
+            "ideal_equal_work_relocation": {
+              "count": 225,
+              "min": 0.0,
+              "mean": 2.343846408888889,
+              "median": 0.0,
+              "max": 12.893415
+            },
+            "actual_ROB_maintenance_cost_vs_ideal_split": {
+              "count": 225,
+              "min": -0.812067,
+              "mean": -0.07335515111111111,
+              "median": 0.0,
+              "max": 0.0
+            },
+            "generation_housekeeping_and_admission_difference": {
+              "count": 225,
+              "min": -1.426226,
+              "mean": 0.12272932888888889,
+              "median": 0.083029,
+              "max": 1.322513
+            },
+            "own_cost_oracle_ROB_minus_ordinary": {
+              "count": 225,
+              "min": -1.426226,
+              "mean": 2.3932205866666667,
+              "median": 0.276929,
+              "max": 13.598189
+            },
+            "ordinary_oracle_minus_actual_ordinary": {
+              "count": 225,
+              "min": 0.967717,
+              "mean": 5.259943555555555,
+              "median": 5.138684,
+              "max": 11.819758
+            },
+            "ROB_oracle_minus_actual_ROB": {
+              "count": 225,
+              "min": 0.566167,
+              "mean": 5.81049052,
+              "median": 5.104279,
+              "max": 12.124031
+            },
+            "actual_ROB_minus_ordinary_oracle": {
+              "count": 225,
+              "min": -9.177286,
+              "mean": -3.4172699333333334,
+              "median": -3.162886,
+              "max": 1.88964
+            },
+            "ordinary_zero_maintenance_minus_ordinary_oracle": {
+              "count": 225,
+              "min": 0.0,
+              "mean": 2.343846408888889,
+              "median": 0.0,
+              "max": 12.893415
+            }
+          },
+          "maintenance_work_ms": {
+            "ordinary_total": 899.937714,
+            "ideal_split_total": 899.937714,
+            "ROB_total": 1066.743511
+          },
+          "configurations": {
+            "ordinary_own_cost_oracle": {
+              "max_binding_lookahead_blocks": 3,
+              "first_start_ms": 12.879431,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 63.022477026666664
+            },
+            "zero_overhead_equal_work_split": {
+              "max_binding_lookahead_blocks": 0,
+              "first_start_ms": 12.879431,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.67863061777778
+            },
+            "ROB_maintenance_on_ordinary_generation": {
+              "max_binding_lookahead_blocks": 4,
+              "first_start_ms": 12.879431,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.751985768888886
+            },
+            "ROB_own_cost_oracle": {
+              "max_binding_lookahead_blocks": 1,
+              "first_start_ms": 12.937411,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.62925644
+            },
+            "ordinary_zero_maintenance_ceiling": {
+              "max_binding_lookahead_blocks": 0,
+              "first_start_ms": 12.879431,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.67863061777778
+            }
+          }
+        },
+        {
+          "episode": 467,
+          "matched_display_blocks": 225,
+          "matched_display_frames": 900,
+          "differences_ms": {
+            "actual_ROB_minus_actual_ordinary": {
+              "count": 225,
+              "min": -7.015243,
+              "mean": 1.8690048444444445,
+              "median": 4.724884,
+              "max": 7.657319
+            },
+            "frozen_guard_ROB_minus_ordinary": {
+              "count": 225,
+              "min": -6.39769,
+              "mean": 1.9124104266666668,
+              "median": 5.633333,
+              "max": 6.689028
+            },
+            "ideal_equal_work_relocation": {
+              "count": 225,
+              "min": 0.0,
+              "mean": 2.4235058888888887,
+              "median": 0.0,
+              "max": 13.172647
+            },
+            "actual_ROB_maintenance_cost_vs_ideal_split": {
+              "count": 225,
+              "min": -1.627311,
+              "mean": -0.14137583555555555,
+              "median": 0.0,
+              "max": 0.0
+            },
+            "generation_housekeeping_and_admission_difference": {
+              "count": 225,
+              "min": -1.256422,
+              "mean": 0.2607850088888889,
+              "median": 0.118957,
+              "max": 2.123169
+            },
+            "own_cost_oracle_ROB_minus_ordinary": {
+              "count": 225,
+              "min": -1.116655,
+              "mean": 2.5429150622222223,
+              "median": 0.854971,
+              "max": 14.031918
+            },
+            "ordinary_oracle_minus_actual_ordinary": {
+              "count": 225,
+              "min": 0.733614,
+              "mean": 5.048260711111111,
+              "median": 4.988582,
+              "max": 11.779701
+            },
+            "ROB_oracle_minus_actual_ROB": {
+              "count": 225,
+              "min": 0.56005,
+              "mean": 5.722170928888889,
+              "median": 5.102758,
+              "max": 12.137807
+            },
+            "actual_ROB_minus_ordinary_oracle": {
+              "count": 225,
+              "min": -9.262696,
+              "mean": -3.179255866666667,
+              "median": -2.693947,
+              "max": 2.898703
+            },
+            "ordinary_zero_maintenance_minus_ordinary_oracle": {
+              "count": 225,
+              "min": 0.0,
+              "mean": 2.4235058888888887,
+              "median": 0.0,
+              "max": 13.172647
+            }
+          },
+          "maintenance_work_ms": {
+            "ordinary_total": 903.29546,
+            "ideal_split_total": 903.29546,
+            "ROB_total": 1052.501507
+          },
+          "configurations": {
+            "ordinary_own_cost_oracle": {
+              "max_binding_lookahead_blocks": 3,
+              "first_start_ms": 12.88922,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 63.22156552
+            },
+            "zero_overhead_equal_work_split": {
+              "max_binding_lookahead_blocks": 0,
+              "first_start_ms": 12.88922,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.79805963111111
+            },
+            "ROB_maintenance_on_ordinary_generation": {
+              "max_binding_lookahead_blocks": 4,
+              "first_start_ms": 12.88922,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.939435466666666
+            },
+            "ROB_own_cost_oracle": {
+              "max_binding_lookahead_blocks": 1,
+              "first_start_ms": 12.911943,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.67865045777778
+            },
+            "ordinary_zero_maintenance_ceiling": {
+              "max_binding_lookahead_blocks": 0,
+              "first_start_ms": 12.88922,
+              "phases": [
+                {
+                  "phase": 0,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                },
+                {
+                  "phase": 0.008333333333333333,
+                  "slots": 900,
+                  "repeated": 0,
+                  "dropped": 0,
+                  "peak_FIFO": 4
+                }
+              ],
+              "mean_first_frame_input_age_ms": 60.79805963111111
+            }
+          }
+        }
+      ],
+      "mechanism_note": "Waypoint_KV_ROB_Mechanism_51.txt"
+    },
+    "review50": {
+      "status": "delivered_pending_feedback",
+      "package_id": "9ab601c553103b6fac913ee6c67c35a2943ec0bdcac06198335d91e9d18105bd",
+      "ac6_archive": "/home/ubuntu/ftp/Waypoint_Freshness_Review_50.zip",
+      "receipt": "Waypoint_Review_50_AC6_Delivery_01.json",
+      "numeric_scores_required": false,
+      "question_sent": true
     }
   },
   "review09": {
@@ -1258,12 +1654,11 @@
     "same_process_controls_RNG_prefix_verified": true,
     "no_new_quality_score_inferred": true
   },
-  "next_entry_rule": "先基于49现有时序做同期限的CPU成本上界/归因，区分分段维护增量和普通守卫余量，不新增GPU或重调参数；等待已送达50质量反馈后，结合结果确定论文可支持范围和唯一必要的后续验证。",
+  "next_entry_rule": "接收review50并按本批接受性闭环：双方可接受则冻结一次不改参数的反序复现以核查稳定性；ROB单独不接受则先定位质量退化；双方不接受则停止当前FP8性能扩展。无需重评32或补数字；不继续对当前小空间做守卫/参数网格。",
   "full_goal_open_items": [
-    "NewFP8history quality acceptability within50 only",
-    "How close49increment is to same-deadline feasible boundary versus strongordinaryguard slack",
-    "Scope and limits of one-parentROB, internal liveness signals and Q-aware maintenance; no learnedpredictor credit without evidence",
-    "Paper evidence synthesis after quality; no indefinite small-parameter optimization"
+    "Review50 newFP8 acceptability",
+    "Conditional single fixedconfiguration replication if qualitysupports deploymentpoint",
+    "Final evidence scope: oneparentROB and knowninternal liveness vs unprovenlearnedprediction and multiworkload claims"
   ],
   "do_not_restart": [
     "old denoise-scalar thresholds",
@@ -1303,7 +1698,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "progress_segmented_attribution_liveness_optimization_actual_freshness_test",
+  "last_turn_classification": "progress_existing49_same_deadline_mechanism_bound51_completed",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -1711,7 +2106,8 @@
     "current_turn_progress": true,
     "blocked_threshold_met": false,
     "goal_service_status": "active",
-    "review32_resolved": true
+    "review32_resolved": true,
+    "pending_review": "50"
   },
   "continuation26": {
     "checks": "Research_Continuation_26_checks.json",
@@ -1792,7 +2188,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T10:52:06.425806+00:00",
+  "updated_utc": "2026-11-15T11:06:27.899813+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2855,5 +3251,399 @@
     "conclusion": "Research_Reflection_42.txt",
     "next_design": "Research_Next_42_design.json",
     "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Mechanism_42"
+  },
+  "bound51": {
+    "status": "completed_freshness_bound51_CPU_audit",
+    "summary": "Waypoint_Freshness_Bound_51_summary.json",
+    "manifest": "Waypoint_Freshness_Bound_51_manifest.json",
+    "new_GPU_runs": 0,
+    "results": [
+      {
+        "episode": 466,
+        "matched_display_blocks": 225,
+        "matched_display_frames": 900,
+        "differences_ms": {
+          "actual_ROB_minus_actual_ordinary": {
+            "count": 225,
+            "min": -7.024138,
+            "mean": 1.8426736222222222,
+            "median": 4.714736,
+            "max": 7.426672
+          },
+          "frozen_guard_ROB_minus_ordinary": {
+            "count": 225,
+            "min": -6.39769,
+            "mean": 1.9124104266666668,
+            "median": 5.633333,
+            "max": 6.689028
+          },
+          "ideal_equal_work_relocation": {
+            "count": 225,
+            "min": 0.0,
+            "mean": 2.343846408888889,
+            "median": 0.0,
+            "max": 12.893415
+          },
+          "actual_ROB_maintenance_cost_vs_ideal_split": {
+            "count": 225,
+            "min": -0.812067,
+            "mean": -0.07335515111111111,
+            "median": 0.0,
+            "max": 0.0
+          },
+          "generation_housekeeping_and_admission_difference": {
+            "count": 225,
+            "min": -1.426226,
+            "mean": 0.12272932888888889,
+            "median": 0.083029,
+            "max": 1.322513
+          },
+          "own_cost_oracle_ROB_minus_ordinary": {
+            "count": 225,
+            "min": -1.426226,
+            "mean": 2.3932205866666667,
+            "median": 0.276929,
+            "max": 13.598189
+          },
+          "ordinary_oracle_minus_actual_ordinary": {
+            "count": 225,
+            "min": 0.967717,
+            "mean": 5.259943555555555,
+            "median": 5.138684,
+            "max": 11.819758
+          },
+          "ROB_oracle_minus_actual_ROB": {
+            "count": 225,
+            "min": 0.566167,
+            "mean": 5.81049052,
+            "median": 5.104279,
+            "max": 12.124031
+          },
+          "actual_ROB_minus_ordinary_oracle": {
+            "count": 225,
+            "min": -9.177286,
+            "mean": -3.4172699333333334,
+            "median": -3.162886,
+            "max": 1.88964
+          },
+          "ordinary_zero_maintenance_minus_ordinary_oracle": {
+            "count": 225,
+            "min": 0.0,
+            "mean": 2.343846408888889,
+            "median": 0.0,
+            "max": 12.893415
+          }
+        },
+        "maintenance_work_ms": {
+          "ordinary_total": 899.937714,
+          "ideal_split_total": 899.937714,
+          "ROB_total": 1066.743511
+        },
+        "configurations": {
+          "ordinary_own_cost_oracle": {
+            "max_binding_lookahead_blocks": 3,
+            "first_start_ms": 12.879431,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 63.022477026666664
+          },
+          "zero_overhead_equal_work_split": {
+            "max_binding_lookahead_blocks": 0,
+            "first_start_ms": 12.879431,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.67863061777778
+          },
+          "ROB_maintenance_on_ordinary_generation": {
+            "max_binding_lookahead_blocks": 4,
+            "first_start_ms": 12.879431,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.751985768888886
+          },
+          "ROB_own_cost_oracle": {
+            "max_binding_lookahead_blocks": 1,
+            "first_start_ms": 12.937411,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.62925644
+          },
+          "ordinary_zero_maintenance_ceiling": {
+            "max_binding_lookahead_blocks": 0,
+            "first_start_ms": 12.879431,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.67863061777778
+          }
+        }
+      },
+      {
+        "episode": 467,
+        "matched_display_blocks": 225,
+        "matched_display_frames": 900,
+        "differences_ms": {
+          "actual_ROB_minus_actual_ordinary": {
+            "count": 225,
+            "min": -7.015243,
+            "mean": 1.8690048444444445,
+            "median": 4.724884,
+            "max": 7.657319
+          },
+          "frozen_guard_ROB_minus_ordinary": {
+            "count": 225,
+            "min": -6.39769,
+            "mean": 1.9124104266666668,
+            "median": 5.633333,
+            "max": 6.689028
+          },
+          "ideal_equal_work_relocation": {
+            "count": 225,
+            "min": 0.0,
+            "mean": 2.4235058888888887,
+            "median": 0.0,
+            "max": 13.172647
+          },
+          "actual_ROB_maintenance_cost_vs_ideal_split": {
+            "count": 225,
+            "min": -1.627311,
+            "mean": -0.14137583555555555,
+            "median": 0.0,
+            "max": 0.0
+          },
+          "generation_housekeeping_and_admission_difference": {
+            "count": 225,
+            "min": -1.256422,
+            "mean": 0.2607850088888889,
+            "median": 0.118957,
+            "max": 2.123169
+          },
+          "own_cost_oracle_ROB_minus_ordinary": {
+            "count": 225,
+            "min": -1.116655,
+            "mean": 2.5429150622222223,
+            "median": 0.854971,
+            "max": 14.031918
+          },
+          "ordinary_oracle_minus_actual_ordinary": {
+            "count": 225,
+            "min": 0.733614,
+            "mean": 5.048260711111111,
+            "median": 4.988582,
+            "max": 11.779701
+          },
+          "ROB_oracle_minus_actual_ROB": {
+            "count": 225,
+            "min": 0.56005,
+            "mean": 5.722170928888889,
+            "median": 5.102758,
+            "max": 12.137807
+          },
+          "actual_ROB_minus_ordinary_oracle": {
+            "count": 225,
+            "min": -9.262696,
+            "mean": -3.179255866666667,
+            "median": -2.693947,
+            "max": 2.898703
+          },
+          "ordinary_zero_maintenance_minus_ordinary_oracle": {
+            "count": 225,
+            "min": 0.0,
+            "mean": 2.4235058888888887,
+            "median": 0.0,
+            "max": 13.172647
+          }
+        },
+        "maintenance_work_ms": {
+          "ordinary_total": 903.29546,
+          "ideal_split_total": 903.29546,
+          "ROB_total": 1052.501507
+        },
+        "configurations": {
+          "ordinary_own_cost_oracle": {
+            "max_binding_lookahead_blocks": 3,
+            "first_start_ms": 12.88922,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 63.22156552
+          },
+          "zero_overhead_equal_work_split": {
+            "max_binding_lookahead_blocks": 0,
+            "first_start_ms": 12.88922,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.79805963111111
+          },
+          "ROB_maintenance_on_ordinary_generation": {
+            "max_binding_lookahead_blocks": 4,
+            "first_start_ms": 12.88922,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.939435466666666
+          },
+          "ROB_own_cost_oracle": {
+            "max_binding_lookahead_blocks": 1,
+            "first_start_ms": 12.911943,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.67865045777778
+          },
+          "ordinary_zero_maintenance_ceiling": {
+            "max_binding_lookahead_blocks": 0,
+            "first_start_ms": 12.88922,
+            "phases": [
+              {
+                "phase": 0,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              },
+              {
+                "phase": 0.008333333333333333,
+                "slots": 900,
+                "repeated": 0,
+                "dropped": 0,
+                "peak_FIFO": 4
+              }
+            ],
+            "mean_first_frame_input_age_ms": 60.79805963111111
+          }
+        }
+      }
+    ],
+    "mechanism_note": "Waypoint_KV_ROB_Mechanism_51.txt"
+  },
+  "reflection43": {
+    "status": "archived_verified",
+    "receipt": "Research_Bound_43_receipt.json",
+    "conclusion": "Research_Reflection_43.txt",
+    "next_design": "Research_Next_43_design.json",
+    "remote_report": "/home/ws/work/kv_video_exp/reports/Research_Bound_43"
   }
 }

@@ -1,0 +1,39 @@
+{
+  "status": "frozen_before_CPU_trace_calculation",
+  "created_utc": "2026-11-15T10:58:16.334563+00:00",
+  "source_summary_sha256": "c4be96ea25a88df376ebe67cd6381d80c675d74af92be11831f366e96dda10d9",
+  "source_manifest_sha256": "785907446d91611164ec08ab3b9fadba402433bb2187f260b58fc21c574899f9",
+  "source_protocol_sha256": "7bf2a6e2cf9849f73f23ab1ba982e2abd1083099f37b57f6d689851eacd2bf41",
+  "analysis_sources": {
+    "analyze_waypoint_freshness_bound_51.py": "0484b9035aefbb131cbe3417a5619e17095aea45f94429eb347303b011530166",
+    "check_waypoint_freshness_bound_51.py": "60a4a0da6a9bd70107002fb435ac6a88b5e6de60b63f9db18020c453e41ed9d7",
+    "analyze_waypoint_deadline_headroom_23.py": "26f3444e019aa755004f44a231dda0fb30c45b76d8e6c8941ebcc8a23d1d752b",
+    "analyze_lingbot_continuous_playout_01.py": "101b280fefde158717e4d2a276ddd17b81d2de642f636025c7af29abc8bbcba7",
+    "analyze_lingbot_continuous_control_01.py": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8",
+    "waypoint_freshness_calendar_49.py": "11840b14d038dd2a842fadc019430710a2b6a36e148f36cce763f65ef36a9cd9",
+    "waypoint_ordinary_calendar_45.py": "af7537ae0a1a2443e0d5acc1d4e990e1e4157f8e1275ec5b9bd547a366ff2dde"
+  },
+  "CPU_contract_sha256": "96108f24b4feccdfb0f0c6c603607595475919de4868df59feb653d5e6bf0faf",
+  "source": "Existing49fourtraces only, no rawRGB load or newgeneration",
+  "deadlines": "Samephase0 uniformfirstframe deadlines and shared49release windows supportingboth0/8.333msphases; FIFO4+oneCPUbatch",
+  "objective": "Componentwise latest input-admission starts with fixed measured per-blockdurations; finite225blocks corresponding to900predefined9to24sdisplayframes.",
+  "oracle": "S[j]=min(D[j]-G[j],S[j+1]-(G[j]+M[j]+H[j])); preserve measured input-admissionoffset insideG. Independently check suffixmin, oneCPUslot feasibility, bothphaseplayback, no finitehorizon edge influence.",
+  "configurations": [
+    "ordinary own-cost oracle",
+    "zero-overhead equal-work split of every ordinary parent maintenance into4consecutive groups; other maintenance unchanged, exact integer total conserved",
+    "actualROB maintenance durations on ordinary G/H/admissionoffset",
+    "ROB own-cost oracle",
+    "ordinary zero-maintenance conditional ceiling"
+  ],
+  "decomposition": "observedadvance = idealrelocation + actualmaintenancecostdifference + generation/housekeeping/admissiondifference + ordinaryoracleminusactual - ROBoracleminusactual; exact perblock thenmeans.",
+  "scope": [
+    "All shifted starts use hindsight service durations, not deployable performance. No future actions used to generate frames.",
+    "G includes actual admission/CPUpublication gate and synchronouscopy; do not subtract gate wait because it may overlapGPUwork.",
+    "Changing admission changes controls and future pixels/costs; heldcost comparisons are conditional, not regenerated outputs or newQ.",
+    "Ideal equal-work redistribution has no versionprotection or transitioncost and is not provenquality-correct; it isolates timing geometry.",
+    "ActualROBmaintenance includes provisionalpublication, versionwork and submission costs. This hybrid is totalmaintenance pattern/cost attribution, not a pure kernel/version cost measurement.",
+    "Preserve all cold-history checks and observedcosts. Report steady9to24sdisplayindices and confirmtaildeadline doesnot bindthem.",
+    "Upperbound is conditional on recorded G/H; no universal machine or paper ceiling and no numericalguardsearch.",
+    "49measured2.2mscarryingframe result remainsunchanged; positionadvance isnot identical to eventlatency and not used to infer visibleactionresponse."
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "status": "completed_freshness_bound51_CPU_audit",
+  "created_utc": "2026-11-15T10:58:16.616143+00:00",
+  "protocol_sha256": "906b5e90700f8fd5b9505d21fef5450f9e22330b3f37dd1dd13018526de0740d",
+  "source_summary_sha256": "c4be96ea25a88df376ebe67cd6381d80c675d74af92be11831f366e96dda10d9",
+  "results": [
+    {
+      "episode": 466,
+      "matched_display_blocks": 225,
+      "matched_display_frames": 900,
+      "differences_ms": {
+        "actual_ROB_minus_actual_ordinary": {
+          "count": 225,
+          "min": -7.024138,
+          "mean": 1.8426736222222222,
+          "median": 4.714736,
+          "max": 7.426672
+        },
+        "frozen_guard_ROB_minus_ordinary": {
+          "count": 225,
+          "min": -6.39769,
+          "mean": 1.9124104266666668,
+          "median": 5.633333,
+          "max": 6.689028
+        },
+        "ideal_equal_work_relocation": {
+          "count": 225,
+          "min": 0.0,
+          "mean": 2.343846408888889,
+          "median": 0.0,
+          "max": 12.893415
+        },
+        "actual_ROB_maintenance_cost_vs_ideal_split": {
+          "count": 225,
+          "min": -0.812067,
+          "mean": -0.07335515111111111,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "generation_housekeeping_and_admission_difference": {
+          "count": 225,
+          "min": -1.426226,
+          "mean": 0.12272932888888889,
+          "median": 0.083029,
+          "max": 1.322513
+        },
+        "own_cost_oracle_ROB_minus_ordinary": {
+          "count": 225,
+          "min": -1.426226,
+          "mean": 2.3932205866666667,
+          "median": 0.276929,
+          "max": 13.598189
+        },
+        "ordinary_oracle_minus_actual_ordinary": {
+          "count": 225,
+          "min": 0.967717,
+          "mean": 5.259943555555555,
+          "median": 5.138684,
+          "max": 11.819758
+        },
+        "ROB_oracle_minus_actual_ROB": {
+          "count": 225,
+          "min": 0.566167,
+          "mean": 5.81049052,
+          "median": 5.104279,
+          "max": 12.124031
+        },
+        "actual_ROB_minus_ordinary_oracle": {
+          "count": 225,
+          "min": -9.177286,
+          "mean": -3.4172699333333334,
+          "median": -3.162886,
+          "max": 1.88964
+        },
+        "ordinary_zero_maintenance_minus_ordinary_oracle": {
+          "count": 225,
+          "min": 0.0,
+          "mean": 2.343846408888889,
+          "median": 0.0,
+          "max": 12.893415
+        }
+      },
+      "maintenance_work_ms": {
+        "ordinary_total": 899.937714,
+        "ideal_split_total": 899.937714,
+        "ROB_total": 1066.743511
+      },
+      "configurations": {
+        "ordinary_own_cost_oracle": {
+          "max_binding_lookahead_blocks": 3,
+          "first_start_ms": 12.879431,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 63.022477026666664
+        },
+        "zero_overhead_equal_work_split": {
+          "max_binding_lookahead_blocks": 0,
+          "first_start_ms": 12.879431,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.67863061777778
+        },
+        "ROB_maintenance_on_ordinary_generation": {
+          "max_binding_lookahead_blocks": 4,
+          "first_start_ms": 12.879431,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.751985768888886
+        },
+        "ROB_own_cost_oracle": {
+          "max_binding_lookahead_blocks": 1,
+          "first_start_ms": 12.937411,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.62925644
+        },
+        "ordinary_zero_maintenance_ceiling": {
+          "max_binding_lookahead_blocks": 0,
+          "first_start_ms": 12.879431,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.67863061777778
+        }
+      }
+    },
+    {
+      "episode": 467,
+      "matched_display_blocks": 225,
+      "matched_display_frames": 900,
+      "differences_ms": {
+        "actual_ROB_minus_actual_ordinary": {
+          "count": 225,
+          "min": -7.015243,
+          "mean": 1.8690048444444445,
+          "median": 4.724884,
+          "max": 7.657319
+        },
+        "frozen_guard_ROB_minus_ordinary": {
+          "count": 225,
+          "min": -6.39769,
+          "mean": 1.9124104266666668,
+          "median": 5.633333,
+          "max": 6.689028
+        },
+        "ideal_equal_work_relocation": {
+          "count": 225,
+          "min": 0.0,
+          "mean": 2.4235058888888887,
+          "median": 0.0,
+          "max": 13.172647
+        },
+        "actual_ROB_maintenance_cost_vs_ideal_split": {
+          "count": 225,
+          "min": -1.627311,
+          "mean": -0.14137583555555555,
+          "median": 0.0,
+          "max": 0.0
+        },
+        "generation_housekeeping_and_admission_difference": {
+          "count": 225,
+          "min": -1.256422,
+          "mean": 0.2607850088888889,
+          "median": 0.118957,
+          "max": 2.123169
+        },
+        "own_cost_oracle_ROB_minus_ordinary": {
+          "count": 225,
+          "min": -1.116655,
+          "mean": 2.5429150622222223,
+          "median": 0.854971,
+          "max": 14.031918
+        },
+        "ordinary_oracle_minus_actual_ordinary": {
+          "count": 225,
+          "min": 0.733614,
+          "mean": 5.048260711111111,
+          "median": 4.988582,
+          "max": 11.779701
+        },
+        "ROB_oracle_minus_actual_ROB": {
+          "count": 225,
+          "min": 0.56005,
+          "mean": 5.722170928888889,
+          "median": 5.102758,
+          "max": 12.137807
+        },
+        "actual_ROB_minus_ordinary_oracle": {
+          "count": 225,
+          "min": -9.262696,
+          "mean": -3.179255866666667,
+          "median": -2.693947,
+          "max": 2.898703
+        },
+        "ordinary_zero_maintenance_minus_ordinary_oracle": {
+          "count": 225,
+          "min": 0.0,
+          "mean": 2.4235058888888887,
+          "median": 0.0,
+          "max": 13.172647
+        }
+      },
+      "maintenance_work_ms": {
+        "ordinary_total": 903.29546,
+        "ideal_split_total": 903.29546,
+        "ROB_total": 1052.501507
+      },
+      "configurations": {
+        "ordinary_own_cost_oracle": {
+          "max_binding_lookahead_blocks": 3,
+          "first_start_ms": 12.88922,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 63.22156552
+        },
+        "zero_overhead_equal_work_split": {
+          "max_binding_lookahead_blocks": 0,
+          "first_start_ms": 12.88922,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.79805963111111
+        },
+        "ROB_maintenance_on_ordinary_generation": {
+          "max_binding_lookahead_blocks": 4,
+          "first_start_ms": 12.88922,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.939435466666666
+        },
+        "ROB_own_cost_oracle": {
+          "max_binding_lookahead_blocks": 1,
+          "first_start_ms": 12.911943,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.67865045777778
+        },
+        "ordinary_zero_maintenance_ceiling": {
+          "max_binding_lookahead_blocks": 0,
+          "first_start_ms": 12.88922,
+          "phases": [
+            {
+              "phase": 0,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            },
+            {
+              "phase": 0.008333333333333333,
+              "slots": 900,
+              "repeated": 0,
+              "dropped": 0,
+              "peak_FIFO": 4
+            }
+          ],
+          "mean_first_frame_input_age_ms": 60.79805963111111
+        }
+      }
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_generated_frames": 0,
+  "new_media_transfer_bytes": 0,
+  "new_Q": 0,
+  "interpretation": "Fixed-duration conditional envelopes and exact additive accounting, not executable schedules, actual counterfactual outputs, or new quality/latency measurements.",
+  "scope": [
+    "All shifted starts use hindsight service durations, not deployable performance. No future actions used to generate frames.",
+    "G includes actual admission/CPUpublication gate and synchronouscopy; do not subtract gate wait because it may overlapGPUwork.",
+    "Changing admission changes controls and future pixels/costs; heldcost comparisons are conditional, not regenerated outputs or newQ.",
+    "Ideal equal-work redistribution has no versionprotection or transitioncost and is not provenquality-correct; it isolates timing geometry.",
+    "ActualROBmaintenance includes provisionalpublication, versionwork and submission costs. This hybrid is totalmaintenance pattern/cost attribution, not a pure kernel/version cost measurement.",
+    "Preserve all cold-history checks and observedcosts. Report steady9to24sdisplayindices and confirmtaildeadline doesnot bindthem.",
+    "Upperbound is conditional on recorded G/H; no universal machine or paper ceiling and no numericalguardsearch.",
+    "49measured2.2mscarryingframe result remainsunchanged; positionadvance isnot identical to eventlatency and not used to infer visibleactionresponse."
+  ]
+}
