@@ -99,3 +99,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | review50_resolved_quality53 | 50四侧拒绝，52未启动即取消；53单变量三步/四步完成，750块配对输入/噪声一致，3600RGB帧核验 | 当前工作点不满足50质量；54已IPv6送ac6，新的质量结果未知 | evidence/Research_Reflection_45.txt；Waypoint_Quality_Steps_53_summary.json |
 
 | review54_resolved | 原话归档与映射核对；普通三步/四步均因模糊拒绝 | 恢复四步不足，ROB未参与这批；下一原生质量参照只设计未执行 | evidence/Waypoint_Review_54_Verbal_01_summary.json；Research_Reflection_46.txt |
+
+| historical_reconciliation47 | 核对GitHub36次提交、9个历史证据文件及5080原报告，重算历史关键增益 | 已恢复Lingbot+22.05%/额外峰值-91.19%、强基线间隔-28.88%；Waypoint21全5/-37.86%、confirmation08迟到下降、31维护减半等 | BEST_EVIDENCE_LEDGER.txt；evidence/Research_Historical_Metric_Recompute_47.json |

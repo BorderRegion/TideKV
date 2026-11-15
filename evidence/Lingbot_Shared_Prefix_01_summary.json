@@ -1,0 +1,225 @@
+{
+  "status": "completed_shared_prefix_report",
+  "created_utc": "2026-11-14T06:58:42.880872+00:00",
+  "analysis_path": "/home/ws/work/kv_video_exp/reports/Lingbot_Shared_Prefix_01_combined/analysis.json",
+  "audit_path": "/home/ws/work/kv_video_exp/runs/lingbot_shared_prefix_01/audit02/status.json",
+  "groups": [
+    {
+      "arm": "old_immediate",
+      "runs": 4,
+      "peak_allocated_GiB": 8.30097246170044,
+      "peak_reserved_GiB": 8.498046875,
+      "worst_gap_ms": 165.041825,
+      "count_fps": 32.0,
+      "cycle_means": {
+        "total_ms": 494.6947986923077,
+        "generation_ms": 405.3869360384615,
+        "maintenance_ms": 88.886548,
+        "admission_ms": 0.42131465384615385,
+        "service_fps": 32.3431740990504
+      },
+      "phases_maintenance_ms": [
+        62.16195457692308,
+        8.911401,
+        8.903075134615385,
+        8.910117288461539
+      ],
+      "best_zero_repeat_player": {
+        "arm": "old_immediate",
+        "policy": "phase_fifo",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 128.62808730586113,
+          "p95_state_staleness_ms": 239.63919642729255,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "runs": 4,
+      "peak_allocated_GiB": 13.293066024780273,
+      "peak_reserved_GiB": 13.3828125,
+      "worst_gap_ms": 131.696518,
+      "count_fps": 31.428571428571427,
+      "cycle_means": {
+        "total_ms": 516.2664988461538,
+        "generation_ms": 405.73495573076923,
+        "maintenance_ms": 110.09102525,
+        "admission_ms": 0.4405178653846154,
+        "service_fps": 30.99174561153921
+      },
+      "phases_maintenance_ms": [
+        29.159956673076923,
+        28.62656446153846,
+        26.13438105769231,
+        26.170123057692308
+      ],
+      "best_zero_repeat_player": {
+        "arm": "old_interleaved",
+        "policy": "fifo4",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 118.65094108106561,
+          "p95_state_staleness_ms": 225.27745655233002,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "runs": 4,
+      "peak_allocated_GiB": 8.30097246170044,
+      "peak_reserved_GiB": 8.498046875,
+      "worst_gap_ms": 162.772628,
+      "count_fps": 38.0,
+      "cycle_means": {
+        "total_ms": 421.03034525625003,
+        "generation_ms": 358.265692978125,
+        "maintenance_ms": 62.359728628125,
+        "admission_ms": 0.40492365,
+        "service_fps": 38.00201144708936
+      },
+      "phases_maintenance_ms": [
+        62.238881014583335,
+        0.040274141666666666,
+        0.040673640625,
+        0.039899831250000004
+      ],
+      "best_zero_repeat_player": {
+        "arm": "shared_immediate",
+        "policy": "phase_fifo",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 114.51822095688556,
+          "p95_state_staleness_ms": 219.37975542600532,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "runs": 4,
+      "peak_allocated_GiB": 8.740606307983398,
+      "peak_reserved_GiB": 8.8515625,
+      "worst_gap_ms": 115.769174,
+      "count_fps": 37.85714285714286,
+      "cycle_means": {
+        "total_ms": 423.0016617333333,
+        "generation_ms": 357.16006115000005,
+        "maintenance_ms": 65.4356544,
+        "admission_ms": 0.4059461833333333,
+        "service_fps": 37.82491050847607
+      },
+      "phases_maintenance_ms": [
+        17.522859633333333,
+        17.17721795,
+        15.014833583333333,
+        15.720743233333334
+      ],
+      "best_zero_repeat_player": {
+        "arm": "shared_interleaved",
+        "policy": "fifo4",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 100.99233030071571,
+          "p95_state_staleness_ms": 192.04196964586592,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    }
+  ],
+  "gains": {
+    "rob_peak_GiB_saved": 4.552459716796875,
+    "rob_service_fps_gain_pct": 22.04833823362522,
+    "rob_service_fps_vs_optimized_immediate_pct": -0.4660304333097387,
+    "rob_extra_peak_GiB_before": 4.992093563079834,
+    "rob_extra_peak_GiB_after": 0.439633846282959,
+    "rob_freshness_vs_optimized_immediate_pct": 11.811125376512921,
+    "rob_worst_gap_vs_optimized_immediate_pct": 28.87675561765827,
+    "rob_extra_peak_reduction_pct": 91.1933973046024
+  },
+  "cost_attribution": {
+    "old_extra_cycle_ms": 21.57170015384611,
+    "new_extra_cycle_ms": 1.9713164770832918,
+    "generation_ms_saved_per_rob_cycle": 48.57489458076918,
+    "maintenance_ms_saved_per_rob_cycle": 44.65537085
+  },
+  "freshness_pairs": [
+    {
+      "scene": "00",
+      "round": 1,
+      "phase_seconds": 0,
+      "baseline_age_ms": 113.18376992722854,
+      "candidate_age_ms": 100.96799114195224,
+      "gain_pct": 10.79287144537634
+    },
+    {
+      "scene": "00",
+      "round": 1,
+      "phase_seconds": 0.016666666666666666,
+      "baseline_age_ms": 114.16771843509507,
+      "candidate_age_ms": 100.69032229591731,
+      "gain_pct": 11.804909762508498
+    },
+    {
+      "scene": "00",
+      "round": 2,
+      "phase_seconds": 0,
+      "baseline_age_ms": 113.51519464921508,
+      "candidate_age_ms": 102.08810941793445,
+      "gain_pct": 10.066568855907466
+    },
+    {
+      "scene": "00",
+      "round": 2,
+      "phase_seconds": 0.016666666666666666,
+      "baseline_age_ms": 114.50533275713016,
+      "candidate_age_ms": 101.17498392110821,
+      "gain_pct": 11.641683854407104
+    },
+    {
+      "scene": "01",
+      "round": 1,
+      "phase_seconds": 0,
+      "baseline_age_ms": 115.65054678731893,
+      "candidate_age_ms": 100.81171994856759,
+      "gain_pct": 12.830745077271366
+    },
+    {
+      "scene": "01",
+      "round": 1,
+      "phase_seconds": 0.016666666666666666,
+      "baseline_age_ms": 114.65675485797699,
+      "candidate_age_ms": 101.64092526760153,
+      "gain_pct": 11.351995446319673
+    },
+    {
+      "scene": "01",
+      "round": 2,
+      "phase_seconds": 0,
+      "baseline_age_ms": 115.33393165830677,
+      "candidate_age_ms": 99.78708692736734,
+      "gain_pct": 13.479853246483586
+    },
+    {
+      "scene": "01",
+      "round": 2,
+      "phase_seconds": 0.016666666666666666,
+      "baseline_age_ms": 115.13251858281298,
+      "candidate_age_ms": 100.777503485277,
+      "gain_pct": 12.46825421195894
+    }
+  ],
+  "all_paired_freshness_positive": true,
+  "paired_phases_are_not_independent_experiments": true,
+  "speculation_information_used": false,
+  "new_quality_policy_used": false,
+  "motion_quality_repaired": false,
+  "model_or_media_transfers": 0,
+  "scope": "Two warm timing rounds per scene/arm. Composite quality remains pending. Same-input warm bitwise output/full-KV parity passed; physical display not measured."
+}

@@ -1,0 +1,222 @@
+{
+  "status": "historical_source_file_check",
+  "checked_utc": "2026-11-15T14:11:40.891889+00:00",
+  "files": [
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Lingbot_Shared_Prefix_01_summary.json",
+      "name": "Lingbot_Shared_Prefix_01_summary.json",
+      "bytes": 7024,
+      "sha256": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Lingbot_Shared_Prefix_01_conclusion.txt",
+      "exists": false
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Confirmation_08_summary.json",
+      "exists": false
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Confirmation_08_conclusion.txt",
+      "name": "Waypoint_Confirmation_08_conclusion.txt",
+      "bytes": 4705,
+      "sha256": "69f3deb2580000e6f4a96fb43099d200aed9b292f5a1c43114877e13377ff71a",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Continuation_21_summary.json",
+      "name": "Waypoint_Continuation_21_summary.json",
+      "bytes": 12906,
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_21_Verbal_01_summary.json",
+      "name": "Waypoint_Review_21_Verbal_01_summary.json",
+      "bytes": 3373,
+      "sha256": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_21_Verbal_01_conclusion.txt",
+      "name": "Waypoint_Review_21_Verbal_01_conclusion.txt",
+      "bytes": 2766,
+      "sha256": "f87f241237b84f05c3d7107a98b106f2c3163c4ee2c2ca3f1955af9778327203",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Cost_22_summary.json",
+      "name": "Waypoint_Cost_22_summary.json",
+      "bytes": 20623,
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_29_Verbal_01_summary.json",
+      "name": "Waypoint_Review_29_Verbal_01_summary.json",
+      "bytes": 2709,
+      "sha256": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+      "local_exact": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_31_Resolved_01_summary.json",
+      "name": "Waypoint_Review_31_Resolved_01_summary.json",
+      "bytes": 6870,
+      "sha256": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
+      "local_exact": true
+    }
+  ],
+  "primary_reports": [
+    {
+      "path": "/home/ws/work/kv_video_exp/reports/Lingbot_Shared_Prefix_01_combined/analysis.json",
+      "bytes": 260596,
+      "sha256": "7e0663a008fb139b8ce69dc4aeefb6da3142f02e36e88b9823096444010eee9a",
+      "keys": [
+        "status",
+        "created_utc",
+        "sources",
+        "analyzer_sha256",
+        "groups",
+        "player_groups",
+        "runs",
+        "playback",
+        "scope",
+        "selection"
+      ],
+      "status": "completed_shared_prefix_analysis"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/lingbot_shared_prefix_01/audit02/status.json",
+      "bytes": 296910,
+      "sha256": "c50bd7821b78e915042de61a4e33a12346b4451008f761d5b36ce1db7ea35812",
+      "keys": [
+        "status",
+        "pid",
+        "rollouts",
+        "comparisons",
+        "runs",
+        "pair_comparisons",
+        "source_sha256",
+        "compiler_options",
+        "scope",
+        "goal_complete",
+        "updated_utc",
+        "pipeline_construction_seconds",
+        "image_preparation",
+        "active_trial",
+        "active_round",
+        "active_arm"
+      ],
+      "status": "passed_shared_prefix_gpu_audit"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/reports/Waypoint_Continuation_21/summary.json",
+      "bytes": 12906,
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+      "keys": [
+        "status",
+        "protocol_sha256",
+        "checks",
+        "memory",
+        "numerical_contrasts",
+        "trajectory_proximity",
+        "media",
+        "new_raw_tensor_bytes",
+        "reused_baseline_clips",
+        "human_Q_status",
+        "timing_scope",
+        "review_ready"
+      ],
+      "status": "completed_continuation21_analysis"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/reports/Waypoint_Confirmation_08/summary.json",
+      "bytes": 156839,
+      "sha256": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a",
+      "keys": [
+        "status",
+        "protocol_sha256",
+        "created_utc",
+        "runs",
+        "groups",
+        "decisions",
+        "continuation_supported",
+        "exact_same_policy_replays",
+        "live_runs",
+        "independent_episode_seed_pairs",
+        "exact_input_accounting_checks",
+        "quality_followup_pairs_budget",
+        "limits"
+      ],
+      "status": "completed_confirmation08_analysis"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/reports/Waypoint_Cost_22/summary.json",
+      "bytes": 20623,
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+      "keys": [
+        "status",
+        "protocol_sha256",
+        "checks",
+        "metrics",
+        "comparisons",
+        "observed_directions",
+        "bridges21",
+        "decision",
+        "scope"
+      ],
+      "status": "completed_cost22_analysis"
+    }
+  ],
+  "github_head_verified": "d1e37814531fbfc0c5b5d899a55c1823c19d54d4",
+  "git_local_head": "d1e37814531fbfc0c5b5d899a55c1823c19d54d4",
+  "github_initial_commit": "ab38707",
+  "git_evidence": [
+    {
+      "repository_path": "evidence/Lingbot_Shared_Prefix_01_conclusion.txt",
+      "first_commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "sha256": "1d20cd92b6736830ed5e1257f461365bb851ee1866d5e720e5187f9c5970974f"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Confirmation_08_summary.json",
+      "first_commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "sha256": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Confirmation_08_conclusion.txt",
+      "first_commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "sha256": "69f3deb2580000e6f4a96fb43099d200aed9b292f5a1c43114877e13377ff71a"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Continuation_21_summary.json",
+      "first_commit": "909e30ccff8e81560924f17fbb7808b95f79a2d8",
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Review_21_Verbal_01_summary.json",
+      "first_commit": "23f1102974e9da0570f4d5dbda40136637ff11bf",
+      "sha256": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Review_21_Verbal_01_conclusion.txt",
+      "first_commit": "23f1102974e9da0570f4d5dbda40136637ff11bf",
+      "sha256": "f87f241237b84f05c3d7107a98b106f2c3163c4ee2c2ca3f1955af9778327203"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Cost_22_summary.json",
+      "first_commit": "283b649ee214b8c26f484cd1372602e471dd9d3d",
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Review_29_Verbal_01_summary.json",
+      "first_commit": "e3858af1ff00656f1d84e48e3fee29369556286d",
+      "sha256": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d"
+    },
+    {
+      "repository_path": "evidence/Waypoint_Review_31_Resolved_01_summary.json",
+      "first_commit": "bb99575a39b5bd0e2f2cec1d7d0abfb0beaaab9c",
+      "sha256": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588"
+    }
+  ]
+}

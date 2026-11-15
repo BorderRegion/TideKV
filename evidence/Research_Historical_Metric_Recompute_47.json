@@ -1,0 +1,66 @@
+{
+  "status": "historical_metrics_independently_recomputed",
+  "Lingbot_primary_groups_exact_to_derived_summary": true,
+  "Lingbot": {
+    "rob_peak_GiB_saved": 4.552459716796875,
+    "rob_service_fps_gain_pct": 22.04833823362522,
+    "rob_service_fps_vs_optimized_immediate_pct": -0.4660304333097387,
+    "rob_extra_peak_GiB_before": 4.992093563079834,
+    "rob_extra_peak_GiB_after": 0.439633846282959,
+    "rob_freshness_vs_optimized_immediate_pct": 11.811125376512921,
+    "rob_worst_gap_vs_optimized_immediate_pct": 28.87675561765827,
+    "rob_extra_peak_reduction_pct": 91.1933973046024
+  },
+  "Waypoint200ms": [
+    {
+      "episode": 466,
+      "ordinary_late": 115,
+      "ROB_late": 40,
+      "denominator": 2172,
+      "ordinary_rate_pct": 5.294659300184162,
+      "ROB_rate_pct": 1.8416206261510129,
+      "relative_reduction_pct": 65.21739130434783,
+      "absolute_reduction_percentage_points": 3.453038674033149
+    },
+    {
+      "episode": 467,
+      "ordinary_late": 95,
+      "ROB_late": 60,
+      "denominator": 2172,
+      "ordinary_rate_pct": 4.373848987108656,
+      "ROB_rate_pct": 2.7624309392265194,
+      "relative_reduction_pct": 36.8421052631579,
+      "absolute_reduction_percentage_points": 1.6114180478821363
+    }
+  ],
+  "Waypoint21memory": [
+    {
+      "episode": 466,
+      "atomic_owned_MiB": 63.39699363708496,
+      "progressive_owned_MiB": 39.39699363708496,
+      "owned_reduction_pct": 37.85668471503176,
+      "correction_payload_before_MiB": 48.0,
+      "correction_payload_after_MiB": 12.0
+    },
+    {
+      "episode": 467,
+      "atomic_owned_MiB": 63.39699363708496,
+      "progressive_owned_MiB": 39.39699363708496,
+      "owned_reduction_pct": 37.85668471503176,
+      "correction_payload_before_MiB": 48.0,
+      "correction_payload_after_MiB": 12.0
+    }
+  ],
+  "review21_all_six_accepted_all_axes5": true,
+  "review31_maintenance_group_saving_pct": 50,
+  "sources": {
+    "Lingbot_Shared_Prefix_01_summary.json": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b",
+    "Research_Historical_Lingbot_Primary_47.json": "20060ab2b141e6c20be9fa68885a9624e8c90f4cc702358c1f4b0dd3773b8763",
+    "Waypoint_Confirmation_08_summary.json": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a",
+    "Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+    "Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588"
+  },
+  "new_GPU_runs": 0,
+  "new_media_transfers": 0
+}

@@ -1,0 +1,399 @@
+{
+  "groups": [
+    {
+      "arm": "old_immediate",
+      "runs": 4,
+      "peak_allocated_GiB": 8.30097246170044,
+      "peak_reserved_GiB": 8.498046875,
+      "worst_gap_ms": 165.041825,
+      "count_fps": 32.0,
+      "cycle_means": {
+        "total_ms": 494.6947986923077,
+        "generation_ms": 405.3869360384615,
+        "maintenance_ms": 88.886548,
+        "admission_ms": 0.42131465384615385,
+        "service_fps": 32.3431740990504
+      },
+      "phases_maintenance_ms": [
+        62.16195457692308,
+        8.911401,
+        8.903075134615385,
+        8.910117288461539
+      ],
+      "best_zero_repeat_player": {
+        "arm": "old_immediate",
+        "policy": "phase_fifo",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 128.62808730586113,
+          "p95_state_staleness_ms": 239.63919642729255,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "runs": 4,
+      "peak_allocated_GiB": 13.293066024780273,
+      "peak_reserved_GiB": 13.3828125,
+      "worst_gap_ms": 131.696518,
+      "count_fps": 31.428571428571427,
+      "cycle_means": {
+        "total_ms": 516.2664988461538,
+        "generation_ms": 405.73495573076923,
+        "maintenance_ms": 110.09102525,
+        "admission_ms": 0.4405178653846154,
+        "service_fps": 30.99174561153921
+      },
+      "phases_maintenance_ms": [
+        29.159956673076923,
+        28.62656446153846,
+        26.13438105769231,
+        26.170123057692308
+      ],
+      "best_zero_repeat_player": {
+        "arm": "old_interleaved",
+        "policy": "fifo4",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 118.65094108106561,
+          "p95_state_staleness_ms": 225.27745655233002,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "runs": 4,
+      "peak_allocated_GiB": 8.30097246170044,
+      "peak_reserved_GiB": 8.498046875,
+      "worst_gap_ms": 162.772628,
+      "count_fps": 38.0,
+      "cycle_means": {
+        "total_ms": 421.03034525625003,
+        "generation_ms": 358.265692978125,
+        "maintenance_ms": 62.359728628125,
+        "admission_ms": 0.40492365,
+        "service_fps": 38.00201144708936
+      },
+      "phases_maintenance_ms": [
+        62.238881014583335,
+        0.040274141666666666,
+        0.040673640625,
+        0.039899831250000004
+      ],
+      "best_zero_repeat_player": {
+        "arm": "shared_immediate",
+        "policy": "phase_fifo",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 114.51822095688556,
+          "p95_state_staleness_ms": 219.37975542600532,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "runs": 4,
+      "peak_allocated_GiB": 8.740606307983398,
+      "peak_reserved_GiB": 8.8515625,
+      "worst_gap_ms": 115.769174,
+      "count_fps": 37.85714285714286,
+      "cycle_means": {
+        "total_ms": 423.0016617333333,
+        "generation_ms": 357.16006115000005,
+        "maintenance_ms": 65.4356544,
+        "admission_ms": 0.4059461833333333,
+        "service_fps": 37.82491050847607
+      },
+      "phases_maintenance_ms": [
+        17.522859633333333,
+        17.17721795,
+        15.014833583333333,
+        15.720743233333334
+      ],
+      "best_zero_repeat_player": {
+        "arm": "shared_interleaved",
+        "policy": "fifo4",
+        "all_zero_repeats": true,
+        "means": {
+          "mean_state_staleness_ms": 100.99233030071571,
+          "p95_state_staleness_ms": 192.04196964586592,
+          "repeat_fraction": 0.0,
+          "distinct_presented_fps": 30.0
+        }
+      }
+    }
+  ],
+  "player_groups": [
+    {
+      "arm": "old_immediate",
+      "policy": "phase_fifo",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 128.62808730586113,
+        "p95_state_staleness_ms": 239.63919642729255,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_immediate",
+      "policy": "fifo4",
+      "all_zero_repeats": false,
+      "means": {
+        "mean_state_staleness_ms": 120.21517751975509,
+        "p95_state_staleness_ms": 227.6611657727093,
+        "repeat_fraction": 0.061309523809523814,
+        "distinct_presented_fps": 28.160714285714285
+      }
+    },
+    {
+      "arm": "old_immediate",
+      "policy": "fifo5",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 135.13636606994442,
+        "p95_state_staleness_ms": 245.35246551101193,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_immediate",
+      "policy": "fifo6",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 159.8582470673592,
+        "p95_state_staleness_ms": 278.68579881564983,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_immediate",
+      "policy": "fifo7",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 184.59981403482965,
+        "p95_state_staleness_ms": 311.6657188193262,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_immediate",
+      "policy": "fifo8",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 202.69483356458156,
+        "p95_state_staleness_ms": 339.5062881133264,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "phase_fifo",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 122.09352332669108,
+        "p95_state_staleness_ms": 229.55222997131935,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "fifo4",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 118.65094108106561,
+        "p95_state_staleness_ms": 225.27745655233002,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "fifo5",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 142.84672208611332,
+        "p95_state_staleness_ms": 258.36578883903996,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "fifo6",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 166.49688393173844,
+        "p95_state_staleness_ms": 289.8861591375785,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "fifo7",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 186.33742405596274,
+        "p95_state_staleness_ms": 319.6115568237901,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "old_interleaved",
+      "policy": "fifo8",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 201.15858268393706,
+        "p95_state_staleness_ms": 347.93062750737795,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "phase_fifo",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 114.51822095688556,
+        "p95_state_staleness_ms": 219.37975542600532,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "fifo4",
+      "all_zero_repeats": false,
+      "means": {
+        "mean_state_staleness_ms": 104.20048348594527,
+        "p95_state_staleness_ms": 217.36170816950764,
+        "repeat_fraction": 0.07142857142857142,
+        "distinct_presented_fps": 27.857142857142858
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "fifo5",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 121.12546140569316,
+        "p95_state_staleness_ms": 224.82281921346518,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "fifo6",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 145.53946330708933,
+        "p95_state_staleness_ms": 257.98254138261285,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "fifo7",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 165.68682253892834,
+        "p95_state_staleness_ms": 289.11971519836425,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_immediate",
+      "policy": "fifo8",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 175.47759478238245,
+        "p95_state_staleness_ms": 307.99920579561694,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "phase_fifo",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 112.96685905300302,
+        "p95_state_staleness_ms": 213.73992838231376,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "fifo4",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 100.99233030071571,
+        "p95_state_staleness_ms": 192.04196964586592,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "fifo5",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 125.1981413074704,
+        "p95_state_staleness_ms": 225.37530297914552,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "fifo6",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 149.6320945491267,
+        "p95_state_staleness_ms": 258.6788949230493,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "fifo7",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 174.14537761738217,
+        "p95_state_staleness_ms": 291.951122516154,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    },
+    {
+      "arm": "shared_interleaved",
+      "policy": "fifo8",
+      "all_zero_repeats": true,
+      "means": {
+        "mean_state_staleness_ms": 178.34226598494405,
+        "p95_state_staleness_ms": 297.8089728844418,
+        "repeat_fraction": 0.0,
+        "distinct_presented_fps": 30.0
+      }
+    }
+  ],
+  "selection": "Best zero-repeat rule among the previously fixed FIFO4..8 and phase-aware FIFO; report the entire set, no new cap/phase tuning."
+}
