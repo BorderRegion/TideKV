@@ -1,0 +1,73 @@
+{
+  "checked_utc": "2026-11-15T05:51:51.324590+00:00",
+  "status": {
+    "status": "failed_fixed_budget31",
+    "pid": 1911982,
+    "created_utc": "2026-11-15T05:45:51.281027+00:00",
+    "runs": [
+      {
+        "name": "466_full_P4_warm",
+        "arm": "full_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/466_full_P4_warm.json",
+        "groups": 16,
+        "raw": null
+      },
+      {
+        "name": "466_full_P8_warm",
+        "arm": "full_P8",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/466_full_P8_warm.json",
+        "groups": 8,
+        "raw": null
+      },
+      {
+        "name": "466_half_immediate_P4_warm",
+        "arm": "half_immediate_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/466_half_immediate_P4_warm.json",
+        "groups": 8,
+        "raw": null
+      },
+      {
+        "name": "466_half_progressive_P4_warm",
+        "arm": "half_progressive_P4",
+        "episode": 466,
+        "warm": true,
+        "repeat": false,
+        "record": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/466_half_progressive_P4_warm.json",
+        "groups": 8,
+        "raw": null
+      }
+    ],
+    "timing_trial": false,
+    "human_quality_pending": true,
+    "total_generated_blocks": 303,
+    "updated_utc": "2026-11-15T05:47:35.695115+00:00",
+    "sampler_pid": null,
+    "frame": 368,
+    "case": "466_full_P4",
+    "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_waypoint_fixed_budget_31_r3.py\", line 248, in main\n    assert rows==previous, 'Input schema warmup changed prior full-reference output'\n           ^^^^^^^^^^^^^^\nAssertionError: Input schema warmup changed prior full-reference output\n"
+  },
+  "process_absent": true,
+  "rows_path": "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/failed_partial_rows.json",
+  "rows_sha256": "86742a028e41c9a4823a128572a22d8d32a008a8f5aa7cce191fb90bdf746bfe",
+  "rows_count": 219,
+  "cross_attempt_mismatch_fields": {
+    "index": 0,
+    "input": 0,
+    "rgb_sha256": 214,
+    "latent_sha256": 214,
+    "noise_sha256": 0,
+    "rng_before": 0,
+    "rng_after": 0,
+    "clean_groups": 0
+  },
+  "raw_bytes": 1406669831
+}

@@ -1,11 +1,11 @@
 {
-  "status": "fixed_budget31_r3_running_after_input_shape_warmup_fix",
+  "status": "fixed_budget31_r4_running_same_process_full_reference_repeat",
   "review29_resolved": true,
   "review29_summary": "Waypoint_Review_29_Verbal_01_summary.json",
   "review29_extra_selection_groups_over_simple": 0,
-  "next_action": "Check actual31r3 PID/start and status; finish the same four fixed policies, then execute analyze_waypoint_fixed_budget_31_r3.py on5080. Preserve stoppedr2 and compare its219full-reference rows.",
-  "launch": "Waypoint_Fixed_Budget_31_r3_launch.json",
-  "protocol": "Waypoint_Fixed_Budget_31_r3_protocol.json",
+  "next_action": "Check actual31r4 PID/start and status; if complete run analyze_waypoint_fixed_budget_31_r4.py on5080. Preserve failedr2/r3, record cross-process differences and require same-process full219repeat plus existing35half-repeat. Do not ask for review29 again.",
+  "launch": "Waypoint_Fixed_Budget_31_r4_launch.json",
+  "protocol": "Waypoint_Fixed_Budget_31_r4_protocol.json",
   "numeric_evidence": "Waypoint_Fixed_Budget_Numeric_31_CPU_summary.json",
   "reference_amendment": "Waypoint_Fixed_Budget_31_reference_amendment.json",
   "same_budget_baselines": [
@@ -23,6 +23,8 @@
   "new_media_transfer_authorized_by_this_plan": false,
   "new_model_downloads": 0,
   "full_goal_complete": false,
-  "CPU_analyzer": "analyze_waypoint_fixed_budget_31_r3.py",
-  "warmup_amendment": "Waypoint_Fixed_Budget_31_input_warmup_amendment.json"
+  "CPU_analyzer": "analyze_waypoint_fixed_budget_31_r4.py",
+  "warmup_amendment": "Waypoint_Fixed_Budget_31_input_warmup_amendment.json",
+  "repeat_amendment": "Waypoint_Fixed_Budget_31_repeat_scope_amendment.json",
+  "generated_block_budget": 2090
 }

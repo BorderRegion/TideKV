@@ -3,19 +3,19 @@
   "selected_sources": [
     {
       "repository_path": "CURRENT_DECISION.txt",
-      "local_source": "/home/jiu/vedio_kv_exp/Research_Reflection_31_running_update_01.txt",
-      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Reflection_31_running_update_01.txt",
-      "bytes": 2583,
-      "sha256": "b3412c6cd6c8bfe274b6b8ef2c583f4e5ff4ef1ef4a70d74411462e06f4ffa8b",
-      "remote_note": "r2preserved failure; r3input shape warmup correction and actual running checkpoint, no raw media."
+      "local_source": "/home/jiu/vedio_kv_exp/Research_Reflection_31_running_update_02.txt",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Reflection_31_running_update_02.txt",
+      "bytes": 2719,
+      "sha256": "ef0bddb6ccab89a5293b318994a9d1763e2ede88b71e1b5b4c628a9cfca97106",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
     },
     {
       "repository_path": "NEXT_DESIGN.json",
-      "local_source": "/home/jiu/vedio_kv_exp/Research_Next_33_design.json",
-      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Next_33_design.json",
-      "bytes": 1493,
-      "sha256": "9486c733854b436f38adc12ed7f2a2c2c835a9428a8ead70afb0f5b92fedba2c",
-      "remote_note": "r2preserved failure; r3input shape warmup correction and actual running checkpoint, no raw media."
+      "local_source": "/home/jiu/vedio_kv_exp/Research_Next_34_design.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Next_34_design.json",
+      "bytes": 1672,
+      "sha256": "1eb0e710315337845db26b0049a165925dde65264e2bbd0c21a75d5dffc45564",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
     },
     {
       "repository_path": "evidence/Waypoint_Confirmation_08_summary.json",
@@ -2534,9 +2534,97 @@
       "bytes": 2400,
       "sha256": "b01f82c1aab19e3846c2947f7bf4ebeb9e39bf2cd146b6f275ee50aa26ed8af3",
       "remote_note": "r2preserved failure; r3input shape warmup correction and actual running checkpoint, no raw media."
+    },
+    {
+      "repository_path": "sources/probe_waypoint_fixed_budget_31_r4.py",
+      "local_source": "/home/jiu/vedio_kv_exp/probe_waypoint_fixed_budget_31_r4.py",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/probe_waypoint_fixed_budget_31_r4.py",
+      "bytes": 18416,
+      "sha256": "5f43e039e087068959deed761cdf12b1122e77f7e7f5f6c7de6937bf4f668f6b",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "sources/launch_waypoint_fixed_budget_31_r4.py",
+      "local_source": "/home/jiu/vedio_kv_exp/launch_waypoint_fixed_budget_31_r4.py",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/launch_waypoint_fixed_budget_31_r4.py",
+      "bytes": 2881,
+      "sha256": "918e9ac2238375ecb16b10d435a362ab58fb732ee9b59e65b39992cbcfe03c87",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "sources/analyze_waypoint_fixed_budget_31_r4.py",
+      "local_source": "/home/jiu/vedio_kv_exp/analyze_waypoint_fixed_budget_31_r4.py",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/analyze_waypoint_fixed_budget_31_r4.py",
+      "bytes": 6189,
+      "sha256": "0c16c9fc50fbc51ba73cbf3f6e85f74da160d9eedc59deee5cb924b9f476e40e",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Waypoint_Fixed_Budget_31_r4_protocol.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Waypoint_Fixed_Budget_31_r4_protocol.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Waypoint_Fixed_Budget_31_r4_protocol.json",
+      "bytes": 7854,
+      "sha256": "7c9076977dd7db1d7f585d8cc1b78281edf1b90f3ac3c7a71e5a9e76f288e647",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Waypoint_Fixed_Budget_31_repeat_scope_amendment.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Waypoint_Fixed_Budget_31_repeat_scope_amendment.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Waypoint_Fixed_Budget_31_repeat_scope_amendment.json",
+      "bytes": 1687,
+      "sha256": "469bb44edd5d904e9a5b8bd366dcada363fa15bd7ba3d04e9b7f36372d944a4a",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Waypoint_Fixed_Budget_31_r3_terminal.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Waypoint_Fixed_Budget_31_r3_terminal.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Waypoint_Fixed_Budget_31_r3_terminal.json",
+      "bytes": 2487,
+      "sha256": "4d0be4c9bf3f2e55b5f0b0b0f02c44cfe31cd192fd3da22d08411cb77c077660",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Waypoint_Fixed_Budget_31_r4_launch.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Waypoint_Fixed_Budget_31_r4_launch.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Waypoint_Fixed_Budget_31_r4_launch.json",
+      "bytes": 1249,
+      "sha256": "754a98e67c846ebfdee45bf25029caa4c775e197e2c8688154ad9a02ebcdec2a",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Research_Reflection_31_running_update_02.txt",
+      "local_source": "/home/jiu/vedio_kv_exp/Research_Reflection_31_running_update_02.txt",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Reflection_31_running_update_02.txt",
+      "bytes": 2719,
+      "sha256": "ef0bddb6ccab89a5293b318994a9d1763e2ede88b71e1b5b4c628a9cfca97106",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Research_Next_34_design.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Research_Next_34_design.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Next_34_design.json",
+      "bytes": 1672,
+      "sha256": "1eb0e710315337845db26b0049a165925dde65264e2bbd0c21a75d5dffc45564",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Waypoint_Fixed_Budget_31_r4_status_checkpoint.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Waypoint_Fixed_Budget_31_r4_status_checkpoint.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Waypoint_Fixed_Budget_31_r4_status_checkpoint.json",
+      "bytes": 11220,
+      "sha256": "bc6ee3f076d0c0e2d99fefcb2882707f0312b8d02c54d14b12136f7fd77360a1",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
+    },
+    {
+      "repository_path": "evidence/Research_Fixed31_Repeat_Scope_01_receipt.json",
+      "local_source": "/home/jiu/vedio_kv_exp/Research_Fixed31_Repeat_Scope_01_receipt.json",
+      "remote_research_mirror_path": "/home/ws/work/kv_video_exp/research/Research_Fixed31_Repeat_Scope_01_receipt.json",
+      "bytes": 2400,
+      "sha256": "f77dcc109983542e98e0dd009944076e5a4a27c6ac2f4a12ac13949f399ee38b",
+      "remote_note": "r4same-process full repeat correction, preserved failures and active checkpoint; no media."
     }
   ],
   "complete_archive": false,
   "credentials_included": false,
-  "updated_utc": "2026-11-15T05:47:26.222945+00:00"
+  "updated_utc": "2026-11-15T05:53:28.149109+00:00"
 }

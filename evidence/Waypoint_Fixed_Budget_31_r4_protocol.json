@@ -1,0 +1,128 @@
+{
+  "status": "frozen_before_GPU_launch",
+  "created_utc": "2026-11-15T05:51:52.015110+00:00",
+  "question": "Does repeated fixed half maintenance remain acceptable, and does its progressive execution offer anything beyond same-budget ordinary maintenance or sparse full refresh?",
+  "human_trigger": "Waypoint_Review_29_Verbal_01_summary.json",
+  "sources": {
+    "waypoint_value_choice_29.py": "275889b1a2704b47910cd60b95eeeb2bbaf3cd6482466cb467545e2cf5c3021e",
+    "check_waypoint_value_choice_29.py": "53348134a913f45eb74e3dc4e1624e007340c83b50f9ca2f4dcf242f71a9bd3d",
+    "waypoint_progressive_pool_20.py": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+    "probe_waypoint_progressive_20.py": "e6c67f2f6472176efa60d9cd2331ae04780cbbbf84c30cf540ff509167c77fea",
+    "waypoint_continuation_driver_21.py": "f220f9e0b0789e2075d23a1ac3f8ec9dc8a92dbb56d0e43b4576ecd83eef3829",
+    "check_waypoint_continuation_driver_21.py": "5277215b9a609cbc6d1c49ae2caec5f2490ec661415dede65bfd05da5ff282f5",
+    "probe_waypoint_value_choice_29_r1.py": "ddafbe4a6bbe1d51aed5c4a1b207028e327c8e977b3575dfea30e2b8f399cfb3",
+    "waypoint_fixed_budget_31.py": "73872df0f06fcb9ecdf63dab2c16f7a70f08a144246a22582b3e2f8bf1ce9f8c",
+    "check_waypoint_fixed_budget_31.py": "b0ecea20730b2a66bcbf1f205b8b81cb35ed50d2f4db2c2a72d6df1b1af603a2",
+    "waypoint_half_cache_31_r1.py": "e05059625ccfb9ec95d3879aade795d4977f96de81d08dcea0beef86d4452531",
+    "probe_waypoint_fixed_budget_31_r4.py": "5f43e039e087068959deed761cdf12b1122e77f7e7f5f6c7de6937bf4f668f6b"
+  },
+  "parent_states": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "d869aefd22a6aba126f3f199f666f9f07c6bb0181391f8f47105614120e74bc9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent_state.pt",
+      "bytes": 2395459047,
+      "sha256": "48ca5aa645bea475e19cf95c4962e9f20736aad1338d4950e51d66e81994c491"
+    }
+  ],
+  "metadata_sha256": {
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode466_parent.json": "bb12fef1c0119a579c7f399f85f21d7ea140d482d2bd6fe6a7b3bfd8d1a56614",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/episode467_parent.json": "4a7b0a04036fcabab362c458e269d552871fe67fc581839b12b8de02dcb7d061",
+    "/home/ws/work/kv_video_exp/runs/waypoint_consumer_deferral_19/runtime.json": "5fa32fbc8626fe358af8f017adfdc2550888bd72e79af1a9b51a50d2e37b2a61",
+    "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r2/failed_partial_rows.json": "9cd51af31dc3bc26e15587bfc3c7a66a1b2e3f26c1b1e91c1ccff79e7e85c318",
+    "/home/ws/work/kv_video_exp/runs/waypoint_fixed_budget_31_r3/failed_partial_rows.json": "86742a028e41c9a4823a128572a22d8d32a008a8f5aa7cce191fb90bdf746bfe"
+  },
+  "controls": [
+    {
+      "episode": 466,
+      "ordinal": 3,
+      "sha256": "b1a1a2c9a5eca915414b53d5f24b0a42f0152a4d5ea0df8cd7f732ac8eb823fb"
+    },
+    {
+      "episode": 467,
+      "ordinal": 9,
+      "sha256": "0a0042876b5d8545338456a2c5076aa6802fdac8f21d0d6faf3e80ffc8167f71"
+    }
+  ],
+  "fixed": {
+    "engine": "existing original BF16 Waypoint fourstep1024x512 native60 modelclock",
+    "constructor_seed": 464,
+    "frames": [
+      161,
+      379
+    ],
+    "blocks_per_branch": 219,
+    "frames_per_clip": 876,
+    "clip_seconds": 14.6,
+    "normal_initialization": "Restore stage19 saved parent160, validate its original signature, then reinstate its already-computed clean correction into all canonical parent160 slots and disposable tails. Do not treat the intentionally rolled-back snapshot as a normal full-maintenance starting state.",
+    "controls": "Existing recorded controls per episode; RNG restored from same normal start per arm. No future actions are predicted.",
+    "arms": {
+      "full_P4": "Progressive complete four-group maintenance every fourth block; full-work reference",
+      "full_P8": "Ordinary complete fused cache pass every eighth block; no ROB task",
+      "half_immediate_P4": "Official ordinary fused model/cache pass on temporary12-layer view every fourth block, restores original24-layer view before generation; upper12 layers publish provisional values; no pending ROB task.",
+      "half_progressive_P4": "First two6-layer groups published at parent and parent+1; remaining groups cancelled every parent"
+    },
+    "clean_groups": {
+      "full_P4": 216,
+      "full_P8": 108,
+      "half_immediate_P4": 108,
+      "half_progressive_P4": 108
+    }
+  },
+  "half_qualification": {
+    "reference": "At both previously fixed parent164/168, compare official24-layer versus12-layer outer eager execution with the same sparse compiled attention. Require exact first12 tail tensors, finite state, unchanged RNG, correct provisional publication, restoration of original24-layer module list. Keep compiled numeric differences and old1%pass/fail in evidence without converting them to Q.",
+    "scope": "Numerical operation semantics qualification; not humanQ or compiled-output identity",
+    "compiled_differences": "Report all layers and original1%test result; no new relaxed numeric threshold",
+    "failure": "Stop and preserve any semantic/state/lifecycle failure"
+  },
+  "order": {
+    "466": [
+      "full_P4",
+      "half_immediate_P4",
+      "full_P8",
+      "half_progressive_P4"
+    ],
+    "467": [
+      "half_progressive_P4",
+      "full_P8",
+      "half_immediate_P4",
+      "full_P4"
+    ]
+  },
+  "budget": {
+    "qualification_blocks": 8,
+    "warmup_blocks": 76,
+    "primary_branches": 8,
+    "primary_blocks": 1752,
+    "repeat_blocks": 254,
+    "total_generated_blocks": 2090,
+    "raw_files": 8,
+    "expected_raw_bytes_approx": 12000000000
+  },
+  "checks": [
+    "Matched normal starting state across all arms",
+    "All controls and noise match within each trajectory; common first4 RGB/latent blocks exact",
+    "35-block exact fused-half repeat",
+    "Eight full219-block raw records; complete finite latents and independent CPU RGB/latent hash audit",
+    "All tasks drained; no new graphs after warmup",
+    "Work reductions are maintenance-layer-group counts; diagnostic memory separate from whole-board peak",
+    "Prewarm frozen input schemas before complete restore",
+    "Complete219-block same-process full reference repeat exact rows/finalstate/events",
+    "Cross-attempt RGB/latent bit differences reported; controls/noise/work must match, no old outputs reused"
+  ],
+  "analysis": {
+    "Q": "New continuous outputs require their own acceptability; review29 local labels are not transferred",
+    "comparison": "Fixed omission versus full work; layer selection versus P8 at same group budget; progressive scheduling versus ordinary fused half at same group budget. No new predictor.",
+    "timing": "No FPS result from this instrumented run. BF16 four-step cannot establish native60; only pursue further timing/application work after qualification, quality and opportunity justify it.",
+    "decision": "If a simple baseline matches quality/work, credit it and do not manufacture a ROB or internal-information gain. If continuous half fails, preserve and stop this repeated-cancellation branch before searching thresholds."
+  },
+  "network": "No model/dependency downloads. Raw outputs and any later clips remain5080; no automatic large transfer from this run.",
+  "periodic_reflection": "After new primitive qualification, after continuous CPU audit, after actual new quality feedback; then choose or stop next work.",
+  "attempt": "r4_within_process_full_reference_repeat",
+  "amendment": "Waypoint_Fixed_Budget_31_repeat_scope_amendment.json",
+  "semantic_reference_amendment": "Waypoint_Fixed_Budget_31_reference_amendment.json",
+  "warmup_amendment": "Waypoint_Fixed_Budget_31_input_warmup_amendment.json"
+}

@@ -57,3 +57,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | fixed_budget31_r2 | 两时点语义资格通过，四固定预算策略连续实验运行中 | 设计108对216组尚待全程实测；新Q、性能均未完成 | runs/waypoint_fixed_budget_31_r2 |
 
 | fixed_budget31_r3 | 补齐按钮张量0/1等基数的预热；同一连续设计重跑，要求旧219参考行精确重放 | r2在新图检查停止且原始输出保留；r3当前运行状态见CURRENT_STATE | runs/waypoint_fixed_budget_31_r3 |
+
+| fixed_budget31_r4 | r3跨进程219行RGB/latent不全同，但输入/噪声/工作全同；新增同进程完整219参考重复，主四策略设计不变 | 跨进程差异原因未隔离；r2/r3为失败且保留；r4运行中待原始审计 | runs/waypoint_fixed_budget_31_r4 |

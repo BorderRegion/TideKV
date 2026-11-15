@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-15T05:51:52.015110+00:00",
+  "failed_run": "waypoint_fixed_budget_31_r3",
+  "preserved_reference_blocks": 219,
+  "observations": {
+    "index": 0,
+    "input": 0,
+    "rgb_sha256": 214,
+    "latent_sha256": 214,
+    "noise_sha256": 0,
+    "rng_before": 0,
+    "rng_after": 0,
+    "clean_groups": 0
+  },
+  "first_RGB_latent_difference_at": 166,
+  "causal_origin": "Unisolated: same recorded inputs/noise/work but different RGB/latent under independent process/compilation contexts. Do not attribute solely to warmup.",
+  "decision": "Cross-process bitwise reuse is no longer a qualification requirement; failed old artifacts stay failed and are not reused as trial outputs. Keep this diagnostic and require exogenous controls/work equality. Add a complete same-process219-block full-reference repeat from the exact same restored state, including final canonical/decoder/owner state and events. Existing35-block fused-half repeat remains.",
+  "rationale": "Actual four-policy comparison occurs in one engine/process with matched complete starting states. A same-process repeat directly checks reproducibility for that comparison; the previous additional cross-attempt identity condition could not isolate the source of differences.",
+  "unchanged": [
+    "all four policies and original8primary trajectories",
+    "semantic reference checks",
+    "no-new-graphs after warmup",
+    "all controls/noise and first4commonblocks checks",
+    "no transferred quality labels"
+  ],
+  "extra_budget": {
+    "full_reference_repeat_blocks": 219,
+    "total_generated_blocks": 2090
+  },
+  "failure": "Stop on any within-process repeat mismatch; do not silently relax it"
+}
