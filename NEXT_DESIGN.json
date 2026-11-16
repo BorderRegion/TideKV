@@ -1,62 +1,19 @@
 {
-  "schema": "tidekv_next_design/v24",
-  "status": "paper_coverage79_audited_no_experiment_queued",
-  "updated_utc": "2026-11-16T06:07:13.228374+00:00",
-  "previous_design": "TideKV_Next_Design_23_snapshot_78.json",
+  "schema": "tidekv_next_design/v25",
+  "status": "method80_complete_transfer81_frozen_not_launched",
+  "updated_utc": "2026-11-16T06:26:12.261426+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 78,
-  "next_action": "首先将已完成证据组织成统一论文契约、算法、基线和主张表；只为最终77覆盖差额准备有限验证。",
-  "next_minimal_task": {
-    "kind": "paper_and_existing_record_synthesis",
-    "output": [
-      "统一方法/恢复契约和基线表",
-      "现有反例与字节/关键路径推导",
-      "主结果、机制消融、负边界与人评来源表"
-    ],
-    "GPU_required": false,
-    "new_human_review_required": false
-  },
-  "conditional_followups": [
-    {
-      "id": "bridge77_inputs",
-      "claim": "最终77在保留独立轨迹上的成本与正确性",
-      "reuse": "67已存在的e11/e12四轨迹，现有冻结实现和指标",
-      "enter": "论文确定用77作跨轨迹主结果，且没有现存相同版本记录",
-      "scope": "一次预先固定的匹配对照；旧67计时不能冒充当前匹配时段",
-      "status": "not_frozen_not_launched"
-    },
-    {
-      "id": "bridge77_endpoint",
-      "claim": "删除保护搬运后在实际回调路径的净成本/时序",
-      "reuse": "71真实引擎/WebRTC/本机软件回调路径和时钟校准方法",
-      "enter": "选择最终论文在线主张后，先核对已知平均产能与可暴露成本",
-      "scope": "一个固定工作点的有限桥接；原生60约20%预算缺口结论保持，不能靠目标帧率/相位网格制造成功",
-      "status": "not_frozen_not_launched"
-    }
+  "next_action": "Execute finite four-episode bridge81, then freeze/execute actual callback bridge82 and update reproducibility supplement.",
+  "protocol": "sources/Matrix_Transfer_81_protocol.json",
+  "expected_rollouts": 56,
+  "expected_timed": 48,
+  "expected_recoveries": 4,
+  "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
+  "stop": [
+    "Any correctness/source/capture failure stops batch; diagnose before continuation.",
+    "No adaptive repeats, new model/input downloads, or media transfers.",
+    "Known native60 capacity gap is not a tuning target."
   ],
-  "optional_claim_extensions": [
-    "77结合自然拒绝/在线质量选择的整体验证",
-    "真实显存压力下的容量或换入收益",
-    "不同硬件或通用多父乱序"
-  ],
-  "not_mandatory_for_current_mechanism_paper": [
-    "成功的学习预测器",
-    "所有原始目标均为正",
-    "新的统一Q置信器",
-    "任意池深理论",
-    "更多标签或重新评分旧片段"
-  ],
-  "stops": [
-    "不重跑02/55必要性或最小备份验证",
-    "不重做29/31取消及人评",
-    "不重复67六条新输入生成",
-    "不将71负结论写成未做",
-    "不重开137/61/64信号网格",
-    "不重开Qwen已被普通异步吸收的换入网格",
-    "无具体新机会不扩大模型/硬件/帧率网格"
-  ],
-  "current_GPU_job_started_by_this_audit": null,
-  "current_CPU_model_job_started_by_this_audit": null,
-  "model_or_media_transfer_bytes": 0,
-  "new_experiment_count": 0
+  "new_human_review_required": false
 }

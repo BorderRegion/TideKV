@@ -150,3 +150,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | default_comparison78 | 当前整体与默认/强普通同批配对 | 默认+1.548%，强普通+1.422%；完整服务、输出精确 | evidence/TideKV_Overall_Comparison_78.txt |
 
 | paper_coverage79 | 62条Git历史、14历史正文、六组旧取消记录独立重算及远端哈希 | 已完成问题与负结果恢复；最终77桥接条件性；无新GPU/人评 | evidence/TideKV_Paper_Coverage_79.txt/json |
+
+阶段80已有证据方法统一：evidence/TideKV_Method_80.txt/json；阶段81冻结协议与脚本：sources/Matrix_Transfer_81_*，尚无结果。

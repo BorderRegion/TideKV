@@ -1,0 +1,414 @@
+{
+  "schema": "matrix_transfer81_protocol/v1",
+  "created_utc": "2026-11-16T06:22:56.054854+00:00",
+  "status": "frozen_before_GPU",
+  "mechanism": "Immediate70 commits each input before any successor admission. Two retirement slots do not imply two uncommitted candidates. Replay-live76 therefore needs zero private KV rows; codec/RNG snapshots remain. Both protected controls release snapshots immediately after commit while preserving canonical-writer retirement fences.",
+  "contract": "Only reject current input before publication, then same-position retry. No arbitrary immediate physical cache inspection; no post-publication rollback.",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episodes": [
+    "ancient-egypt_tidekv67_e11",
+    "racing_tidekv67_e11",
+    "ancient-egypt_tidekv67_e12",
+    "racing_tidekv67_e12"
+  ],
+  "arms": [
+    "ordinary",
+    "wavefront",
+    "borrowed_eager",
+    "live_eager"
+  ],
+  "steps": [
+    1000,
+    500
+  ],
+  "prefix_chunks": 40,
+  "timed_chunks": 57,
+  "repeats": 3,
+  "order_seed": 81001,
+  "rejection_points": [
+    57
+  ],
+  "native_source_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "qualification_first": true,
+  "require": [
+    "exact all97 outputs and callbacks plus full recorded final state",
+    "one callback per input,no rejected output published",
+    "19 NaN dead-slot rejects per scene before timed arms",
+    "no captured CUDA graph inside measured region",
+    "same eager-release improvement in old protected control",
+    "all fixed pairs reported"
+  ],
+  "predicted_private_bytes": {
+    "borrowed_eager": 254430720,
+    "live_eager": 30481920,
+    "live_KV": 0
+  },
+  "not_claimed": [
+    "new perceptualQ",
+    "quality-gated acceptance",
+    "actualbrowser/native60 performance",
+    "independent fresh-input population"
+  ],
+  "stops": [
+    "any nonexact output/state or premature publication",
+    "no benefit: report and stop,no expandedgrid"
+  ],
+  "network": "existing remote resources only,no media/model transfer",
+  "episode_metadata": [
+    {
+      "id": "ancient-egypt_tidekv67_e11",
+      "scene": "ancient-egypt",
+      "index": 11,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267001211,
+      "engine_seed": 267201233,
+      "model_seed": 267101177,
+      "noise_seed_base": 2671110000,
+      "order_seed": 267301199,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "racing_tidekv67_e11",
+      "scene": "racing",
+      "index": 11,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267002211,
+      "engine_seed": null,
+      "model_seed": 267102177,
+      "noise_seed_base": 2672110000,
+      "order_seed": 267302199,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "ancient-egypt_tidekv67_e12",
+      "scene": "ancient-egypt",
+      "index": 12,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267001312,
+      "engine_seed": 267201336,
+      "model_seed": 267101284,
+      "noise_seed_base": 2671120000,
+      "order_seed": 267301308,
+      "chunks": 97,
+      "fps": 40
+    },
+    {
+      "id": "racing_tidekv67_e12",
+      "scene": "racing",
+      "index": 12,
+      "split": "fresh_implementation_confirmation",
+      "command_seed": 267002312,
+      "engine_seed": null,
+      "model_seed": 267102284,
+      "noise_seed_base": 2672120000,
+      "order_seed": 267302308,
+      "chunks": 97,
+      "fps": 40
+    }
+  ],
+  "question": "Does unchanged immediate-live77 retain exact retry and net service cost on the four already captured e11/e12 trajectories?",
+  "scope": "Four held-out-from-77 trajectories already used by67, not new unseen-after-all-design data. Three technical repeats per arm per episode. No browser, new Q, or generalization confidence claim.",
+  "retained_rollouts": 56,
+  "measured_rollouts": 48,
+  "stop": [
+    "Any state/output/callback/retry/source/capture failure stops the remaining batch.",
+    "No result-dependent repeats or parameter changes.",
+    "Only existing inputs; no downloads or media transfer."
+  ],
+  "retry_scope": "One forced prepublication NaN same-position retry at57 per episode; full19-ring retry coverage already frozen77, not repeated.",
+  "orders": {
+    "ancient-egypt_tidekv67_e11": [
+      [
+        -2,
+        "native",
+        false
+      ],
+      [
+        -1,
+        "live_eager",
+        true
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        0,
+        "wavefront",
+        false
+      ],
+      [
+        0,
+        "borrowed_eager",
+        false
+      ],
+      [
+        0,
+        "ordinary",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        1,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "ordinary",
+        false
+      ],
+      [
+        1,
+        "borrowed_eager",
+        false
+      ],
+      [
+        2,
+        "borrowed_eager",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "ordinary",
+        false
+      ],
+      [
+        2,
+        "wavefront",
+        false
+      ]
+    ],
+    "racing_tidekv67_e11": [
+      [
+        -2,
+        "native",
+        false
+      ],
+      [
+        -1,
+        "live_eager",
+        true
+      ],
+      [
+        0,
+        "borrowed_eager",
+        false
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        0,
+        "ordinary",
+        false
+      ],
+      [
+        0,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "borrowed_eager",
+        false
+      ],
+      [
+        1,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "ordinary",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "borrowed_eager",
+        false
+      ],
+      [
+        2,
+        "ordinary",
+        false
+      ],
+      [
+        2,
+        "wavefront",
+        false
+      ]
+    ],
+    "ancient-egypt_tidekv67_e12": [
+      [
+        -2,
+        "native",
+        false
+      ],
+      [
+        -1,
+        "live_eager",
+        true
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        0,
+        "ordinary",
+        false
+      ],
+      [
+        0,
+        "borrowed_eager",
+        false
+      ],
+      [
+        0,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "borrowed_eager",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        1,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "ordinary",
+        false
+      ],
+      [
+        2,
+        "wavefront",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "borrowed_eager",
+        false
+      ],
+      [
+        2,
+        "ordinary",
+        false
+      ]
+    ],
+    "racing_tidekv67_e12": [
+      [
+        -2,
+        "native",
+        false
+      ],
+      [
+        -1,
+        "live_eager",
+        true
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        0,
+        "borrowed_eager",
+        false
+      ],
+      [
+        0,
+        "wavefront",
+        false
+      ],
+      [
+        0,
+        "ordinary",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        1,
+        "ordinary",
+        false
+      ],
+      [
+        1,
+        "wavefront",
+        false
+      ],
+      [
+        1,
+        "borrowed_eager",
+        false
+      ],
+      [
+        2,
+        "wavefront",
+        false
+      ],
+      [
+        2,
+        "ordinary",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "borrowed_eager",
+        false
+      ]
+    ]
+  }
+}

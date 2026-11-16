@@ -1,3 +1,5 @@
+当前执行入口（80/81）：统一方法见 `evidence/TideKV_Method_80.txt`，81已冻结待启动；运行状态以 `CURRENT_STATE.json` 和5080实际进程为准，勿从历史running条目重复启动。
+
 # TideKV
 
 **Versioned KV Maintenance for Real-Time Generation**
