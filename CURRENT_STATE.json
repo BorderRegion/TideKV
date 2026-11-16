@@ -1,12 +1,18 @@
 {
-  "snapshot_utc": "2026-11-16T06:26:12.261426+00:00",
+  "snapshot_utc": "2026-11-16T06:29:19.081962+00:00",
   "goal_status": "active",
-  "phase": "method80_complete_transfer81_frozen_not_launched",
-  "active_GPU_job_at_last_check": null,
+  "phase": "transfer81_running_browser82_frozen",
+  "active_GPU_job_at_last_check": {
+    "pid": 1956606,
+    "start_ticks": "206882681",
+    "run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
+    "protocol_sha256": "a55bba090917349aa7700ac320fc9185ca4091f7c3118b744c4ebfc1a7013db0",
+    "sources_verified": 71
+  },
   "last_job_check": "2026-11-16T05:17:51.678208+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Execute finite four-episode bridge81, then freeze/execute actual callback bridge82 and update reproducibility supplement.",
+  "next_action": "81完成且独立审计通过后执行8次冻结浏览器82；自动等待器单次启动。最后统一报告/反思与材料增补。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2213,9 +2219,23 @@
       "document": "evidence/TideKV_Method_80.txt"
     },
     "transfer81": {
-      "status": "protocol_frozen_not_launched",
+      "status": "running",
       "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
-      "protocol": "sources/Matrix_Transfer_81_protocol.json"
+      "protocol": "sources/Matrix_Transfer_81_protocol.json",
+      "launch": {
+        "pid": 1956606,
+        "start_ticks": "206882681",
+        "run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
+        "protocol_sha256": "a55bba090917349aa7700ac320fc9185ca4091f7c3118b744c4ebfc1a7013db0",
+        "sources_verified": 71
+      }
+    },
+    "browser82": {
+      "status": "frozen_waiter_not_launched",
+      "protocol": "sources/Matrix_Browser_82_protocol.json",
+      "trials": 8,
+      "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_browser_82",
+      "dependency": "/home/ws/work/kv_video_exp/runs/browser82_dependency/status.json"
     }
   },
   "review09": {
