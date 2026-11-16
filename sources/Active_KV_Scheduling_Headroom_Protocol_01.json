@@ -1,0 +1,17 @@
+{
+  "name": "active_KV_scheduling_headroom_01",
+  "scope": "Post hoc CPU analysis of9existing profiler NVTX requests,3arms x3positions inone development context. No new GPU or downloads.",
+  "source": "/home/ws/work/kv_video_exp/runs/active_kv_quality_profile_01/trace.sqlite",
+  "method": "Exact interval set partition plus optional optimistic lane-preserving fixed-duration service bound. Allnine ranges reported.",
+  "no_unrestricted_upper_bound_claim": true,
+  "limits": [
+    "The restricted cap assumes measured operation durations fixed and each observed lane's sequential order frozen. It is NOT an upper bound on arbitrary ROB, stream reassignment, batching, changed work or kernels.",
+    "Trace records do not by themselves reconstruct CUDA graph dependency edges. An observed lane is not asserted to be the intrinsic model dependency path.",
+    "If operation intervals overlap within one lane, no serial-lane bound is reported for that query.",
+    "Neither traced kernel norH2D is not necessarily GPUidle or removable hostwork; other CUDA activities and required transport/selection may occur.",
+    "Onlyone developmentcontext and profiling overhead; no primary timing, endpoint/physical presentation, confidence interval or stable SLO claim.",
+    "CUPTI stagedDMA bytes do not include direct mappedhostKV kernel memory accesses, and are not totalPCIe traffic or peak bandwidth.",
+    "A new method must beat strong ordinary asynchronous staging, static windows and appropriate quantizedGPU controls before attributing gains to KV lifecycle prediction or ROB.",
+    "No video rating cohorts are read or pooled; factualLLM task outcomes do not replace subjective videoQ."
+  ]
+}

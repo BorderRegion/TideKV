@@ -1,0 +1,30 @@
+{
+  "schema": "tidekv_next_design/v25",
+  "status": "finite80_83_complete_no_jobs_queued",
+  "updated_utc": "2026-11-16T07:06:29.456507+00:00",
+  "current_method": "frozen77",
+  "last_performance_batch": 82,
+  "next_action": "进入完整论文写作与逐项相关工作论证；本轮有限实验闭环，无自动新实验排队。",
+  "protocol": "sources/Matrix_Transfer_81_protocol.json",
+  "expected_rollouts": 56,
+  "expected_timed": 48,
+  "expected_recoveries": 4,
+  "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
+  "stop": [
+    "Any correctness/source/capture failure stops batch; diagnose before continuation.",
+    "No adaptive repeats, new model/input downloads, or media transfers.",
+    "Known native60 capacity gap is not a tuning target."
+  ],
+  "new_human_review_required": false,
+  "browser82": {
+    "status": "audited_complete",
+    "protocol": "sources/Matrix_Browser_82_protocol.json",
+    "trials": 8,
+    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_browser_82",
+    "dependency": "/home/ws/work/kv_video_exp/runs/browser82_dependency/status.json",
+    "pid": 1957137,
+    "summary": "evidence/TideKV_Browser_82_summary.json",
+    "native60_verdict": "NO_GO_native60_capacity"
+  },
+  "required_remaining": []
+}

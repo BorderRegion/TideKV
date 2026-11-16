@@ -1,0 +1,209 @@
+{
+  "schema": "tidekv_source_coverage/v84",
+  "checked_utc": "2026-11-16T07:54:35.927638+00:00",
+  "checked_nested_python_references_before": 1215,
+  "restored_project_sources": [
+    {
+      "path": "sources/waypoint_timed_inputs_08.py",
+      "sha256": "0f4c3938a25e02296fdea00de8934ba5ea5999eb90d30d59c723e48dac522385",
+      "bytes": 6266
+    },
+    {
+      "path": "sources/probe_waypoint_masked_live_04.py",
+      "sha256": "9ebd1ecd4935f7a6ac65d78bda60c9dde1b14940a462d4322489736d31bb1d27",
+      "bytes": 10597
+    },
+    {
+      "path": "sources/probe_waypoint_official_g0_01.py",
+      "sha256": "cca15e37ebafa8e119f5ba3af91bb775941f4ce786359b424384d46e885b889e",
+      "bytes": 7355
+    },
+    {
+      "path": "sources/waypoint_timed_inputs_02.py",
+      "sha256": "bea81ddbd44703f1c712298fa704e0368b4881569f69fd9b676a55ca7a2d6fbb",
+      "bytes": 2301
+    },
+    {
+      "path": "sources/analyze_lingbot_continuous_playout_01.py",
+      "sha256": "101b280fefde158717e4d2a276ddd17b81d2de642f636025c7af29abc8bbcba7",
+      "bytes": 6230
+    },
+    {
+      "path": "sources/analyze_lingbot_continuous_control_01.py",
+      "sha256": "7a0062350b0bf4d25820ea749e53d27c8076ba453f0a81f61d2b0be2891bd1d8",
+      "bytes": 15775
+    },
+    {
+      "path": "sources/lingbot_continuous_control_01.py",
+      "sha256": "8b74363cf84c0faa78359f2c5eaa4d6089908c3c9b41be691f91105cdb84de03",
+      "bytes": 1235
+    },
+    {
+      "path": "sources/serve_online_two_step_refresh.py",
+      "sha256": "ab4a5501bd20670337d3c223943391ff3e18f9935608b369d0d497ca5855b8b6",
+      "bytes": 4097
+    },
+    {
+      "path": "sources/run_online_two_step_refresh_pilot.py",
+      "sha256": "b18008018bed8dccac94d9c3769a2de66f897533f6dfd6c58c668fa0ab97eedd",
+      "bytes": 6432
+    },
+    {
+      "path": "sources/browser_quality_record.py",
+      "sha256": "7f17b49782e2abab8ccd41b746c53c828208754b1be0851525fc470461b854e6",
+      "bytes": 5514
+    },
+    {
+      "path": "sources/analyze_browser.py",
+      "sha256": "aa7444922db3c46f1e416fc632516dea1c5438c87ef36239b6dc27edef82dfd5",
+      "bytes": 2405
+    },
+    {
+      "path": "sources/analyze_long_baseline.py",
+      "sha256": "39831e45c08e90a32e301328affe97a2afe7848c21e0034ef68037d35159f0b8",
+      "bytes": 5398
+    },
+    {
+      "path": "sources/analyze_browser_quality.py",
+      "sha256": "68063a4d92ce2f1debf1380c449ff202a74027715b139d683338b656755c3a2f",
+      "bytes": 2502
+    },
+    {
+      "path": "sources/probe_matrix_paired_KV_budget_02.py",
+      "sha256": "1813791c4ab45a2f7cfa201261c72cb04241ace7d290f21a4347d1519df53b26",
+      "bytes": 19008
+    },
+    {
+      "path": "sources/matrix_verification_kv_reference_01.py",
+      "sha256": "767f35efebe466f3f5d7b59689a04c27ad067cfe069a8d7de48044984088295a",
+      "bytes": 3050
+    },
+    {
+      "path": "sources/probe_lingbot_cancel_live_01.py",
+      "sha256": "b74e8c97a935a37b61c7d0fa017eb126a70bcfd66a52b07d0d620b9251ee1b7f",
+      "bytes": 13329
+    },
+    {
+      "path": "sources/run_lingbot_cancel_live_01.py",
+      "sha256": "8a0d6cb37e75f2327581dd1a5cf35988354219194f3bf3bef1424c5cff975e70",
+      "bytes": 2721
+    },
+    {
+      "path": "sources/audit_lingbot_predecode_cancel_01.py",
+      "sha256": "4bcc37b239a22a06b413836ea06f9613621e58db7f1a5de490ded04c4e4b5bd3",
+      "bytes": 4466
+    },
+    {
+      "path": "sources/lingbot_cancellable_control_01.py",
+      "sha256": "f5531db35f35aa19e78951ce6a4d37144d0d1a20cceb6d8a8b35e0e26d0188e3",
+      "bytes": 7298
+    },
+    {
+      "path": "sources/lingbot_irregular_inputs_01.py",
+      "sha256": "a15b1aa89bb89a454a7795fbd44bab16ead6a3defeca18d516d087d2b5ff60cc",
+      "bytes": 527
+    },
+    {
+      "path": "sources/capture_kv_policy_v3.py",
+      "sha256": "ca66d741aa4e8982fe316a4b4155737d8b2f8ac6f1934fbf74d2c812aa5ccaba",
+      "bytes": 6124
+    }
+  ],
+  "external_source_resolution": [
+    {
+      "source": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "expected_sha256": "dc071f2cb082a3c7ba8a0881d2150892eabc0e6fc02bc70a77ddd14201205a28",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/kv_cache.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 7603
+    },
+    {
+      "source": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py",
+      "expected_sha256": "7bbeffb94c7aaba4d61b594098c18c64e6fb96c59e9111ee6bc6db4a359690b3",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/src/model/attn.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 6127
+    },
+    {
+      "source": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block.py",
+      "expected_sha256": "0a998d8526d70b6a93246ce618271c15303d77cdd6fe9cb9c04da104a8ba065a",
+      "matched_path": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 4801
+    },
+    {
+      "source": "world_engine/model/world_model.py",
+      "expected_sha256": "f5945cdb91ca5d0671bab7804a50b50bf1e9b2ef7d19103b0c9c7b97b033905a",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/world_engine/model/world_model.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 16763
+    },
+    {
+      "source": "world_engine/patch_model.py",
+      "expected_sha256": "90a9a68c0249e3e178b62f1aacd7c2c1779ad5b773667fba9af013470cd9add1",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/world_engine/patch_model.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 8211
+    },
+    {
+      "source": "world_engine/world_engine.py",
+      "expected_sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/world_engine/world_engine.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 8200
+    },
+    {
+      "source": "analyze_browser.py",
+      "expected_sha256": "aa7444922db3c46f1e416fc632516dea1c5438c87ef36239b6dc27edef82dfd5",
+      "matched_path": "/home/ws/work/kv_video_exp/research/analyze_browser.py",
+      "classification": "project_source_omitted_from_memory",
+      "bytes": 2405,
+      "local_recovery_path": "/home/jiu/vedio_kv_exp/analyze_browser.py"
+    },
+    {
+      "source": "analyze_long_baseline.py",
+      "expected_sha256": "39831e45c08e90a32e301328affe97a2afe7848c21e0034ef68037d35159f0b8",
+      "matched_path": "/home/ws/work/kv_video_exp/research/analyze_long_baseline.py",
+      "classification": "project_source_omitted_from_memory",
+      "bytes": 5398,
+      "local_recovery_path": "/home/jiu/vedio_kv_exp/analyze_long_baseline.py"
+    },
+    {
+      "source": "analyze_browser_quality.py",
+      "expected_sha256": "68063a4d92ce2f1debf1380c449ff202a74027715b139d683338b656755c3a2f",
+      "matched_path": "/home/ws/work/kv_video_exp/research/analyze_browser_quality.py",
+      "classification": "project_source_omitted_from_memory",
+      "bytes": 2502,
+      "local_recovery_path": "/home/jiu/vedio_kv_exp/analyze_browser_quality.py"
+    },
+    {
+      "source": "TideKV_Dependency_02_sources/world_engine.py",
+      "expected_sha256": "b73f07ab28abd355819c751671faa9ebcb54e31594499b709edea0244c4d02e6",
+      "matched_path": "/home/ws/work/kv_video_exp/research/Waypoint_Official_Source_01/world_engine/world_engine.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 8200,
+      "location_note": "Original alias not found; identical frozen bytes verified at this upstream snapshot path."
+    },
+    {
+      "source": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/causal_model.py",
+      "expected_sha256": "3d712eeca1a5ed56ae78a05e3a0772b2a84bd82e81c330be92eee7789e8b871b",
+      "matched_path": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/causal_model.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 15843
+    },
+    {
+      "source": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block_graph.py",
+      "expected_sha256": "cd3acc98e7e817f7057ac8b0e049cb1abd800fb770396648493647027579e967",
+      "matched_path": "/home/ws/work/kv_video_exp/src/Matrix-Game-4/matrix_game/inference/rtx5090/block_graph.py",
+      "classification": "pinned_upstream_or_external_snapshot",
+      "bytes": 7880
+    }
+  ],
+  "scope": "Curated research memory, not a standalone installation. External framework source stays pinned in the remote checkout; referenced hashes are checked separately.",
+  "historical_long129_source_set": {
+    "receipt": "evidence/TideKV_Review_84_long_sources.json",
+    "verified_files": 141,
+    "source_content_transfer_bytes": 0,
+    "scope": "Original source set remains on remote; curated Git imports the report and protocol, not every old implementation."
+  }
+}

@@ -1,30 +1,24 @@
 {
-  "schema": "tidekv_next_design/v25",
-  "status": "finite80_83_complete_no_jobs_queued",
-  "updated_utc": "2026-11-16T07:06:29.456507+00:00",
+  "schema": "tidekv_next_design/v26",
+  "status": "review84_complete_no_experiments_queued",
+  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
-  "next_action": "进入完整论文写作与逐项相关工作论证；本轮有限实验闭环，无自动新实验排队。",
-  "protocol": "sources/Matrix_Transfer_81_protocol.json",
-  "expected_rollouts": 56,
-  "expected_timed": 48,
-  "expected_recoveries": 4,
-  "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_transfer_81",
-  "stop": [
-    "Any correctness/source/capture failure stops batch; diagnose before continuation.",
-    "No adaptive repeats, new model/input downloads, or media transfers.",
-    "Known native60 capacity gap is not a tuning target."
+  "completed_series": "80-83",
+  "next_action": "按审查84完成论文机制与同契约相关工作论证；不自动重启已停止网格。",
+  "next_required_work": [
+    "Write the permitted-retry contract and version-retention algorithm with the existing dependency counterexample.",
+    "Compare concrete prior methods under equal state/rollback guarantees, not merely different workloads.",
+    "Use existing attribution and per-batch quality evidence for the paper; no automatic new benchmark grid."
+  ],
+  "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
+  "no_automatic_restart": [
+    "learned selectors61/64",
+    "Qwen pressure grids",
+    "native60 capacity tuning",
+    "previous failed FP8 quality branches"
   ],
   "new_human_review_required": false,
-  "browser82": {
-    "status": "audited_complete",
-    "protocol": "sources/Matrix_Browser_82_protocol.json",
-    "trials": 8,
-    "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_browser_82",
-    "dependency": "/home/ws/work/kv_video_exp/runs/browser82_dependency/status.json",
-    "pid": 1957137,
-    "summary": "evidence/TideKV_Browser_82_summary.json",
-    "native60_verdict": "NO_GO_native60_capacity"
-  },
-  "required_remaining": []
+  "required_remaining_experiments": [],
+  "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first."
 }

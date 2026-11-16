@@ -1,0 +1,586 @@
+{
+  "status": "completed_CPU_trace_scheduling_headroom_diagnostic",
+  "created_utc": "2026-11-13T04:32:51.843375+00:00",
+  "rows": [
+    {
+      "arm": "native_h8_eager",
+      "position": "early",
+      "profiled_NVTX_span_ms": 652.175096,
+      "kernel_only_ms": 319.077813,
+      "H2D_only_ms": 288.786627,
+      "kernel_and_H2D_ms": 0.0,
+      "neither_traced_kernel_nor_H2D_ms": 44.310656,
+      "H2D_union_ms": 288.786627,
+      "kernel_union_ms": 319.077813,
+      "H2D_hidden_fraction": 0.0,
+      "H2D_DMA_bytes": 15727395424,
+      "kernel_activities": 18737,
+      "observed_activity_lanes": 14,
+      "lanes_with_overlapping_activity_intervals": 12,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "native_h8_eager",
+      "position": "middle",
+      "profiled_NVTX_span_ms": 670.314422,
+      "kernel_only_ms": 344.423412,
+      "H2D_only_ms": 288.665387,
+      "kernel_and_H2D_ms": 0.0,
+      "neither_traced_kernel_nor_H2D_ms": 37.225623,
+      "H2D_union_ms": 288.665387,
+      "kernel_union_ms": 344.423412,
+      "H2D_hidden_fraction": 0.0,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 18827,
+      "observed_activity_lanes": 14,
+      "lanes_with_overlapping_activity_intervals": 12,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "native_h8_eager",
+      "position": "late",
+      "profiled_NVTX_span_ms": 668.249655,
+      "kernel_only_ms": 344.460888,
+      "H2D_only_ms": 288.782175,
+      "kernel_and_H2D_ms": 0.0,
+      "neither_traced_kernel_nor_H2D_ms": 35.006592,
+      "H2D_union_ms": 288.782175,
+      "kernel_union_ms": 344.460888,
+      "H2D_hidden_fraction": 0.0,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 18836,
+      "observed_activity_lanes": 14,
+      "lanes_with_overlapping_activity_intervals": 11,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "serial_h8_eager",
+      "position": "early",
+      "profiled_NVTX_span_ms": 405.561449,
+      "kernel_only_ms": 86.441879,
+      "H2D_only_ms": 45.689237,
+      "kernel_and_H2D_ms": 245.053652,
+      "neither_traced_kernel_nor_H2D_ms": 28.376681,
+      "H2D_union_ms": 290.742889,
+      "kernel_union_ms": 331.495531,
+      "H2D_hidden_fraction": 0.8428534670025928,
+      "H2D_DMA_bytes": 15727395424,
+      "kernel_activities": 19121,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 3,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "serial_h8_eager",
+      "position": "middle",
+      "profiled_NVTX_span_ms": 432.498252,
+      "kernel_only_ms": 112.876253,
+      "H2D_only_ms": 48.934461,
+      "kernel_and_H2D_ms": 245.005394,
+      "neither_traced_kernel_nor_H2D_ms": 25.682144,
+      "H2D_union_ms": 293.939855,
+      "kernel_union_ms": 357.881647,
+      "H2D_hidden_fraction": 0.8335221979339957,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 19211,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 3,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "serial_h8_eager",
+      "position": "late",
+      "profiled_NVTX_span_ms": 426.423791,
+      "kernel_only_ms": 112.804442,
+      "H2D_only_ms": 45.785973,
+      "kernel_and_H2D_ms": 245.095613,
+      "neither_traced_kernel_nor_H2D_ms": 22.737763,
+      "H2D_union_ms": 290.881586,
+      "kernel_union_ms": 357.900055,
+      "H2D_hidden_fraction": 0.8425958355438835,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 19220,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 2,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "prefetch_h8_eager",
+      "position": "early",
+      "profiled_NVTX_span_ms": 407.108927,
+      "kernel_only_ms": 88.225418,
+      "H2D_only_ms": 47.61968,
+      "kernel_and_H2D_ms": 243.228481,
+      "neither_traced_kernel_nor_H2D_ms": 28.035348,
+      "H2D_union_ms": 290.848161,
+      "kernel_union_ms": 331.453899,
+      "H2D_hidden_fraction": 0.8362730579548,
+      "H2D_DMA_bytes": 15727395424,
+      "kernel_activities": 19121,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 3,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "prefetch_h8_eager",
+      "position": "middle",
+      "profiled_NVTX_span_ms": 430.602538,
+      "kernel_only_ms": 114.408196,
+      "H2D_only_ms": 48.518344,
+      "kernel_and_H2D_ms": 243.268915,
+      "neither_traced_kernel_nor_H2D_ms": 24.407083,
+      "H2D_union_ms": 291.787259,
+      "kernel_union_ms": 357.677111,
+      "H2D_hidden_fraction": 0.8337201419750819,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 19211,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 3,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    },
+    {
+      "arm": "prefetch_h8_eager",
+      "position": "late",
+      "profiled_NVTX_span_ms": 422.908931,
+      "kernel_only_ms": 108.74083,
+      "H2D_only_ms": 41.764697,
+      "kernel_and_H2D_ms": 249.243341,
+      "neither_traced_kernel_nor_H2D_ms": 23.160063,
+      "H2D_union_ms": 291.008038,
+      "kernel_union_ms": 357.984171,
+      "H2D_hidden_fraction": 0.8564826687020927,
+      "H2D_DMA_bytes": 15725811660,
+      "kernel_activities": 19220,
+      "observed_activity_lanes": 6,
+      "lanes_with_overlapping_activity_intervals": 2,
+      "restricted_fixed_observed_lane_service_lower_bound_ms": null,
+      "restricted_fixed_lane_best_case_speedup_cap": null,
+      "restricted_fixed_lane_max_time_reduction_fraction": null,
+      "primary_performance_sample": false,
+      "arbitrary_ROB_upper_bound_identified": false,
+      "exact_unprofiled_output_match": true
+    }
+  ],
+  "details": [
+    {
+      "label": "KVRT_QUALITY_QUERY_0_0",
+      "range_start_ns": 32693583409,
+      "range_end_ns": 33345758505,
+      "lane_service_ns": {
+        "(0, 1, 309797735890944, 14)": 74609975,
+        "(0, 1, 309797735890944, 43)": 25701373,
+        "(0, 1, 309797735890944, 35)": 16689921,
+        "(0, 1, 309797735890944, 36)": 21154887,
+        "(0, 1, 309797735890944, 38)": 24738533,
+        "(0, 1, 309797735890944, 44)": 12597754,
+        "(0, 1, 309797735890944, 15)": 20954073,
+        "(0, 1, 309797735890944, 42)": 24438667,
+        "(0, 1, 309797735890944, 41)": 24770476,
+        "(0, 1, 309797735890944, 40)": 24693739,
+        "(0, 1, 309797735890944, 39)": 24512451,
+        "(0, 1, 309797735890944, 34)": 2235374,
+        "(0, 1, 309797735890944, 37)": 24761066,
+        "(0, 1, 309797735890944, 13)": 289106283
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309797735890944, 14)": 143907,
+        "(0, 1, 309797735890944, 43)": 124513,
+        "(0, 1, 309797735890944, 35)": 92384,
+        "(0, 1, 309797735890944, 36)": 109570,
+        "(0, 1, 309797735890944, 38)": 125186,
+        "(0, 1, 309797735890944, 44)": 57120,
+        "(0, 1, 309797735890944, 15)": 104676,
+        "(0, 1, 309797735890944, 42)": 129637,
+        "(0, 1, 309797735890944, 41)": 127686,
+        "(0, 1, 309797735890944, 40)": 124002,
+        "(0, 1, 309797735890944, 39)": 123360,
+        "(0, 1, 309797735890944, 37)": 123939
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15727395424
+        },
+        "2": {
+          "activities": 369,
+          "bytes": 65961488
+        },
+        "8": {
+          "activities": 110,
+          "bytes": 48373600
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "47fa5c25b1df6c708e36685a5bd8f0ab2d552c796c26df7be4d559d32b0174ba"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_0_1",
+      "range_start_ns": 33355675693,
+      "range_end_ns": 34025990115,
+      "lane_service_ns": {
+        "(0, 1, 309797735890944, 14)": 100224150,
+        "(0, 1, 309797735890944, 43)": 25702620,
+        "(0, 1, 309797735890944, 35)": 33212035,
+        "(0, 1, 309797735890944, 36)": 21152996,
+        "(0, 1, 309797735890944, 38)": 24715591,
+        "(0, 1, 309797735890944, 44)": 12588634,
+        "(0, 1, 309797735890944, 15)": 4083090,
+        "(0, 1, 309797735890944, 42)": 24456998,
+        "(0, 1, 309797735890944, 41)": 24762604,
+        "(0, 1, 309797735890944, 40)": 24695052,
+        "(0, 1, 309797735890944, 39)": 24523753,
+        "(0, 1, 309797735890944, 34)": 2236556,
+        "(0, 1, 309797735890944, 37)": 24749292,
+        "(0, 1, 309797735890944, 13)": 288971219
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309797735890944, 14)": 153476,
+        "(0, 1, 309797735890944, 43)": 125122,
+        "(0, 1, 309797735890944, 35)": 186691,
+        "(0, 1, 309797735890944, 36)": 108704,
+        "(0, 1, 309797735890944, 38)": 123683,
+        "(0, 1, 309797735890944, 44)": 57377,
+        "(0, 1, 309797735890944, 15)": 19104,
+        "(0, 1, 309797735890944, 42)": 129893,
+        "(0, 1, 309797735890944, 41)": 125089,
+        "(0, 1, 309797735890944, 40)": 126660,
+        "(0, 1, 309797735890944, 39)": 124900,
+        "(0, 1, 309797735890944, 37)": 125569
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 369,
+          "bytes": 65240592
+        },
+        "8": {
+          "activities": 20,
+          "bytes": 4397880
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "0df2c849b5085295c46460b20ea3d45743fd08c3e7ed8b2bcb87810bde307b35"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_0_2",
+      "range_start_ns": 34038196099,
+      "range_end_ns": 34706445754,
+      "lane_service_ns": {
+        "(0, 1, 309797735890944, 14)": 100202822,
+        "(0, 1, 309797735890944, 43)": 25710270,
+        "(0, 1, 309797735890944, 35)": 36585382,
+        "(0, 1, 309797735890944, 36)": 21150946,
+        "(0, 1, 309797735890944, 38)": 24721800,
+        "(0, 1, 309797735890944, 44)": 12606999,
+        "(0, 1, 309797735890944, 15)": 725386,
+        "(0, 1, 309797735890944, 42)": 24443648,
+        "(0, 1, 309797735890944, 41)": 24781868,
+        "(0, 1, 309797735890944, 40)": 24692518,
+        "(0, 1, 309797735890944, 39)": 24527818,
+        "(0, 1, 309797735890944, 34)": 2237133,
+        "(0, 1, 309797735890944, 37)": 24753293,
+        "(0, 1, 309797735890944, 13)": 289087394
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309797735890944, 14)": 148646,
+        "(0, 1, 309797735890944, 43)": 125088,
+        "(0, 1, 309797735890944, 35)": 206024,
+        "(0, 1, 309797735890944, 36)": 109730,
+        "(0, 1, 309797735890944, 38)": 123905,
+        "(0, 1, 309797735890944, 44)": 58784,
+        "(0, 1, 309797735890944, 42)": 130368,
+        "(0, 1, 309797735890944, 41)": 126471,
+        "(0, 1, 309797735890944, 40)": 125506,
+        "(0, 1, 309797735890944, 39)": 123777,
+        "(0, 1, 309797735890944, 37)": 125345
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 369,
+          "bytes": 65240592
+        },
+        "8": {
+          "activities": 11,
+          "bytes": 308
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "606a3891a2e1f3754ec65df0867e33f64e1fd488d0d399f3158ff45640873440"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_1_0",
+      "range_start_ns": 62773154607,
+      "range_end_ns": 63178716056,
+      "lane_service_ns": {
+        "(0, 1, 309799195508736, 16)": 20965306,
+        "(0, 1, 309799195508736, 18)": 16705380,
+        "(0, 1, 309799195508736, 14)": 295229381,
+        "(0, 1, 309799195508736, 17)": 2259501,
+        "(0, 1, 309799195508736, 13)": 1088945,
+        "(0, 1, 309799195508736, 15)": 289653944
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309799195508736, 16)": 120353,
+        "(0, 1, 309799195508736, 18)": 91937,
+        "(0, 1, 309799195508736, 14)": 2084040
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15727395424
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 110,
+          "bytes": 48373600
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "b5edc7b34f3c4b446fe587edb7c71d71182c1699fee465e4668f20b301dab56b"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_1_1",
+      "range_start_ns": 63189220106,
+      "range_end_ns": 63621718358,
+      "lane_service_ns": {
+        "(0, 1, 309799195508736, 16)": 4088009,
+        "(0, 1, 309799195508736, 18)": 33249793,
+        "(0, 1, 309799195508736, 14)": 321872096,
+        "(0, 1, 309799195508736, 17)": 2263592,
+        "(0, 1, 309799195508736, 13)": 1057174,
+        "(0, 1, 309799195508736, 15)": 292882681
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309799195508736, 16)": 18880,
+        "(0, 1, 309799195508736, 18)": 186467,
+        "(0, 1, 309799195508736, 14)": 2114441
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 20,
+          "bytes": 4397880
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "00e9f3f6ef6f2e28e7deb7420cae761894859e25499e3d3b3d2c85f4298b61da"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_1_2",
+      "range_start_ns": 63632320796,
+      "range_end_ns": 64058744587,
+      "lane_service_ns": {
+        "(0, 1, 309799195508736, 16)": 720456,
+        "(0, 1, 309799195508736, 18)": 36596217,
+        "(0, 1, 309799195508736, 14)": 321894052,
+        "(0, 1, 309799195508736, 17)": 2260335,
+        "(0, 1, 309799195508736, 13)": 1020884,
+        "(0, 1, 309799195508736, 15)": 289860702
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309799195508736, 18)": 206851,
+        "(0, 1, 309799195508736, 14)": 2123911
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 11,
+          "bytes": 308
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "39eb86c0eb547aeb6224bc39700cd14edfb78d1ab88ae1ace5bc6ab84943c8ca"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_2_0",
+      "range_start_ns": 92070739957,
+      "range_end_ns": 92477848884,
+      "lane_service_ns": {
+        "(0, 1, 309800453799936, 17)": 2261739,
+        "(0, 1, 309800453799936, 18)": 16702584,
+        "(0, 1, 309800453799936, 16)": 20976194,
+        "(0, 1, 309800453799936, 14)": 295212272,
+        "(0, 1, 309800453799936, 13)": 1114641,
+        "(0, 1, 309800453799936, 15)": 289733520
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309800453799936, 18)": 92001,
+        "(0, 1, 309800453799936, 16)": 120547,
+        "(0, 1, 309800453799936, 14)": 2067243
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15727395424
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 110,
+          "bytes": 48373600
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "9de1d6bc15e3e173c2ca10e68ec99d31a0ae9f567d409345d279368b3dfe34fb"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_2_1",
+      "range_start_ns": 92488487742,
+      "range_end_ns": 92919090280,
+      "lane_service_ns": {
+        "(0, 1, 309800453799936, 17)": 2260009,
+        "(0, 1, 309800453799936, 18)": 33265626,
+        "(0, 1, 309800453799936, 16)": 4079914,
+        "(0, 1, 309800453799936, 14)": 321717620,
+        "(0, 1, 309800453799936, 13)": 1063961,
+        "(0, 1, 309800453799936, 15)": 290723298
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309800453799936, 18)": 187173,
+        "(0, 1, 309800453799936, 16)": 20352,
+        "(0, 1, 309800453799936, 14)": 2125740
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 20,
+          "bytes": 4397880
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "7c2e4e0d58d95374bdb2cd07f1a3c00f0e3044aa20b23d96a1c995e543c14d25"
+    },
+    {
+      "label": "KVRT_QUALITY_QUERY_2_2",
+      "range_start_ns": 92929666438,
+      "range_end_ns": 93352575369,
+      "lane_service_ns": {
+        "(0, 1, 309800453799936, 17)": 2259597,
+        "(0, 1, 309800453799936, 18)": 36605334,
+        "(0, 1, 309800453799936, 16)": 721737,
+        "(0, 1, 309800453799936, 14)": 321991678,
+        "(0, 1, 309800453799936, 13)": 1067379,
+        "(0, 1, 309800453799936, 15)": 289940659
+      },
+      "lane_overlap_ns": {
+        "(0, 1, 309800453799936, 18)": 204993,
+        "(0, 1, 309800453799936, 14)": 2094757
+      },
+      "copy_kind_counts": {
+        "1": {
+          "activities": 426,
+          "bytes": 15725811660
+        },
+        "2": {
+          "activities": 177,
+          "bytes": 55672336
+        },
+        "8": {
+          "activities": 11,
+          "bytes": 308
+        }
+      },
+      "boundary_crossings": 0,
+      "selected_result_sha256": "7b9902ccc1b6a487b03889536733e45856f1ffecf010aaba8171b17753b1a84f"
+    }
+  ],
+  "trace_sha256": "8c8ce14adbccb043ae26d6d8d161bd0cd664d946fd2e270853e14e12c12a77dc",
+  "trace_bytes": 254234624,
+  "previous_profile_analysis_sha256": "5f4b8316f82fecaba806ac021d155d2efbd0f79e93ff118b80ce8e32c5ffecd8",
+  "protocol_sha256": "cb47a6435ee05c74cdd33f7a4c156d4313b42be1670c17f7d04c0ffee921f8ec",
+  "source_sha256": "64da9dccdb47eb245f0a6c6a4c30d538ee6347554e8014c06bda812582e087c6",
+  "query_count": 9,
+  "unique_question_positions": 3,
+  "input_context_groups": 1,
+  "independent_integer_sweep_checks": 9,
+  "new_GPU_jobs": 0,
+  "new_model_download_bytes": 0,
+  "network_raw_trace_bytes": 0,
+  "arbitrary_ROB_upper_bound_identified": false,
+  "stream_reassignment_or_kernel_work_change_bounded": false,
+  "CUDA_graph_dependency_edges_reconstructed": false,
+  "key_scope": "Each reported cap assumes identical measured operation durations and a frozen sequential order for every observed lane. It is not a physical CUDA dependency DAG or an unrestricted ROB bound.",
+  "limits": [
+    "The restricted cap assumes measured operation durations fixed and each observed lane's sequential order frozen. It is NOT an upper bound on arbitrary ROB, stream reassignment, batching, changed work or kernels.",
+    "Trace records do not by themselves reconstruct CUDA graph dependency edges. An observed lane is not asserted to be the intrinsic model dependency path.",
+    "If operation intervals overlap within one lane, no serial-lane bound is reported for that query.",
+    "Neither traced kernel norH2D is not necessarily GPUidle or removable hostwork; other CUDA activities and required transport/selection may occur.",
+    "Onlyone developmentcontext and profiling overhead; no primary timing, endpoint/physical presentation, confidence interval or stable SLO claim.",
+    "CUPTI stagedDMA bytes do not include direct mappedhostKV kernel memory accesses, and are not totalPCIe traffic or peak bandwidth.",
+    "A new method must beat strong ordinary asynchronous staging, static windows and appropriate quantizedGPU controls before attributing gains to KV lifecycle prediction or ROB.",
+    "No video rating cohorts are read or pooled; factualLLM task outcomes do not replace subjective videoQ."
+  ]
+}

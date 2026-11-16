@@ -18,12 +18,14 @@
 
 - 贡献和相关工作判断须结合evidence/TideKV_Contribution_Review_74.txt：不要把组合净收益全部归于ROB，把跨度当池深，把原生早发布兼容性当新加速，或把同可见性等价写成对native策略等价。
 
-- 最新75/76见evidence/TideKV_Reflection_16.txt：75显存去重约1.46GiB但慢约1%；76日志200.52MiB是有界同位置重试契约，不能说恢复瞬间物理缓存全等或所有FIFO/深ROB均适用。
+- 历史75/76见evidence/TideKV_Reflection_16.txt：75显存去重约1.46GiB但慢约1%；76日志200.52MiB是有界同位置重试契约，不能说恢复瞬间物理缓存全等或所有FIFO/深ROB均适用。
 
-- 最新77：单未发布候选的零私有KV备份，双退休槽不等于双未提交候选；双方共享提交后及时释放。见evidence/TideKV_Reflection_17.txt。未重测71浏览器，旧端点结论不更新。
+- 历史77实现契约：单未发布候选的零私有KV备份，双退休槽不等于双未提交候选；双方共享提交后及时释放。见evidence/TideKV_Reflection_17.txt。该阶段尚未复测浏览器；最终77的82桥接现已完成，当前端点以82/83为准。
 
 - 当前默认/强普通总表读evidence/TideKV_Overall_Comparison_78.txt。78已把默认纳入随机重复计时；不要用77单次native资格参考合算正式收益。当前77方法未改，75容量分支未合并。
 
 - 投稿问题/下一实验选择先读evidence/TideKV_Paper_Coverage_79.txt。必要性/最小备份、真实取消、67独立输入、71真实回调负结果、68/72交付均已做；77版本桥接与可选Q策略扩展分开。旧阶段设计中的pending不代表当前缺口。
 
 - 最终80–83见evidence/TideKV_Final_Reflection_83.txt：81四轨迹强普通+1.531%，同保护+0.468%；82实际交付强普通+1.049/+1.178%，回调尾部对强普通方向不一致，原生60仍约48.4FPS。固定系列已完成，无GPU任务排队。不要把旧71端点负结果当作最终77当前结果。
+
+- 审查84为当前恢复入口：读evidence/TideKV_Repository_Review_84.txt和TideKV_Claim_Evidence_84.json。74的TransKV未核验线索已由84关闭；不能把事务KV/池/提交或通用活跃性当独占创新。历史70/74的clean先后措辞以83/84为准：查询在RGB ready入口、commit/on_rgb之前。

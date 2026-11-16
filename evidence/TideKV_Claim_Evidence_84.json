@@ -1,0 +1,134 @@
+{
+  "schema": "tidekv_claim_evidence/v84",
+  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
+  "claims": [
+    {
+      "claim": "Preserve delayed consumers with minimal live versions",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Last_Reader_55_summary.json"
+      ],
+      "status": "supported_in_scoped_schedules"
+    },
+    {
+      "claim": "Existing canonical versions can replace redundant private rollback snapshots",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_CPU_audit.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "status": "supported_full21_ring_two_pending"
+    },
+    {
+      "claim": "Lower snapshot cost yields net generation benefit",
+      "evidence": [
+        "TideKV_Transfer_81_summary.json",
+        "TideKV_Browser_82_summary.json",
+        "TideKV_Supplement_83_summary.json"
+      ],
+      "status": "supported_final77_four_trajectory_bridge81_and_descriptive_actual_path82",
+      "magnitude": "81: +1.531% vs strong ordinary, +0.468% vs same-eager-release old protection, -0.078% vs pure wavefront; GPU recovery log -88.020%. 82 host FPS +1.049/+1.178% vs ordinary.",
+      "limits": "Main throughput increment is wavefront overlap. Recovery-lifetime saving is separately attributed. Browser visits are descriptive, not paired trajectories or new Q labels; native60 capacity fails."
+    },
+    {
+      "claim": "Maintenance placement reduces long output gaps",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Waypoint_Cost_P8_33_summary.json"
+      ],
+      "status": "supported_host_output_endpoint"
+    },
+    {
+      "claim": "Actual internal selection beats shared simple rules",
+      "evidence": [
+        "Matrix_Paired_KV_Budget_Selection_Decision_01.json",
+        "Waypoint_Review_29_Verbal_01_summary.json",
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json"
+      ],
+      "status": "not_established; three specific candidates tested and stopped, not an unfinished request for a guaranteed positive result"
+    },
+    {
+      "claim": "Native-time realtime, accepted Q and strong ordinary application net benefit in same configuration",
+      "evidence": [
+        "TideKV_Browser_82_summary.json",
+        "TideKV_Final_Reflection_83.txt"
+      ],
+      "status": "not_established_native60_capacity_failed_not_missing_experiment"
+    },
+    {
+      "claim": "Previously accepted content is preserved by exact borrowed-history recovery on reviewed racing40clips",
+      "status": "supported_for_two_original_clips_only",
+      "evidence": [
+        "Matrix_Existing_Review_Bridge_01.json",
+        "TideKV_Application_Closure_65_summary.json"
+      ],
+      "limits": "Egypt same clips borderline/no; no new quality or live-presentation ratings."
+    },
+    {
+      "claim": "Same-visibility P8 private storage reduction",
+      "status": "supported_existing_cost33",
+      "evidence": [
+        "Waypoint_Cost_P8_33_summary.json"
+      ],
+      "magnitude": "17.923800721% sampled task-owned peak reduction",
+      "limits": "P8 review32 marginal acceptance; no exact timed-frame quality transfer. Distinct from atomic ROB 37.86% and review21."
+    },
+    {
+      "claim": "No private KV backup under the final77 replay contract",
+      "status": "supported_restricted_contract",
+      "evidence": [
+        "TideKV_Method_80.txt",
+        "TideKV_Immediate_Live_77_summary.json",
+        "TideKV_Transfer_81_summary.json"
+      ],
+      "limits": "Codec/RNG and canonical model KV remain; single unpublished candidate, no arbitrary rollback and no zero-memory claim."
+    },
+    {
+      "claim": "Historical long-run lifecycle correctness",
+      "status": "recovered_previous_implementation_evidence",
+      "evidence": [
+        "Matrix_Long129_analysis.json",
+        "Matrix_Long129_protocol.json",
+        "TideKV_Review_84_historical_remote_audit.json"
+      ],
+      "limits": "4832 positions per worker with repeated fixture. Not final77 long-run coverage, throughput, native realtime or quality proof."
+    },
+    {
+      "claim": "Long-KV offload scheduling diagnosis",
+      "status": "recovered_previous_profile_not_new_performance_result",
+      "evidence": [
+        "Active_KV_Scheduling_Headroom_01_analysis.json"
+      ],
+      "limits": "Ordinary asynchronous path already overlaps most H2D. Nine queries in one input context; not an unrestricted ROB upper bound."
+    },
+    {
+      "claim": "Novel generic transactional KV pool or commit",
+      "status": "do_not_claim_prior_work_overlap",
+      "evidence": [
+        "TideKV_Related_Work_84.json",
+        "TideKV_Contribution_Review_74.txt"
+      ],
+      "limits": "Specific historical-version/retry rules must be compared under matching contracts; no numerical comparison against TransKV."
+    },
+    {
+      "claim": "Protected execution preserves the native early-RGB callback interface",
+      "status": "qualified_exact_replay_and_actual_runtime_measurement_boundary_corrected84",
+      "evidence": [
+        "Matrix_Immediate_70_summary.json",
+        "Matrix_Browser_71_r1_summary.json"
+      ],
+      "limits": "RGB-ready clean.query precedes commit/on_rgb; no external-publication timing or new early-RGB speedup claim."
+    }
+  ],
+  "distinctions": [
+    "Source ring copy is upstream; TideKV changes safe ownership and recovery.",
+    "Wavefront concurrency, rollback infrastructure, signal policy and quality acceptance are separately attributed.",
+    "No learned predictor or future-user-input prediction required or claimed.",
+    "RGB-ready clean.query is before commit/on_rgb; it does not timestamp actual external publication.",
+    "Minimal ordinary backup already matches the fixed required set in dependency02; a named ROB is not uniquely necessary.",
+    "Keep per-batch human acceptance separate; never infer final82 native60 accepted Q from earlier clips."
+  ],
+  "supersedes": "evidence/TideKV_Claim_Evidence_06.json",
+  "related_work_review": "evidence/TideKV_Related_Work_84.json"
+}

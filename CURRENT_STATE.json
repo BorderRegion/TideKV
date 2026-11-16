@@ -1,19 +1,12 @@
 {
-  "snapshot_utc": "2026-11-16T07:06:29.456507+00:00",
+  "snapshot_utc": "2026-11-16T07:54:35.927638+00:00",
   "goal_status": "complete",
-  "phase": "final77_bridges83_complete",
-  "active_GPU_job_at_last_check": null,
-  "last_job_check": {
-    "utc": "2026-11-16T07:02:49.325126+00:00",
-    "GPU_compute_pids": [],
-    "transfer81_status": "completed",
-    "browser82_status": "completed",
-    "dependency82_status": "completed",
-    "gpu": "NVIDIA GeForce RTX 5080, 15 MiB, 16303 MiB, 0 %"
-  },
+  "phase": "repository_review84_complete_final77_bridges83_preserved",
+  "active_GPU_job_at_last_check": false,
+  "last_job_check": "2026-11-16T07:54:35.927638+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "进入完整论文写作与逐项相关工作论证；本轮有限实验闭环，无自动新实验排队。",
+  "next_action": "按审查84完成论文机制与同契约相关工作论证；不自动重启已停止网格。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -52,6 +45,10 @@
       "native60_verdict": "NO_GO_native60_capacity",
       "absolute_Q": "not_newly_assessed",
       "scope": "Two descriptive visits; headless local browser; no physical or correct visual action claim"
+    },
+    "related_work84": {
+      "status": "specific_contract_comparison_generic_novelty_excluded",
+      "source": "evidence/TideKV_Related_Work_84.json"
     }
   },
   "latest_stages": {
@@ -2267,6 +2264,12 @@
       "reflection": "evidence/TideKV_Final_Reflection_83.txt",
       "remote_root": "/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83",
       "archive": "/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83.zip"
+    },
+    "review84": {
+      "status": "complete",
+      "report": "evidence/TideKV_Repository_Review_84.txt",
+      "summary": "evidence/TideKV_Repository_Review_84.json",
+      "new_GPU_runs": 0
     }
   },
   "review09": {
@@ -2336,9 +2339,9 @@
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "remote_snapshot_sync": {
     "status": "completion_receipt_external",
-    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Final83_remote_sync.json",
-    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Final83_remote_sync.json",
-    "note": "Final root snapshot receipt is written after this Git commit and verified separately to avoid self-referential hashes."
+    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Review84_remote_sync.json",
+    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Review84_remote_sync.json",
+    "note": "Written and verified after Git commit to avoid self-referential hashes; previous83 receipt remains historical."
   },
   "remote_access": {
     "status": "recovered_authenticated",
@@ -2351,7 +2354,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "finite_experiments_complete_and_reflected",
+  "last_turn_classification": "full_repository_review_and_evidence_reconciliation",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2748,10 +2751,12 @@
     "evidence": "Presentation_Scope_25_status.json"
   },
   "latest_review_check": {
-    "batch": "review32",
+    "batch": "review54",
     "status": "complete",
-    "checked_utc": "2026-11-15T07:33:46.502071+00:00",
-    "remaining_required_labels_for_this_batch": 0
+    "checked_utc": "2026-11-16T07:58:58.370174+00:00",
+    "remaining_required_labels_for_this_batch": 0,
+    "summary": "Waypoint_Review_54_Verbal_01_summary.json",
+    "scope": "Latest labelled batch recorded here; no new rating and no cross-batch score transfer."
   },
   "blocking_condition_audit": {
     "condition_id": null,
@@ -2842,7 +2847,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-16T06:07:13.228374+00:00",
+  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2857,7 +2862,7 @@
     "batch_independent": true,
     "archive_status": "archived_verified"
   },
-  "goal_service_last_observed_status": "active",
+  "goal_service_last_observed_status": "complete",
   "readiness28": {
     "status": "preparation_complete_existing_CPU_audit_verified_GPU_workload_not_selected",
     "summary": "Research_Readiness_28_summary.json",
@@ -4515,7 +4520,7 @@
   },
   "claim_evidence_matrix": {
     "status": "updated",
-    "path": "TideKV_Claim_Evidence_05.json"
+    "path": "evidence/TideKV_Claim_Evidence_84.json"
   },
   "consumer_query59": {
     "status": "completed_GPU_and_independent_CPU_audit",
@@ -4547,7 +4552,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_Closure72_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_Review84_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4596,7 +4601,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "default_comparison78_completed",
+  "current_phase": "repository_review84_complete_final77_bridges83_preserved",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4758,18 +4763,16 @@
     "Broad model/scene generalization or arbitrary deep ROB gains."
   ],
   "verified_current_addendum": {
-    "status": "created_and_hash_verified",
-    "created_utc": "2026-11-15T20:40:27.001569+00:00",
-    "root": "/home/ws/work/kv_video_exp/deliverables/TideKV_Closure_72_r1",
-    "files": 105,
-    "bytes": 655415,
-    "raw_indexes": 96,
-    "raw_bytes_copied": 0,
-    "manifest_sha256": "f2eff2e1acd0e05c182a2a4693ce2b4b22d70d84d91015c23c428f363636cbd5",
-    "base_manifest_sha256": "de987488741f64feed434a44e587f925491220457e1b6ae855e8b3448fb5a055",
-    "protocol_sha256": "c2be6457f5399618c2d62e141abbd26efe72998699c9f3e7547faccbca1cce26",
-    "upload_payload_bytes": 31448,
-    "media_or_model_transfer_bytes": 0
+    "status": "verified",
+    "root": "/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83",
+    "files": 115,
+    "payload_bytes": 1223951,
+    "archive": "/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83.zip",
+    "archive_bytes": 498978,
+    "archive_sha256": "23ba5c1b50b5c77a491d03215e93366786bc7ea5848fb1e05cb8ddc120a50228",
+    "summary_sha256": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685",
+    "raw_records_hashed": 516,
+    "media_or_model_bytes": 0
   },
   "related_work_review73": {
     "status": "completed_scoped_disclosure_comparison",
@@ -4911,5 +4914,12 @@
       "other_hardware"
     ],
     "human_input_required": false
-  }
+  },
+  "repository_review84": {
+    "status": "complete",
+    "report": "evidence/TideKV_Repository_Review_84.txt",
+    "summary": "evidence/TideKV_Repository_Review_84.json",
+    "new_GPU_runs": 0
+  },
+  "goal_service_status_checked_utc": "2026-11-16T07:58:58.370174+00:00"
 }

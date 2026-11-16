@@ -1,0 +1,41 @@
+{
+  "schema": "tidekv_related_work_review/v84",
+  "checked_utc": "2026-11-16T07:54:35.927638+00:00",
+  "prior_lead": "evidence/TideKV_Contribution_Review_74.json",
+  "title": "Transactional KV Caching for Speculative Decoding under Paged KV Memory",
+  "method": "TransKV",
+  "author": "Anay Dongre",
+  "version_date": "2026-02-13",
+  "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/307056/preprint_pdf/197af17fbcff12ca9844d78e933bd197.pdf",
+  "doi": "10.36227/techrxiv.177101038.80960856/v1",
+  "reading_status": "full_primary_text_read_sections_3_to_7_including_algorithm_and_evaluation",
+  "retrieval": "Direct URL returned 502; web indexed PDF text succeeded. No PDF or full text copied into repository.",
+  "primary_summary": "TransKV verifies appended draft tokens in a packed private buffer, commits the accepted prefix into paged KV, and accounts for temporary storage in a bounded pool. Its capacity evaluation concerns page rounding. This overlaps with generic private-state isolation and commit, not specifically the historical overwrite/retry rules implemented here.",
+  "comparison_is_method_level_not_performance_benchmark": true,
+  "tidekv_specific_comparison": [
+    {
+      "dimension": "modified state",
+      "tidekv": "In-place historical clean/refinement and canonical ring overwrites; see matrix_replay_live_journal_76.py."
+    },
+    {
+      "dimension": "preservation rule",
+      "tidekv": "Derive permitted retry reads; borrow an existing canonical copy or preserve a private old version only when still read before reconstruction."
+    },
+    {
+      "dimension": "final77 contract",
+      "tidekv": "One unpublished candidate, same-input/same-position replay, no rollback after publication; dead physical rows need not match immediately after restore."
+    },
+    {
+      "dimension": "pool meaning",
+      "tidekv": "Two retirement slots do not imply two concurrent speculative candidates or a general out-of-order scheduler."
+    },
+    {
+      "dimension": "release boundary",
+      "tidekv": "Release retry payload after acceptance; retain slot until all canonical readers/writers retire. Native early RGB callback already existed."
+    }
+  ],
+  "claim_decision": "Do not claim transactional KV, isolation/pool/commit, or general liveness analysis as new. Scope the contribution to derived version-retention rules and their measured implementation costs for the stated continuous-generation contracts.",
+  "remaining_question": "Explain which historical overwrite and replay obligations each simpler undo/redo or packed-buffer adaptation would have to satisfy under the SAME contract. No implemented head-to-head TransKV comparison exists.",
+  "global_novelty_proven": false,
+  "existing_positive_results_overturned": false
+}

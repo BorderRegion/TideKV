@@ -1,0 +1,87 @@
+{
+  "schema": "tidekv_repository_review/v84",
+  "reviewed_utc": "2026-11-16T07:54:35.927638+00:00",
+  "base_commit": "3cd3d2c764f09f8a89f15121e96f208d89957fb4",
+  "status": "review_complete_findings_reconciled",
+  "review_type": "static_source_and_existing_evidence_audit_no_new_GPU_runs",
+  "scope": {
+    "tracked_files_before": 1229,
+    "python_files_parsed": 443,
+    "json_files_parsed": 649,
+    "original_manifest_entries": 1224,
+    "raw83_records_verified_remotely": 516,
+    "historical_long_manifest_files_verified": 143,
+    "historical_headroom_manifest_files_verified": 5,
+    "key_sources_manually_reviewed": [
+      "matrix_live_immediate_77.py",
+      "matrix_replay_live_journal_76.py",
+      "matrix_immediate_commit_70.py",
+      "matrix_wavefront_rob_journal_01.py",
+      "rob_pool_publish_v3.py",
+      "probe_matrix_transfer_81.py",
+      "analyze_matrix_browser_82.py"
+    ],
+    "limits": "Whole tracked tree structural checks plus focused manual mechanism/measurement review; not proof that every line of every archived script is bug-free.",
+    "historical_long_source_files_verified_remotely": 141
+  },
+  "findings": [
+    {
+      "id": "R84-1",
+      "priority": "P1",
+      "finding": "TransKV was an explicitly unresolved74 lead, not a completed method comparison.",
+      "resolution": "Read primary paper; overlap and restricted-contract distinction recorded. Generic transactional-KV novelty removed from current claim map."
+    },
+    {
+      "id": "R84-2",
+      "priority": "P1",
+      "finding": "Current phase, addendum, claim matrix and remote receipt aliases disagreed with completed83.",
+      "resolution": "One current phase, v84 claims and supplement83 pointers; prior snapshots archived."
+    },
+    {
+      "id": "R84-3",
+      "priority": "P2",
+      "finding": "Living tables overstated RGB-ready event query as external publication-before-clean proof.",
+      "resolution": "Correct wording and timestamp boundary; frozen historical reports remain immutable and explicitly superseded."
+    },
+    {
+      "id": "R84-4",
+      "priority": "P2",
+      "finding": "Same-visibility P8 storage reference missing from the overall table.",
+      "resolution": "Add17.9238% existing cost33 row; retain distinct P8 quality provenance."
+    },
+    {
+      "id": "R84-5",
+      "priority": "P2",
+      "finding": "Nested source references and older long/headroom evidence omitted from curated Git.",
+      "resolution": "Restore 21 exact project sources plus small historical reports; verify external source hashes without vendoring upstream."
+    }
+  ],
+  "same_visibility_P8": {
+    "peaks_bytes": {
+      "private_progressive_P8": 50332182,
+      "progressive_P8": 41310742
+    },
+    "reduction_percent": 17.92380072058072,
+    "quality": "review32 marginal configuration acceptance only"
+  },
+  "historical_headroom_hidden_fraction": {
+    "serial_h8_eager": [
+      0.8335221979339957,
+      0.8428534670025928
+    ],
+    "prefetch_h8_eager": [
+      0.8337201419750819,
+      0.8564826687020927
+    ]
+  },
+  "current_experiment_status": "80-83_complete_no_GPU_jobs",
+  "new_GPU_runs": 0,
+  "new_human_review_required": false,
+  "media_or_model_transfer_bytes": 0,
+  "current_research_conclusion": "Specific version-lifetime and recovery-cost mechanism supported; broad transactional novelty, learned selection increment and universal realtime success are not established.",
+  "next_required_work": [
+    "Write the permitted-retry contract and version-retention algorithm with the existing dependency counterexample.",
+    "Compare concrete prior methods under equal state/rollback guarantees, not merely different workloads.",
+    "Use existing attribution and per-batch quality evidence for the paper; no automatic new benchmark grid."
+  ]
+}

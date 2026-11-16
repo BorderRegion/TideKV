@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-16T07:06:29.456507+00:00",
+  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -40,6 +40,18 @@
       "sources": [
         "Waypoint_Continuation_21_summary.json",
         "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_same_visibility_storage33",
+      "topic": "同可见性强对照下的私有存储",
+      "model": "Waypoint P8",
+      "baseline": "相同发布可见性的提前私算参考 → 渐进执行",
+      "result": "48.0005→39.3970MiB（−17.9238%）私有持有峰值",
+      "quality": "P8评审32四侧勉强可接受；同配置证据，不转移计时帧评分",
+      "scope": "cost33原结果；256块同可见性输出精确。独立于原子ROB的−37.86%和review21满分批次",
+      "sources": [
+        "Waypoint_Cost_P8_33_summary.json"
       ]
     },
     {
@@ -288,12 +300,12 @@
     },
     {
       "id": "matrix_immediate70",
-      "topic": "当前RGB即时发布",
+      "topic": "历史70/71 RGB ready与回收资格",
       "model": "Matrix",
       "baseline": "原生逐位参考；旧双待定输出驱动",
-      "result": "12回放/1164块/6恢复精确；在线1798次发布先于clean完成、零退休槽等待",
+      "result": "12回放/1164块/6恢复精确；在线1798次RGB ready入口时clean未完成、零退休槽等待",
       "quality": "精确资格与软件回调；accept-all、无新Q",
-      "scope": "70两场景离线资格＋71一场景实际本机运行",
+      "scope": "70离线资格＋71旧版本在线；事件在commit/on_rgb前查询，不是外部发布完成时间",
       "sources": [
         "Matrix_Immediate_70_summary.json",
         "Matrix_Browser_71_r1_summary.json"
@@ -427,7 +439,8 @@
     "TideKV_Reflection_15.txt": "aaeeb074ad2a254829c8c717cea0a358210ef93ea7037313ddacb7529361e3a2",
     "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
     "TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
-    "TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685"
+    "TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685",
+    "Waypoint_Cost_P8_33_summary.json": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107"
   },
   "scientific_status": "NARROW_GO_version_lifetime_and_recovery_mechanism; native60_endpoint=NO_GO_native60_capacity",
   "new_experiments": {
