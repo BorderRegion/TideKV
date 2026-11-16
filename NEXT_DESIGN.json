@@ -1,15 +1,14 @@
 {
-  "schema": "tidekv_next_design/v26",
-  "status": "related_work85_complete_no_experiments_queued",
-  "updated_utc": "2026-11-16T08:34:58.221344+00:00",
+  "schema": "tidekv_next_design/v27",
+  "status": "paper86_first_draft_complete_no_experiments_queued",
+  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "按审查84完成论文机制与同契约相关工作论证；不自动重启已停止网格。",
+  "next_action": "按目标会议整理稿件并进行最终主张/证据审读；已有机制问题已写成初稿，不重复列为待做实验。",
   "next_required_work": [
-    "Write the permitted-retry contract and version-retention algorithm with the existing dependency counterexample.",
-    "Compare concrete prior methods under equal state/rollback guarantees, not merely different workloads.",
-    "Use existing attribution and per-batch quality evidence for the paper; no automatic new benchmark grid."
+    "Venue formatting, bibliography and artifact presentation.",
+    "Final reviewer-oriented check of the completed manuscript and scoped evidence."
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -22,5 +21,7 @@
   "required_remaining_experiments": [],
   "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first.",
   "related_work_entry": "evidence/TideKV_Overlap_Reassessment_85.json",
-  "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim."
+  "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
+  "completed_paper": "paper/TideKV_Draft_86.html",
+  "completed_mechanism": "paper/TideKV_Mechanism_86_zh.txt"
 }

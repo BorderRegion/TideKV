@@ -1,0 +1,253 @@
+{
+  "schema": "tidekv_paper_evidence_map86/v1",
+  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Deferred historical reads require version protection.",
+      "sections": [
+        3,
+        6
+      ],
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Last_Reader_55_summary.json"
+      ],
+      "scope": "Fixed schedules; 18-slot warm minimum is not a universal optimum; ordinary minimal backup also reaches it.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Dependency_02_summary.json": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+        "Waypoint_Last_Reader_55_summary.json": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5"
+      }
+    },
+    {
+      "id": "C2",
+      "claim": "Progressive P4 reduces owned private state 17.9238% versus exact same visibility.",
+      "sections": [
+        4,
+        6
+      ],
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "TideKV_P4_Same_Visibility_86_audit.json",
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "Waypoint_Review_21_Verbal_01_identity.json"
+      ],
+      "scope": "486 blocks plus events/signatures; direct reviewed progressive outputs; private reference not separately human-rated; scratch and total allocation are separate.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+        "TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb",
+        "Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+        "Waypoint_Review_21_Verbal_01_identity.json": "240f97cd017e42613344a6410ec46e6f0320fe440a040efcff9f76172699b23b"
+      }
+    },
+    {
+      "id": "C3",
+      "claim": "Progressive P4 reduces owned private state 37.8567% versus atomic.",
+      "sections": [
+        6
+      ],
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json"
+      ],
+      "scope": "Different visibility policies; accepted within review21, not proof of numerical equivalence to atomic.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+        "Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7"
+      }
+    },
+    {
+      "id": "C4",
+      "claim": "Waypoint scheduling reduces P95 host gaps 13.255–13.357% versus strong ordinary.",
+      "sections": [
+        6
+      ],
+      "evidence": [
+        "Waypoint_Cost_22_summary.json"
+      ],
+      "scope": "Independent timing22; small FPS cost; atomic scheduling already has similar tail benefit; no transfer of review21 ratings to timing frames.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c"
+      }
+    },
+    {
+      "id": "C5",
+      "claim": "Existing ring copy can replace a private tail backup with ordered restoration.",
+      "sections": [
+        4
+      ],
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_CPU_audit.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "scope": "19 phases/57 CPU cases; lifetime and restore order required; older two-slot log saves 284.766MiB.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "Matrix_Borrowed_Tail_58_CPU_audit.json": "6019c63fb2692c6cd28974e59d57d8187f2e7dc5c12a4d14f2732047c60d7f15",
+        "Matrix_Borrowed_Tail_58_summary.json": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef"
+      }
+    },
+    {
+      "id": "C6",
+      "claim": "Declared single-candidate replay requires no private KV backup.",
+      "sections": [
+        3,
+        4,
+        6
+      ],
+      "evidence": [
+        "TideKV_Replay_76_CPU.json",
+        "TideKV_Elision_76_summary.json",
+        "TideKV_Immediate_Live_77_summary.json",
+        "TideKV_Method_80.txt"
+      ],
+      "scope": "Same-input/same-position unpublished retry; canonical KV, codec/RNG and events retained; deeper rollback has a different live set.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Replay_76_CPU.json": "b6cf5812485e1f0c279b93d82a12859481c1c84617615e6974fe8ae974b27317",
+        "TideKV_Elision_76_summary.json": "3c4408f28c09a59a821815d4a42a08d066d178cd26f78f2bbde94142c28f654b",
+        "TideKV_Immediate_Live_77_summary.json": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a",
+        "TideKV_Method_80.txt": "c47e985f7ede03cb686b9c271e6536faa1e3fe48d056b1c91d256a5c6e0eac8c"
+      }
+    },
+    {
+      "id": "C7",
+      "claim": "Final77 reduces same-release recovery log 88.01956% and net protection overhead 85.706%.",
+      "sections": [
+        4,
+        6,
+        7
+      ],
+      "evidence": [
+        "TideKV_Transfer_81_summary.json",
+        "TideKV_Supplement_83_summary.json"
+      ],
+      "scope": "Private GPU recovery payload and full-path arithmetic time difference; not whole VRAM, FPS percentage or measured bus traffic.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+        "TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685"
+      }
+    },
+    {
+      "id": "C8",
+      "claim": "Final77 has +1.531% net FPS versus strong ordinary and +0.468% versus same-function protection.",
+      "sections": [
+        5,
+        6
+      ],
+      "evidence": [
+        "TideKV_Transfer_81_summary.json"
+      ],
+      "scope": "Four reused trajectories newly bridged to final77; 12 paired technical comparisons; -0.078% versus pure wavefront; no selector attribution.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2"
+      }
+    },
+    {
+      "id": "C9",
+      "claim": "Final77 gains 1.548% against configured default.",
+      "sections": [
+        5,
+        6
+      ],
+      "evidence": [
+        "TideKV_Default_Comparison_78_summary.json"
+      ],
+      "scope": "Separate matched batch78, two e10 trajectories; do not combine numerator or denominator with batch81.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Default_Comparison_78_summary.json": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "Actual delivery preserves small throughput gain; native60 capacity remains insufficient.",
+      "sections": [
+        5,
+        6,
+        7
+      ],
+      "evidence": [
+        "TideKV_Browser_82_summary.json",
+        "TideKV_Measurement_Audit_83.txt"
+      ],
+      "scope": "Two descriptive visits, actual engine/WebRTC same-host headless callback; no physical display or new quality claim; mixed P95 versus ordinary.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+        "TideKV_Measurement_Audit_83.txt": "d3434c0d4e07ecd45b39574f2a93d85e16f08e9e48e2fba2e3f58eaf2aa475c9"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "Useful partial maintenance cancellation has accepted examples.",
+      "sections": [
+        6
+      ],
+      "evidence": [
+        "Waypoint_Review_29_Verbal_01_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json"
+      ],
+      "scope": "Four single-decision continue/stop pairs save 6.25% groups; simple stop equals finite hindsight; not a natural learned-rejection policy.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "Waypoint_Review_29_Verbal_01_summary.json": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+        "Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "Known component overlap does not establish complete historical-version mechanism duplication.",
+      "sections": [
+        1,
+        8
+      ],
+      "evidence": [
+        "TideKV_Overlap_Reassessment_85.json",
+        "TideKV_Overlap_Reassessment_85.txt"
+      ],
+      "scope": "Specific primary methods reviewed; direct wavefront precedents retained; no exhaustive global novelty proof or claim to generic liveness.",
+      "status": "supported_with_stated_scope",
+      "source_sha256": {
+        "TideKV_Overlap_Reassessment_85.json": "419a5cca7f1da8bc2f29da199c0880ed488900cbf10381b92c9293ad0b3ddf73",
+        "TideKV_Overlap_Reassessment_85.txt": "f565a030554d6e43793751fa80437c8ce9c82eadf36e4b2e59009487c4bf4405"
+      }
+    }
+  ],
+  "related_work_review": "evidence/TideKV_Overlap_Reassessment_85.json",
+  "paper": "paper/TideKV_Draft_86.txt",
+  "supersedes_current_pointer": "evidence/TideKV_Claim_Evidence_84.json",
+  "proof_status": "Conditional read-view preservation argument; not whole-stack formal verification.",
+  "all_evidence_index_paths_sha256": {
+    "evidence/Matrix_Borrowed_Tail_58_CPU_audit.json": "6019c63fb2692c6cd28974e59d57d8187f2e7dc5c12a4d14f2732047c60d7f15",
+    "evidence/Matrix_Borrowed_Tail_58_summary.json": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef",
+    "evidence/TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+    "evidence/TideKV_Default_Comparison_78_summary.json": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad",
+    "evidence/TideKV_Dependency_02_summary.json": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+    "evidence/TideKV_Elision_76_summary.json": "3c4408f28c09a59a821815d4a42a08d066d178cd26f78f2bbde94142c28f654b",
+    "evidence/TideKV_Immediate_Live_77_summary.json": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a",
+    "evidence/TideKV_Measurement_Audit_83.txt": "d3434c0d4e07ecd45b39574f2a93d85e16f08e9e48e2fba2e3f58eaf2aa475c9",
+    "evidence/TideKV_Method_80.txt": "c47e985f7ede03cb686b9c271e6536faa1e3fe48d056b1c91d256a5c6e0eac8c",
+    "evidence/TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb",
+    "evidence/TideKV_Replay_76_CPU.json": "b6cf5812485e1f0c279b93d82a12859481c1c84617615e6974fe8ae974b27317",
+    "evidence/TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+    "evidence/Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "evidence/Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "evidence/Waypoint_Last_Reader_55_summary.json": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5",
+    "evidence/Waypoint_Review_21_Verbal_01_identity.json": "240f97cd017e42613344a6410ec46e6f0320fe440a040efcff9f76172699b23b",
+    "evidence/Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+    "evidence/Waypoint_Review_29_Verbal_01_summary.json": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+    "evidence/Waypoint_Review_31_Resolved_01_summary.json": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
+    "sources/analyze_waypoint_continuation_21.py": "ec7ab18c6026c3ffaa6c97cfecbed0011838f47e4da19529f75da9b1f160cd25",
+    "sources/build_tidekv_paper_86.py": "0208dc37936acd3fd0721a506610e12f56a92bc4ad3cfc58649c4189cfbfb215",
+    "sources/matrix_borrowed_tail_journal_58.py": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993",
+    "sources/matrix_live_immediate_77.py": "1104ff88cd4a806443af690b5fafffd500045fdc56c6cba661355cf6ff6bd060",
+    "sources/matrix_replay_live_journal_76.py": "3249f19a7c23a42e365fac275aedf2f1e94d05fdd13fd2f82e2a3fb6c883c7ea"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "status": "verified_existing_P4_same_visibility_evidence",
+  "checked_utc": "2026-11-16T11:04:35.207008+00:00",
+  "records": [
+    {
+      "episode": 466,
+      "arm": "native_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_native_P4.json",
+      "sha256": "dd3b2035d9a6fdd57995c7031af8be8b15e1825bbcadb8e2bf919802a4f959ed",
+      "bytes": 290224,
+      "owned_bytes": 0,
+      "scratch_bytes": 0
+    },
+    {
+      "episode": 466,
+      "arm": "atomic_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_atomic_P4.json",
+      "sha256": "60dd625d9221ad64b584b2b0c6ce97ef423db29c309c535cc5a7ada62d6a6c44",
+      "bytes": 411874,
+      "owned_bytes": 66476566,
+      "scratch_bytes": 38082560
+    },
+    {
+      "episode": 466,
+      "arm": "private_progressive_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_private_progressive_P4.json",
+      "sha256": "a46116cf7bd904fbf62fad456352e658ea8a201cc8b03ace003f15088b47cea4",
+      "bytes": 425886,
+      "owned_bytes": 50332182,
+      "scratch_bytes": 12916736
+    },
+    {
+      "episode": 466,
+      "arm": "progressive_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/466_progressive_P4.json",
+      "sha256": "245c127c719549a0409ea49e3ec900c97f5e95c9be55b45df4c2f445f8632e0f",
+      "bytes": 425335,
+      "owned_bytes": 41310742,
+      "scratch_bytes": 38082560
+    },
+    {
+      "episode": 467,
+      "arm": "native_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_native_P4.json",
+      "sha256": "f7e394ea36e53d464c91e339db9f1e7a8131e0ac6f3f74492717763d878e45a9",
+      "bytes": 290259,
+      "owned_bytes": 0,
+      "scratch_bytes": 0
+    },
+    {
+      "episode": 467,
+      "arm": "atomic_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_atomic_P4.json",
+      "sha256": "26457877d5ae5af5f15024a92d08ec748bdde71fb199e5e20461833a4ade84b1",
+      "bytes": 411909,
+      "owned_bytes": 66476566,
+      "scratch_bytes": 38082560
+    },
+    {
+      "episode": 467,
+      "arm": "private_progressive_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_private_progressive_P4.json",
+      "sha256": "24b727523f925d4facf1f1aa2b89bed4ad11c5c0b1581fbfae6e5f864567a48c",
+      "bytes": 425921,
+      "owned_bytes": 50332182,
+      "scratch_bytes": 12916736
+    },
+    {
+      "episode": 467,
+      "arm": "progressive_P4",
+      "path": "/home/ws/work/kv_video_exp/runs/waypoint_continuation_21/467_progressive_P4.json",
+      "sha256": "b320c2c715ce3cae58e417fbef0ec40b1eca1a8343dca771af24d6ded2d180d1",
+      "bytes": 425370,
+      "owned_bytes": 41310742,
+      "scratch_bytes": 38082560
+    }
+  ],
+  "exact_same_visibility_blocks": 486,
+  "reviewed_progressive_media_mapping": [
+    {
+      "episode": 466,
+      "review_video_record_hash_matches": true,
+      "video_sha256": "15f3797d4ac5ed2c0d6c9f6beca3e84f2bf86eb6840222fc205b1ed1bf32b3c0",
+      "frames": 972
+    },
+    {
+      "episode": 467,
+      "review_video_record_hash_matches": true,
+      "video_sha256": "e12d7c823d54971c02ec29215aeb382bea12955b640eae2e2c94a1c24480c083",
+      "frames": 972
+    }
+  ],
+  "private_reference_owned_bytes": 50332182,
+  "progressive_owned_bytes": 41310742,
+  "reduction_percent": 17.92380072058072,
+  "new_GPU_runs": 0,
+  "raw_tensor_or_video_bytes_transferred": 0,
+  "scope": "Rechecked small original records against archived manifest. Prior full tensor/video audit retained; no new tensor hash pass or quality rating. Scratch high-water marks are separate and cannot be added as simultaneous peaks."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "tidekv_paper86/v1",
+  "status": "first_draft_and_evidence_assembly_complete",
+  "created_utc": "2026-11-16T11:19:11.800123+00:00",
+  "based_on_commit": "cccb868c322795cff83ebf3329c77fe99d0b5e43",
+  "method_unchanged": "frozen77",
+  "performance_batches_unchanged": [
+    78,
+    81,
+    82
+  ],
+  "recovered_evidence": "P4 same-visibility owned-state reduction in accepted continuation21 cohort, verified from original small records",
+  "p4_same_visibility_reduction_percent": 17.92380072058072,
+  "completed": [
+    "English first draft, 9 sections, 5 tables",
+    "conditional read-view argument and backend rules",
+    "Chinese contribution/reflection",
+    "CPU-recomputed integer timing and contrasts",
+    "12 scoped claims linked to hashed evidence",
+    "related-work boundaries from85"
+  ],
+  "remaining_editorial_work": [
+    "Venue format and length",
+    "Final bibliography and anonymous artifact-access arrangement",
+    "Final reviewer-oriented scientific/editing pass"
+  ],
+  "required_remaining_experiments": [],
+  "new_human_review_required": false,
+  "new_GPU_runs": 0,
+  "new_human_labels": 0,
+  "media_or_model_transfer_bytes": 0,
+  "GPU_applications_at_check": [],
+  "GPU_check_utc": "2026-11-16T11:19:11.800123+00:00",
+  "files_sha256": {
+    "paper/TideKV_Draft_86.html": "4f23899ad943fccf8dd3ac6af1a3cb238271135189bdb8b22c1c6b2a99020331",
+    "paper/TideKV_Draft_86.txt": "68904de1a9cbf7506645d098bd736020b9e545c43026f37915f05562afd29df9",
+    "paper/TideKV_Draft_86_source.txt": "a948a6f3cdc52458e4665ef958d39ca9ad9e172092cd1af5856b4270cbb24a34",
+    "paper/TideKV_Evidence_Map_86.json": "03273915f85aca84e9b926049667fb6dd46f7c159fc4577671b5fc98fa0ef416",
+    "paper/TideKV_Mechanism_86_zh.txt": "e792e717476ba299bfe4e13328166c94bf01695209b2bc911052067bbd620596",
+    "paper/TideKV_Paper_Tables_86.json": "b503b5a98d80da6ffe40460d2e908aa82857b56dff4382097fe1c0e48fe8d991"
+  },
+  "builder": "sources/build_tidekv_paper_86.py"
+}

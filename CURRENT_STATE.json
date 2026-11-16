@@ -1,12 +1,12 @@
 {
   "snapshot_utc": "2026-11-16T08:34:58.221344+00:00",
   "goal_status": "complete",
-  "phase": "related_work_reassessment85_complete_final77_bridges83_preserved",
-  "active_GPU_job_at_last_check": false,
-  "last_job_check": "2026-11-16T07:54:35.927638+00:00",
+  "phase": "paper86_first_draft_complete_final77_bridges83_preserved",
+  "active_GPU_job_at_last_check": null,
+  "last_job_check": "2026-11-16T11:19:11.800123+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "按审查84完成论文机制与同契约相关工作论证；不自动重启已停止网格。",
+  "next_action": "按目标会议整理稿件并进行最终主张/证据审读；已有机制问题已写成初稿，不重复列为待做实验。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2349,9 +2349,9 @@
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "remote_snapshot_sync": {
     "status": "completion_receipt_external",
-    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Review85_remote_sync.json",
-    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Review85_remote_sync.json",
-    "note": "Written after Git commit; original84 receipt remains historical."
+    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Paper86_remote_sync.json",
+    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Paper86_remote_sync.json",
+    "note": "Written after Git commit; prior receipts preserved."
   },
   "remote_access": {
     "status": "recovered_authenticated",
@@ -2857,7 +2857,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-16T08:34:58.221344+00:00",
+  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4530,7 +4530,7 @@
   },
   "claim_evidence_matrix": {
     "status": "updated",
-    "path": "evidence/TideKV_Claim_Evidence_84.json"
+    "path": "evidence/TideKV_Claim_Evidence_86.json"
   },
   "consumer_query59": {
     "status": "completed_GPU_and_independent_CPU_audit",
@@ -4562,7 +4562,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_Review85_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_Paper86_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4611,7 +4611,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "related_work_reassessment85_complete_final77_bridges83_preserved",
+  "current_phase": "paper86_first_draft_complete_final77_bridges83_preserved",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4937,5 +4937,11 @@
     "summary": "evidence/TideKV_Overlap_Reassessment_85.json",
     "report": "evidence/TideKV_Overlap_Reassessment_85.txt",
     "conclusion": "Shared abstractions are not whole-method duplication; wavefront component has direct precedent."
+  },
+  "paper86": {
+    "status": "first_draft_and_evidence_assembly_complete",
+    "draft": "paper/TideKV_Draft_86.html",
+    "summary": "evidence/TideKV_Paper_86_summary.json",
+    "scope": "First draft and evidence assembly, not final submission; no new GPU or labels."
   }
 }

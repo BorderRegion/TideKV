@@ -1,7 +1,7 @@
-TideKV 当前结果表（审查84统一入口）
-最终方法为77；80–83已完成。当前服务与交付结果见81/82，不使用旧71覆盖它们。
-78同批默认+1.548%；81强普通+1.531%、同释放旧保护+0.468%、纯波前-0.078%；82主机对强普通+1.049/+1.178%。日志-88.02%是恢复日志而非整卡显存。
-不同批次、端点与质量来源分列；不能叠加收益。审查与测量修正见evidence/TideKV_Repository_Review_84.txt及TideKV_Measurement_Audit_83.txt。
+TideKV 当前结果表（论文整理86）
+最终方法77及80–83验证保持；本轮补回P4同可见性17.9238%存储证据，原性能与质量标签不变。
+主稿与可重算五表：paper/TideKV_Draft_86.html；机制说明：paper/TideKV_Mechanism_86_zh.txt。
+各批次、基线、端点及质量来源分别报告，不叠加收益。
 
 低成本版本隔离 | Lingbot | 基线：旧ROB → 共享历史轻量ROB
 30.992→37.825 FPS（+22.05%）；ROB额外allocated峰值4.992→0.440 GiB（−91.19%）
@@ -17,6 +17,11 @@ TideKV 当前结果表（审查84统一入口）
 私有持有量63.397→39.397 MiB（−37.86%）；修正载荷48→12 MiB（−75%）
 质量/范围：评审21六段全部满分、全部接受；私有版本开销，不是整卡显存；486块同可见语义参考精确一致。
 来源：Waypoint_Continuation_21_summary.json, Waypoint_Review_21_Verbal_01_summary.json
+
+同可见性强对照下的私有存储 | Waypoint P4 | 基线：相同输出/发布事件的提前私算参考 → 渐进执行
+48.0005→39.3970MiB（−17.9238%）私有持有高水位
+质量/范围：直接对应评审21已接受progressive视频；参考侧486块输出、终态及事件精确一致；原连续21证据，本轮86回查原记录恢复；参考侧未另做人评；scratch峰值单列，非整卡显存减少。独立于P8/32的边界接受。
+来源：Waypoint_Continuation_21_summary.json, Waypoint_Review_21_Verbal_01_summary.json, TideKV_P4_Same_Visibility_86_audit.json
 
 同可见性强对照下的私有存储 | Waypoint P8 | 基线：相同发布可见性的提前私算参考 → 渐进执行
 48.0005→39.3970MiB（−17.9238%）私有持有峰值

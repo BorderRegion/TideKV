@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
+  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -40,6 +40,20 @@
       "sources": [
         "Waypoint_Continuation_21_summary.json",
         "Waypoint_Review_21_Verbal_01_summary.json"
+      ]
+    },
+    {
+      "id": "waypoint_same_visibility_storage21",
+      "topic": "同可见性强对照下的私有存储",
+      "model": "Waypoint P4",
+      "baseline": "相同输出/发布事件的提前私算参考 → 渐进执行",
+      "result": "48.0005→39.3970MiB（−17.9238%）私有持有高水位",
+      "quality": "直接对应评审21已接受progressive视频；参考侧486块输出、终态及事件精确一致",
+      "scope": "原连续21证据，本轮86回查原记录恢复；参考侧未另做人评；scratch峰值单列，非整卡显存减少。独立于P8/32的边界接受。",
+      "sources": [
+        "Waypoint_Continuation_21_summary.json",
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "TideKV_P4_Same_Visibility_86_audit.json"
       ]
     },
     {
@@ -440,7 +454,8 @@
     "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
     "TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
     "TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685",
-    "Waypoint_Cost_P8_33_summary.json": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107"
+    "Waypoint_Cost_P8_33_summary.json": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107",
+    "TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb"
   },
   "scientific_status": "NARROW_GO_version_lifetime_and_recovery_mechanism; native60_endpoint=NO_GO_native60_capacity",
   "new_experiments": {
@@ -483,5 +498,6 @@
     "active_GPU_jobs": [],
     "new_model_download_bytes": 0,
     "raw_video_network_bytes": 0
-  }
+  },
+  "paper_draft": "paper/TideKV_Draft_86.html"
 }
