@@ -1,0 +1,363 @@
+{
+  "schema": "tidekv_paper_coverage79/v1",
+  "created_utc": "2026-11-16T06:07:13.228374+00:00",
+  "status": "completed_git_and_existing_evidence_audit",
+  "based_on_commit": "3c5e90400240397e0ade9710f4f6680dca0f970b",
+  "git_commits_reviewed": 62,
+  "remote_main_verified_at_start": "3c5e90400240397e0ade9710f4f6680dca0f970b",
+  "historical_file_checks": [
+    {
+      "commit": "85d0f10",
+      "path": "evidence/TideKV_Dependency_02_summary.json",
+      "sha256": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "070e74b",
+      "path": "evidence/Waypoint_Value_Choice_29_summary.json",
+      "sha256": "e1ddfd0c7421e1f1b5d2f63acdb18ec3e84e59a868d64ed7aca966857b23811d",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "e3858af",
+      "path": "evidence/Waypoint_Review_29_Verbal_01_summary.json",
+      "sha256": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "bb99575",
+      "path": "evidence/Waypoint_Review_31_Resolved_01_summary.json",
+      "sha256": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "283b649",
+      "path": "evidence/Waypoint_Cost_22_summary.json",
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "7b4e42a",
+      "path": "evidence/Waypoint_Freshness_Bound_51_summary.json",
+      "sha256": "4a0e71c54f82b861f9148f6983068b10d6fdbd16c550bd61ac07f343f78f04ff",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "e782c56",
+      "path": "evidence/Matrix_Borrowed_Tail_58_attribution.json",
+      "sha256": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "373fb0e",
+      "path": "evidence/Matrix_Transfer_67_summary.json",
+      "sha256": "9eadda27b6e987652ea818661338995ac34c4f42a3df3c35e720d792a0c44306",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "51b3f6f",
+      "path": "evidence/TideKV_Evidence_68_verification.json",
+      "sha256": "ea5c68c01d7a0733586766a0613efd54863f65aa7487782450b5044d19e0ac46",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "8f9c592",
+      "path": "evidence/Matrix_Browser_71_r1_summary.json",
+      "sha256": "356615e1e2da8d3e1f9fd7eed9fa7897a78fc43b36a1db039de6c4210e327fd3",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "8c06897",
+      "path": "evidence/TideKV_Contribution_Review_74.json",
+      "sha256": "ad9e8a314b588ce4d8335b0588f53289d5b66304a1c39b6fbb6d4037d0f38853",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "3516c02",
+      "path": "evidence/TideKV_Replay_76_CPU.json",
+      "sha256": "b6cf5812485e1f0c279b93d82a12859481c1c84617615e6974fe8ae974b27317",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "3516c02",
+      "path": "evidence/TideKV_Immediate_Live_77_summary.json",
+      "sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a",
+      "current_matches_historical_commit": true
+    },
+    {
+      "commit": "3c5e904",
+      "path": "evidence/TideKV_Default_Comparison_78_summary.json",
+      "sha256": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad",
+      "current_matches_historical_commit": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "为什么连续生成需要具体的KV版本保护？",
+      "status": "completed_scoped_dependency_and_minimum_readset",
+      "evidence": [
+        "TideKV_Dependency_02_summary.json",
+        "TideKV_Replay_76_CPU.json",
+        "TideKV_Immediate_Live_77_summary.json"
+      ],
+      "answer": "55前的dependency02已做76次执行/1824层读取：无保护15/19成熟案例失败；最小普通备份与现有池均正确。固定排程18槽/36MiB最小集合已达到。76有76正例/19负对照；77有38次NaN重试。",
+      "remaining": "把既有具体读写顺序及限定条件组织成方法章节；不重跑必要性实验。"
+    },
+    {
+      "id": "Q2",
+      "question": "相比强普通和同功能保护实现，新增贡献与成本是什么？",
+      "status": "completed_scoped_controls_needs_paper_synthesis",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "TideKV_Contribution_Review_74.json",
+        "TideKV_Immediate_Live_77_summary.json",
+        "TideKV_Default_Comparison_78_summary.json"
+      ],
+      "answer": "同可见性提前私算、普通最小备份、普通输入准备并行、无保护波前、同样早释放旧保护与77均已有对照；74已区分归因。普通最小备份也达到已知读取集合，不能再预设TideKV比所有最小备份更省。",
+      "remaining": "将75–77加入74的统一契约/基线/相关工作表；若发现具体缺失的同契约强实现才补测。"
+    },
+    {
+      "id": "Q3",
+      "question": "取消与恢复是否实际用过、有什么价值？",
+      "status": "completed_legal_cancellation_and_real_arrival_tradeoff_current77_application_policy_conditional",
+      "evidence": [
+        "Waypoint_Value_Choice_29_summary.json",
+        "Waypoint_Review_29_Verbal_01_summary.json",
+        "Lingbot_Cancel_Irregular_Analysis_01.json",
+        "TideKV_Immediate_Live_77_summary.json"
+      ],
+      "answer": "Waypoint29四对继续/取消与全接受人评已完成，维护组减少6.25%。更早Lingbot96次非周期实际到达运行已实现真实输入变化触发取消；P4主机200ms超时34/80→0/80，但3秒产出96→76–80帧、最长空档171.1→267.8ms；snapshot_only对照16/80。这是普通单候选策略权衡，不是新ROB独占增益。Matrix77是发布前同输入同位置重试，未测自然拒绝分布。",
+      "remaining": "现有实例可回答恢复用途和取舍；若论文主张77加在线质量选择的整体收益，才需要那个特定策略的联合验证。不得把此扩展设为版本机制论文的强制门槛。"
+    },
+    {
+      "id": "Q4",
+      "question": "是否改善真实交付和实时性？",
+      "status": "completed_prior_endpoint_with_negative_result_latest77_not_bridged",
+      "evidence": [
+        "Waypoint_Confirmation_08_summary.json",
+        "Waypoint_Freshness_Calendar_49_summary.json",
+        "Matrix_Browser_71_r1_summary.json",
+        "TideKV_Requirements_72_summary.json"
+      ],
+      "answer": "已有主机期限、输入新鲜度、普通缓冲/日历和实际引擎-WebRTC-本机浏览器回调测试。71六轮完成，旧保护约48FPS、原生60容量不够且回调尾部更差。结果为NO_GO，不是未执行；图像级首张正确响应仍未定。",
+      "remaining": "77已改变保护成本但未在71真实回调路径重测。若用于最终在线主张，只做有限新旧实现桥接；不重开原生60达标网格。"
+    },
+    {
+      "id": "Q5",
+      "question": "收益来源、代价和上限是否解释过？",
+      "status": "completed_multiple_conditional_models_needs_unified_notation",
+      "evidence": [
+        "TideKV_First_Principles_01.txt",
+        "Waypoint_Cost_22_conclusion.txt",
+        "Waypoint_Freshness_Bound_51_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "TideKV_Reflection_13.txt",
+        "TideKV_Reflection_17.txt"
+      ],
+      "answer": "已做平均工作必要条件、固定工作尾间隔界、同期限新鲜度界、58逐对保护代价分解、68字节几何推导、76/77存活读取集合及复制载荷。91%/88%状态缩减不等于同量FPS提升的解释已经存在。",
+      "remaining": "统一现有模型，标明条件和端点。硬件实际DRAM/PCIe字节与逻辑复制载荷不同；只有主张实际带宽减少才另需计数器测量。"
+    },
+    {
+      "id": "Q6",
+      "question": "是否经过独立轨迹、长时和多模型验证？",
+      "status": "completed_for_named_versions_latest77_delta_only",
+      "evidence": [
+        "Matrix_Transfer_67_summary.json",
+        "TideKV_Requirements_72_summary.json",
+        "TideKV_Immediate_Live_77_summary.json"
+      ],
+      "answer": "67已有六条独立输入/噪声轨迹、108回放、72计时、18恢复、10512块精确；老后端已有4832位置长期生命周期验证。Waypoint/Lingbot/Matrix是具体模型实例。77/78仅复用e10两轨迹技术重复。",
+      "remaining": "如以77为最终实现在全轨迹上作主张，可复用保留的e11/e12四轨迹补一次77配对桥接；不再次生成六条新轨迹，不把旧模型正确性直接外推给任意深ROB。"
+    },
+    {
+      "id": "Q7",
+      "question": "质量、消融、相关工作和复现材料是否齐备？",
+      "status": "completed_batchwise_and_base_artifacts_latest_appendix_integration",
+      "evidence": [
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json",
+        "TideKV_Application_Closure_65_summary.json",
+        "TideKV_Evidence_68_verification.json",
+        "TideKV_Closure_72_r1_summary.json",
+        "TideKV_Contribution_Review_74.json"
+      ],
+      "answer": "21/29/31等人评、50/54拒绝、65旧Matrix质量桥、67统计、68复现包和72补包已完成；73/74已比较近邻并保留未核验线索。现有标签不跨批合并，21与22的非精确跨进程桥不能伪装同帧人评。",
+      "remaining": "把75–78以及本次纠错并入论文图表与复现索引，保留质量来源；没有自动新增打标需求。"
+    }
+  ],
+  "recovered_pre_git_cancellation": {
+    "source": "Lingbot_Cancel_Irregular_Analysis_01.json",
+    "source_sha256": "3c72d9d505b66d5d723f2d3c108f590a8e4e9485f99b7945732a6de719a53c9a",
+    "origin": "Existing local archived analysis, newly imported to Git in79; remote source statuses hash-verified",
+    "auditor_sha256": "5e85ed16ebd6d615f22bab782bfd0004da82858a15dfad36351e6433649b2bca",
+    "remote_source_checks": [
+      {
+        "path": "/home/ws/work/kv_video_exp/runs/lingbot_cancel_live_irregular_01/scene00/status.json",
+        "expected": "03b43024cf58c63251a7940426f5d7d30189a5e2007f73914c389dc63a30e84c",
+        "actual": "03b43024cf58c63251a7940426f5d7d30189a5e2007f73914c389dc63a30e84c",
+        "matches": true
+      },
+      {
+        "path": "/home/ws/work/kv_video_exp/runs/lingbot_cancel_live_irregular_01/scene01/status.json",
+        "expected": "d2e66d516b0ae61a77eda6173856c7f456109d3f48f5217adc9ff159c29310b7",
+        "actual": "d2e66d516b0ae61a77eda6173856c7f456109d3f48f5217adc9ff159c29310b7",
+        "matches": true
+      }
+    ],
+    "independent_recomputed_groups": [
+      {
+        "policy": "one_retain_p4",
+        "mode": "ordinary",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 34,
+        "cancellations": 0,
+        "frames_in_3s_values": [
+          96
+        ],
+        "max_host_chunk_gap_ms": 171.106859
+      },
+      {
+        "policy": "one_retain_p4",
+        "mode": "snapshot_only",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 16,
+        "cancellations": 0,
+        "frames_in_3s_values": [
+          96
+        ],
+        "max_host_chunk_gap_ms": 178.100238
+      },
+      {
+        "policy": "one_retain_p4",
+        "mode": "cancel_stale",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 0,
+        "cancellations": 72,
+        "frames_in_3s_values": [
+          76,
+          80
+        ],
+        "max_host_chunk_gap_ms": 267.824697
+      },
+      {
+        "policy": "one_retain_p8",
+        "mode": "ordinary",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 37,
+        "cancellations": 0,
+        "frames_in_3s_values": [
+          100
+        ],
+        "max_host_chunk_gap_ms": 171.03897
+      },
+      {
+        "policy": "one_retain_p8",
+        "mode": "snapshot_only",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 20,
+        "cancellations": 0,
+        "frames_in_3s_values": [
+          100
+        ],
+        "max_host_chunk_gap_ms": 173.52131
+      },
+      {
+        "policy": "one_retain_p8",
+        "mode": "cancel_stale",
+        "runs": 16,
+        "events": 80,
+        "missing": 0,
+        "misses_200ms": 15,
+        "cancellations": 76,
+        "frames_in_3s_values": [
+          80,
+          84
+        ],
+        "max_host_chunk_gap_ms": 268.013268
+      }
+    ],
+    "limits": [
+      "Host conditioned-output readiness only; visual response, Q and actual presentation unverified.",
+      "Single-slot cancellation is an ordinary scheduling baseline; no ROB parallelism or speculation-feature gain attributed.",
+      "Fixed phase sweep or frozen nonperiodic traces, dependent events within runs; no independent-event confidence intervals."
+    ]
+  },
+  "next_plan": {
+    "schema": "tidekv_next_design/v24",
+    "status": "paper_coverage79_audited_no_experiment_queued",
+    "updated_utc": "2026-11-16T06:07:13.228374+00:00",
+    "previous_design": "TideKV_Next_Design_23_snapshot_78.json",
+    "current_method": "frozen77",
+    "last_performance_batch": 78,
+    "next_action": "首先将已完成证据组织成统一论文契约、算法、基线和主张表；只为最终77覆盖差额准备有限验证。",
+    "next_minimal_task": {
+      "kind": "paper_and_existing_record_synthesis",
+      "output": [
+        "统一方法/恢复契约和基线表",
+        "现有反例与字节/关键路径推导",
+        "主结果、机制消融、负边界与人评来源表"
+      ],
+      "GPU_required": false,
+      "new_human_review_required": false
+    },
+    "conditional_followups": [
+      {
+        "id": "bridge77_inputs",
+        "claim": "最终77在保留独立轨迹上的成本与正确性",
+        "reuse": "67已存在的e11/e12四轨迹，现有冻结实现和指标",
+        "enter": "论文确定用77作跨轨迹主结果，且没有现存相同版本记录",
+        "scope": "一次预先固定的匹配对照；旧67计时不能冒充当前匹配时段",
+        "status": "not_frozen_not_launched"
+      },
+      {
+        "id": "bridge77_endpoint",
+        "claim": "删除保护搬运后在实际回调路径的净成本/时序",
+        "reuse": "71真实引擎/WebRTC/本机软件回调路径和时钟校准方法",
+        "enter": "选择最终论文在线主张后，先核对已知平均产能与可暴露成本",
+        "scope": "一个固定工作点的有限桥接；原生60约20%预算缺口结论保持，不能靠目标帧率/相位网格制造成功",
+        "status": "not_frozen_not_launched"
+      }
+    ],
+    "optional_claim_extensions": [
+      "77结合自然拒绝/在线质量选择的整体验证",
+      "真实显存压力下的容量或换入收益",
+      "不同硬件或通用多父乱序"
+    ],
+    "not_mandatory_for_current_mechanism_paper": [
+      "成功的学习预测器",
+      "所有原始目标均为正",
+      "新的统一Q置信器",
+      "任意池深理论",
+      "更多标签或重新评分旧片段"
+    ],
+    "stops": [
+      "不重跑02/55必要性或最小备份验证",
+      "不重做29/31取消及人评",
+      "不重复67六条新输入生成",
+      "不将71负结论写成未做",
+      "不重开137/61/64信号网格",
+      "不重开Qwen已被普通异步吸收的换入网格",
+      "无具体新机会不扩大模型/硬件/帧率网格"
+    ],
+    "current_GPU_job_started_by_this_audit": null,
+    "current_CPU_model_job_started_by_this_audit": null,
+    "model_or_media_transfer_bytes": 0,
+    "new_experiment_count": 0
+  },
+  "new_GPU_runs": 0,
+  "new_model_outputs": 0,
+  "new_human_labels": 0,
+  "model_or_media_transfer_bytes": 0,
+  "correction": "Seven paper questions were not seven missing experiments; preserve completed negative evidence and separate version-specific gaps from optional broader claims."
+}

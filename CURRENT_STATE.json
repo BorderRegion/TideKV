@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-16T05:17:51.678208+00:00",
+  "snapshot_utc": "2026-11-16T06:07:13.228374+00:00",
   "goal_status": "complete",
-  "phase": "default_comparison78_completed",
+  "phase": "paper_coverage79_audited",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-16T05:17:51.678208+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "当前总表78已完成交付。77方法不变，默认已纳入重复计时；实际浏览器与新压力工作点的科学边界保持。",
+  "next_action": "首先将已完成证据组织成统一论文契约、算法、基线和主张表；只为最终77覆盖差额准备有限验证。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2261,7 +2261,9 @@
     "Noexpandedhistory/precision/resolution/step/powergrid",
     "Noqualitytransferfromreview32to43FP8three-step",
     "Completed matrix_borrowed_tail_58 batch; no favorable-outcome repeats.",
-    "Closed phase137 e09 residual selector; no retuning on the same controls."
+    "Closed phase137 e09 residual selector; no retuning on the same controls.",
+    "Paper79: completed dependency/minimum-backup,29/31 cancellation/Q,67 fresh-input generation,68/72 artifacts are not missing experiments.",
+    "Paper79:71 real endpoint was executed with a negative native60 result; only final77 coverage is conditional."
   ],
   "storage": {
     "remote_root": "/home/ws/work/kv_video_exp",
@@ -2781,7 +2783,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-16T05:17:51.678208+00:00",
+  "updated_utc": "2026-11-16T06:07:13.228374+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -2823,7 +2825,7 @@
     "last_reader_release_scope": "Single-parent same-process GPU exactness; no changed quality policy or multi-parent execution",
     "legacy_top_level_fields_scope": "Waypoint single pending maintenance parent; Matrix variant is separate below.",
     "Matrix": {
-      "pending_output_capacity": 2,
+      "pending_output_capacity": 1,
       "history_ring_slots": 19,
       "full_ring_blocks": 21,
       "phased_clean_denoise_overlap": true,
@@ -2833,7 +2835,11 @@
       "quality_adaptive_validation": false,
       "early_consumer_query_qualified": true,
       "consumer_query_scope": "Fixed parent/child pair, original runtime bindings preserved; no online quality policy.",
-      "consumer_affinity_screen": "completed_and_stopped_no_incremental_value"
+      "consumer_affinity_screen": "completed_and_stopped_no_incremental_value",
+      "legacy_pending_output_capacity": 2,
+      "current_variant": "77 single unpublished candidate, two retirement slots",
+      "retirement_slots": 2,
+      "two_uncommitted_variant": "76 separately qualified, different retry contract; not current77"
     }
   },
   "core_question29": {
@@ -4827,5 +4833,13 @@
     },
     "raw_media_or_model_transfer_bytes": 0,
     "evidence_sha256": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad"
+  },
+  "paper_coverage79": {
+    "report": "evidence/TideKV_Paper_Coverage_79.txt",
+    "audit": "evidence/TideKV_Paper_Coverage_79.json",
+    "based_on_commit": "3c5e90400240397e0ade9710f4f6680dca0f970b",
+    "scope": "No new model experiment; completed evidence reconciled, latest77 bridges conditional.",
+    "remote_compute_state_rechecked": false,
+    "new_GPU_jobs": 0
   }
 }

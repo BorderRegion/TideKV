@@ -148,3 +148,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | immediate_live77 | 原即时RGB回调、单未发布候选 | KV私有备份归零；GPU日志−88.020%；强普通服务+1.338%；38恢复精确 | evidence/TideKV_Immediate_Live_77_summary.json；TideKV_Reflection_17.txt |
 
 | default_comparison78 | 当前整体与默认/强普通同批配对 | 默认+1.548%，强普通+1.422%；完整服务、输出精确 | evidence/TideKV_Overall_Comparison_78.txt |
+
+| paper_coverage79 | 62条Git历史、14历史正文、六组旧取消记录独立重算及远端哈希 | 已完成问题与负结果恢复；最终77桥接条件性；无新GPU/人评 | evidence/TideKV_Paper_Coverage_79.txt/json |

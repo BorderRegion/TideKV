@@ -1,0 +1,49 @@
+{
+  "status": "passed_independent_predecode_cancellation_audit",
+  "cases": [
+    {
+      "scene": "00",
+      "policy": "one_retain_p4",
+      "rollouts": 3,
+      "frames": 567,
+      "full_cache_rng_output_history_exact": true,
+      "forced_cancellations": 7,
+      "status_sha256": "cf63a17c09d9457ccb7763d84c22490cbdd447ff118633e980d290a8cf3a46be"
+    },
+    {
+      "scene": "00",
+      "policy": "one_retain_p8",
+      "rollouts": 3,
+      "frames": 567,
+      "full_cache_rng_output_history_exact": true,
+      "forced_cancellations": 7,
+      "status_sha256": "cf63a17c09d9457ccb7763d84c22490cbdd447ff118633e980d290a8cf3a46be"
+    },
+    {
+      "scene": "01",
+      "policy": "one_retain_p4",
+      "rollouts": 3,
+      "frames": 567,
+      "full_cache_rng_output_history_exact": true,
+      "forced_cancellations": 7,
+      "status_sha256": "5d55f97ddcbbff11e305627459cd3a94a3ee2144c87bdab1ade4e41d55d11e71"
+    },
+    {
+      "scene": "01",
+      "policy": "one_retain_p8",
+      "rollouts": 3,
+      "frames": 567,
+      "full_cache_rng_output_history_exact": true,
+      "forced_cancellations": 7,
+      "status_sha256": "5d55f97ddcbbff11e305627459cd3a94a3ee2144c87bdab1ade4e41d55d11e71"
+    }
+  ],
+  "batch_status_sha256": "bcddf2df3ba5815f9ab0b0f46646341dd390f2fa7c9431a7bd70f690a8e8b631",
+  "auditor_sha256": "4bcc37b239a22a06b413836ea06f9613621e58db7f1a5de490ded04c4e4b5bd3",
+  "goal_complete": false,
+  "limits": [
+    "Within persistent model exact-state recovery, not independently calibrated Q.",
+    "Forced stale-conditioning faults are not online input scheduling or performance evidence.",
+    "Single candidate, no multi-slot out-of-order throughput evidence."
+  ]
+}

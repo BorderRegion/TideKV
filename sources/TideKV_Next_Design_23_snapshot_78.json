@@ -1,0 +1,119 @@
+{
+  "schema": "tidekv_next_design/v23",
+  "status": "default_comparison78_complete",
+  "updated_utc": "2026-11-16T05:17:51.678208+00:00",
+  "previous_design": "TideKV_Next_Design_22.json",
+  "new_user_authorization": "Find major eliminable work and data movement before broad mechanism study.",
+  "completed": [
+    "75 exact derived-V storage path, negative speed tradeoff",
+    "76 replay-live journal, 38 poisoned recoveries, shared strong baseline comparison",
+    "77 one unpublished candidate, zero private KV snapshots, shared eager-release control, 38 exact poisoned retries",
+    "78 same-batch randomized default native comparator; no implementation or new recovery change"
+  ],
+  "next_action": "同批默认/强普通/纯波前/当前77总表已完成。未来应用主张仍需71实际浏览器验证；不相加不同分支/端点收益。",
+  "next_minimal_task": null,
+  "current_GPU_job": null,
+  "current_CPU_job": null,
+  "candidate_not_implemented": "Selective dirty-part rematerialization after actual rollback instead of invalidating every Sage partition.",
+  "enter": [
+    "New measured critical-path opportunity",
+    "Same external recovery contract and strong shared optimizations",
+    "Freeze finite protocol before outputs"
+  ],
+  "stops": [
+    "No reopening137/61/64",
+    "No favorable repeats/tuning grid",
+    "No new model download",
+    "No extrapolation to native60 or new Q"
+  ],
+  "results": {
+    "schema": "tidekv_elision75_77/v1",
+    "status": "completed",
+    "updated_utc": "2026-11-16T03:59:07.585081+00:00",
+    "private_KV_snapshot_bytes": 0,
+    "private_journal_bytes": 30481920,
+    "strong_private_journal_bytes": 254430720,
+    "private_journal_reduction_percent": 88.0195599022005,
+    "net_service_fps_percent": 1.3377217332287916,
+    "vs_matched_protection_fps_percent": 0.38135402936316787,
+    "vs_plain_wavefront_fps_percent": -0.20391034471276548,
+    "poisoned_recoveries": 38,
+    "all_recorded_outputs_state_exact": true,
+    "scope": "Original immediate RGB callback, preloaded stage67e10 inputs, 3 technical repeats/scene. Both protected controls release payload on commit. Single unpublished candidate with two retiring slots, prepublication same-input retry only. No browser/native60/newQ or postpublication rollback claim.",
+    "raw_media_or_model_transfer_bytes": 0,
+    "evidence_sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a"
+  },
+  "full_goal_complete": true,
+  "not_executed": "77 in actual71 browser/native-time workload; no updated live FPS or quality-gate claim.",
+  "current_method_unchanged": "77",
+  "default_comparison78": {
+    "schema": "tidekv_overall_comparison78/v1",
+    "status": "completed",
+    "updated_utc": "2026-11-16T05:17:51.678208+00:00",
+    "current_method": "frozen77",
+    "default": "pinned rtx5080-sage same full two-step native runtime",
+    "current_vs_default_fps_percent": 1.5481059259998986,
+    "current_vs_strong_ordinary_fps_percent": 1.422210158705428,
+    "current_vs_plain_wavefront_fps_percent": -0.10827238619605106,
+    "arms": {
+      "native": {
+        "n": 6,
+        "fps_geometric_mean": 49.4271769180031,
+        "fps_range": [
+          49.36164553330768,
+          49.50338131869057
+        ],
+        "allocated_GiB_range": [
+          11.535580158233643,
+          11.598330020904541
+        ],
+        "journal_MiB": 0.0,
+        "checkpoint_payload_bytes_per57": 0
+      },
+      "ordinary": {
+        "n": 6,
+        "fps_geometric_mean": 49.48853105684068,
+        "fps_range": [
+          49.37691495167685,
+          49.756332785156616
+        ],
+        "allocated_GiB_range": [
+          11.473080158233643,
+          11.629580020904541
+        ],
+        "journal_MiB": 0.0,
+        "checkpoint_payload_bytes_per57": 0
+      },
+      "wavefront": {
+        "n": 6,
+        "fps_geometric_mean": 50.24676534475024,
+        "fps_range": [
+          50.13666768537705,
+          50.381535078298036
+        ],
+        "allocated_GiB_range": [
+          11.753418445587158,
+          11.847418308258057
+        ],
+        "journal_MiB": 0.0,
+        "checkpoint_payload_bytes_per57": 0
+      },
+      "live_eager": {
+        "n": 6,
+        "fps_geometric_mean": 50.192361972925134,
+        "fps_range": [
+          50.108082782927106,
+          50.37012800724996
+        ],
+        "allocated_GiB_range": [
+          11.782623291015625,
+          11.877031326293945
+        ],
+        "journal_MiB": 29.06982421875,
+        "checkpoint_payload_bytes_per57": 1737469440
+      }
+    },
+    "raw_media_or_model_transfer_bytes": 0,
+    "evidence_sha256": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad"
+  }
+}

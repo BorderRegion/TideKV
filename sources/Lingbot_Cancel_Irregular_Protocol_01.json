@@ -1,0 +1,209 @@
+{
+  "created_utc": "2026-11-08T23:42:45.126858+00:00",
+  "status": "cpu_preflight_and_periodic_compatibility_audit_passed",
+  "goal_complete": false,
+  "matrix": {
+    "scenes": [
+      "00",
+      "01"
+    ],
+    "policies": [
+      "one_retain_p4",
+      "one_retain_p8"
+    ],
+    "modes": [
+      "ordinary",
+      "snapshot_only",
+      "cancel_stale"
+    ],
+    "blocks": 48,
+    "bootstrap_blocks": 18,
+    "timed_rollouts_per_scene": 54,
+    "warm_events_per_arm": 80,
+    "trace_ids_by_round": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "2": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "causal_policy": "At GPU diffusion completion, inspect only the latest actually delivered input. If it changed since admission, cancel before decoder and restore the complete candidate state. Re-admit latest actual input; at most one cancellation per output position.",
+  "controls": [
+    "ordinary: strongest existing early host release plus optimized KV restore, no snapshots or extra completion fences",
+    "snapshot_only: snapshot each post-bootstrap candidate and observe inputs with the same completion fence, but never cancel",
+    "cancel_stale: same snapshot/fence/observation costs, plus actual-arrival cancellation and recovery"
+  ],
+  "required_gate": "Independent full real-model predecode cancellation audit must pass both scenes, both retention policies and all forced recoveries before live work launches.",
+  "primary": "Count every event for missing response and200msarrival-to-conditioned-host-output misses. Jointly report frames in3s and maximum host chunk gap so reduced responsiveness misses cannot hide lost continuity.",
+  "secondary": [
+    "Scheduled-arrival latency including thread dispatch delay",
+    "Frames ready during the same 3-second input window",
+    "Host chunk gaps, peak memory, whole runtime through finalization",
+    "Cancelled attempts and their measured compute-plus-recovery duration"
+  ],
+  "limits": [
+    "Ordinary single-candidate cancellation, not multi-slot ROB or learned speculation-informed KV policy.",
+    "No independent Q or visual/display endpoint certification.",
+    "Four frozen irregular traces with two repeats per scene remain finite development evidence; all events remain dependent within runs.",
+    "Periodic experiment remains preserved including negative continuity and snapshot-only confounding."
+  ],
+  "source_sha256": {
+    "probe_lingbot_cancel_live_01.py": "b74e8c97a935a37b61c7d0fa017eb126a70bcfd66a52b07d0d620b9251ee1b7f",
+    "analyze_lingbot_cancel_live_01.py": "5e85ed16ebd6d615f22bab782bfd0004da82858a15dfad36351e6433649b2bca",
+    "run_lingbot_cancel_live_01.py": "8a0d6cb37e75f2327581dd1a5cf35988354219194f3bf3bef1424c5cff975e70",
+    "audit_lingbot_predecode_cancel_01.py": "4bcc37b239a22a06b413836ea06f9613621e58db7f1a5de490ded04c4e4b5bd3",
+    "lingbot_cancellable_control_01.py": "f5531db35f35aa19e78951ce6a4d37144d0d1a20cceb6d8a8b35e0e26d0188e3",
+    "lingbot_irregular_inputs_01.py": "a15b1aa89bb89a454a7795fbd44bab16ead6a3defeca18d516d087d2b5ff60cc"
+  },
+  "supersedes_execution_protocol": "Lingbot_Cancel_Live_Protocol_01.json",
+  "preserved_failed_attempts": [
+    "runs/lingbot_predecode_cancel_01",
+    "runs/lingbot_cancel_live_01"
+  ],
+  "correction": "Keep concrete Lingbot input preprocessing via native generate; inject callback only into its shared internal stage. CPU regression rejects bypassed input preprocessing.",
+  "correctness_root": "/home/ws/work/kv_video_exp/runs/lingbot_predecode_cancel_02",
+  "live_root": "/home/ws/work/kv_video_exp/runs/lingbot_cancel_live_irregular_01",
+  "reason": "Periodic P4 snapshot-only achieved0/80misses without cancellation while ordinary24/80; first4admissions median499.64vs506.40ms straddles500msinputperiod. Test nonperiodic arrivals before attributing realtime benefit.",
+  "input_traces": {
+    "status": "frozen_before_irregular_gpu_launch",
+    "created_utc": "2026-11-08T23:42:45.126553+00:00",
+    "construction": "Four prespecified Python Random seeds. Five Uniform(.25,.75) gaps rescaled to end at2.5s, unchanged yaw sequence and3s window. All traces retained; no performance-based selection.",
+    "seeds": [
+      202611160,
+      202611161,
+      202611162,
+      202611163
+    ],
+    "traces": [
+      {
+        "trace_id": 0,
+        "timeline_seconds_yaw": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.6194543499283897,
+            0.12
+          ],
+          [
+            0.9500473677041714,
+            0.24
+          ],
+          [
+            1.5248908585126721,
+            0.12
+          ],
+          [
+            1.9595380358922272,
+            -0.12
+          ],
+          [
+            2.5,
+            0.0
+          ]
+        ]
+      },
+      {
+        "trace_id": 1,
+        "timeline_seconds_yaw": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.5615258827240164,
+            0.12
+          ],
+          [
+            0.996668809511668,
+            0.24
+          ],
+          [
+            1.4479685224556942,
+            0.12
+          ],
+          [
+            2.0240009589223757,
+            -0.12
+          ],
+          [
+            2.5,
+            0.0
+          ]
+        ]
+      },
+      {
+        "trace_id": 2,
+        "timeline_seconds_yaw": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.2917422106037204,
+            0.12
+          ],
+          [
+            0.9490791030091116,
+            0.24
+          ],
+          [
+            1.4176444667044665,
+            0.12
+          ],
+          [
+            1.8519730555495393,
+            -0.12
+          ],
+          [
+            2.5,
+            0.0
+          ]
+        ]
+      },
+      {
+        "trace_id": 3,
+        "timeline_seconds_yaw": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.36546537020493797,
+            0.12
+          ],
+          [
+            0.9619791012243669,
+            0.24
+          ],
+          [
+            1.3879211495731583,
+            0.12
+          ],
+          [
+            2.099583157757817,
+            -0.12
+          ],
+          [
+            2.5,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "source_sha256": "a15b1aa89bb89a454a7795fbd44bab16ead6a3defeca18d516d087d2b5ff60cc",
+    "causality": "Only source thread sees the schedule; model and cancellation control sample already-delivered inputs."
+  }
+}
