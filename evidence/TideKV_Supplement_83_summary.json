@@ -1,0 +1,471 @@
+{
+  "schema": "tidekv_final77_supplement83/v1",
+  "status": "completed_audit",
+  "created_utc": "2026-11-16T07:02:21.398683+00:00",
+  "method": "frozen77",
+  "sources_sha256": {
+    "/home/ws/work/kv_video_exp/reports/TideKV_Default_Comparison_78/summary.json": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad",
+    "/home/ws/work/kv_video_exp/reports/TideKV_Transfer_81/summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+    "/home/ws/work/kv_video_exp/reports/TideKV_Browser_82/summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+    "/home/ws/work/kv_video_exp/runs/matrix_transfer_81/status.json": "366c86328b89769803121ff5b142e212a11c6c17477fdad796d82ea94704ef55",
+    "/home/ws/work/kv_video_exp/runs/matrix_browser_82/status.json": "443876ed1aabb761b32f63373a6e3d1bf061970f6679b0739a9e83b32545c7a2",
+    "/home/ws/work/kv_video_exp/research/TideKV_Method_80.txt": "c47e985f7ede03cb686b9c271e6536faa1e3fe48d056b1c91d256a5c6e0eac8c",
+    "/home/ws/work/kv_video_exp/research/TideKV_Method_80.json": "34758f37c2786eca474c991b596bad2a3a860339886ff97f8f9c0bdb1033a726",
+    "/home/ws/work/kv_video_exp/research/TideKV_Measurement_Audit_83.txt": "d3434c0d4e07ecd45b39574f2a93d85e16f08e9e48e2fba2e3f58eaf2aa475c9"
+  },
+  "service_arms": [
+    {
+      "batch": 78,
+      "arm": "ordinary",
+      "technical_runs": 6,
+      "episodes": 2,
+      "fps_geomean": 49.48853105684068,
+      "fps_min": 49.37691495167685,
+      "fps_max": 49.756332785156616,
+      "journal_MiB_max": 0.0,
+      "allocated_GiB_min": 11.473080158233643,
+      "allocated_GiB_max": 11.629580020904541
+    },
+    {
+      "batch": 78,
+      "arm": "live_eager",
+      "technical_runs": 6,
+      "episodes": 2,
+      "fps_geomean": 50.192361972925134,
+      "fps_min": 50.108082782927106,
+      "fps_max": 50.37012800724996,
+      "journal_MiB_max": 29.06982421875,
+      "allocated_GiB_min": 11.782623291015625,
+      "allocated_GiB_max": 11.877031326293945
+    },
+    {
+      "batch": 78,
+      "arm": "wavefront",
+      "technical_runs": 6,
+      "episodes": 2,
+      "fps_geomean": 50.24676534475024,
+      "fps_min": 50.13666768537705,
+      "fps_max": 50.381535078298036,
+      "journal_MiB_max": 0.0,
+      "allocated_GiB_min": 11.753418445587158,
+      "allocated_GiB_max": 11.847418308258057
+    },
+    {
+      "batch": 78,
+      "arm": "native",
+      "technical_runs": 6,
+      "episodes": 2,
+      "fps_geomean": 49.4271769180031,
+      "fps_min": 49.36164553330768,
+      "fps_max": 49.50338131869057,
+      "journal_MiB_max": 0.0,
+      "allocated_GiB_min": 11.535580158233643,
+      "allocated_GiB_max": 11.598330020904541
+    },
+    {
+      "batch": 81,
+      "arm": "live_eager",
+      "technical_runs": 12,
+      "episodes": 4,
+      "fps_geomean": 50.14434573090638,
+      "fps_min": 50.0355903812745,
+      "fps_max": 50.37415642192111,
+      "journal_MiB_max": 29.06982421875,
+      "allocated_GiB_min": 11.782623291015625,
+      "allocated_GiB_max": 12.002031326293945
+    },
+    {
+      "batch": 81,
+      "arm": "wavefront",
+      "technical_runs": 12,
+      "episodes": 4,
+      "fps_geomean": 50.18350973669096,
+      "fps_min": 50.121562011669454,
+      "fps_max": 50.37883456190238,
+      "journal_MiB_max": 0.0,
+      "allocated_GiB_min": 11.753418445587158,
+      "allocated_GiB_max": 11.972418308258057
+    },
+    {
+      "batch": 81,
+      "arm": "borrowed_eager",
+      "technical_runs": 12,
+      "episodes": 4,
+      "fps_geomean": 49.91062203819163,
+      "fps_min": 49.847012511598614,
+      "fps_max": 50.049845211590075,
+      "journal_MiB_max": 242.64404296875,
+      "allocated_GiB_min": 11.991191864013672,
+      "allocated_GiB_max": 12.241191864013672
+    },
+    {
+      "batch": 81,
+      "arm": "ordinary",
+      "technical_runs": 12,
+      "episodes": 4,
+      "fps_geomean": 49.388271711970035,
+      "fps_min": 49.3338001707178,
+      "fps_max": 49.458434877854174,
+      "journal_MiB_max": 0.0,
+      "allocated_GiB_min": 11.598080158233643,
+      "allocated_GiB_max": 11.785580158233643
+    }
+  ],
+  "service_contrasts": [
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "native",
+      "paired_runs": 6,
+      "episodes": 2,
+      "geometric_mean_fps_change_percent": 1.5481059259998986,
+      "min_pair_change_percent": 1.463083429486689,
+      "max_pair_change_percent": 1.7508838092886947,
+      "min_episode_median_change_percent": 1.5076679759517209,
+      "max_episode_median_change_percent": 1.5121806446176
+    },
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "ordinary",
+      "paired_runs": 6,
+      "episodes": 2,
+      "geometric_mean_fps_change_percent": 1.422210158705428,
+      "min_pair_change_percent": 1.2336022124935564,
+      "max_pair_change_percent": 1.519756889895163,
+      "min_episode_median_change_percent": 1.4755151103383657,
+      "max_episode_median_change_percent": 1.4807888098432587
+    },
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "wavefront",
+      "paired_runs": 6,
+      "episodes": 2,
+      "geometric_mean_fps_change_percent": -0.10827238619605106,
+      "min_pair_change_percent": -0.23440530921357006,
+      "max_pair_change_percent": -0.02264137253925602,
+      "min_episode_median_change_percent": -0.1289937638244143,
+      "max_episode_median_change_percent": -0.058126911653655355
+    },
+    {
+      "batch": 78,
+      "candidate": "ordinary",
+      "baseline": "native",
+      "paired_runs": 6,
+      "episodes": 2,
+      "geometric_mean_fps_change_percent": 0.12413037252636538,
+      "min_pair_change_percent": -0.03379822771415464,
+      "max_pair_change_percent": 0.5109781589213158,
+      "min_episode_median_change_percent": -0.011907942171851538,
+      "max_episode_median_change_percent": 0.030933770955554607
+    },
+    {
+      "batch": 78,
+      "candidate": "wavefront",
+      "baseline": "native",
+      "paired_runs": 6,
+      "episodes": 2,
+      "geometric_mean_fps_change_percent": 1.658173656380968,
+      "min_pair_change_percent": 1.5700897806302017,
+      "max_pair_change_percent": 1.7739268232085603,
+      "min_episode_median_change_percent": 1.6257035737532455,
+      "max_episode_median_change_percent": 1.7461663918955983
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "borrowed_eager",
+      "paired_runs": 12,
+      "episodes": 4,
+      "geometric_mean_fps_change_percent": 0.46828447166196163,
+      "min_pair_change_percent": 0.3314154845730055,
+      "max_pair_change_percent": 0.6479764501967633,
+      "min_episode_median_change_percent": 0.35353213076576573,
+      "max_episode_median_change_percent": 0.5658912083424505
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "ordinary",
+      "paired_runs": 12,
+      "episodes": 4,
+      "geometric_mean_fps_change_percent": 1.5308776612912078,
+      "min_pair_change_percent": 1.3799679164140155,
+      "max_pair_change_percent": 1.8597690927986799,
+      "min_episode_median_change_percent": 1.4344757292193755,
+      "max_episode_median_change_percent": 1.5669589677207885
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "wavefront",
+      "paired_runs": 12,
+      "episodes": 4,
+      "geometric_mean_fps_change_percent": -0.07804158375942505,
+      "min_pair_change_percent": -0.17152623929584943,
+      "max_pair_change_percent": -0.009285923388169248,
+      "min_episode_median_change_percent": -0.09519222003465666,
+      "max_episode_median_change_percent": -0.024362387226095628
+    },
+    {
+      "batch": 81,
+      "candidate": "wavefront",
+      "baseline": "ordinary",
+      "paired_runs": 12,
+      "episodes": 4,
+      "geometric_mean_fps_change_percent": 1.6101758517866882,
+      "min_pair_change_percent": 1.4729526383824743,
+      "max_pair_change_percent": 1.869228591321792,
+      "min_episode_median_change_percent": 1.5361915550230254,
+      "max_episode_median_change_percent": 1.6837626399444083
+    }
+  ],
+  "browser": [
+    {
+      "visit": 0,
+      "arm": "live_eager",
+      "host_fps": 48.38888366888317,
+      "received_fps": 48.37419466433876,
+      "software_callback_rate": 27.573333333333334,
+      "callback_gap_p95_ms": 52.0,
+      "callback_gap_max_ms": 149.19999980926514,
+      "native_progress_ratio": 0.8075191774672511,
+      "journal_MiB": 29.06982421875,
+      "allocated_GiB": 11.72977352142334,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 907,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 0,
+      "arm": "ordinary",
+      "host_fps": 47.886703809005475,
+      "received_fps": 47.89571060386096,
+      "software_callback_rate": 28.786666666666665,
+      "callback_gap_p95_ms": 50.60000014305115,
+      "callback_gap_max_ms": 59.0,
+      "native_progress_ratio": 0.7982139213299014,
+      "journal_MiB": 0.0,
+      "allocated_GiB": 11.477037906646729,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 0,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 0,
+      "arm": "borrowed_eager",
+      "host_fps": 47.76318468596505,
+      "received_fps": 47.786754311692924,
+      "software_callback_rate": 27.96,
+      "callback_gap_p95_ms": 66.5,
+      "callback_gap_max_ms": 200.60000014305115,
+      "native_progress_ratio": 0.7975364638918535,
+      "journal_MiB": 242.64404296875,
+      "allocated_GiB": 11.938342094421387,
+      "KV_checkpoint_payload_bytes": 243656294400,
+      "RGB_ready_with_clean_pending": 895,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 0,
+      "arm": "wavefront",
+      "host_fps": 48.54877660949555,
+      "received_fps": 48.54257408074353,
+      "software_callback_rate": 29.8,
+      "callback_gap_p95_ms": 50.299999952316284,
+      "callback_gap_max_ms": 60.5,
+      "native_progress_ratio": 0.8099905352922294,
+      "journal_MiB": 0.0,
+      "allocated_GiB": 11.700160503387451,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 0,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 1,
+      "arm": "wavefront",
+      "host_fps": 48.54131315202948,
+      "received_fps": 48.541590088371784,
+      "software_callback_rate": 29.64,
+      "callback_gap_p95_ms": 50.5,
+      "callback_gap_max_ms": 55.299999952316284,
+      "native_progress_ratio": 0.8094394114930491,
+      "journal_MiB": 0.0,
+      "allocated_GiB": 11.700160503387451,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 0,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 1,
+      "arm": "ordinary",
+      "host_fps": 47.80093372929947,
+      "received_fps": 47.783719211251835,
+      "software_callback_rate": 26.173333333333332,
+      "callback_gap_p95_ms": 82.70000004768372,
+      "callback_gap_max_ms": 100.70000004768372,
+      "native_progress_ratio": 0.7973534273516254,
+      "journal_MiB": 0.0,
+      "allocated_GiB": 11.477037906646729,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 0,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 1,
+      "arm": "live_eager",
+      "host_fps": 48.36385808389845,
+      "received_fps": 48.38014359986522,
+      "software_callback_rate": 29.106666666666666,
+      "callback_gap_p95_ms": 50.8949998617172,
+      "callback_gap_max_ms": 149.20000004768372,
+      "native_progress_ratio": 0.8066724638614088,
+      "journal_MiB": 29.06982421875,
+      "allocated_GiB": 11.72977352142334,
+      "KV_checkpoint_payload_bytes": 0,
+      "RGB_ready_with_clean_pending": 906,
+      "slot_wait_count": 0
+    },
+    {
+      "visit": 1,
+      "arm": "borrowed_eager",
+      "host_fps": 47.90031867172066,
+      "received_fps": 47.89046812118716,
+      "software_callback_rate": 28.0,
+      "callback_gap_p95_ms": 67.11000013351439,
+      "callback_gap_max_ms": 183.59999990463257,
+      "native_progress_ratio": 0.7995097999965177,
+      "journal_MiB": 242.64404296875,
+      "allocated_GiB": 11.938342094421387,
+      "KV_checkpoint_payload_bytes": 243432345600,
+      "RGB_ready_with_clean_pending": 898,
+      "slot_wait_count": 0
+    }
+  ],
+  "browser_descriptive_contrasts": [
+    {
+      "visit": 0,
+      "arm": "wavefront",
+      "host_fps_change_percent": 1.3825816935129298,
+      "rtc_received_fps_change_percent": 1.3505666138512673,
+      "callback_rate_change_percent": 3.5201482167670273,
+      "callback_p95_gap_change_percent": -0.5928857507642937
+    },
+    {
+      "visit": 0,
+      "arm": "borrowed_eager",
+      "host_fps_change_percent": -0.25794033252544146,
+      "rtc_received_fps_change_percent": -0.2274865343771637,
+      "callback_rate_change_percent": -2.8716998610467726,
+      "callback_p95_gap_change_percent": 31.422924529640305
+    },
+    {
+      "visit": 0,
+      "arm": "live_eager",
+      "host_fps_change_percent": 1.0486832877047103,
+      "rtc_received_fps_change_percent": 0.9990123425357877,
+      "callback_rate_change_percent": -4.214914312181561,
+      "callback_p95_gap_change_percent": 2.7667981284405396
+    },
+    {
+      "visit": 1,
+      "arm": "wavefront",
+      "host_fps_change_percent": 1.548880670245567,
+      "rtc_received_fps_change_percent": 1.5860441372706813,
+      "callback_rate_change_percent": 13.245033112582782,
+      "callback_p95_gap_change_percent": -38.935912973540056
+    },
+    {
+      "visit": 1,
+      "arm": "borrowed_eager",
+      "host_fps_change_percent": 0.20791422816970329,
+      "rtc_received_fps_change_percent": 0.2234001699687571,
+      "callback_rate_change_percent": 6.979113601630171,
+      "callback_p95_gap_change_percent": -18.85126953467997
+    },
+    {
+      "visit": 1,
+      "arm": "live_eager",
+      "host_fps_change_percent": 1.1776430096258395,
+      "rtc_received_fps_change_percent": 1.2481748981836072,
+      "callback_rate_change_percent": 11.207335710646959,
+      "callback_p95_gap_change_percent": -38.4582831531175
+    }
+  ],
+  "browser_protected_contrasts": [
+    {
+      "visit": 0,
+      "baseline": "borrowed_eager",
+      "candidate": "live_eager",
+      "host_fps_change_percent": 1.3100026454098135,
+      "callback_p95_gap_change_percent": -21.80451127819549
+    },
+    {
+      "visit": 0,
+      "baseline": "wavefront",
+      "candidate": "live_eager",
+      "host_fps_change_percent": -0.3293449429189299,
+      "callback_p95_gap_change_percent": 3.3797217679826907
+    },
+    {
+      "visit": 1,
+      "baseline": "borrowed_eager",
+      "candidate": "live_eager",
+      "host_fps_change_percent": 0.9677167606224168,
+      "callback_p95_gap_change_percent": -24.161824228189055
+    },
+    {
+      "visit": 1,
+      "baseline": "wavefront",
+      "candidate": "live_eager",
+      "host_fps_change_percent": -0.3655753349219193,
+      "callback_p95_gap_change_percent": 0.7821779439944665
+    }
+  ],
+  "geometry": {
+    "K_or_V_block_bytes": 74649600,
+    "codec_bytes": 30481920,
+    "old_same_release_bytes": 254430720,
+    "current_bytes": 30481920,
+    "journal_saved_percent": 88.0195599022005,
+    "normal57_KV_copy_saved_bytes": 12765081600
+  },
+  "attribution81": {
+    "mean_elapsed_ns": {
+      "ordinary": 4616482299.583333,
+      "wavefront": 4543329621.083333,
+      "borrowed_eager": 4568169178.666667,
+      "live_eager": 4546880122.416667
+    },
+    "old_net_protection_tax_percent": 0.5467258520725826,
+    "current_net_protection_tax_percent": 0.07814756201833806,
+    "net_protection_tax_removed_percent": 85.70626179060383,
+    "old_tax_ms_per_4frame_block": 0.4357817119883152,
+    "current_tax_ms_per_4frame_block": 0.062289497076034546,
+    "net_saved_ms_per_4frame_block": 0.3734922149122807,
+    "scope": "Post-hoc algebra of already frozen81 full-run integer times; arithmetic mean differences vs pure wavefront. This is net protection cost, not direct DMA timing or total FPS improvement."
+  },
+  "transfer81": {
+    "retained": 56,
+    "timed": 48,
+    "recoveries": 4,
+    "exact_output_chunks": 5044,
+    "callbacks": 5432,
+    "slots_waited": 0
+  },
+  "browser82": {
+    "trials": 8,
+    "current_native60_capacity_pass": false,
+    "current_fps_range": [
+      48.36385808389845,
+      48.38888366888317
+    ],
+    "current_RGB_ready_with_clean_pending": 1813,
+    "current_slot_waits": 0
+  },
+  "raw_records_hashed": 516,
+  "new_human_labels": 0,
+  "media_or_models_included": false,
+  "scope": "78 and81 reported separately; no cross-batch performance addition or Q label transfer.82 native trajectories unpaired; two visits are descriptive. Software callback is not physical display or correct visual action. Exact executor proof does not itself establish absolute quality."
+}

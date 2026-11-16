@@ -1,3 +1,5 @@
+最新80–83已完成：最终77四轨迹强普通净+1.531%、同保护+0.468%、日志−88.02%；真实浏览器8次与材料均已核验。当前无实验排队。最新完整结论见 `evidence/TideKV_Final_Reflection_83.txt`，文件与恢复入口以 `CURRENT_STATE.json` 为准。以下保留历史结果入口。
+
 最新81：四轨迹确认强普通净+1.531%、同释放保护+0.468%、日志−88.02%，恢复全部精确；82真实浏览器桥接正在运行。见 `evidence/TideKV_Transfer_81_conclusion.txt`。
 
 当前执行入口（80/81）：统一方法见 `evidence/TideKV_Method_80.txt`，81已冻结待启动；运行状态以 `CURRENT_STATE.json` 和5080实际进程为准，勿从历史running条目重复启动。

@@ -1,0 +1,1247 @@
+{
+  "status": "audited_complete",
+  "protocol_sha256": "d109c4f1a291a09a4aeb618fb69bf62c8215e46435b585fd4ee95954b1baa933",
+  "runs": [
+    {
+      "id": "v0_live_eager",
+      "visit": 0,
+      "arm": "live_eager",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2069870667376136.0,
+        "offset_upper_ns": 2069870667590860.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.214724,
+        "sample_half_RTT_ms_min": 0.0828735,
+        "sample_half_RTT_ms_max": 4.1320245,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2068,
+      "callback_rate": 27.573333333333334,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.8075191774672511,
+      "callback_gap_p50_ms": 33.5,
+      "callback_gap_p95_ms": 52.0,
+      "callback_gap_max_ms": 149.19999980926514,
+      "callback_gaps_over100ms": 4,
+      "host_chunk_rate_fps": 48.38888366888317,
+      "host_gap_p95_ms": 83.185025,
+      "host_gap_max_ms": 207.221447,
+      "publication_while_clean_pending": 907,
+      "post_rgb_callback_overhead_median_ms": 1.652649,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3586,
+        "droppedVideoFrames": 477,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 42.00999375725273,
+      "rtc_counters": [
+        {
+          "id": "IT01V2957267951",
+          "interval_s": 74.00639999985695,
+          "delta": {
+            "framesReceived": 3580,
+            "framesDecoded": 3586,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 48.37419466433876,
+          "decoded_fps": 48.4552687336086
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 344.7999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 307.90000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 294.60000014305115,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 296.0,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 296.2999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 244.09999990463257,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "ac34add75170456db404a49c0b812119",
+        "arm": "live_eager",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1132,
+        "final_index": 1132,
+        "final_frame": 4525,
+        "initialized": true,
+        "peak_journal_bytes": 30481920,
+        "peak_live_slots": 2,
+        "peak_allocated": 12594748416,
+        "peak_reserved": 13690208256,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2069874899403041,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2069875021296952,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1100,
+        "checkpoint_payload_bytes": 33530112000,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "4360fe38acdcabdc8328212334a2c8b4fc7b06728146dd1086513f0c36df8953",
+      "attempts_sha256": "f7f1f41ebdcff6cce99e83acbaaa88aa167d2b04dafea9ac8aeb92a2319af0b0",
+      "session_sha256": "843900cf727f0d113a5a1b345677b725de66e3806e7f3fa1ddb987b5d67b6f0e"
+    },
+    {
+      "id": "v0_ordinary",
+      "visit": 0,
+      "arm": "ordinary",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070009967124688.0,
+        "offset_upper_ns": 2070009967270268.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.14558,
+        "sample_half_RTT_ms_min": 0.061092,
+        "sample_half_RTT_ms_max": 3.5911155,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2159,
+      "callback_rate": 28.786666666666665,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.7982139213299014,
+      "callback_gap_p50_ms": 33.40000009536743,
+      "callback_gap_p95_ms": 50.60000014305115,
+      "callback_gap_max_ms": 59.0,
+      "callback_gaps_over100ms": 0,
+      "host_chunk_rate_fps": 47.886703809005475,
+      "host_gap_p95_ms": 83.9463806,
+      "host_gap_max_ms": 84.255035,
+      "publication_while_clean_pending": 0,
+      "post_rgb_callback_overhead_median_ms": 1.159116,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3544,
+        "droppedVideoFrames": 92,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 46.65243127821175,
+      "rtc_counters": [
+        {
+          "id": "IT01V40036256",
+          "interval_s": 73.99410000014305,
+          "delta": {
+            "framesReceived": 3544,
+            "framesDecoded": 3544,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 47.89571060386096,
+          "decoded_fps": 47.89571060386096
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 242.5,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 291.40000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 291.39999985694885,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 308.90000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 293.2000000476837,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 307.59999990463257,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "6f059e0f7d6b47b1adec44b54414ee5b",
+        "arm": "ordinary",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1123,
+        "final_index": 1123,
+        "final_frame": 4489,
+        "initialized": true,
+        "peak_journal_bytes": 0,
+        "peak_live_slots": 0,
+        "peak_allocated": 12323375616,
+        "peak_reserved": 13159628800,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070014200230661,
+            "captures": [
+              24,
+              48
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1091,
+        "checkpoint_payload_bytes": 0,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "8995dc77e314a74f89eda1f182b5a265d66bf00b3669973025f582ec33c7cb64",
+      "attempts_sha256": "eb394628cd0b397344181a15a459c404b694c2e72e7e3f9f6b3ba6d6f5da6124",
+      "session_sha256": "ffe492883229c4f33bf75f39cabe8748cc72a8face47cbba4d0b4ac49f26b3b9"
+    },
+    {
+      "id": "v0_borrowed_eager",
+      "visit": 0,
+      "arm": "borrowed_eager",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070149282307868.2,
+        "offset_upper_ns": 2070149282488425.2,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.180557,
+        "sample_half_RTT_ms_min": 0.06528,
+        "sample_half_RTT_ms_max": 5.8821955,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2097,
+      "callback_rate": 27.96,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.7975364638918535,
+      "callback_gap_p50_ms": 33.40000009536743,
+      "callback_gap_p95_ms": 66.5,
+      "callback_gap_max_ms": 200.60000014305115,
+      "callback_gaps_over100ms": 9,
+      "host_chunk_rate_fps": 47.76318468596505,
+      "host_gap_p95_ms": 83.6075171,
+      "host_gap_max_ms": 252.857792,
+      "publication_while_clean_pending": 895,
+      "post_rgb_callback_overhead_median_ms": 1.738914,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3538,
+        "droppedVideoFrames": 436,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 41.921524851625875,
+      "rtc_counters": [
+        {
+          "id": "IT01V3237934104",
+          "interval_s": 73.99540000009537,
+          "delta": {
+            "framesReceived": 3536,
+            "framesDecoded": 3538,
+            "framesDropped": 1,
+            "freezeCount": 2,
+            "totalFreezesDuration": 0.364,
+            "packetsLost": 0
+          },
+          "received_fps": 47.786754311692924,
+          "decoded_fps": 47.813783018882795
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 358.5,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 311.09999990463257,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 346.40000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 243.39999985694885,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 293.09999990463257,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 312.89999985694885,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "aba99e2b2c42484abbbfa34bf8fc9b16",
+        "arm": "borrowed_eager",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1120,
+        "final_index": 1120,
+        "final_frame": 4477,
+        "initialized": true,
+        "peak_journal_bytes": 254430720,
+        "peak_live_slots": 2,
+        "peak_allocated": 12818697216,
+        "peak_reserved": 13929283584,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070153510129123,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2070153638115752,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1088,
+        "checkpoint_payload_bytes": 276820623360,
+        "checkpoint_KV_payload_bytes": 243656294400
+      },
+      "raw_sha256": "a84a9e900d44c2d502dbf73484b6c0cbf46b4e4082897af15bcca8b2945d172e",
+      "attempts_sha256": "2b65f432315c1221a7013277322483383989adc71155c12af5cf954b5f71216a",
+      "session_sha256": "8e2b8ee653a20fb5627dafe31b7b2bf91ead3ecdcd54571d08bb42dc4c833eaf"
+    },
+    {
+      "id": "v0_wavefront",
+      "visit": 0,
+      "arm": "wavefront",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070288558988548.0,
+        "offset_upper_ns": 2070288559207921.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.219373,
+        "sample_half_RTT_ms_min": 0.065921,
+        "sample_half_RTT_ms_max": 3.615677,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2235,
+      "callback_rate": 29.8,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.8099905352922294,
+      "callback_gap_p50_ms": 33.39999985694885,
+      "callback_gap_p95_ms": 50.299999952316284,
+      "callback_gap_max_ms": 60.5,
+      "callback_gaps_over100ms": 0,
+      "host_chunk_rate_fps": 48.54877660949555,
+      "host_gap_p95_ms": 82.8416208,
+      "host_gap_max_ms": 83.453893,
+      "publication_while_clean_pending": 0,
+      "post_rgb_callback_overhead_median_ms": 1.3470455000000001,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3596,
+        "droppedVideoFrames": 138,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 46.73175056221659,
+      "rtc_counters": [
+        {
+          "id": "IT01V2250033688",
+          "interval_s": 73.99690000009537,
+          "delta": {
+            "framesReceived": 3592,
+            "framesDecoded": 3596,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 48.54257408074353,
+          "decoded_fps": 48.59663039931897
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 294.59999990463257,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 345.7999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 312.2000000476837,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 322.5,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 285.89999985694885,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 261.90000009536743,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "d2e96bca3bf447bb93d641ea5bee9183",
+        "arm": "wavefront",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1135,
+        "final_index": 1135,
+        "final_frame": 4537,
+        "initialized": true,
+        "peak_journal_bytes": 0,
+        "peak_live_slots": 0,
+        "peak_allocated": 12562951680,
+        "peak_reserved": 13686013952,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070292792103588,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2070292913300137,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1103,
+        "checkpoint_payload_bytes": 0,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "9c4a309a209f3ef1a4a4304edf184f85d9177541847fa7d58515c732203e78eb",
+      "attempts_sha256": "7a42676a0242afb0b79626a9c57664cd80ae28a23a35279c6d44152c29f72e98",
+      "session_sha256": "acd90f55a32a0f1e6753f62a95115fe0100f9bc237cb8effec74ab8b92b0a2fc"
+    },
+    {
+      "id": "v1_wavefront",
+      "visit": 1,
+      "arm": "wavefront",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070427845968196.0,
+        "offset_upper_ns": 2070427846205704.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.237508,
+        "sample_half_RTT_ms_min": 0.0731345,
+        "sample_half_RTT_ms_max": 1.4360555,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2223,
+      "callback_rate": 29.64,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.8094394114930491,
+      "callback_gap_p50_ms": 33.39999985694885,
+      "callback_gap_p95_ms": 50.5,
+      "callback_gap_max_ms": 55.299999952316284,
+      "callback_gaps_over100ms": 0,
+      "host_chunk_rate_fps": 48.54131315202948,
+      "host_gap_p95_ms": 82.820244,
+      "host_gap_max_ms": 83.122069,
+      "publication_while_clean_pending": 0,
+      "post_rgb_callback_overhead_median_ms": 1.2485265,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3594,
+        "droppedVideoFrames": 147,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 46.58240301407955,
+      "rtc_counters": [
+        {
+          "id": "IT01V1894720449",
+          "interval_s": 73.99840000009537,
+          "delta": {
+            "framesReceived": 3592,
+            "framesDecoded": 3594,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 48.541590088371784,
+          "decoded_fps": 48.56861769977956
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 228.90000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 328.0,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 323.2999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 311.7000000476837,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 290.5,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 259.39999985694885,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "732facf1f39d44dbb5f78ae6558b9d0f",
+        "arm": "wavefront",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1135,
+        "final_index": 1135,
+        "final_frame": 4537,
+        "initialized": true,
+        "peak_journal_bytes": 0,
+        "peak_live_slots": 0,
+        "peak_allocated": 12562951680,
+        "peak_reserved": 13686013952,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070432060292748,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2070432178503117,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1103,
+        "checkpoint_payload_bytes": 0,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "8d63252e4c83c726f67d791de70657afb8ea5b49be4d2bf2b62a7874aec3c6cf",
+      "attempts_sha256": "d897ba3b06e472b1ca18cea0599351753e30f6ae426399bd7433081de9b649e3",
+      "session_sha256": "d54e3429594a3e005b7e6ee7aa296c10b6020345f576ed8b454b7c122821cb34"
+    },
+    {
+      "id": "v1_ordinary",
+      "visit": 1,
+      "arm": "ordinary",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070567145350028.0,
+        "offset_upper_ns": 2070567145620218.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.27019,
+        "sample_half_RTT_ms_min": 0.080659,
+        "sample_half_RTT_ms_max": 5.582918,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 1963,
+      "callback_rate": 26.173333333333332,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.7973534273516254,
+      "callback_gap_p50_ms": 33.5,
+      "callback_gap_p95_ms": 82.70000004768372,
+      "callback_gap_max_ms": 100.70000004768372,
+      "callback_gaps_over100ms": 3,
+      "host_chunk_rate_fps": 47.80093372929947,
+      "host_gap_p95_ms": 84.3983891,
+      "host_gap_max_ms": 84.82224,
+      "publication_while_clean_pending": 0,
+      "post_rgb_callback_overhead_median_ms": 1.157047,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3537,
+        "droppedVideoFrames": 470,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 41.445945945945944,
+      "rtc_counters": [
+        {
+          "id": "IT01V2962966374",
+          "interval_s": 74.00009999990463,
+          "delta": {
+            "framesReceived": 3536,
+            "framesDecoded": 3537,
+            "framesDropped": 1,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 47.783719211251835,
+          "decoded_fps": 47.797232706503884
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 290.69999980926514,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 294.19999980926514,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 278.2999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 295.90000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 307.5,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 256.10000014305115,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "99458f45f7054e2e9cbfe0cef7e8c19a",
+        "arm": "ordinary",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1121,
+        "final_index": 1121,
+        "final_frame": 4481,
+        "initialized": true,
+        "peak_journal_bytes": 0,
+        "peak_live_slots": 0,
+        "peak_allocated": 12323375616,
+        "peak_reserved": 13159628800,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070571304114732,
+            "captures": [
+              24,
+              48
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1089,
+        "checkpoint_payload_bytes": 0,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "df433413dfdfe082c81a1587acecdf279d5b1c68c090ac8b616ea5c50ff72623",
+      "attempts_sha256": "510f49991741d49475bb9bfc825c67420c303d3efca38e4ddb40643b194b4a8b",
+      "session_sha256": "e5760424b58ac35f29cbab8c9d0ff15cd6a144ab855d79f3f069e9360e4791f1"
+    },
+    {
+      "id": "v1_live_eager",
+      "visit": 1,
+      "arm": "live_eager",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070706440773968.0,
+        "offset_upper_ns": 2070706440999862.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.225894,
+        "sample_half_RTT_ms_min": 0.0693625,
+        "sample_half_RTT_ms_max": 5.315457,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2183,
+      "callback_rate": 29.106666666666666,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.8066724638614088,
+      "callback_gap_p50_ms": 33.40000009536743,
+      "callback_gap_p95_ms": 50.8949998617172,
+      "callback_gap_max_ms": 149.20000004768372,
+      "callback_gaps_over100ms": 4,
+      "host_chunk_rate_fps": 48.36385808389845,
+      "host_gap_p95_ms": 83.00334959999999,
+      "host_gap_max_ms": 205.771805,
+      "publication_while_clean_pending": 906,
+      "post_rgb_callback_overhead_median_ms": 1.503259,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3581,
+        "droppedVideoFrames": 240,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 45.150235008198855,
+      "rtc_counters": [
+        {
+          "id": "IT01V3334256058",
+          "interval_s": 73.99729999995232,
+          "delta": {
+            "framesReceived": 3580,
+            "framesDecoded": 3581,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 48.38014359986522,
+          "decoded_fps": 48.39365760645737
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 362.0,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 311.2999999523163,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 261.60000014305115,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 295.0,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 294.80000019073486,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 261.39999985694885,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "d0daec5cc876476a97367c5409f87738",
+        "arm": "live_eager",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1133,
+        "final_index": 1133,
+        "final_frame": 4529,
+        "initialized": true,
+        "peak_journal_bytes": 30481920,
+        "peak_live_slots": 2,
+        "peak_allocated": 12594748416,
+        "peak_reserved": 13690208256,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070710668263876,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2070710791021809,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1101,
+        "checkpoint_payload_bytes": 33560593920,
+        "checkpoint_KV_payload_bytes": 0
+      },
+      "raw_sha256": "2a064a02e147cc96017f7c3f3ff2f308f1a91292bb7649a4f305b1660a41d10d",
+      "attempts_sha256": "9f62a680da3a1f2ab01b1a069a3d64cffb7a9d61baf58ead4f7f0f45d80011b2",
+      "session_sha256": "b13a1f28a247c8e863ae01a0398a7510d18ae50cad04c5ca8182f654f134814e"
+    },
+    {
+      "id": "v1_borrowed_eager",
+      "visit": 1,
+      "arm": "borrowed_eager",
+      "clock": {
+        "samples": 60,
+        "offset_lower_ns": 2070845726482786.8,
+        "offset_upper_ns": 2070845726707470.0,
+        "common_offset_intersection_valid": true,
+        "width_ms": 0.22468325,
+        "sample_half_RTT_ms_min": 0.0603555,
+        "sample_half_RTT_ms_max": 1.667768,
+        "browser_rounding_allowance_ms": 0.1
+      },
+      "callback_count": 2100,
+      "callback_rate": 28.0,
+      "unmatched_callback_metadata": 0,
+      "native_simulation_progress_per_wall_second": 0.7995097999965177,
+      "callback_gap_p50_ms": 33.39999985694885,
+      "callback_gap_p95_ms": 67.11000013351439,
+      "callback_gap_max_ms": 183.59999990463257,
+      "callback_gaps_over100ms": 5,
+      "host_chunk_rate_fps": 47.90031867172066,
+      "host_gap_p95_ms": 83.20325439999999,
+      "host_gap_max_ms": 244.728921,
+      "publication_while_clean_pending": 898,
+      "post_rgb_callback_overhead_median_ms": 1.482935,
+      "slot_wait_count": 0,
+      "quality_counter_delta": {
+        "totalVideoFrames": 3548,
+        "droppedVideoFrames": 424,
+        "corruptedVideoFrames": 0
+      },
+      "quality_total_minus_dropped_rate": 42.21501822251025,
+      "rtc_counters": [
+        {
+          "id": "IT01V1133724357",
+          "interval_s": 74.00220000004768,
+          "delta": {
+            "framesReceived": 3544,
+            "framesDecoded": 3548,
+            "framesDropped": 0,
+            "freezeCount": 0,
+            "totalFreezesDuration": 0,
+            "packetsLost": 0
+          },
+          "received_fps": 47.89046812118716,
+          "decoded_fps": 47.94452056827654
+        }
+      ],
+      "conditioned_proxies": [
+        {
+          "code": "KeyW",
+          "edge": "keydown",
+          "sequence": 46,
+          "send_to_conditioned_callback_ms": 365.30000019073486,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keydown",
+          "sequence": 125,
+          "send_to_conditioned_callback_ms": 293.0,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyD",
+          "edge": "keyup",
+          "sequence": 145,
+          "send_to_conditioned_callback_ms": 319.2000000476837,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keydown",
+          "sequence": 185,
+          "send_to_conditioned_callback_ms": 245.39999985694885,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyA",
+          "edge": "keyup",
+          "sequence": 205,
+          "send_to_conditioned_callback_ms": 309.40000009536743,
+          "visual_response": "unresolved"
+        },
+        {
+          "code": "KeyW",
+          "edge": "keyup",
+          "sequence": 284,
+          "send_to_conditioned_callback_ms": 290.5,
+          "visual_response": "unresolved"
+        }
+      ],
+      "audit": {
+        "session_id": "791012ccb18d46a49309640c4bcc6a44",
+        "arm": "borrowed_eager",
+        "model_seed": 42,
+        "raw_steps": [
+          1000,
+          500
+        ],
+        "warped_steps": [
+          1000.0,
+          833.3333129882812
+        ],
+        "quality_gate": false,
+        "action_prediction": false,
+        "native_input_fps": 60,
+        "publication": "Same current-push RGB callback; never waits for future inputs.",
+        "protection": "Two retirement slots; publication and clean-writer completion separately tracked.",
+        "failed": false,
+        "pushes": 1119,
+        "final_index": 1119,
+        "final_frame": 4473,
+        "initialized": true,
+        "peak_journal_bytes": 254430720,
+        "peak_live_slots": 2,
+        "peak_allocated": 12818697216,
+        "peak_reserved": 13929283584,
+        "capture_changes": [
+          {
+            "index": 32,
+            "host_ns": 2070849956727937,
+            "captures": [
+              24,
+              3
+            ]
+          },
+          {
+            "index": 33,
+            "host_ns": 2070850081241456,
+            "captures": [
+              24,
+              6
+            ]
+          }
+        ],
+        "rejected": 0,
+        "rows": 1087,
+        "checkpoint_payload_bytes": 276566192640,
+        "checkpoint_KV_payload_bytes": 243432345600
+      },
+      "raw_sha256": "051dbad883e3db9d6a52c065bdb01f3a30b03bb44c256d17f4ffc4285097e339",
+      "attempts_sha256": "117695e3c97f43f2871acc6588f8db057842f0c6964502d284c3658ecb03eeb1",
+      "session_sha256": "7b5928fe92c0ff571445d8ef62e8b1719b853f59cf57d5db6a041e84e2780d9d"
+    }
+  ],
+  "descriptive_contrasts": [
+    {
+      "visit": 0,
+      "arm": "wavefront",
+      "host_fps_change_percent": 1.3825816935129298,
+      "rtc_received_fps_change_percent": 1.3505666138512673,
+      "callback_rate_change_percent": 3.5201482167670273,
+      "callback_p95_gap_change_percent": -0.5928857507642937
+    },
+    {
+      "visit": 0,
+      "arm": "borrowed_eager",
+      "host_fps_change_percent": -0.25794033252544146,
+      "rtc_received_fps_change_percent": -0.2274865343771637,
+      "callback_rate_change_percent": -2.8716998610467726,
+      "callback_p95_gap_change_percent": 31.422924529640305
+    },
+    {
+      "visit": 0,
+      "arm": "live_eager",
+      "host_fps_change_percent": 1.0486832877047103,
+      "rtc_received_fps_change_percent": 0.9990123425357877,
+      "callback_rate_change_percent": -4.214914312181561,
+      "callback_p95_gap_change_percent": 2.7667981284405396
+    },
+    {
+      "visit": 1,
+      "arm": "wavefront",
+      "host_fps_change_percent": 1.548880670245567,
+      "rtc_received_fps_change_percent": 1.5860441372706813,
+      "callback_rate_change_percent": 13.245033112582782,
+      "callback_p95_gap_change_percent": -38.935912973540056
+    },
+    {
+      "visit": 1,
+      "arm": "borrowed_eager",
+      "host_fps_change_percent": 0.20791422816970329,
+      "rtc_received_fps_change_percent": 0.2234001699687571,
+      "callback_rate_change_percent": 6.979113601630171,
+      "callback_p95_gap_change_percent": -18.85126953467997
+    },
+    {
+      "visit": 1,
+      "arm": "live_eager",
+      "host_fps_change_percent": 1.1776430096258395,
+      "rtc_received_fps_change_percent": 1.2481748981836072,
+      "callback_rate_change_percent": 11.207335710646959,
+      "callback_p95_gap_change_percent": -38.4582831531175
+    }
+  ],
+  "protected_and_scheduling_contrasts": [
+    {
+      "visit": 0,
+      "baseline": "borrowed_eager",
+      "candidate": "live_eager",
+      "host_fps_change_percent": 1.3100026454098135,
+      "callback_p95_gap_change_percent": -21.80451127819549
+    },
+    {
+      "visit": 0,
+      "baseline": "wavefront",
+      "candidate": "live_eager",
+      "host_fps_change_percent": -0.3293449429189299,
+      "callback_p95_gap_change_percent": 3.3797217679826907
+    },
+    {
+      "visit": 1,
+      "baseline": "borrowed_eager",
+      "candidate": "live_eager",
+      "host_fps_change_percent": 0.9677167606224168,
+      "callback_p95_gap_change_percent": -24.161824228189055
+    },
+    {
+      "visit": 1,
+      "baseline": "wavefront",
+      "candidate": "live_eager",
+      "host_fps_change_percent": -0.3655753349219193,
+      "callback_p95_gap_change_percent": 0.7821779439944665
+    }
+  ],
+  "scope": "Native60 on-model-host headless browser callback qualification. Two visits, unpaired native trajectories; descriptive rates are not stable efficacy or physical scanout. All frames fully computed; no quality gate. Conditioned metadata is not correct visual action."
+}

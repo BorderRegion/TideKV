@@ -29,7 +29,10 @@ def main():
   'Measurement_Audit83.txt':D/'TideKV_Measurement_Audit_83.txt'}
  for n,p in report_sources.items():shutil.copyfile(p,O/'evidence'/n)
  sources=read(D/'Matrix_Browser_82_protocol.json')['source_sha256']
- for n in ['Matrix_Transfer_81_sources.json','Matrix_Browser_82_protocol.json','build_tidekv_supplement_83.py']:
+ for name,h in read(D/'Matrix_Default_Comparison_78_sources.json').items():
+  assert name not in sources or sources[name]==h,name
+  sources[name]=h
+ for n in ['Matrix_Transfer_81_sources.json','Matrix_Browser_82_protocol.json','Matrix_Default_Comparison_78_sources.json','analyze_matrix_default_78.py','build_tidekv_supplement_83.py']:
   sources[n]=sha(D/n)
  for n,h in sources.items():
   assert sha(D/n)==h,n
@@ -75,6 +78,8 @@ def main():
   assert sha(root/'chunks.jsonl')==manifest['chunks_sha256']
   input_identity.append(dict(episode=ep,path=str(root),manifest_sha256=sha(root/'COMPLETE.json'),chunks_sha256=manifest['chunks_sha256'],array_count=len(manifest['array_sha256'])))
  write(O/'evidence/input_identity.json',input_identity)
+ configs={ep:read(R/'runs/matrix_transfer_81'/ep/'model_config.json') for ep in read(D/'Matrix_Transfer_81_protocol.json')['episodes']}
+ write(O/'evidence/model_configs81.json',configs)
  live=[r for r in browser if r['arm']=='live_eager'];old=[r for r in browser if r['arm']=='borrowed_eager']
  measured81=[r for r in b['rows'] if r['timing_eligible']]
  times81={arm:statistics.mean(r['elapsed_ns'] for r in measured81 if r['arm']==arm) for arm in ('ordinary','wavefront','borrowed_eager','live_eager')}
@@ -119,6 +124,6 @@ def main():
  with zipfile.ZipFile(archive,'x',compression=zipfile.ZIP_DEFLATED) as z:
   for p in sorted(O.rglob('*')):
    if p.is_file():z.write(p,arcname=str(p.relative_to(O.parent)))
- receipt=dict(status='verified',root=str(O),files=len(manifest)+1,payload_bytes=sum(x['bytes'] for x in manifest.values()),archive=str(archive),archive_bytes=archive.stat().st_size,archive_sha256=sha(archive),summary_sha256=sha(O/'summary.json'),raw_records_hashed=len(audit_records),media_or_model_bytes=0)
+ receipt=dict(status='verified',root=str(O),files=len(manifest)+1,payload_bytes=sum(p.stat().st_size for p in O.rglob('*') if p.is_file()),archive=str(archive),archive_bytes=archive.stat().st_size,archive_sha256=sha(archive),summary_sha256=sha(O/'summary.json'),raw_records_hashed=len(audit_records),media_or_model_bytes=0)
  write(D/'TideKV_Supplement_83_receipt.json',receipt);print(json.dumps(receipt))
 if __name__=='__main__':main()
