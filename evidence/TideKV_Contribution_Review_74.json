@@ -1,0 +1,259 @@
+{
+  "schema": "tidekv_contribution_review/v1",
+  "reviewed_utc": "2026-11-16T02:51:32.102520+00:00",
+  "based_on_commit": "699a4630dfbc966ca69c62ebcd052adc794621c6",
+  "status": "completed_source_and_attribution_review",
+  "new_GPU_experiments": 0,
+  "new_quality_labels": 0,
+  "model_or_media_transfers": 0,
+  "reopened_experimental_goal": false,
+  "verified_git_files": [
+    {
+      "path": "sources/waypoint_versioned_pool_03.py",
+      "bytes": 10975,
+      "sha256": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/waypoint_masked_pool_04.py",
+      "bytes": 2124,
+      "sha256": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/waypoint_progressive_pool_20.py",
+      "bytes": 3830,
+      "sha256": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_borrowed_tail_journal_58.py",
+      "bytes": 3236,
+      "sha256": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_wavefront_rob_journal_01.py",
+      "bytes": 6233,
+      "sha256": "ccc6b084578e976e8b519e60c5b004bec65bc7c48c733f0761da9e828281962e",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_wavefront_stream_01.py",
+      "bytes": 5477,
+      "sha256": "76b6852a6139556ce89313c50f699107ba021383f470a6f1812cd0988069bc7d",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_causal_wavefront_01.py",
+      "bytes": 5392,
+      "sha256": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_causal_wavefront_02.py",
+      "bytes": 1476,
+      "sha256": "d585b6325a9a08b5d784613eecffa9c4cff3d6d8d5c1373fde4a2e1f07dd2a0c",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/matrix_immediate_commit_70.py",
+      "bytes": 6771,
+      "sha256": "ad12a0bd13beefa4a6931b4fb7ae0c012fcc85c559a6169315cda25fc5dcebf5",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "sources/rob_pool_publish_v3.py",
+      "bytes": 4505,
+      "sha256": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Progressive_Lifecycle_20_summary.json",
+      "bytes": 2221,
+      "sha256": "66ec08874d5dcbd754ee74e10806e5992362c1201e460f4ca12fbf66ade8f94d",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Progressive_Attribution_20_summary.json",
+      "bytes": 14195,
+      "sha256": "11fb25e49a74930ef643ef168b0afa63c2e15707ffd212dc56cd2041a704a5a1",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Continuation_21_summary.json",
+      "bytes": 12906,
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Cost_22_summary.json",
+      "bytes": 20623,
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Cost_22_interpretation.json",
+      "bytes": 2713,
+      "sha256": "8c85e642c6fe12d45939e2f61b9033342f29ca7b8b306ee808f25e5891bb5793",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Waypoint_Review_21_Verbal_01_summary.json",
+      "bytes": 3373,
+      "sha256": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/TideKV_Dependency_02_summary.json",
+      "bytes": 3324,
+      "sha256": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Matrix_Borrowed_Tail_58_CPU_audit.json",
+      "bytes": 26472,
+      "sha256": "6019c63fb2692c6cd28974e59d57d8187f2e7dc5c12a4d14f2732047c60d7f15",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Matrix_Transfer_67_analysis.json",
+      "bytes": 121509,
+      "sha256": "6f171e9214559e9754eed3e76fd5fad2af2658997c40069479ab72a2aa4f5f2b",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Matrix_Transfer_67_attribution.json",
+      "bytes": 4605,
+      "sha256": "a833ff224834b1d7c12767e1c217270dd8746100613164081ab37d07e2dcfb49",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Matrix_Immediate_70_summary.json",
+      "bytes": 9583,
+      "sha256": "a6bae4d80464e8c171de7719fa68281c88d8ccdbe91109760568ba0a3ed4d337",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "evidence/Research_Reflection_28_conclusion.txt",
+      "bytes": 6815,
+      "sha256": "2ad512cc0303f7e79bf4435e26c52d501a0d1304ea1ed2a98181c3dc2044e566",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "CURRENT_DECISION.txt",
+      "bytes": 4709,
+      "sha256": "aaeeb074ad2a254829c8c717cea0a358210ef93ea7037313ddacb7529361e3a2",
+      "matches_audited_commit": true
+    },
+    {
+      "path": "BEST_EVIDENCE_LEDGER.txt",
+      "bytes": 15053,
+      "sha256": "8628d23aae91627e6ca324f428e993590011791df5d5de03d5c16ec767580941",
+      "matches_audited_commit": true
+    }
+  ],
+  "recalculation": {
+    "integer_duration_rows_checked": 72,
+    "source": "evidence/Matrix_Transfer_67_analysis.json:all_runs",
+    "raw_remote_tensor_reaudit": false,
+    "contrasts": {
+      "borrowed_net_vs_ordinary": {
+        "recalculated_percent": 1.0270417522158266,
+        "matches_existing_aggregate": true,
+        "episode_count": 6
+      },
+      "borrowed_vs_old_journal": {
+        "recalculated_percent": 0.4351842271684077,
+        "matches_existing_aggregate": true,
+        "episode_count": 6
+      },
+      "wavefront_vs_ordinary": {
+        "recalculated_percent": 1.6124648669408506,
+        "matches_existing_aggregate": true,
+        "episode_count": 6
+      },
+      "borrowed_checkpoint_vs_wavefront": {
+        "recalculated_percent": -0.5721419892131285,
+        "matches_existing_aggregate": true,
+        "episode_count": 6
+      }
+    }
+  },
+  "historical_commits_inspected": [
+    "77c826554e81055fd1e4f5c37aaf617e19ef00c4",
+    "e782c56caa728f37c43e3edcf620de9949fc8c43",
+    "9db19a170026bf9c566c3d31ce0d0f031cf6a99d"
+  ],
+  "code_anchors": {
+    "waypoint_single_task": "sources/waypoint_versioned_pool_03.py:149",
+    "waypoint_old_read_view": "sources/waypoint_versioned_pool_03.py:163",
+    "waypoint_progressive": "sources/waypoint_progressive_pool_20.py:35",
+    "borrowed_tail": "sources/matrix_borrowed_tail_journal_58.py:21",
+    "phased_save": "sources/matrix_wavefront_rob_journal_01.py:112",
+    "wavefront": "sources/matrix_wavefront_stream_01.py:73",
+    "immediate_accept_all": "sources/matrix_immediate_commit_70.py:82",
+    "pool_retirement": "sources/rob_pool_publish_v3.py:44"
+  },
+  "corrections_to_broad_framing": [
+    "Waypoint progressive publication changes visible history; precision equality is to the same-visibility reference, not native P4.",
+    "Cost22 tail gain comes from interleaving and already exists with atomic ROB; progressive addition primarily reduces private storage.",
+    "Matrix67 net1.027% includes wavefront benefit; protected vs plain wavefront is negative0.572%, borrowed vs old private journal positive0.435%.",
+    "Stage70 preserves original early RGB callback; correctness/integration qualification is not evidence of an independently new early-publication capability or measured latency advantage.",
+    "One pending Waypoint task and bounded Matrix recovery/retirement are not a general deep out-of-order controller.",
+    "Internal signal selection/Q-gated speculative benefit remains unestablished."
+  ],
+  "contribution_candidates": [
+    "Concrete old-read-view protection and progressive correction lifetime for overlapping generation and maintenance.",
+    "Borrowability and reverse-restoration rules using existing ring history to reduce private rollback snapshots."
+  ],
+  "primary_sources": [
+    {
+      "name": "RealtimeWAM: How Fast Can I Run My World Action Model?",
+      "url": "https://arxiv.org/html/2610.10079v1",
+      "read_scope": "3.1–3.2 and introduction: layerwise release, contention; not all code inspected"
+    },
+    {
+      "name": "RealtimeWAM: One-Step Asynchronous World Action Models",
+      "url": "https://arxiv.org/html/2610.06617v1",
+      "read_scope": "Abstract and prior repository method audit; blockwise CEWP, not every implementation path"
+    },
+    {
+      "name": "SpecStream",
+      "url": "https://arxiv.org/html/2609.33184v1",
+      "read_scope": "3.2 and4.1: committed history/frontier partition and interference"
+    },
+    {
+      "name": "FlashForward",
+      "url": "https://arxiv.org/html/2609.32540v1",
+      "read_scope": "Abstract,3.1–3.2,4.1: stage-matched history, trained clean two-sided anchors and pipeline"
+    },
+    {
+      "name": "ReelCache",
+      "url": "https://arxiv.org/html/2611.09973v1",
+      "read_scope": "5.1–5.3,6.1: completed-history compression, tree sharing and restore"
+    },
+    {
+      "name": "WAM-Cache",
+      "url": "https://arxiv.org/html/2610.11401v1",
+      "read_scope": "Abstract/introduction and previously stored methods audit"
+    },
+    {
+      "name": "PagedAttention",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "read_scope": "Primary abstract: flexible KV sharing; no new full-code audit"
+    },
+    {
+      "name": "ARCache and DiCache",
+      "source_record": "evidence/TideKV_Related_Work_73.json",
+      "read_scope": "Prior turn primary PDF/method review retained; no inferred product identity"
+    }
+  ],
+  "unresolved_lead": {
+    "name": "Transactional KV Caching for Speculative Decoding under Paged KV Memory / TransKV",
+    "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/307056/preprint_pdf/197af17fbcff12ca9844d78e933bd197.pdf",
+    "status": "search_index_primary_text_seen_but_direct_PDF_fetch_failed",
+    "not_used_as_complete_method_review": true
+  },
+  "judgment": "A concrete version-execution contribution candidate with positive scoped evidence; generic caching/ROB/streaming labels do not establish novelty. Two specialized adapters, not a verified general controller. Compare same-function minimal protection and exact dependency scheduling before expanding experiments."
+}

@@ -15,3 +15,5 @@
 - 汇报整个项目、评估paper立足点或选择下一实验前，必须读取BEST_EVIDENCE_LEDGER.txt，并与CURRENT_STATE的最新支线合看。不得用近期FP8失败覆盖review21/31等历史已接受配置，不得把不同基线收益混为一项。
 
 - 项目正式名称为TideKV（朝汐），GitHub私人仓库BorderRegion/TideKV。实验历史文件名与模型名保留；当前结果表见CURRENT_RESULTS.txt和CURRENT_RESULTS.json。
+
+- 贡献和相关工作判断须结合evidence/TideKV_Contribution_Review_74.txt：不要把组合净收益全部归于ROB，把跨度当池深，把原生早发布兼容性当新加速，或把同可见性等价写成对native策略等价。

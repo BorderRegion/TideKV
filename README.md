@@ -10,6 +10,8 @@
 
 恢复全项目判断时，先读 `BEST_EVIDENCE_LEDGER.txt`，保留跨阶段的强证据及其基线、端点和质量来源，再读取最新支线。
 
+最新贡献判断另读 [贡献复核74](evidence/TideKV_Contribution_Review_74.txt)：按实际代码与同功能对照区分执行交错、版本存储、恢复代价和未成立的预测收益。
+
 恢复工作时依次阅读：
 
 1. `CURRENT_STATE.json`：当前阶段、任务状态、下一步及尚未完成的要求。
