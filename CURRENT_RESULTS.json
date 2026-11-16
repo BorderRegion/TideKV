@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-16T05:17:51.678208+00:00",
+  "updated_utc": "2026-11-16T06:45:45.401164+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -372,6 +372,18 @@
       "sources": [
         "TideKV_Default_Comparison_78_summary.json"
       ]
+    },
+    {
+      "id": "matrix_final77_transfer81",
+      "topic": "最终77跨轨迹确认",
+      "model": "Matrix-Game-4",
+      "baseline": "强普通 / 同释放旧保护 / 纯波前",
+      "result": "+1.531% / +0.468% / -0.078%服务FPS；恢复日志-88.02%",
+      "quality": "5044对照输出块/终态精确，4强制恢复；无新绝对Q",
+      "scope": "已有67的四条e11/e12，各3技术重复，非浏览器或全新未见数据",
+      "sources": [
+        "TideKV_Transfer_81_summary.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -399,7 +411,8 @@
     "Matrix_Immediate_70_summary.json": "a6bae4d80464e8c171de7719fa68281c88d8ccdbe91109760568ba0a3ed4d337",
     "Matrix_Browser_71_r1_summary.json": "356615e1e2da8d3e1f9fd7eed9fa7897a78fc43b36a1db039de6c4210e327fd3",
     "Matrix_Browser_71_r1_resources.json": "5f4390352eb88e6fc1b0e466930f8152f89713fda34fcd36a2ab5beaac891624",
-    "TideKV_Reflection_15.txt": "aaeeb074ad2a254829c8c717cea0a358210ef93ea7037313ddacb7529361e3a2"
+    "TideKV_Reflection_15.txt": "aaeeb074ad2a254829c8c717cea0a358210ef93ea7037313ddacb7529361e3a2",
+    "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2"
   },
   "scientific_status": "当前系列完成，NARROW_GO：版本生命周期/恢复/独立轨迹成本贡献成立；71原生60保护路径无净加速且容量不达标；图像正确响应INCONCLUSIVE。",
   "new_experiments": {

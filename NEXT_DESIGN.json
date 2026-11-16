@@ -1,10 +1,10 @@
 {
   "schema": "tidekv_next_design/v25",
-  "status": "transfer81_running_browser82_frozen",
+  "status": "transfer81_complete_browser82_running",
   "updated_utc": "2026-11-16T06:26:12.261426+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": 78,
-  "next_action": "81完成且独立审计通过后执行8次冻结浏览器82；自动等待器单次启动。最后统一报告/反思与材料增补。",
+  "last_performance_batch": 81,
+  "next_action": "完成已冻结82的8次真实交付检查，再生成83论文增补并反思；不追加调参或新标注。",
   "protocol": "sources/Matrix_Transfer_81_protocol.json",
   "expected_rollouts": 56,
   "expected_timed": 48,
@@ -17,10 +17,11 @@
   ],
   "new_human_review_required": false,
   "browser82": {
-    "status": "frozen_waiter_not_launched",
+    "status": "running",
     "protocol": "sources/Matrix_Browser_82_protocol.json",
     "trials": 8,
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_browser_82",
-    "dependency": "/home/ws/work/kv_video_exp/runs/browser82_dependency/status.json"
+    "dependency": "/home/ws/work/kv_video_exp/runs/browser82_dependency/status.json",
+    "pid": 1957137
   }
 }

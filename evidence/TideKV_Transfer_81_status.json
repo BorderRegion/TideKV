@@ -1,0 +1,105 @@
+{
+  "status": "completed",
+  "pid": 1956606,
+  "start_ticks": "206882681",
+  "started_utc": "2026-11-16T06:26:43.016441+00:00",
+  "jobs": [
+    {
+      "id": "ancient-egypt_tidekv67_e11",
+      "status_sha256": "f14bf8cddb9423f642a9c3a53eb67296c9847a66190072b2ef871611f8271480",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_transfer_81.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "ancient-egypt",
+        "--episode-id",
+        "ancient-egypt_tidekv67_e11",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_transfer_81/ancient-egypt_tidekv67_e11"
+      ]
+    },
+    {
+      "id": "racing_tidekv67_e11",
+      "status_sha256": "d2f1ebc05d424908563d9ab4b3d0e26395f56c0298fe6e47871f9be38a0879ef",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_transfer_81.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "racing",
+        "--episode-id",
+        "racing_tidekv67_e11",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_transfer_81/racing_tidekv67_e11"
+      ]
+    },
+    {
+      "id": "ancient-egypt_tidekv67_e12",
+      "status_sha256": "1350295ec6b2506c89696277c01dd161f6c84053362d0a2a7ce97ca47f088c91",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_transfer_81.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "ancient-egypt",
+        "--episode-id",
+        "ancient-egypt_tidekv67_e12",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_transfer_81/ancient-egypt_tidekv67_e12"
+      ]
+    },
+    {
+      "id": "racing_tidekv67_e12",
+      "status_sha256": "acd4f68f14b34d28044c01280ec82782d5131caa523b4dd30bc7b5ca6341a3ea",
+      "command": [
+        "/home/ws/work/kv_video_exp/.venv/bin/python",
+        "-u",
+        "/home/ws/work/kv_video_exp/research/probe_matrix_transfer_81.py",
+        "--resources",
+        "/home/ws/work/kv_video_exp/resources",
+        "--scene",
+        "racing",
+        "--episode-id",
+        "racing_tidekv67_e12",
+        "--preset",
+        "rtx5080-sage",
+        "--steps",
+        "1000,500",
+        "--first-steps",
+        "1000,500",
+        "--out",
+        "/home/ws/work/kv_video_exp/runs/matrix_transfer_81/racing_tidekv67_e12"
+      ]
+    }
+  ],
+  "child_pid": null,
+  "active": null,
+  "child_start_ticks": "206980323",
+  "summary_sha256": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+  "ended_utc": "2026-11-16T06:42:59.510591+00:00"
+}
