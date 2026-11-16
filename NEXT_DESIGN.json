@@ -1,13 +1,14 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "paper88_bilingual_complete_user_review_next",
-  "updated_utc": "2026-11-16T13:28:06.988021+00:00",
+  "status": "review89_complete_no_new_experiments_scheduled",
+  "updated_utc": "2026-11-16T14:05:51.205970+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "用户对照中英文审读；按具体修改意见修订正文。",
+  "next_action": "优先依据89问题表审视具体规则相对最小备份/COW/重执行的增量和适用条件；已有正反例不重做，仅为明确扩大且尚无证据的主张安排新实验。",
   "next_required_work": [
-    "Substantive author revision of the AI-assisted working draft under the OSDI policy."
+    "用已有规则/反例明确相对普通最小备份、COW及幂等重执行的增量。",
+    "区分当前恢复成本主张与尚未建立的在线Q策略扩展。"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -19,12 +20,14 @@
   "new_human_review_required": false,
   "required_remaining_experiments": [],
   "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first.",
-  "related_work_entry": "evidence/TideKV_Overlap_Reassessment_85.json",
+  "related_work_entry": "evidence/TideKV_Related_Work_89.json",
   "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
   "completed_paper": "paper/submission/TideKV.pdf",
   "completed_mechanism": "paper/TideKV_Mechanism_86_zh.txt",
   "completed_artifact": "paper/submission/MANIFEST.json",
   "venue": "OSDI 2027 Research Track",
   "chinese_reading": "paper/chinese88/TideKV_Chinese_88.pdf",
-  "bilingual_delivery": "evidence/TideKV_Chinese_88_delivery.json"
+  "bilingual_delivery": "evidence/TideKV_Chinese_88_delivery.json",
+  "review_questions": "evidence/TideKV_Repository_Review_89.json#questions",
+  "manuscript_work": "Deferred by current user request; existing deliverables preserved."
 }

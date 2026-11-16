@@ -1,0 +1,216 @@
+{
+  "schema": "tidekv_repository_review89/v1",
+  "status": "completed_repository_and_primary_literature_review",
+  "updated_utc": "2026-11-16T14:02:53.881612+00:00",
+  "reviewed_head": "ef06971c77816a71d7ba3831d1c61c9578e34b64",
+  "request": "Review the repository carefully and check genuine prior-paper conflicts without overestimating overlap; no manuscript work this turn.",
+  "repository_inventory": {
+    "status": "passed",
+    "head": "ef06971c77816a71d7ba3831d1c61c9578e34b64",
+    "checked_utc": "2026-11-16T13:48:59.265744+00:00",
+    "tracked_files": 1369,
+    "suffix_counts": {
+      "(none)": 1,
+      ".md": 4,
+      ".txt": 140,
+      ".json": 693,
+      ".html": 7,
+      ".pdf": 14,
+      ".sh": 2,
+      ".tex": 8,
+      ".png": 10,
+      ".svg": 10,
+      ".py": 473,
+      ".csv": 5,
+      ".bib": 1,
+      ".sty": 1
+    },
+    "source_manifest_entries": 1365,
+    "syntax_errors": [],
+    "duplicate_JSON_keys": [],
+    "manifest_mismatches": [],
+    "claim_evidence_hash_mismatches": [],
+    "publication_manifest_mismatches": [],
+    "scope": "Full-tree static parse and hash integrity. Manual semantic review separately records named execution, retention, recovery, driver and analysis files; this is not a proof that every historical program is correct."
+  },
+  "manual_source_review": [
+    {
+      "path": "sources/waypoint_versioned_pool_03.py",
+      "sha256": "35ff754dd4a503d3c9ef973fc3bb99a8606719638a0a3c0a9b7efe3b2d74eeb7",
+      "review_focus": "Fixed old read views, owner checks and correction publication; no general automatic dependence analysis."
+    },
+    {
+      "path": "sources/waypoint_masked_pool_04.py",
+      "sha256": "0e604580f1e2390181d4bfea5594cb42d9d80bc3ce977458a10caf78a5813a86",
+      "review_focus": "Only omit the exact slot excluded by parent upsert mask; non-write global-layer ceil buckets retained."
+    },
+    {
+      "path": "sources/waypoint_progressive_pool_20.py",
+      "sha256": "db25e5c7348f78eecbbe275543f6b44f185c708b056c29a09c6fc76084cb7781",
+      "review_focus": "Ordered group retirement and private-state release preserve already-visible prefix on cancellation."
+    },
+    {
+      "path": "sources/matrix_causal_wavefront_01.py",
+      "sha256": "855a589deb663c144795ddeefa978093420b5a933e30f475eea063fa3d460957",
+      "review_focus": "A-layer writer event before B-layer consumer; separate graph pools; no future user-input prediction."
+    },
+    {
+      "path": "sources/matrix_live_immediate_77.py",
+      "sha256": "1104ff88cd4a806443af690b5fafffd500045fdc56c6cba661355cf6ff6bd060",
+      "review_focus": "Single writing candidate assertion, no submitted successor, eager journal release on accepted commit."
+    },
+    {
+      "path": "sources/matrix_replay_live_journal_76.py",
+      "sha256": "3249f19a7c23a42e365fac275aedf2f1e94d05fdd13fd2f82e2a3fb6c883c7ea",
+      "review_focus": "21-block/19-slot specialized ring, parent protection, borrow-before-restore ordering, replay-dead poisoning."
+    },
+    {
+      "path": "sources/matrix_borrowed_tail_journal_58.py",
+      "sha256": "a36a375f89bb168b9e4ad9e7c01345593042e5f305517c356ee3c36449f82993",
+      "review_focus": "Borrowed canonical tail, bounded advance and required restore ordering."
+    },
+    {
+      "path": "sources/matrix_immediate_commit_70.py",
+      "sha256": "ad12a0bd13beefa4a6931b4fb7ae0c012fcc85c559a6169315cda25fc5dcebf5",
+      "review_focus": "Two retirement slots, callback entry timing, accept-all normal path, forced prepublication retry."
+    },
+    {
+      "path": "sources/matrix_wavefront_rob_journal_01.py",
+      "sha256": "ccc6b084578e976e8b519e60c5b004bec65bc7c48c733f0761da9e828281962e",
+      "review_focus": "Codec/RNG/metadata and per-group checkpoint capture; restoration waits and window invalidation."
+    },
+    {
+      "path": "sources/rob_pool_publish_v3.py",
+      "sha256": "174f827f041e4b5e8d7faabeddee5a6adf2222b6dcaca19c487312ded0437c8f",
+      "review_focus": "Generation/epoch/parent ownership, ordered publication and delayed physical retirement."
+    },
+    {
+      "path": "sources/run_matrix_transfer_81.py",
+      "sha256": "e0624b8221942ec6eb21778c9db473785ebea46b06ff09c6cc92cbcbf122a3bf",
+      "review_focus": "Frozen source/inputs and no concurrent GPU-work entry guard."
+    },
+    {
+      "path": "sources/probe_matrix_transfer_81.py",
+      "sha256": "ad29bb621800a8c25e818b0a4321bbd44265a461922fc76a4d1409598a50ff6e",
+      "review_focus": "Capture excluded from timing, final drain inside timing, post-timing hashes, original callbacks."
+    },
+    {
+      "path": "sources/analyze_matrix_transfer_81.py",
+      "sha256": "55aa16bc2194b12025e049d498570f389c9cd9035802c5dceae32d7b936e6fc6",
+      "review_focus": "All fixed pair reporting, exactness and integer elapsed-time calculations."
+    },
+    {
+      "path": "sources/probe_matrix_replay_76.py",
+      "sha256": "4a74700e3d81e2ccf0de92f0544742e0709d82d429fee4e20f049f72ccb32f6f",
+      "review_focus": "Recorded final-state coverage including codec, RNG, KV, cross caches and derived windows."
+    },
+    {
+      "path": "sources/long_state_stress.py",
+      "sha256": "8a264a8d721948ad3d4ae71229160de3a5fef8e48ef1e8755c0eb2de802084df",
+      "review_focus": "Digest covers complete tensor bytes rather than sampled elements."
+    },
+    {
+      "path": "sources/audit_replay_readset_76.py",
+      "sha256": "528d2ae3c01210c9e25e058ddafcdcdad37231f8d49d9fbaa0ded9fee217b29f",
+      "review_focus": "Actual placement function with 76 positive scenarios and 19 wrong-elision controls."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "priority": "high_for_contribution_scope",
+      "kind": "known_principle_boundary_with_new_citations",
+      "source": "sources/matrix_replay_live_journal_76.py",
+      "detail": "重试前写覆盖、保存live-in、共享副本和事件退休有明确前序原理。ReplaySSM、KVTether和PLDI2012是85清单遗漏的重要近邻；新增引用收窄宽泛创新说法，并不抹去具体规则和已测收益。"
+    },
+    {
+      "id": "F2",
+      "priority": "high_if_Q_policy_claimed",
+      "kind": "conditional_application_gap_not_missing_correctness_test",
+      "source": "sources/matrix_immediate_commit_70.py",
+      "detail": "正常路径accept-all；强制拒绝验证重试，不证明在线Q策略提高有效交付。29/Lingbot取消证据保留且已完成；不得把该问题泛化成所有应用价值空白。"
+    },
+    {
+      "id": "F3",
+      "priority": "medium",
+      "kind": "implementation_scope",
+      "source": "sources/matrix_live_immediate_77.py",
+      "detail": "当前77单未发布候选/双退休槽，76额外活跃父读；21/19布局及Waypoint层分组显式固定。没有通用自动生命周期预测器或任意深ROB证据。"
+    },
+    {
+      "id": "F4",
+      "priority": "medium",
+      "kind": "frozen_protocol_erratum",
+      "source": "sources/Matrix_Transfer_81_protocol.json",
+      "detail": "require遗留19次/scene措辞与同份retry_scope、rejection_points=[57]和orders矛盾。81实际4次，77实际38次。历史协议不改；本审查补充勘误。"
+    },
+    {
+      "id": "F5",
+      "priority": "informational",
+      "kind": "positive_integrity_and_attribution",
+      "source": "evidence/TideKV_Transfer_81_summary.json",
+      "detail": "1365来源哈希、claim86和两个稿件manifest无差异；48计时行重新计算全部比值匹配。没有发现推翻当前固定契约结果的新实现错误；这不等价于证明473个历史脚本全部正确。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "priority": 1,
+      "question": "相对普通最小备份/COW/幂等重执行，具体增加了什么？",
+      "existing_answer": "02/55最小集合、58借用与错序反例、76读集合正反例、77单候选消除和80方法均已存在。普通最小备份可达到02同一集合。",
+      "remaining": "把三个具体规则分别映射到已有原理和额外的模型事实；说明通用原理不足以直接给出哪些行、哪些副本及何时退休。不能用“尚无完全相同系统”代替贡献论证。",
+      "action": "现有代码与证据的逐项推导；无需先重跑GPU。"
+    },
+    {
+      "id": "Q2",
+      "priority": 2,
+      "question": "当前77正常路径全接受，保留恢复能力服务什么真实义务？",
+      "existing_answer": "29有真实取消/全接受人评，Lingbot有实际到达触发取消；77/81强制拒绝验证发布前同位置重试。它们的契约不同。",
+      "remaining": "77恢复能力本身成立；当前证据未给出自然质量拒绝策略的额外有效交付收益。若只主张恢复成本则无需新增选择器；若主张Q门控收益才需相应应用闭环。",
+      "action": "先固定主张范围，引用已有用途；不得将其他后端取消自动当成77在线Q策略证据。"
+    },
+    {
+      "id": "Q3",
+      "priority": 3,
+      "question": "收益到底来自调度还是版本/复制消除？",
+      "existing_answer": "81已有四臂12对比较；独立重算49.388/50.184/49.911/50.144 FPS，保护日志减88.0196%。22有同可见性对照。",
+      "remaining": "解释已测分解和代价，不把纯波前收益全归ROB，不将owned/logical bytes当整卡显存或实测总带宽。",
+      "action": "直接使用冻结对照，不新增同义消融。"
+    },
+    {
+      "id": "Q4",
+      "priority": 4,
+      "question": "这是通用自动管理器，还是两个按模型推导的适配器？",
+      "existing_answer": "实现采用显式布局、mask、组边界及单候选约束；76双候选仍需保留额外行。",
+      "remaining": "列清适用条件与失效边界。自动生命周期预测、任意池深、自动编译/依赖分析均未实现。",
+      "action": "由现有代码导出适配接口和边界；只有扩大主张时才新增配置。"
+    },
+    {
+      "id": "Q5",
+      "priority": 5,
+      "question": "是否实现原始实时与复合Q目标？",
+      "existing_answer": "21/29已有接受批次，22尾间隔改善，82真实交付有小幅FPS收益；原生60仍约48.4FPS，回调P95相对普通方向不一。",
+      "remaining": "现有机制支持降低维护/保护成本，未闭环任意质量门控下的硬实时保证。不能继承不同人评批次Q或把目标当已完成。",
+      "action": "保留已完成正负证据；不为本轮review重开失败质量网格。"
+    }
+  ],
+  "related_work": "evidence/TideKV_Related_Work_89.json",
+  "verdict": "No inspected paper establishes duplication of the complete concrete TideKV preservation rules. General liveness/idempotence/COW/transaction primitives and wavefront scheduling are established; contribution rests on the specific video-state derivation and measured reduction of protection cost, not labels or an automatic prediction claim.",
+  "preserved_results": {
+    "matrix81_vs_ordinary_percent": 1.5308776612912078,
+    "matrix81_vs_same_release_protected_percent": 0.46828447166196163,
+    "matrix81_vs_unprotected_wavefront_percent": -0.07804158375942505,
+    "matrix81_journal_reduction_percent": 88.0195599022005,
+    "waypoint21_same_visibility_owned_reduction_percent": 17.9238,
+    "waypoint22_ordinary_P95_gap_reduction_percent_range": [
+      13.255,
+      13.357
+    ]
+  },
+  "new_GPU_experiments": 0,
+  "new_quality_labels": 0,
+  "model_video_transfer_bytes": 0,
+  "manuscript_changed": false,
+  "next_action": "优先依据89问题表审视具体规则相对最小备份/COW/重执行的增量和适用条件；已有正反例不重做，仅为明确扩大且尚无证据的主张安排新实验。",
+  "related_work_papers": 17
+}

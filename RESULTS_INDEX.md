@@ -172,3 +172,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 论文87：[PDF](paper/submission/TideKV.pdf)、[数据及脚本说明](paper/submission/README.txt)、[图册](paper/submission/figures/TideKV_Figure_Atlas.pdf)；完成摘要evidence/TideKV_Paper_87_summary.json，FTP回执TideKV_Paper_87_delivery.json，反思TideKV_Paper_87_reflection.txt。47文件匿名包通过重建/数值哈希/版面检查；当前稿待作者实质审订，未投稿。
 
 中文阅读88：[全文PDF](paper/chinese88/TideKV_Chinese_88.pdf)、[校核](paper/chinese88/TRANSLATION_AUDIT.json)；evidence/TideKV_Chinese_88_summary.json、delivery.json、reflection.txt。ac6双语ZIP约1.83MB；英文47文件原样保留，无新实验。
+
+复核89：evidence/TideKV_Repository_Review_89.txt/json（发现、契约、五项问题）；TideKV_Related_Work_89.json（17项原文分项比较）；TideKV_Review_89_validation.json（全树完整性、81重算、336远端文件校验、协议勘误）；sources/audit_tidekv_numbers_89.py可无GPU重算。原实验与稿件未改。

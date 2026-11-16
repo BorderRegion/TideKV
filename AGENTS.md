@@ -37,3 +37,5 @@
 - 最新稿件入口87：paper/submission/TideKV.pdf，OSDI2027 Research Track官方USENIX模板，9页/五图/三表；data与scripts可无GPU重建。没有新实验或标签。ac6 FTP包已校验，Git保留小型PDF/SVG/PNG是本次用户明确要求的论文资产，实验视频/权重禁令保持。当前是实质AI起草的working draft；OSDI禁止主要AI生成正文，作者需实质修订，不能把披露误当合规终稿或已投稿。
 
 - 最新阅读交付88：paper/chinese88/TideKV_Chinese_88.pdf是英文87全文中文译本（13页），ac6有独立PDF及双语ZIP。只是翻译/排版，科学证据不变；英文paper/submission整目录哈希保持。后续按用户审读意见修改，不自动重启实验。
+
+- 最新复核入口89：evidence/TideKV_Repository_Review_89.txt、TideKV_Related_Work_89.json。补入ReplaySSM/KVTether/PLDI2012等近邻，承认基础原理与波前先例，未证实具体规则完整重复；不可把多个论文能力拼成一篇。当前77 accept-all与强制恢复不等于在线Q选择器收益，29/Lingbot用途证据仍保留。81协议require遗留19次/scene，实际81为4次、77为38次，89有勘误，冻结协议不得改写。本轮用户要求暂不改文章；无新实验。

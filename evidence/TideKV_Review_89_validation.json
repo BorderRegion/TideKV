@@ -1,0 +1,124 @@
+{
+  "schema": "tidekv_review89_validation/v1",
+  "inventory": {
+    "status": "passed",
+    "head": "ef06971c77816a71d7ba3831d1c61c9578e34b64",
+    "checked_utc": "2026-11-16T13:48:59.265744+00:00",
+    "tracked_files": 1369,
+    "suffix_counts": {
+      "(none)": 1,
+      ".md": 4,
+      ".txt": 140,
+      ".json": 693,
+      ".html": 7,
+      ".pdf": 14,
+      ".sh": 2,
+      ".tex": 8,
+      ".png": 10,
+      ".svg": 10,
+      ".py": 473,
+      ".csv": 5,
+      ".bib": 1,
+      ".sty": 1
+    },
+    "source_manifest_entries": 1365,
+    "syntax_errors": [],
+    "duplicate_JSON_keys": [],
+    "manifest_mismatches": [],
+    "claim_evidence_hash_mismatches": [],
+    "publication_manifest_mismatches": [],
+    "scope": "Full-tree static parse and hash integrity. Manual semantic review separately records named execution, retention, recovery, driver and analysis files; this is not a proof that every historical program is correct."
+  },
+  "numeric_recalculation": {
+    "schema": "tidekv_review89_numeric_recalculation/v1",
+    "status": "passed",
+    "source": "evidence/TideKV_Transfer_81_summary.json",
+    "source_sha256": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+    "timed_rows": 48,
+    "contrasts": {
+      "live_eager_vs_borrowed_eager": {
+        "paired_geometric_mean_percent": 0.46828447166196163,
+        "pairs": 12,
+        "positive_pairs": 12,
+        "range_percent": [
+          0.3314154845730055,
+          0.6479764501967633
+        ]
+      },
+      "live_eager_vs_ordinary": {
+        "paired_geometric_mean_percent": 1.5308776612912078,
+        "pairs": 12,
+        "positive_pairs": 12,
+        "range_percent": [
+          1.3799679164140155,
+          1.8597690927986799
+        ]
+      },
+      "live_eager_vs_wavefront": {
+        "paired_geometric_mean_percent": -0.07804158375942505,
+        "pairs": 12,
+        "positive_pairs": 0,
+        "range_percent": [
+          -0.17152623929584943,
+          -0.009285923388169248
+        ]
+      },
+      "wavefront_vs_ordinary": {
+        "paired_geometric_mean_percent": 1.6101758517866882,
+        "pairs": 12,
+        "positive_pairs": 12,
+        "range_percent": [
+          1.4729526383824743,
+          1.869228591321792
+        ]
+      }
+    },
+    "geometric_fps_by_arm": {
+      "borrowed_eager": 49.91062203819163,
+      "ordinary": 49.388271711970035,
+      "live_eager": 50.14434573090638,
+      "wavefront": 50.18350973669096
+    },
+    "mean_block_ms": {
+      "borrowed_eager": 80.14331892397661,
+      "ordinary": 80.9909175365497,
+      "live_eager": 79.76982670906433,
+      "wavefront": 79.7075372119883
+    },
+    "protection_tax_ms": {
+      "old": 0.4357817119883123,
+      "new": 0.06228949707603704,
+      "reduction_percent": 85.70626179060316
+    },
+    "logical_checkpoint_KV_bytes_eliminated_per_57_blocks": 12765081600,
+    "journal_bytes": {
+      "before": 254430720,
+      "after": 30481920,
+      "reduction_percent": 88.0195599022005
+    },
+    "retained": 56,
+    "callbacks": 5432,
+    "recoveries": 4,
+    "scope": "Independent recomputation from archived integer rows, not a new GPU run or independent sample population; no physical bandwidth assertion."
+  },
+  "remote_archive_hash_audit": {
+    "status": "passed",
+    "files_checked": 336,
+    "remote_bytes_hashed": 10716068,
+    "errors": [],
+    "checked_utc": "2026-11-16T13:58:20.232479+00:00",
+    "request_bytes": 65824,
+    "response_bytes": 90,
+    "new_GPU_experiments": 0,
+    "model_video_transfer_bytes": 0
+  },
+  "method": "Static whole-tree checks, targeted semantic source review, independent arithmetic recomputation, and remote archive hash check. No new performance sample.",
+  "protocol81_erratum": {
+    "frozen_protocol_sha256": "a55bba090917349aa7700ac320fc9185ca4091f7c3118b744c4ebfc1a7013db0",
+    "conflicting_field": "require[2] says 19 NaN rejects per scene",
+    "actual_scope": "retry_scope, rejection_points and orders specify one at57 for each of four episodes; summary81 records4. Summary77 separately records38 across19 positions per scene.",
+    "treatment": "Preserve frozen protocol; this record is an explicit erratum, not a retrospective protocol rewrite."
+  },
+  "frozen_existing_source_evidence_and_paper_files_unchanged": 1344,
+  "new_numeric_auditor": "sources/audit_tidekv_numbers_89.py"
+}
