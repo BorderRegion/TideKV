@@ -142,3 +142,7 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | related_work73 | 是石多模态缓存服务与ARCache等公开方法对照 | 自适应缓存方向重合；具体版本机制未见同一披露；无新实验 | evidence/TideKV_Related_Work_73.json |
 
 - Contribution review74: [source and attribution review](evidence/TideKV_Contribution_Review_74.txt), [hashes and independent arithmetic](evidence/TideKV_Contribution_Review_74.json). Review only; experimental completion unchanged.
+
+| elision75 | 派生BF16排列去重 | 精确释放1.46GiB；吞吐约−1%，容量选项 | evidence/TideKV_Elision_75_summary.json |
+| replay_live76 | 有界重试未来读取集合 | 日志−58.680%；38恢复精确；强普通服务+1.291% | evidence/TideKV_Elision_76_summary.json；TideKV_Reflection_16.txt |
+| immediate_live77 | 原即时RGB回调、单未发布候选 | KV私有备份归零；GPU日志−88.020%；强普通服务+1.338%；38恢复精确 | evidence/TideKV_Immediate_Live_77_summary.json；TideKV_Reflection_17.txt |

@@ -1,0 +1,1559 @@
+{
+  "schema": "tidekv_elision75_summary/v1",
+  "status": "completed_independent_audit",
+  "retained_rollouts": 28,
+  "measured_rollouts": 24,
+  "technical_pairs_per_contrast": 6,
+  "compared_output_chunks": 2522,
+  "compared_discarded_chunks": 12,
+  "recoveries": 6,
+  "all_output_state_and_discarded_exact": true,
+  "contrasts": {
+    "ordinary_derived_vs_ordinary_original": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_fps": 49.62487872781884,
+          "candidate_fps": 49.01960819433354,
+          "baseline_elapsed_ns": 5239307514,
+          "candidate_elapsed_ns": 5303999962,
+          "fps_ratio": 0.9878030828688757,
+          "fps_percent": -1.2196917131124252,
+          "allocated_bytes_saved": 1505755136,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_fps": 49.180889272114534,
+          "candidate_fps": 48.68774260619945,
+          "baseline_elapsed_ns": 5286606319,
+          "candidate_elapsed_ns": 5340153108,
+          "fps_ratio": 0.989972798922229,
+          "fps_percent": -1.0027201077770997,
+          "allocated_bytes_saved": 1539309568,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_fps": 49.10251248262779,
+          "candidate_fps": 48.62552599893625,
+          "baseline_elapsed_ns": 5295044731,
+          "candidate_elapsed_ns": 5346985861,
+          "fps_ratio": 0.9902859047414264,
+          "fps_percent": -0.9714095258573585,
+          "allocated_bytes_saved": 1606418432,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_fps": 49.54956748422668,
+          "candidate_fps": 48.92701944557023,
+          "baseline_elapsed_ns": 5247270828,
+          "candidate_elapsed_ns": 5314037171,
+          "fps_ratio": 0.9874358532220361,
+          "fps_percent": -1.2564146777963914,
+          "allocated_bytes_saved": 1505755136,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_fps": 49.157008735434324,
+          "candidate_fps": 48.65262088530615,
+          "baseline_elapsed_ns": 5289174559,
+          "candidate_elapsed_ns": 5344008098,
+          "fps_ratio": 0.9897392485201283,
+          "fps_percent": -1.026075147987171,
+          "allocated_bytes_saved": 1572864000,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_fps": 49.11168549410038,
+          "candidate_fps": 48.62277632683268,
+          "baseline_elapsed_ns": 5294055730,
+          "candidate_elapsed_ns": 5347288239,
+          "fps_ratio": 0.9900449523906804,
+          "fps_percent": -0.9955047609319645,
+          "allocated_bytes_saved": 1572864000,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 0,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 0
+        }
+      ],
+      "geometric_mean_fps_percent": -1.078702099408646,
+      "pair_fps_percent_range": [
+        -1.2564146777963914,
+        -0.9714095258573585
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": -1.0027201077770997,
+        "racing": -1.026075147987171
+      },
+      "allocated_MiB_saved_range": [
+        1436.0,
+        1532.0
+      ]
+    },
+    "borrowed_derived_vs_borrowed_original": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_fps": 49.882304104008206,
+          "candidate_fps": 49.33930750469267,
+          "baseline_elapsed_ns": 5212269254,
+          "candidate_elapsed_ns": 5269632128,
+          "fps_ratio": 0.989114444309081,
+          "fps_percent": -1.088555569091898,
+          "allocated_bytes_saved": 1572864000,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_fps": 49.62356935433254,
+          "candidate_fps": 49.23895849118681,
+          "baseline_elapsed_ns": 5239445759,
+          "candidate_elapsed_ns": 5280371640,
+          "fps_ratio": 0.9922494317085606,
+          "fps_percent": -0.7750568291439386,
+          "allocated_bytes_saved": 1639972864,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_fps": 49.60819785910239,
+          "candidate_fps": 49.14317600581649,
+          "baseline_elapsed_ns": 5241069243,
+          "candidate_elapsed_ns": 5290663346,
+          "fps_ratio": 0.9906261087208478,
+          "fps_percent": -0.9373891279152224,
+          "allocated_bytes_saved": 1505755136,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_fps": 49.75499645601954,
+          "candidate_fps": 49.21259248227703,
+          "baseline_elapsed_ns": 5225605839,
+          "candidate_elapsed_ns": 5283200638,
+          "fps_ratio": 0.989098502414286,
+          "fps_percent": -1.0901497585714015,
+          "allocated_bytes_saved": 1572864000,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_fps": 49.59461697707829,
+          "candidate_fps": 49.18293386040469,
+          "baseline_elapsed_ns": 5242504446,
+          "candidate_elapsed_ns": 5286386549,
+          "fps_ratio": 0.9916990362711366,
+          "fps_percent": -0.8300963728863353,
+          "allocated_bytes_saved": 1639972864,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_fps": 49.59181498751522,
+          "candidate_fps": 49.13261788498896,
+          "baseline_elapsed_ns": 5242800653,
+          "candidate_elapsed_ns": 5291800258,
+          "fps_ratio": 0.9907404658885369,
+          "fps_percent": -0.9259534111463075,
+          "allocated_bytes_saved": 1505755136,
+          "baseline_journal_bytes": 508861440,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 16537996800,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 14556672000,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        }
+      ],
+      "geometric_mean_fps_percent": -0.9412709256387819,
+      "pair_fps_percent_range": [
+        -1.0901497585714015,
+        -0.7750568291439386
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": -0.9373891279152224,
+        "racing": -0.9259534111463075
+      },
+      "allocated_MiB_saved_range": [
+        1436.0,
+        1564.0
+      ]
+    },
+    "borrowed_derived_vs_ordinary_derived": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_fps": 49.01960819433354,
+          "candidate_fps": 49.33930750469267,
+          "baseline_elapsed_ns": 5303999962,
+          "candidate_elapsed_ns": 5269632128,
+          "fps_ratio": 1.006521865884601,
+          "fps_percent": 0.6521865884600908,
+          "allocated_bytes_saved": -812063744,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_fps": 48.68774260619945,
+          "candidate_fps": 49.23895849118681,
+          "baseline_elapsed_ns": 5340153108,
+          "candidate_elapsed_ns": 5280371640,
+          "fps_ratio": 1.0113214508515163,
+          "fps_percent": 1.1321450851516257,
+          "allocated_bytes_saved": -644291584,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_fps": 48.62552599893625,
+          "candidate_fps": 49.14317600581649,
+          "baseline_elapsed_ns": 5346985861,
+          "candidate_elapsed_ns": 5290663346,
+          "fps_ratio": 1.0106456433374433,
+          "fps_percent": 1.0645643337443333,
+          "allocated_bytes_saved": -744954880,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_fps": 48.92701944557023,
+          "candidate_fps": 49.21259248227703,
+          "baseline_elapsed_ns": 5314037171,
+          "candidate_elapsed_ns": 5283200638,
+          "fps_ratio": 1.0058367143542126,
+          "fps_percent": 0.5836714354212624,
+          "allocated_bytes_saved": -812502016,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_fps": 48.65262088530615,
+          "candidate_fps": 49.18293386040469,
+          "baseline_elapsed_ns": 5344008098,
+          "candidate_elapsed_ns": 5286386549,
+          "fps_ratio": 1.0108999878207734,
+          "fps_percent": 1.0899987820773394,
+          "allocated_bytes_saved": -678284288,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_fps": 48.62277632683268,
+          "candidate_fps": 49.13261788498896,
+          "baseline_elapsed_ns": 5347288239,
+          "candidate_elapsed_ns": 5291800258,
+          "fps_ratio": 1.0104856529526252,
+          "fps_percent": 1.0485652952625157,
+          "allocated_bytes_saved": -745393152,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 508861440,
+          "baseline_checkpoint_payload_bytes": 0,
+          "candidate_checkpoint_payload_bytes": 16537996800,
+          "baseline_KV_checkpoint_payload_bytes": 0,
+          "candidate_KV_checkpoint_payload_bytes": 14556672000
+        }
+      ],
+      "geometric_mean_fps_percent": 0.9282774915963188,
+      "pair_fps_percent_range": [
+        0.5836714354212624,
+        1.1321450851516257
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": 1.0645643337443333,
+        "racing": 1.0485652952625157
+      },
+      "allocated_MiB_saved_range": [
+        -774.8623046875,
+        -614.4443359375
+      ]
+    }
+  },
+  "rows": [
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2057571704489813,
+      "ended_ns": 2057576943797327,
+      "wall_seconds": 5.239307514,
+      "output_frames": 260,
+      "fps": 49.62487872781884,
+      "peak_allocated": 12319150592,
+      "peak_reserved": 13170114560,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        48,
+        96
+      ],
+      "captures_after": [
+        48,
+        96
+      ],
+      "label": "r0_ordinary_original",
+      "repeat": 0,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5239307514,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2057593058847530,
+      "ended_ns": 2057598362847492,
+      "wall_seconds": 5.303999962,
+      "output_frames": 260,
+      "fps": 49.01960819433354,
+      "peak_allocated": 10813395456,
+      "peak_reserved": 11664359424,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        72,
+        144
+      ],
+      "captures_after": [
+        72,
+        144
+      ],
+      "label": "r0_ordinary_derived",
+      "repeat": 0,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5303999962,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2057614430338602,
+      "ended_ns": 2057619642607856,
+      "wall_seconds": 5.212269254,
+      "output_frames": 260,
+      "fps": 49.882304104008206,
+      "peak_allocated": 13198323200,
+      "peak_reserved": 14797504512,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        96,
+        6
+      ],
+      "captures_after": [
+        96,
+        6
+      ],
+      "label": "r0_borrowed_original",
+      "repeat": 0,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5212269254,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2057635832985798,
+      "ended_ns": 2057641102617926,
+      "wall_seconds": 5.269632128,
+      "output_frames": 260,
+      "fps": 49.33930750469267,
+      "peak_allocated": 11625459200,
+      "peak_reserved": 13224640512,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        120,
+        6
+      ],
+      "captures_after": [
+        120,
+        6
+      ],
+      "label": "r0_borrowed_derived",
+      "repeat": 0,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5269632128,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2057657299651323,
+      "ended_ns": 2057662580022963,
+      "wall_seconds": 5.28037164,
+      "output_frames": 260,
+      "fps": 49.23895849118681,
+      "peak_allocated": 11591904768,
+      "peak_reserved": 13191086080,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        144,
+        6
+      ],
+      "captures_after": [
+        144,
+        6
+      ],
+      "label": "r1_borrowed_derived",
+      "repeat": 1,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5280371640,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2057678677630068,
+      "ended_ns": 2057683964236387,
+      "wall_seconds": 5.286606319,
+      "output_frames": 260,
+      "fps": 49.180889272114534,
+      "peak_allocated": 12486922752,
+      "peak_reserved": 13337886720,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        168,
+        336
+      ],
+      "captures_after": [
+        168,
+        336
+      ],
+      "label": "r1_ordinary_original",
+      "repeat": 1,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5286606319,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2057700132384471,
+      "ended_ns": 2057705472537579,
+      "wall_seconds": 5.340153108,
+      "output_frames": 260,
+      "fps": 48.68774260619945,
+      "peak_allocated": 10947613184,
+      "peak_reserved": 11798577152,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        192,
+        384
+      ],
+      "captures_after": [
+        192,
+        384
+      ],
+      "label": "r1_ordinary_derived",
+      "repeat": 1,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5340153108,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2057721617231233,
+      "ended_ns": 2057726856676992,
+      "wall_seconds": 5.239445759,
+      "output_frames": 260,
+      "fps": 49.62356935433254,
+      "peak_allocated": 13231877632,
+      "peak_reserved": 14831058944,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        216,
+        6
+      ],
+      "captures_after": [
+        216,
+        6
+      ],
+      "label": "r1_borrowed_original",
+      "repeat": 1,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5239445759,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2057743090434737,
+      "ended_ns": 2057748381098083,
+      "wall_seconds": 5.290663346,
+      "output_frames": 260,
+      "fps": 49.14317600581649,
+      "peak_allocated": 11659013632,
+      "peak_reserved": 13258194944,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        240,
+        6
+      ],
+      "captures_after": [
+        240,
+        6
+      ],
+      "label": "r2_borrowed_derived",
+      "repeat": 2,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5290663346,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2057764558364709,
+      "ended_ns": 2057769799433952,
+      "wall_seconds": 5.241069243,
+      "output_frames": 260,
+      "fps": 49.60819785910239,
+      "peak_allocated": 13164768768,
+      "peak_reserved": 14763950080,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        264,
+        6
+      ],
+      "captures_after": [
+        264,
+        6
+      ],
+      "label": "r2_borrowed_original",
+      "repeat": 2,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5241069243,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2057786000006905,
+      "ended_ns": 2057791346992766,
+      "wall_seconds": 5.346985861,
+      "output_frames": 260,
+      "fps": 48.62552599893625,
+      "peak_allocated": 10914058752,
+      "peak_reserved": 11765022720,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        288,
+        576
+      ],
+      "captures_after": [
+        288,
+        576
+      ],
+      "label": "r2_ordinary_derived",
+      "repeat": 2,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5346985861,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2057807464838123,
+      "ended_ns": 2057812759882854,
+      "wall_seconds": 5.295044731,
+      "output_frames": 260,
+      "fps": 49.10251248262779,
+      "peak_allocated": 12520477184,
+      "peak_reserved": 13371441152,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        312,
+        624
+      ],
+      "captures_after": [
+        312,
+        624
+      ],
+      "label": "r2_ordinary_original",
+      "repeat": 2,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5295044731,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2057829566143698,
+      "ended_ns": 2057835393538854,
+      "wall_seconds": 5.827395156,
+      "output_frames": 260,
+      "fps": 44.61684732882734,
+      "peak_allocated": 11660856832,
+      "peak_reserved": 13262389248,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 3,
+      "captures_before": [
+        336,
+        6
+      ],
+      "captures_after": [
+        336,
+        6
+      ],
+      "label": "r-1_borrowed_derived_reject",
+      "repeat": -1,
+      "episode_id": "ancient-egypt_tidekv67_e10",
+      "timing_eligible": false,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "egypt",
+      "elapsed_ns": 5827395156,
+      "checkpoint_payload_bytes": 18064581120,
+      "checkpoint_KV_payload_bytes": 15900364800
+    },
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2057983739757057,
+      "ended_ns": 2057988987027885,
+      "wall_seconds": 5.247270828,
+      "output_frames": 260,
+      "fps": 49.54956748422668,
+      "peak_allocated": 12319418880,
+      "peak_reserved": 13168017408,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        48,
+        96
+      ],
+      "captures_after": [
+        48,
+        96
+      ],
+      "label": "r0_ordinary_original",
+      "repeat": 0,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5247270828,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2058005089402595,
+      "ended_ns": 2058010403439766,
+      "wall_seconds": 5.314037171,
+      "output_frames": 260,
+      "fps": 48.92701944557023,
+      "peak_allocated": 10813663744,
+      "peak_reserved": 11662262272,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        72,
+        144
+      ],
+      "captures_after": [
+        72,
+        144
+      ],
+      "label": "r0_ordinary_derived",
+      "repeat": 0,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5314037171,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2058026474254569,
+      "ended_ns": 2058031699860408,
+      "wall_seconds": 5.225605839,
+      "output_frames": 260,
+      "fps": 49.75499645601954,
+      "peak_allocated": 13199029760,
+      "peak_reserved": 14787018752,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        96,
+        6
+      ],
+      "captures_after": [
+        96,
+        6
+      ],
+      "label": "r0_borrowed_original",
+      "repeat": 0,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5225605839,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2058047903009066,
+      "ended_ns": 2058053186209704,
+      "wall_seconds": 5.283200638,
+      "output_frames": 260,
+      "fps": 49.21259248227703,
+      "peak_allocated": 11626165760,
+      "peak_reserved": 13214154752,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        120,
+        6
+      ],
+      "captures_after": [
+        120,
+        6
+      ],
+      "label": "r0_borrowed_derived",
+      "repeat": 0,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5283200638,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2058069386865646,
+      "ended_ns": 2058074673252195,
+      "wall_seconds": 5.286386549,
+      "output_frames": 260,
+      "fps": 49.18293386040469,
+      "peak_allocated": 11559056896,
+      "peak_reserved": 13147045888,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        144,
+        6
+      ],
+      "captures_after": [
+        144,
+        6
+      ],
+      "label": "r1_borrowed_derived",
+      "repeat": 1,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5286386549,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2058090768405099,
+      "ended_ns": 2058096057579658,
+      "wall_seconds": 5.289174559,
+      "output_frames": 260,
+      "fps": 49.157008735434324,
+      "peak_allocated": 12453636608,
+      "peak_reserved": 13302235136,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        168,
+        336
+      ],
+      "captures_after": [
+        168,
+        336
+      ],
+      "label": "r1_ordinary_original",
+      "repeat": 1,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5289174559,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2058112221047044,
+      "ended_ns": 2058117565055142,
+      "wall_seconds": 5.344008098,
+      "output_frames": 260,
+      "fps": 48.65262088530615,
+      "peak_allocated": 10880772608,
+      "peak_reserved": 11729371136,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        192,
+        384
+      ],
+      "captures_after": [
+        192,
+        384
+      ],
+      "label": "r1_ordinary_derived",
+      "repeat": 1,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5344008098,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2058133703896808,
+      "ended_ns": 2058138946401254,
+      "wall_seconds": 5.242504446,
+      "output_frames": 260,
+      "fps": 49.59461697707829,
+      "peak_allocated": 13199029760,
+      "peak_reserved": 14787018752,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        216,
+        6
+      ],
+      "captures_after": [
+        216,
+        6
+      ],
+      "label": "r1_borrowed_original",
+      "repeat": 1,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5242504446,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2058155165359045,
+      "ended_ns": 2058160457159303,
+      "wall_seconds": 5.291800258,
+      "output_frames": 260,
+      "fps": 49.13261788498896,
+      "peak_allocated": 11626165760,
+      "peak_reserved": 13214154752,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        240,
+        6
+      ],
+      "captures_after": [
+        240,
+        6
+      ],
+      "label": "r2_borrowed_derived",
+      "repeat": 2,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5291800258,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "borrowed_original",
+      "started_ns": 2058176596634892,
+      "ended_ns": 2058181839435545,
+      "wall_seconds": 5.242800653,
+      "output_frames": 260,
+      "fps": 49.59181498751522,
+      "peak_allocated": 13131920896,
+      "peak_reserved": 14719909888,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 0,
+      "captures_before": [
+        264,
+        6
+      ],
+      "captures_after": [
+        264,
+        6
+      ],
+      "label": "r2_borrowed_original",
+      "repeat": 2,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5242800653,
+      "checkpoint_payload_bytes": 16537996800,
+      "checkpoint_KV_payload_bytes": 14556672000
+    },
+    {
+      "arm": "ordinary_derived",
+      "started_ns": 2058198037215528,
+      "ended_ns": 2058203384503767,
+      "wall_seconds": 5.347288239,
+      "output_frames": 260,
+      "fps": 48.62277632683268,
+      "peak_allocated": 10880772608,
+      "peak_reserved": 11729371136,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        288,
+        576
+      ],
+      "captures_after": [
+        288,
+        576
+      ],
+      "label": "r2_ordinary_derived",
+      "repeat": 2,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5347288239,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "ordinary_original",
+      "started_ns": 2058219487587893,
+      "ended_ns": 2058224781643623,
+      "wall_seconds": 5.29405573,
+      "output_frames": 260,
+      "fps": 49.11168549410038,
+      "peak_allocated": 12453636608,
+      "peak_reserved": 13302235136,
+      "private_journal_bytes": 0,
+      "forced_recoveries": 0,
+      "captures_before": [
+        312,
+        624
+      ],
+      "captures_after": [
+        312,
+        624
+      ],
+      "label": "r2_ordinary_original",
+      "repeat": 2,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": true,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5294055730,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0
+    },
+    {
+      "arm": "borrowed_derived",
+      "started_ns": 2058241542433676,
+      "ended_ns": 2058247366134370,
+      "wall_seconds": 5.823700694,
+      "output_frames": 260,
+      "fps": 44.64515153875798,
+      "peak_allocated": 11628008960,
+      "peak_reserved": 13218349056,
+      "private_journal_bytes": 508861440,
+      "forced_recoveries": 3,
+      "captures_before": [
+        336,
+        6
+      ],
+      "captures_after": [
+        336,
+        6
+      ],
+      "label": "r-1_borrowed_derived_reject",
+      "repeat": -1,
+      "episode_id": "racing_tidekv67_e10",
+      "timing_eligible": false,
+      "exact_outputs": true,
+      "exact_state": true,
+      "exact_discarded": true,
+      "scene": "racing",
+      "elapsed_ns": 5823700694,
+      "checkpoint_payload_bytes": 18064581120,
+      "checkpoint_KV_payload_bytes": 15900364800
+    }
+  ],
+  "audit": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r0_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d9eb9f2b6efab48bc2a85ee585a03e238edd8af356685650dfd49bbdd0e211cc"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r0_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "f9ab6412c696438a099a09b91a4b50780b3ac618be5ffdb953b70de5dd06bd1b"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r0_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "0dc6ec4f6500dfca83f35058387a2000b1620eafd76b0bb5c36b508c9cd77a0f"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r0_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "f076d9849ece3acfd3dc425ef9c86a336ab4286919698f200158a837f3a3fb64"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r1_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "ce051cc48e3c5c00f56e120addddd62c31cee1ea4058838d8aab9e2adfaae1ed"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r1_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "7e384a0d34d22e3b4862bdfe0df72a6efc2d3cc361d382621c0944ebb1836043"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r1_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d27082c0a62d07987084bfe467bbfadc1d6280b5e70d4b19d420e4db2946f629"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r1_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "1b81e1a65abfcd5a71589114c54567a24c926e9d90ea54c87b6ddee01d7eed77"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r2_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d11e2220881a1217742d8338976580d8038bf55834145f8367cfc0ec713d17d4"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r2_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "7b831baaa81a546dd89ee2b7cfa591c99c871219f2a43b174391021c2d23587e"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r2_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d435eb812794a97cbe43eb2f24308925b97bd7ed71093e0ded1acda26c5d9e23"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r2_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "4e68d85d96250e2120400bb932d55f04a107118713574101a637fa3c8b55d3c2"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_egypt/r-1_borrowed_derived_reject",
+      "files_sha256": {
+        "outputs.json": "6cf514d9bfa249236aae07b90af142c2fe8eb60e80656af2f11488f5f37c515e",
+        "final_state.json": "208419f5b6bc8a89a7654c30d3973c792c2945c3c98447dcb01b5319b45955cc",
+        "rejected_outputs.json": "1176bbdd6de8cf57c8d2b2dcedfc81178632070e9b94a3be8bef13418a0091af",
+        "attempts.json": "41e8ab7f6bdaff068a5880f0d4803cec02d6a342c142dbcb9728ab700eee77e0",
+        "recoveries.json": "9a7190f8a21d7d9ab3603b553bb798c93ca2dbd8905ecd107232eb2fabc5c56a",
+        "result.json": "906990baacfa45356ddc0d13c3fb387b3c1f05af9ac2291cdac196b8d92f0cbe"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r0_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "e76f236cc89cbf532535e302594f77ab6d95512b94c1b73d7619d598878daf24"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r0_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "ac8c5520511ecb99bf3ad3dd75d22242a6e43220492f80bbbb19a73a9745ef63"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r0_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "f8462f99aee61e8c87cc5ec0e26cc9a2624e5542044dc4c194458592f497bbf0"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r0_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "91d31e7a11ba71042e6f1bb5bdbdc94ed106dd2f760523b7486d5452f02a92c1"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r1_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "70cd283452676dbb64b47a02fca2d037f695c1fc7b52b1bd7d804d0a714f22c5"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r1_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d5826266a8b0bfa9f7ef30073a4ab6235aa3e7cc711d1b73a39bbb8945276852"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r1_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "0017934d0f2888a6775d6d4fbbe206994aeef67280bf5fc9deeb59c5adc01a6d"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r1_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "bbcc411b2aad387b0f6c6d9f01ce0a40ddf212b64a252997db0278f334ab4089"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r2_borrowed_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "30bb8082764b6c102e634645087743ed38815f85487b8bfe48e686c34904c90c"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r2_borrowed_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "be477c048843a742b11dfac8b240de400897576645d7337f428ad62d028b32bb",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "fece94170fc0f1c5b4764767fe660d249e4d4b6031f96f3ebc06f4b4d7b691eb"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r2_ordinary_derived",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "a7c8bbe31c0a34524dc27db41e473a596bf4fc661edf16575a7b6a3e248aaed8"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r2_ordinary_original",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "recoveries.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "61b8ac8bf470416154339fa7a97f50e1e8244b1ad65262fb4e3328cd17580598"
+      },
+      "verified": true
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_derived_75_racing/r-1_borrowed_derived_reject",
+      "files_sha256": {
+        "outputs.json": "4d22686a03a43de18fcf220ef79b0caf1551c613f67fd986a1fbcb89aa947a29",
+        "final_state.json": "693dc48f5aa7461bbd589ee357bfb75ab455cb52014ab631d485ca369fa1edc8",
+        "rejected_outputs.json": "ae0e66d9031125a32a8e2dca5d6dd6cc1b7ccc8aeab4c8a725a74f38761d7838",
+        "attempts.json": "41e8ab7f6bdaff068a5880f0d4803cec02d6a342c142dbcb9728ab700eee77e0",
+        "recoveries.json": "9a7190f8a21d7d9ab3603b553bb798c93ca2dbd8905ecd107232eb2fabc5c56a",
+        "result.json": "dbc1b9a0e1175d76ad8aeed42efc42b0fb18092c753d124a7a2c064e48699b44"
+      },
+      "verified": true
+    }
+  ],
+  "scope": "Two reused stage67 episode fixtures, three technical repeats per arm; not fresh independent population, native-time delivery or new perceptual Q.",
+  "operator": {
+    "status": "completed",
+    "checks": [
+      {
+        "seed": 75,
+        "quant_bits": true,
+        "scale_bits": true,
+        "quant_mismatch": 0,
+        "scale_max_diff": 0.0
+      },
+      {
+        "seed": 76,
+        "quant_bits": true,
+        "scale_bits": true,
+        "quant_mismatch": 0,
+        "scale_max_diff": 0.0
+      },
+      {
+        "seed": 77,
+        "quant_bits": true,
+        "scale_bits": true,
+        "quant_mismatch": 0,
+        "scale_max_diff": 0.0
+      }
+    ],
+    "timings": [
+      {
+        "repeat": 0,
+        "arm": "original",
+        "mean_ms": 0.26774240493774415
+      },
+      {
+        "repeat": 0,
+        "arm": "direct",
+        "mean_ms": 0.2734764862060547
+      },
+      {
+        "repeat": 1,
+        "arm": "direct",
+        "mean_ms": 0.27374303817749024
+      },
+      {
+        "repeat": 1,
+        "arm": "original",
+        "mean_ms": 0.2685408020019531
+      },
+      {
+        "repeat": 2,
+        "arm": "original",
+        "mean_ms": 0.2702409553527832
+      },
+      {
+        "repeat": 2,
+        "arm": "direct",
+        "mean_ms": 0.2761388778686523
+      }
+    ],
+    "started": 1794798937.7437315,
+    "ring_attention_checks": 88,
+    "original_permutation_bytes": 52297728,
+    "candidate_permutation_bytes": 0,
+    "exact": true,
+    "ended": 1794798939.0514438
+  },
+  "exact_persistent_permutation_bytes_removed": 1568931840,
+  "decision": "Exact substantial storage reduction, every paired shared-baseline FPS comparison negative; keep as optional capacity tradeoff, not acceleration."
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "tidekv_replay_live_76_protocol/v1",
+  "created_utc": "2026-11-16T03:24:14.298244+00:00",
+  "status": "frozen_before_new_GPU",
+  "hypothesis": "Two-entry retry needs only younger eviction K/V backup; oldest eviction dies before its next read. Sink K is recomputed from immutable projected sink on retry; prior tail is available in canonical ring. Drop promoted-head backup at parent commit.",
+  "contract": "Youngest-first restore followed by oldest same-position replay before any attention or cache consumer. No arbitrary cache inspection or changed historical prefix between restore and replay. Physical bytes at immediate rollback need not match; all generated outputs and canonical/common-derived state after replay must match.",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "operator": "CPU 19 ring phases, 2-depth queue, oldest and younger rejection; negative no-younger-backup control. GPU poison dead head eviction rows with NaN before retry.",
+  "model_if_gate_passes": {
+    "scenes": [
+      "ancient-egypt",
+      "racing"
+    ],
+    "episodes": [
+      "ancient-egypt_tidekv67_e10",
+      "racing_tidekv67_e10"
+    ],
+    "arms": [
+      "ordinary_original",
+      "wavefront_plain",
+      "borrowed_original",
+      "replay_live"
+    ],
+    "technical_repeats": 3,
+    "pair_order_seed": 76001,
+    "warmup_blocks": 32,
+    "measured_blocks": 65,
+    "rejection_points": [
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      62,
+      65,
+      68,
+      71,
+      74,
+      77,
+      80,
+      83,
+      86
+    ],
+    "steps": [
+      1000,
+      500
+    ],
+    "operator75_fused_v": "not used; isolate ownership/replay change on original upstream attention",
+    "comparators": "ordinary strong preparation overlap, plain wavefront, existing borrowed full-physical-state journal, new bounded-retry journal. Reduced contract explicit; not claim new method meets arbitrary checkpoint contract."
+  },
+  "predicted_bytes": {
+    "two_slot_old_borrowed": 508861440,
+    "target_one_history_pair": 149299200,
+    "codec_unchanged": 60963840,
+    "new_total_expected": 210263040
+  },
+  "gates": [
+    "CPU read-equivalence and intentional wrong-control fail before GPU",
+    "all 97 outputs, common full final state and discarded outputs exact",
+    "all19 ring-phase recovery poisoned-row paths exact",
+    "no CUDA capture in timing",
+    "report all 3 technical pairs per scene; no favorable repeats/no new Q/native60 claim"
+  ],
+  "network": "existing remote data/model; no large transfer/download"
+}

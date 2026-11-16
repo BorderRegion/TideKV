@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-15T20:37:38.780967+00:00",
+  "updated_utc": "2026-11-16T03:59:07.585081+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -311,6 +311,54 @@
         "Matrix_Browser_71_r1_summary.json",
         "Matrix_Browser_71_r1_resources.json",
         "TideKV_Reflection_15.txt"
+      ]
+    },
+    {
+      "id": "derived_v75",
+      "topic": "派生缓存去重",
+      "model": "Matrix",
+      "baseline": "同运行时普通/保护原实现",
+      "result": "allocated少1436–1564MiB；FPS约−1%",
+      "quality": "共同状态/输出及6恢复精确",
+      "scope": "容量取舍，非加速；通用基线共享",
+      "sources": [
+        "TideKV_Elision_75_summary.json"
+      ]
+    },
+    {
+      "id": "replay_live76_storage",
+      "topic": "重试所需版本集合",
+      "model": "Matrix",
+      "baseline": "旧两槽借用日志",
+      "result": "485.288→200.522MiB（−58.680%）；复制载荷−30.243%",
+      "quality": "38次NaN槽重试输出/完整最终状态精确",
+      "scope": "同位置重试等价；不承诺恢复瞬间死物理槽全等",
+      "sources": [
+        "TideKV_Elision_76_summary.json"
+      ]
+    },
+    {
+      "id": "replay_live76_fps",
+      "topic": "减少恢复保护成本",
+      "model": "Matrix",
+      "baseline": "强普通整栈准备并行；另对旧保护",
+      "result": "强普通+1.291%；旧保护+0.208%",
+      "quality": "两场景六技术配对；输出精确",
+      "scope": "复用e10，非新独立总体/原生60/Q；对纯波前仍有保护代价",
+      "sources": [
+        "TideKV_Elision_76_summary.json"
+      ]
+    },
+    {
+      "id": "immediate_live77",
+      "topic": "即时发布的精简恢复",
+      "model": "Matrix",
+      "baseline": "同样早释放的旧保护；强普通另比",
+      "result": "GPU日志242.644→29.070MiB（−88.020%），KV检查点复制归零；强普通服务+1.338%",
+      "quality": "38次发布前NaN重试和原回调输出/最终状态精确",
+      "scope": "单未发布候选，两退休槽；复用e10技术对照，非原生60/新Q",
+      "sources": [
+        "TideKV_Immediate_Live_77_summary.json"
       ]
     }
   ],

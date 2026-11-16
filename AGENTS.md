@@ -17,3 +17,7 @@
 - 项目正式名称为TideKV（朝汐），GitHub私人仓库BorderRegion/TideKV。实验历史文件名与模型名保留；当前结果表见CURRENT_RESULTS.txt和CURRENT_RESULTS.json。
 
 - 贡献和相关工作判断须结合evidence/TideKV_Contribution_Review_74.txt：不要把组合净收益全部归于ROB，把跨度当池深，把原生早发布兼容性当新加速，或把同可见性等价写成对native策略等价。
+
+- 最新75/76见evidence/TideKV_Reflection_16.txt：75显存去重约1.46GiB但慢约1%；76日志200.52MiB是有界同位置重试契约，不能说恢复瞬间物理缓存全等或所有FIFO/深ROB均适用。
+
+- 最新77：单未发布候选的零私有KV备份，双退休槽不等于双未提交候选；双方共享提交后及时释放。见evidence/TideKV_Reflection_17.txt。未重测71浏览器，旧端点结论不更新。

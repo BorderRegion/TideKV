@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-15T20:37:38.780967+00:00",
+  "snapshot_utc": "2026-11-16T03:59:07.585081+00:00",
   "goal_status": "complete",
-  "phase": "current_series_complete_narrow_go",
+  "phase": "finite_elision75_77_completed",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-15T20:32:29.708537+00:00",
+  "last_job_check": "2026-11-16T03:59:07.585081+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "当前固定实验系列结束，整理为版本生命周期/精确恢复机制论文主线；未来实验须有新的机制机会和独立预注册，不重开当前失败工作点。",
+  "next_action": "77已完成即时接口成本/恢复资格。应用扩展须在71真实浏览器条件验证；更大FPS须先证明新的关键路径工作/搬运机会，不扩展当前参数网格。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2099,6 +2099,44 @@
         "TideKV_Endpoint_69_r1_summary.json": "53cc649e497ed61e6c00abd55d03801af05fb361b38d6d1c78fcba94c6cf3ea2"
       },
       "supersedes_document_package": "TideKV_Closure_72"
+    },
+    "elision75_76": {
+      "schema": "tidekv_elision75_76/v1",
+      "updated_utc": "2026-11-16T03:59:07.561637+00:00",
+      "status": "completed",
+      "new_journal_bytes": 210263040,
+      "old_journal_bytes": 508861440,
+      "journal_reduction_percent": 58.679706601467,
+      "checkpoint_payload_reduction_percent": 30.242618017679145,
+      "checkpoint_KV_payload_reduction_percent": 34.35897435897436,
+      "net_fps_percent": 1.2911303964779686,
+      "fps_vs_old_protection_percent": 0.20793716583598076,
+      "fps_vs_plain_wavefront_percent": -0.32647098887219617,
+      "scope": "Two reused stage67 episode fixtures, three technical repeats per arm; not fresh independent population, native-time delivery or new perceptual Q.",
+      "contract": "Exact outputs/all recorded physical state AFTER replay; at immediate rollback dead rows may be invalid. Must replay oldest position before any consumer; not arbitrary physical-checkpoint access.",
+      "stage75_decision": "Exact substantial storage reduction, every paired shared-baseline FPS comparison negative; keep as optional capacity tradeoff, not acceleration.",
+      "media_download_or_transfer_bytes": 0,
+      "source_sha256": {
+        "TideKV_Elision_75_summary.json": "341b928d5f91e25315ebe6f1fd3be81a30921397b77bad0b7bc5f0052f2612e9",
+        "TideKV_Elision_76_summary.json": "3c4408f28c09a59a821815d4a42a08d066d178cd26f78f2bbde94142c28f654b"
+      }
+    },
+    "immediate_live77": {
+      "schema": "tidekv_elision75_77/v1",
+      "status": "completed",
+      "updated_utc": "2026-11-16T03:59:07.585081+00:00",
+      "private_KV_snapshot_bytes": 0,
+      "private_journal_bytes": 30481920,
+      "strong_private_journal_bytes": 254430720,
+      "private_journal_reduction_percent": 88.0195599022005,
+      "net_service_fps_percent": 1.3377217332287916,
+      "vs_matched_protection_fps_percent": 0.38135402936316787,
+      "vs_plain_wavefront_fps_percent": -0.20391034471276548,
+      "poisoned_recoveries": 38,
+      "all_recorded_outputs_state_exact": true,
+      "scope": "Original immediate RGB callback, preloaded stage67e10 inputs, 3 technical repeats/scene. Both protected controls release payload on commit. Single unpublished candidate with two retiring slots, prepublication same-input retry only. No browser/native60/newQ or postpublication rollback claim.",
+      "raw_media_or_model_transfer_bytes": 0,
+      "evidence_sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a"
     }
   },
   "review09": {
@@ -2673,7 +2711,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-15T20:37:38.780967+00:00",
+  "updated_utc": "2026-11-16T03:59:07.585081+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4423,7 +4461,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "current_series_complete_narrow_go",
+  "current_phase": "finite_elision75_77_completed",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4611,5 +4649,43 @@
     "note": "TideKV_Contribution_Review_74.txt",
     "new_experiments": 0,
     "experimental_goal_reopened": false
+  },
+  "work_elision75_76": {
+    "schema": "tidekv_elision75_76/v1",
+    "updated_utc": "2026-11-16T03:59:07.561637+00:00",
+    "status": "completed",
+    "new_journal_bytes": 210263040,
+    "old_journal_bytes": 508861440,
+    "journal_reduction_percent": 58.679706601467,
+    "checkpoint_payload_reduction_percent": 30.242618017679145,
+    "checkpoint_KV_payload_reduction_percent": 34.35897435897436,
+    "net_fps_percent": 1.2911303964779686,
+    "fps_vs_old_protection_percent": 0.20793716583598076,
+    "fps_vs_plain_wavefront_percent": -0.32647098887219617,
+    "scope": "Two reused stage67 episode fixtures, three technical repeats per arm; not fresh independent population, native-time delivery or new perceptual Q.",
+    "contract": "Exact outputs/all recorded physical state AFTER replay; at immediate rollback dead rows may be invalid. Must replay oldest position before any consumer; not arbitrary physical-checkpoint access.",
+    "stage75_decision": "Exact substantial storage reduction, every paired shared-baseline FPS comparison negative; keep as optional capacity tradeoff, not acceleration.",
+    "media_download_or_transfer_bytes": 0,
+    "source_sha256": {
+      "TideKV_Elision_75_summary.json": "341b928d5f91e25315ebe6f1fd3be81a30921397b77bad0b7bc5f0052f2612e9",
+      "TideKV_Elision_76_summary.json": "3c4408f28c09a59a821815d4a42a08d066d178cd26f78f2bbde94142c28f654b"
+    }
+  },
+  "immediate_live77": {
+    "schema": "tidekv_elision75_77/v1",
+    "status": "completed",
+    "updated_utc": "2026-11-16T03:59:07.585081+00:00",
+    "private_KV_snapshot_bytes": 0,
+    "private_journal_bytes": 30481920,
+    "strong_private_journal_bytes": 254430720,
+    "private_journal_reduction_percent": 88.0195599022005,
+    "net_service_fps_percent": 1.3377217332287916,
+    "vs_matched_protection_fps_percent": 0.38135402936316787,
+    "vs_plain_wavefront_fps_percent": -0.20391034471276548,
+    "poisoned_recoveries": 38,
+    "all_recorded_outputs_state_exact": true,
+    "scope": "Original immediate RGB callback, preloaded stage67e10 inputs, 3 technical repeats/scene. Both protected controls release payload on commit. Single unpublished candidate with two retiring slots, prepublication same-input retry only. No browser/native60/newQ or postpublication rollback claim.",
+    "raw_media_or_model_transfer_bytes": 0,
+    "evidence_sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a"
   }
 }

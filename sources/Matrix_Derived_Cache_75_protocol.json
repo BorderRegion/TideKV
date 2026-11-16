@@ -1,0 +1,67 @@
+{
+  "schema": "tidekv_derived_cache_75_protocol/v1",
+  "created_utc": "2026-11-16T03:15:26.196153+00:00",
+  "status": "frozen_before_new_GPU_execution",
+  "authorization": "Latest user requests eliminating substantial redundant work/data movement before broader mechanism study.",
+  "hypothesis": "Direct V quantization can eliminate full-window persistent BF16 permutations; K-only sink rotation need not requantize V.",
+  "matrix_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "operator": {
+    "shape": [
+      1,
+      8505,
+      24,
+      128
+    ],
+    "parts": 7,
+    "native_v_scale_max": 2.25,
+    "seeds": [
+      75,
+      76,
+      77
+    ],
+    "patterns": [
+      "normal",
+      "wide_range",
+      "zero_channel"
+    ],
+    "semantic_gate": "bitwise FP8 bytes/scales and all common derived representations, full attention output; init,19 ring slots,repeated writes,sink rotations,invalidation",
+    "timing": "3 interleaved warmed CUDA graph samples,100 replays/sample; producer write included",
+    "selection": "single fused candidate,no tuning grid; concrete bug fixes retained"
+  },
+  "model_if_gate_passes": {
+    "scenes": [
+      "ancient-egypt",
+      "racing"
+    ],
+    "episodes": [
+      "ancient-egypt_tidekv67_e10",
+      "racing_tidekv67_e10"
+    ],
+    "inputs": "existing stage67 arrays",
+    "steps": [
+      1000,
+      500
+    ],
+    "arms": [
+      "ordinary_original",
+      "ordinary_derived",
+      "borrowed_original",
+      "borrowed_derived"
+    ],
+    "warmup_blocks": 32,
+    "measured_blocks": 65,
+    "technical_repeats": 3,
+    "pair_order_seed": 75001,
+    "oracle": "same-process native original output/canonical state/common derived state; omit removed vperm and host bookkeeping only",
+    "recovery": "one qualification per scene with 3 existing forced rejection points,youngest-first two-entry",
+    "interpretation": "Shared optimization for ordinary and ROB,not ROB-exclusive"
+  },
+  "continue_stop": {
+    "operator_nonexact": "stop model;concrete bug fixes only",
+    "operator_slow": "if exact may run once to measure full-path memory/runtime tradeoff",
+    "model_nonexact": "stop and preserve failure",
+    "negative_performance": "report/stop,no favorable repeats",
+    "no_live_browser": "service/allocator qualification only,no native60 or new Q"
+  },
+  "network": "All GPU/raw artifacts remote;small source/JSON only;no media/model downloads"
+}
