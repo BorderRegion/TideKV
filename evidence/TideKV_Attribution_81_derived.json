@@ -1,0 +1,14 @@
+{
+  "schema": "tidekv81_derived_protection_cost/v1",
+  "source_sha256": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+  "mean_elapsed_ns": {
+    "ordinary": 4616482299.583333,
+    "wavefront": 4543329621.083333,
+    "borrowed_eager": 4568169178.666667,
+    "live_eager": 4546880122.416667
+  },
+  "old_tax_ms_per_block": 0.4357817119883152,
+  "current_tax_ms_per_block": 0.062289497076034546,
+  "tax_reduced_percent": 85.70626179060383,
+  "scope": "Post-hoc arithmetic of frozen81 whole-run mean duration differences against purewavefront; net protection cost, not totalFPS or directDMA. No new experiment or baseline change."
+}
