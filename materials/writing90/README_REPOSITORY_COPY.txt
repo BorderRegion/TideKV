@@ -1,0 +1,1 @@
+此目录保存写作包90的新增整理资料。为避免把旧仓库重复存储，08_archive仅在FTP完整ZIP中；原内容可从固定提交418ba67恢复。MANIFEST描述完整ZIP，不是此Git子目录。请解压FTP包后运行verify_package.py。

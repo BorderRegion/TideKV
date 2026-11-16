@@ -1,0 +1,216 @@
+{
+  "status": "verified",
+  "service_runs": 72,
+  "service_aggregates": [
+    {
+      "study": "M78",
+      "arm": "live_eager",
+      "runs": 6,
+      "fps": 50.192361972925134,
+      "time_ms_per_block": 79.69353249122807,
+      "log_MiB": 29.06982421875,
+      "allocated_GiB_range": [
+        11.782623291015625,
+        11.877031326293945
+      ]
+    },
+    {
+      "study": "M78",
+      "arm": "native",
+      "runs": 6,
+      "fps": 49.4271769180031,
+      "time_ms_per_block": 80.92717482748537,
+      "log_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.535580158233643,
+        11.598330020904541
+      ]
+    },
+    {
+      "study": "M78",
+      "arm": "ordinary",
+      "runs": 6,
+      "fps": 49.48853105684068,
+      "time_ms_per_block": 80.82712586842105,
+      "log_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.473080158233643,
+        11.629580020904541
+      ]
+    },
+    {
+      "study": "M78",
+      "arm": "wavefront",
+      "runs": 6,
+      "fps": 50.24676534475024,
+      "time_ms_per_block": 79.60722248538012,
+      "log_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.753418445587158,
+        11.847418308258057
+      ]
+    },
+    {
+      "study": "M81",
+      "arm": "borrowed_eager",
+      "runs": 12,
+      "fps": 49.91062203819163,
+      "time_ms_per_block": 80.14331892397661,
+      "log_MiB": 242.64404296875,
+      "allocated_GiB_range": [
+        11.991191864013672,
+        12.241191864013672
+      ]
+    },
+    {
+      "study": "M81",
+      "arm": "live_eager",
+      "runs": 12,
+      "fps": 50.14434573090638,
+      "time_ms_per_block": 79.76982670906433,
+      "log_MiB": 29.06982421875,
+      "allocated_GiB_range": [
+        11.782623291015625,
+        12.002031326293945
+      ]
+    },
+    {
+      "study": "M81",
+      "arm": "ordinary",
+      "runs": 12,
+      "fps": 49.388271711970035,
+      "time_ms_per_block": 80.9909175365497,
+      "log_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.598080158233643,
+        11.785580158233643
+      ]
+    },
+    {
+      "study": "M81",
+      "arm": "wavefront",
+      "runs": 12,
+      "fps": 50.18350973669096,
+      "time_ms_per_block": 79.70753721198831,
+      "log_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.753418445587158,
+        11.972418308258057
+      ]
+    }
+  ],
+  "service_contrasts": [
+    {
+      "study": "M78",
+      "baseline": "native",
+      "gm_percent": 1.5481059259998986,
+      "min_percent": 1.463083429486689,
+      "max_percent": 1.7508838092886947
+    },
+    {
+      "study": "M78",
+      "baseline": "ordinary",
+      "gm_percent": 1.422210158705428,
+      "min_percent": 1.2336022124935564,
+      "max_percent": 1.519756889895163
+    },
+    {
+      "study": "M78",
+      "baseline": "wavefront",
+      "gm_percent": -0.10827238619605106,
+      "min_percent": -0.23440530921357006,
+      "max_percent": -0.02264137253925602
+    },
+    {
+      "study": "M81",
+      "baseline": "borrowed_eager",
+      "gm_percent": 0.46828447166196163,
+      "min_percent": 0.3314154845730055,
+      "max_percent": 0.6479764501967633
+    },
+    {
+      "study": "M81",
+      "baseline": "ordinary",
+      "gm_percent": 1.5308776612912078,
+      "min_percent": 1.3799679164140155,
+      "max_percent": 1.8597690927986799
+    },
+    {
+      "study": "M81",
+      "baseline": "wavefront",
+      "gm_percent": -0.07804158375942505,
+      "min_percent": -0.17152623929584943,
+      "max_percent": -0.009285923388169248
+    }
+  ],
+  "protection_tax": {
+    "old_ms": 0.43578171198829807,
+    "new_ms": 0.062289497076022826,
+    "removed_percent": 85.70626179060596
+  },
+  "journal_reduction_percent": 88.0195599022005,
+  "waypoint_timing": [
+    {
+      "trajectory": "466",
+      "repeat": 0,
+      "fps_percent": -0.24716584739804537,
+      "p95_gap_reduction_percent": 13.357488029657583
+    },
+    {
+      "trajectory": "466",
+      "repeat": 1,
+      "fps_percent": -0.5109984066047124,
+      "p95_gap_reduction_percent": 13.254509939083192
+    },
+    {
+      "trajectory": "467",
+      "repeat": 0,
+      "fps_percent": -0.7911964434609509,
+      "p95_gap_reduction_percent": 13.262321475343574
+    },
+    {
+      "trajectory": "467",
+      "repeat": 1,
+      "fps_percent": -0.4286212631660624,
+      "p95_gap_reduction_percent": 13.322744312893898
+    }
+  ],
+  "waypoint_owned_memory": [
+    {
+      "trajectory": "466",
+      "baseline": "private_progressive_P4",
+      "owned_reduction_percent": 17.92380072058072
+    },
+    {
+      "trajectory": "466",
+      "baseline": "atomic_P4",
+      "owned_reduction_percent": 37.85668471503176
+    },
+    {
+      "trajectory": "467",
+      "baseline": "private_progressive_P4",
+      "owned_reduction_percent": 17.92380072058072
+    },
+    {
+      "trajectory": "467",
+      "baseline": "atomic_P4",
+      "owned_reduction_percent": 37.85668471503176
+    }
+  ],
+  "browser": [
+    {
+      "visit": 0,
+      "host_fps_percent": 1.0486832877047103,
+      "callback_p95_candidate_ms": 52.0,
+      "callback_p95_ordinary_ms": 50.60000014305115,
+      "note": "Descriptive visits, not frame-paired trials."
+    },
+    {
+      "visit": 1,
+      "host_fps_percent": 1.1776430096258395,
+      "callback_p95_candidate_ms": 50.8949998617172,
+      "callback_p95_ordinary_ms": 82.70000004768372,
+      "note": "Descriptive visits, not frame-paired trials."
+    }
+  ]
+}

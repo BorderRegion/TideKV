@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-16T14:05:51.205970+00:00",
+  "snapshot_utc": "2026-11-16T15:19:58.445366+00:00",
   "goal_status": "complete",
-  "phase": "review89_repository_and_prior_work_complete",
+  "phase": "materials90_delivered_verified",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "优先依据89问题表审视具体规则相对最小备份/COW/重执行的增量和适用条件；已有正反例不重做，仅为明确扩大且尚无证据的主张安排新实验。",
+  "next_action": "用户使用写作包整理论文；按具体提问定位证据。不自动画图、写正文或启动实验。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2365,7 +2365,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "repository_and_primary_literature_review",
+  "last_turn_classification": "whole_repository_review_and_writing_materials_assembly",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2858,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-16T14:05:51.205970+00:00",
+  "updated_utc": "2026-11-16T15:19:58.445366+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4612,7 +4612,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "review89_repository_and_prior_work_complete",
+  "current_phase": "materials90_delivered_verified",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -5206,5 +5206,61 @@
     "next_action": "优先依据89问题表审视具体规则相对最小备份/COW/重执行的增量和适用条件；已有正反例不重做，仅为明确扩大且尚无证据的主张安排新实验。",
     "related_work_papers": 17
   },
-  "review89_completion_scope": "The requested repository/literature review is complete; full_goal_complete is a historical task-completion field, not proof that the original real-time/Q ambitions are all established."
+  "review89_completion_scope": "The requested repository/literature review is complete; full_goal_complete is a historical task-completion field, not proof that the original real-time/Q ambitions are all established.",
+  "writing_materials90": {
+    "schema": "tidekv_writing_materials90/v1",
+    "status": "delivered_verified",
+    "updated_utc": "2026-11-16T15:19:58.445366+00:00",
+    "source_commit": "418ba67abae97e60e4e179cac21828676633034f",
+    "repository_review": {
+      "status": "passed",
+      "head": "418ba67abae97e60e4e179cac21828676633034f",
+      "checked_utc": "2026-11-16T14:57:12.565724+00:00",
+      "tracked_files": 1375,
+      "suffix_counts": {
+        "(none)": 1,
+        ".md": 4,
+        ".txt": 142,
+        ".json": 696,
+        ".html": 7,
+        ".pdf": 14,
+        ".sh": 2,
+        ".tex": 8,
+        ".png": 10,
+        ".svg": 10,
+        ".py": 474,
+        ".csv": 5,
+        ".bib": 1,
+        ".sty": 1
+      },
+      "source_manifest_entries": 1371,
+      "syntax_errors": [],
+      "duplicate_JSON_keys": [],
+      "manifest_mismatches": [],
+      "claim_evidence_hash_mismatches": [],
+      "publication_manifest_mismatches": [],
+      "scope": "Full-tree static parse and hash integrity. Manual semantic review separately records named execution, retention, recovery, driver and analysis files; this is not a proof that every historical program is correct."
+    },
+    "archive_files": 1306,
+    "result_catalog_rows": 33,
+    "study_tables": 19,
+    "exact_exported_rows": 513,
+    "quality_rows": 44,
+    "quality_cohorts": 8,
+    "related_work_papers": 17,
+    "bibliography_entries": 21,
+    "package_files": 1404,
+    "zip_bytes": 3891062,
+    "zip_sha256": "2c48215060370a8d6a1da345dd563fdd29a92b4d57f14cfc5bb596d5ce72513e",
+    "ftp_host": "ac6",
+    "ftp_path": "/home/ubuntu/ftp/TideKV_Writing_Materials_90.zip",
+    "material_entry": "materials/writing90/00_START_HERE.txt",
+    "new_experiments": 0,
+    "new_figures": 0,
+    "new_manuscript_text": 0,
+    "new_labels": 0,
+    "finding": "CURRENT_RESULTS stale consumer-unimplemented sentence corrected:59/63 qualification and61/64 value screening already completed, with no demonstrated selector increment.",
+    "raw_data_scope": "Small evidence, labels, numerical summaries and research code embedded; large original tensors, media and traces stay on5080 with dedicated648+516record indices and other historical locators.",
+    "next_action": "用户使用写作包整理论文；按具体提问定位证据。不自动画图、写正文或启动实验。"
+  }
 }

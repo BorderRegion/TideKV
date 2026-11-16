@@ -1,0 +1,28 @@
+CPU-only integrity/raw-record audit (no model execution):
+cd /home/ws/work/kv_video_exp/research
+/home/ws/work/kv_video_exp/.venv/bin/python verify_tidekv_evidence_68.py --package /home/ws/work/kv_video_exp/deliverables/TideKV_Evidence_68
+
+One saved-episode technical reproduction; uses the frozen67 native input, creates
+a unique new folder and runs all18 reference/qualification/timing paths. It is
+not a new independent episode. Keep the GPU idle before starting; source hashes
+are checked by the worker. Do not launch during another experiment.
+
+cd /home/ws/work/kv_video_exp/research
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=8 /home/ws/work/kv_video_exp/.venv/bin/python - <<'PY'
+from pathlib import Path
+from datetime import datetime, timezone
+import subprocess, sys
+root=Path('/home/ws/work/kv_video_exp')
+assert not subprocess.check_output(['nvidia-smi','--query-compute-apps=pid','--format=csv,noheader'],text=True).strip()
+out=root/'reruns'/('matrix_transfer67_'+datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S_%f'))
+out.parent.mkdir(exist_ok=True)
+subprocess.run([sys.executable,str(root/'research/probe_matrix_transfer_67.py'),
+ '--resources',str(root/'resources'),'--scene','racing','--episode-id','racing_tidekv67_e10',
+ '--preset','rtx5080-sage','--steps','1000,500','--first-steps','1000,500','--out',str(out)],check=True)
+print(out)
+PY
+
+Upstream model source is not copied or modified. Use the exact pinned checkout,
+installed environment, existing resources and the run launch manifests. All60
+research dependency files and the67 protocol are included in code/ for recovery.
+The code snapshot itself is not an excuse to bypass source/resource hash checks.

@@ -1,0 +1,222 @@
+{
+  "schema": "tidekv_related_work_review89/v1",
+  "reviewed_utc": "2026-11-16T14:02:53.881612+00:00",
+  "repository_head": "ef06971c77816a71d7ba3831d1c61c9578e34b64",
+  "status": "primary_source_component_review_complete",
+  "papers": [
+    {
+      "id": "transkv",
+      "title": "Transactional KV Caching for Speculative Decoding under Paged KV Memory",
+      "primary_url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/307056/preprint_pdf/197af17fbcff12ca9844d78e933bd197.pdf",
+      "read_scope": "Sections 3.1–3.3, Algorithm 1, Sections 4–5; TechRxiv DOI 10.36227/techrxiv.177101038.80960856/v1.",
+      "shared_mechanism": "Private speculative storage, accepted-prefix commit, and pooled allocation are established here.",
+      "specific_difference": "Its specified state is an immutable committed prefix plus an appended speculative tail. The inspected algorithm does not derive TideKV's in-place historical overwrite, borrowed-tail restore ordering or replay-dead row rules.",
+      "assessment": "Direct shared transaction primitives; insufficient evidence of duplication of the current concrete retention algorithm. Neither design subsumes every mutation contract of the other.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "realtimewam_lv",
+      "title": "RealtimeWAM: One-Step Asynchronous World Action Models",
+      "primary_url": "https://arxiv.org/html/2610.06617v1",
+      "read_scope": "Section 4.2, Equations 10–13.",
+      "shared_mechanism": "Layer-level KV availability permits dependent experts to overlap work before later attention consumes that KV.",
+      "specific_difference": "This establishes the scheduling principle. It does not by itself establish the historical version and retry preservation rules implemented in the reviewed TideKV adapters.",
+      "assessment": "Direct component precedent: wavefront scheduling must not be presented as a new general principle.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "realtimewam_liu",
+      "title": "RealtimeWAM: How Fast Can I Run My World Action Model?",
+      "primary_url": "https://arxiv.org/html/2610.10079v1",
+      "read_scope": "Sections 3.1–3.4.",
+      "shared_mechanism": "Parallel preparation, layer-wise release, resource contention and reuse already address real-time world-action inference.",
+      "specific_difference": "The scheduling/reuse mechanism is a close component comparison, while the inspected method does not derive TideKV's ring-specific recovery sets.",
+      "assessment": "Direct scheduling overlap. Real-time and world-model labels alone do not distinguish TideKV. This is a different paper from the other RealtimeWAM.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "specstream",
+      "title": "SpecStream: Resource-Efficient Speculative Decoding for Long-Context LLM Serving",
+      "primary_url": "https://arxiv.org/html/2609.33184v1",
+      "read_scope": "Sections 3.2 and 4.1.",
+      "shared_mechanism": "Speculation overlaps host-history transfer; only committed chunks migrate, and transfer completion constrains reclamation.",
+      "specific_difference": "It directly constrains broad claims about TideKV's earlier Qwen offload direction. The current video implementation instead protects mutable historical versions during ongoing computation and bounded retry.",
+      "assessment": "Substantive overlap with the earlier offload idea; partial state-lifetime overlap with the current method, not an established whole-method duplicate.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "flashforward",
+      "title": "FlashForward: In-Flight KV Cache with Clean Anchors for Faster Autoregressive Video Diffusion",
+      "primary_url": "https://arxiv.org/html/2609.32540v1",
+      "read_scope": "Sections 3 and 3.1; architecture/conditioning distinction cross-checked against review85.",
+      "shared_mechanism": "In-flight denoising KV and sparse clean anchors avoid expensive cache-only work; inter-chunk execution overlaps.",
+      "specific_difference": "It changes the conditioning organization and cache construction used by the model. TideKV's reviewed exact controls hold the prescribed views and computation fixed while reducing preservation overhead.",
+      "assessment": "Close video-KV maintenance neighbor. Distinguish the mechanism and equivalence contract, not just hardware or application label.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "reelcache",
+      "title": "ReelCache: An Efficient KV Cache Compression and Management System for Multi-Round Video Generation",
+      "primary_url": "https://arxiv.org/html/2611.09973v1",
+      "read_scope": "Sections 5.1–5.3.",
+      "shared_mechanism": "Chunked historical KV storage, shared state for resume/fork, and asynchronous compression manage video state lifetime.",
+      "specific_difference": "Its low-rank and codec representation targets completed historical chunks. TideKV's reviewed retention rules concern hot versions about to be overwritten and read or retried.",
+      "assessment": "Related storage system with different representation and obligations. Do not dismiss it as necessarily offline, or infer that all video-KV management is new.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "arcache",
+      "title": "Accelerating Autoregressive Video Diffusion via History-Guided Cache and Residual Correction",
+      "primary_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Nan_Accelerating_Autoregressive_Video_Diffusion_via_History-Guided_Cache_and_Residual_Correction_CVPR_2026_paper.pdf",
+      "read_scope": "Sections 3.1–3.3, Equations 3–7, CVPR 2026 proceedings.",
+      "shared_mechanism": "History-guided refresh timing and reference residual trajectories reduce approximation drift in autoregressive video generation.",
+      "specific_difference": "That is a quality-controlled feature-reuse decision, rather than the reviewed old-version preservation and exact retry mechanism.",
+      "assessment": "Relevant to earlier approximation/selector ideas, not evidence that the current retention algorithm is already implemented. No evidence identifies the commercial article's undisclosed algorithm as this paper.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "dicache",
+      "title": "DiCache: Let Diffusion Model Determine Its Own Cache",
+      "primary_url": "https://arxiv.org/html/2508.17356v1",
+      "read_scope": "Section 3.2, Algorithm 1 and Dynamic Cache Trajectory Alignment.",
+      "shared_mechanism": "A shallow online probe guides reuse timing and cached residual trajectory approximation.",
+      "specific_difference": "The signal estimates approximation error; TideKV77 uses explicit execution/retry obligations to decide preservation, without a successful learned or quality-based acceptance controller.",
+      "assessment": "Signal-guided caching is established; the current state-preservation rule is a different decision problem.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "wamcache",
+      "title": "WAM-Cache: Staleness-Bounded KV Reuse for Efficient World Action Models",
+      "primary_url": "https://arxiv.org/html/2610.11401v1",
+      "read_scope": "Sections 4.2–4.4, Equations 5–8; implementation details.",
+      "shared_mechanism": "Latent change, previous action attention and an age bound select KV refreshes.",
+      "specific_difference": "Staleness bounds constrain refresh age, not exact historical-version ownership or same-position replay restoration.",
+      "assessment": "Real-time KV reuse is not an exclusive niche. The concrete selection and preservation mechanisms differ.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "pagedattention",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "primary_url": "https://arxiv.org/html/2309.06180",
+      "read_scope": "Sections 4.1–4.4; SOSP 2023.",
+      "shared_mechanism": "Paged allocation, sharing, reference counting and copy-on-write protect shared cache storage.",
+      "specific_difference": "These primitives can implement version preservation. They do not alone derive which mutable video rows are read on retry or which existing tail copy remains valid.",
+      "assessment": "Foundational precedent. Do not claim PagedAttention cannot preserve views; the comparison is what semantic analysis and adapter rules must be added.",
+      "new_to_stage85_shortlist": false
+    },
+    {
+      "id": "kvtether",
+      "title": "Capture the lifecycle: KV Cache management in ReAct Agents with KVTether",
+      "primary_url": "https://arxiv.org/html/2609.39819v1",
+      "read_scope": "Sections 4–6.1, message operations, version handling and reclamation.",
+      "shared_mechanism": "Application semantics, message changes and shared references determine cache lifetime and reclamation.",
+      "specific_difference": "Its harness-level message/prefix operations differ from TideKV's intra-generation overwrite, layer-read and retry schedule.",
+      "assessment": "Important new neighbor: broad semantic-lifetime management is not new; no inspected one-to-one mapping establishes the specific TideKV rules as duplicated.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "replayssm",
+      "title": "ReplaySSM: Cache SSM Inputs, Not State",
+      "primary_url": "https://arxiv.org/html/2610.13778v1",
+      "read_scope": "Sections 3.2–4, Algorithms 1 and 2; author explanation at https://tridao.me/blog/2026/replayssm/.",
+      "shared_mechanism": "A checkpoint plus recent inputs, output-only verification and bounded replay avoid materializing per-token recurrent snapshots.",
+      "specific_difference": "It changes SSM state representation using recurrence structure. TideKV retains the canonical video ring and removes only redundant preservation copies under its read/write contract.",
+      "assessment": "Closest newly added recovery-cost neighbor. Checkpoint elision via replay is established; neither same high-level goal nor different model alone settles concrete algorithm equivalence.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "idempotence",
+      "title": "Static Analysis and Compiler Design for Idempotent Processing",
+      "primary_url": "https://research.cs.wisc.edu/vertical/papers/2012/pldi12-idem.pdf",
+      "read_scope": "Sections 2.1–2.2 and live-in/clobber analysis; PLDI 2012.",
+      "shared_mechanism": "Safe re-execution depends on preserving necessary live-in values and preventing harmful clobbers; this is a classical basis for selective recovery state.",
+      "specific_difference": "TideKV's task-specific work is identifying the actual mutable KV read/write regions, borrowed copies, retry scope and GPU event ordering, not inventing this general principle.",
+      "assessment": "Direct foundational overlap with the broad replay-liveness rule. A contribution must be the concrete derivation and system outcome; merely renaming liveness is insufficient.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "windowedmtp",
+      "title": "Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context",
+      "primary_url": "https://arxiv.org/html/2607.21535v1",
+      "read_scope": "Abstract, compact draft-ring description and Section 7 (tree compatibility and prefill sparsification).",
+      "shared_mechanism": "A bounded sink/window draft attention set permits reclaiming draft KV that it will not read; full-context target verification remains.",
+      "specific_difference": "It changes the draft attention read set. TideKV's exact comparisons preserve the chosen model read set and analyze old versions needed before replay writes.",
+      "assessment": "Read-set-driven KV reclamation is prior art; the documented read-set transformation is different from the current adapter rules.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "kvguard",
+      "title": "KVGuard: A KV Cache Safety Checker for LLM Serving Systems",
+      "primary_url": "https://arxiv.org/html/2611.06138v1",
+      "read_scope": "Sections 4.1–4.4.",
+      "shared_mechanism": "Shadow ownership, initialization and transfer-lifetime checks diagnose unsafe KV accesses.",
+      "specific_difference": "It checks legality rather than deriving the minimal preserved old-version set for the reviewed video retry contract.",
+      "assessment": "Relevant safety foundation; no basis to claim ownership/fence discipline itself is new, nor to call a checker the same optimization.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "deltalog",
+      "title": "DeltaLog: Deferred Materialization of Recurrent States for Linear Attention Decoding",
+      "primary_url": "https://arxiv.org/html/2608.15533v1",
+      "read_scope": "Sections 2.2–3.1, base-plus-log representation and append–merge cycle.",
+      "shared_mechanism": "A dense base plus compact updates avoids eagerly writing back the full recurrent state each token.",
+      "specific_difference": "This is an algebraic state representation and update optimization. TideKV's current implementation removes backup copies without introducing that recurrence representation.",
+      "assessment": "Meaningful deferred-state neighbor, not evidence that the concrete video version/retry algorithm is duplicated.",
+      "new_to_stage85_shortlist": true
+    },
+    {
+      "id": "dspark",
+      "title": "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
+      "primary_url": "https://arxiv.org/html/2607.05147v1",
+      "read_scope": "Sections 3.1–3.2.2, confidence calibration and Algorithm1.",
+      "shared_mechanism": "Drafter confidence and a profiled engine cost curve determine how much candidate verification work to admit.",
+      "specific_difference": "The decision is how much speculative output to verify. TideKV77 currently uses explicit state obligations and an accept-all normal path; it neither implements this confidence scheduler nor demonstrates its incremental policy benefit.",
+      "assessment": "Relevant to the original desired speculation-assisted controller. Not an implemented duplicate of current version preservation; also not evidence that TideKV has delivered a DSpark-like policy.",
+      "new_to_stage85_shortlist": true
+    }
+  ],
+  "search_terms": [
+    "KV rollback video cache speculative",
+    "Transactional KV Caching TransKV",
+    "KV versioning rollback paper",
+    "KV cache liveness",
+    "KV cache ring buffer speculative rollback",
+    "video generation versioned cache",
+    "checkpoint dead undo logging compiler",
+    "idempotent processing live-in clobber",
+    "KV snapshot elision",
+    "KV cache deferred maintenance",
+    "DSpark confidence speculative decoding cache",
+    "video reorder buffer inference",
+    "KV replay borrowed cache"
+  ],
+  "decision_rule": "Compare each claimed contribution, state mutation, legal observations/retries, retained representation, scheduling and cost source. A full-system duplicate is not required to invalidate a broad component novelty claim. Conversely, shared principles or a union of capabilities across different papers does not establish an existing duplicate system.",
+  "conclusion": "No inspected primary source was found to already derive the complete concrete retained/borrowed/replay-dead rules of the reviewed TideKV adapters. Several general principles and the wavefront component are prior art. The remaining contribution is a task-specific preservation derivation and demonstrated low-cost execution, whose significance is not established merely by lack of an identical system.",
+  "new_neighbors": [
+    "kvtether",
+    "replayssm",
+    "idempotence",
+    "windowedmtp",
+    "kvguard",
+    "deltalog",
+    "dspark"
+  ],
+  "screening_only": [
+    {
+      "title": "KVPR",
+      "url": "https://aclanthology.org/2025.findings-acl.997/",
+      "scope": "Abstract/landing-page screening; partial transfer/recompute, earlier offload branch. Not used to infer absence of current mechanisms."
+    },
+    {
+      "title": "Recovery Domains",
+      "url": "https://llvm.org/pubs/2009-03-ASPLOS-Recovery.pdf",
+      "scope": "Abstract screening only; selective recovery precedent. PLDI idempotence method was inspected for the closer live-in comparison."
+    }
+  ],
+  "limitations": [
+    "Method-level document review, not executable porting or a new head-to-head performance study.",
+    "Search coverage is finite; this is not a guarantee that no undiscovered prior work exists.",
+    "Publication prestige, title similarity, real-time labels and unmatched speedup ratios do not determine mechanism duplication.",
+    "Commercial product article lacks enough disclosed implementation to establish algorithm equivalence; do not assign it an unverified paper identity."
+  ]
+}

@@ -174,3 +174,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 中文阅读88：[全文PDF](paper/chinese88/TideKV_Chinese_88.pdf)、[校核](paper/chinese88/TRANSLATION_AUDIT.json)；evidence/TideKV_Chinese_88_summary.json、delivery.json、reflection.txt。ac6双语ZIP约1.83MB；英文47文件原样保留，无新实验。
 
 复核89：evidence/TideKV_Repository_Review_89.txt/json（发现、契约、五项问题）；TideKV_Related_Work_89.json（17项原文分项比较）；TideKV_Review_89_validation.json（全树完整性、81重算、336远端文件校验、协议勘误）；sources/audit_tidekv_numbers_89.py可无GPU重算。原实验与稿件未改。
+
+材料90：evidence/TideKV_Materials_90_summary.json、TideKV_Materials_90_review.txt、TideKV_Materials_90_validation.json、TideKV_Materials_90_delivery.json；materials/writing90含写作导航、33项结果、19组513行精确CSV、44条质量记录、17篇对照/21引文、证据索引与离线重算。完整ZIP在ac6 FTP，所有大媒体/张量仍留5080。

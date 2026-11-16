@@ -1,0 +1,146 @@
+{
+  "ancient-egypt_tidekv67_e11": {
+    "scene": "ancient-egypt",
+    "scene_name": "Ancient Egypt",
+    "checkpoint": "model.safetensors",
+    "ckpt_keys": [
+      "generator_ema"
+    ],
+    "vae_backend": "taehv",
+    "steps": [
+      1000,
+      500
+    ],
+    "first_steps": [
+      1000,
+      500
+    ],
+    "sink_rope_mode": "fixed",
+    "sink_mode": "kv_only",
+    "sink_encoder": "taehv",
+    "sink_source": "image",
+    "sink_image": "sink.png",
+    "sink_sha256": "94e03c1a951467475f120746f71a30afd555176ea3a3d120e4d5ef6d3f8645f6",
+    "prompt": "a third-person shooter game in an ancient Egyptian desert city with a great pyramid, sandstone temples and colonnades, palm trees and sand, stylized cartoon characters firing glowing projectiles, dust and haze, realistic AAA game rendering, physically based materials, natural daylight, detailed sand and stone textures",
+    "hq_first_frame": false,
+    "prompt_mode": "fixed",
+    "prompt_interval_chunks": 1,
+    "t5_runtime": "graph",
+    "dit_parallel": "single",
+    "dit_runtime": "rtx5080-sage",
+    "attention_backend": "sdpa",
+    "vae_graph": true,
+    "early_publish": false,
+    "profile_chunks": false,
+    "reference_pipeline": "stream",
+    "experimental_runtime": true
+  },
+  "racing_tidekv67_e11": {
+    "scene": "racing",
+    "scene_name": "City Racing",
+    "checkpoint": "model.safetensors",
+    "ckpt_keys": [
+      "generator_ema"
+    ],
+    "vae_backend": "taehv",
+    "steps": [
+      1000,
+      500
+    ],
+    "first_steps": [
+      1000,
+      500
+    ],
+    "sink_rope_mode": "future",
+    "sink_mode": "first_frame",
+    "sink_encoder": "taehv",
+    "sink_source": "image",
+    "sink_image": "sink.png",
+    "sink_sha256": "f95803ae01868567d4b1822da3a027bd5fc573c6d650d03c13ea3dab0b263d37",
+    "prompt": "Daytime city, cloudy sky. Center: player-controlled modern four-door sedan with a curved roof and a separate rear trunk, seen from behind in the foreground. Around: urban streets and multi-story buildings.",
+    "hq_first_frame": true,
+    "prompt_mode": "fixed",
+    "prompt_interval_chunks": 1,
+    "t5_runtime": "graph",
+    "dit_parallel": "single",
+    "dit_runtime": "rtx5080-sage",
+    "attention_backend": "sdpa",
+    "vae_graph": true,
+    "early_publish": false,
+    "profile_chunks": false,
+    "reference_pipeline": "stream",
+    "experimental_runtime": true
+  },
+  "ancient-egypt_tidekv67_e12": {
+    "scene": "ancient-egypt",
+    "scene_name": "Ancient Egypt",
+    "checkpoint": "model.safetensors",
+    "ckpt_keys": [
+      "generator_ema"
+    ],
+    "vae_backend": "taehv",
+    "steps": [
+      1000,
+      500
+    ],
+    "first_steps": [
+      1000,
+      500
+    ],
+    "sink_rope_mode": "fixed",
+    "sink_mode": "kv_only",
+    "sink_encoder": "taehv",
+    "sink_source": "image",
+    "sink_image": "sink.png",
+    "sink_sha256": "94e03c1a951467475f120746f71a30afd555176ea3a3d120e4d5ef6d3f8645f6",
+    "prompt": "a third-person shooter game in an ancient Egyptian desert city with a great pyramid, sandstone temples and colonnades, palm trees and sand, stylized cartoon characters firing glowing projectiles, dust and haze, realistic AAA game rendering, physically based materials, natural daylight, detailed sand and stone textures",
+    "hq_first_frame": false,
+    "prompt_mode": "fixed",
+    "prompt_interval_chunks": 1,
+    "t5_runtime": "graph",
+    "dit_parallel": "single",
+    "dit_runtime": "rtx5080-sage",
+    "attention_backend": "sdpa",
+    "vae_graph": true,
+    "early_publish": false,
+    "profile_chunks": false,
+    "reference_pipeline": "stream",
+    "experimental_runtime": true
+  },
+  "racing_tidekv67_e12": {
+    "scene": "racing",
+    "scene_name": "City Racing",
+    "checkpoint": "model.safetensors",
+    "ckpt_keys": [
+      "generator_ema"
+    ],
+    "vae_backend": "taehv",
+    "steps": [
+      1000,
+      500
+    ],
+    "first_steps": [
+      1000,
+      500
+    ],
+    "sink_rope_mode": "future",
+    "sink_mode": "first_frame",
+    "sink_encoder": "taehv",
+    "sink_source": "image",
+    "sink_image": "sink.png",
+    "sink_sha256": "f95803ae01868567d4b1822da3a027bd5fc573c6d650d03c13ea3dab0b263d37",
+    "prompt": "Daytime city, cloudy sky. Center: player-controlled modern four-door sedan with a curved roof and a separate rear trunk, seen from behind in the foreground. Around: urban streets and multi-story buildings.",
+    "hq_first_frame": true,
+    "prompt_mode": "fixed",
+    "prompt_interval_chunks": 1,
+    "t5_runtime": "graph",
+    "dit_parallel": "single",
+    "dit_runtime": "rtx5080-sage",
+    "attention_backend": "sdpa",
+    "vae_graph": true,
+    "early_publish": false,
+    "profile_chunks": false,
+    "reference_pipeline": "stream",
+    "experimental_runtime": true
+  }
+}

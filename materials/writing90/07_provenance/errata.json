@@ -1,0 +1,28 @@
+[
+  {
+    "id": "E90-consumer-status",
+    "source": "CURRENT_RESULTS.json#rows[id=speculative_increment].scope",
+    "original": "Matrix实际残差同预算选择137未胜最佳固定规则，Waypoint29/31简单规则已匹配有限选择空间；后继消费者候选未实现。",
+    "corrected": "实际残差137未胜最佳固定规则；后继query59和producer63已完成信息取得/成本资格，61/64已完成选择筛查且无增量；Waypoint29/31简单规则匹配有限选择空间。",
+    "evidence": [
+      "Matrix_Consumer_Query_59_r1_summary.json",
+      "Matrix_Consumer_Value_61_summary.json",
+      "Matrix_Producer_Boundary_63_summary.json",
+      "Matrix_Direct_Change_64_summary.json"
+    ],
+    "effect": "Editorial current-state correction only; no numeric changes."
+  },
+  {
+    "id": "E89-protocol81-retries",
+    "source": "sources/Matrix_Transfer_81_protocol.json#require[2]",
+    "original": "19 NaN dead-slot rejects per scene before timed arms",
+    "corrected": "81 uses one at57 per each of four episodes, total4;77 separately tested19 ring positions per scene,total38.",
+    "effect": "Frozen protocol retained; retry_scope/orders/results already specify actual execution."
+  },
+  {
+    "id": "E83-callback-boundary",
+    "source": "Historical70/74 statements",
+    "corrected": "clean.query observed at RGB-ready entry before commit/on_rgb, not at external delivery completion.",
+    "effect": "Timing interpretation correction; raw timestamps unchanged."
+  }
+]

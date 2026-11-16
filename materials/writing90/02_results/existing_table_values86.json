@@ -1,0 +1,858 @@
+{
+  "schema": "tidekv_paper_tables86/v1",
+  "service": [
+    {
+      "batch": 78,
+      "arm": "live_eager",
+      "runs": 6,
+      "episodes": 2,
+      "fps": 50.192361972925134,
+      "journal_MiB": 29.06982421875,
+      "allocated_GiB_range": [
+        11.782623291015625,
+        11.877031326293945
+      ]
+    },
+    {
+      "batch": 78,
+      "arm": "native",
+      "runs": 6,
+      "episodes": 2,
+      "fps": 49.4271769180031,
+      "journal_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.535580158233643,
+        11.598330020904541
+      ]
+    },
+    {
+      "batch": 78,
+      "arm": "ordinary",
+      "runs": 6,
+      "episodes": 2,
+      "fps": 49.48853105684068,
+      "journal_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.473080158233643,
+        11.629580020904541
+      ]
+    },
+    {
+      "batch": 78,
+      "arm": "wavefront",
+      "runs": 6,
+      "episodes": 2,
+      "fps": 50.24676534475024,
+      "journal_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.753418445587158,
+        11.847418308258057
+      ]
+    },
+    {
+      "batch": 81,
+      "arm": "borrowed_eager",
+      "runs": 12,
+      "episodes": 4,
+      "fps": 49.91062203819163,
+      "journal_MiB": 242.64404296875,
+      "allocated_GiB_range": [
+        11.991191864013672,
+        12.241191864013672
+      ]
+    },
+    {
+      "batch": 81,
+      "arm": "live_eager",
+      "runs": 12,
+      "episodes": 4,
+      "fps": 50.14434573090638,
+      "journal_MiB": 29.06982421875,
+      "allocated_GiB_range": [
+        11.782623291015625,
+        12.002031326293945
+      ]
+    },
+    {
+      "batch": 81,
+      "arm": "ordinary",
+      "runs": 12,
+      "episodes": 4,
+      "fps": 49.388271711970035,
+      "journal_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.598080158233643,
+        11.785580158233643
+      ]
+    },
+    {
+      "batch": 81,
+      "arm": "wavefront",
+      "runs": 12,
+      "episodes": 4,
+      "fps": 50.18350973669096,
+      "journal_MiB": 0.0,
+      "allocated_GiB_range": [
+        11.753418445587158,
+        11.972418308258057
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "native",
+      "gain_percent": 1.5481059259998986,
+      "pairs": [
+        {
+          "episode": "egypt",
+          "repeat": 0,
+          "ratio": 1.017508838092887
+        },
+        {
+          "episode": "egypt",
+          "repeat": 1,
+          "ratio": 1.0150766797595172
+        },
+        {
+          "episode": "egypt",
+          "repeat": 2,
+          "ratio": 1.014630834294867
+        },
+        {
+          "episode": "racing",
+          "repeat": 0,
+          "ratio": 1.0158011135326095
+        },
+        {
+          "episode": "racing",
+          "repeat": 1,
+          "ratio": 1.0147499193323628
+        },
+        {
+          "episode": "racing",
+          "repeat": 2,
+          "ratio": 1.015121806446176
+        }
+      ],
+      "pair_range_percent": [
+        1.463083429486689,
+        1.7508838092886947
+      ]
+    },
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "ordinary",
+      "gain_percent": 1.422210158705428,
+      "pairs": [
+        {
+          "episode": "egypt",
+          "repeat": 0,
+          "ratio": 1.0123360221249356
+        },
+        {
+          "episode": "egypt",
+          "repeat": 1,
+          "ratio": 1.0151975688989516
+        },
+        {
+          "episode": "egypt",
+          "repeat": 2,
+          "ratio": 1.0147551511033837
+        },
+        {
+          "episode": "racing",
+          "repeat": 0,
+          "ratio": 1.0131464548330056
+        },
+        {
+          "episode": "racing",
+          "repeat": 1,
+          "ratio": 1.0150930027769518
+        },
+        {
+          "episode": "racing",
+          "repeat": 2,
+          "ratio": 1.0148078880984326
+        }
+      ],
+      "pair_range_percent": [
+        1.2336022124935564,
+        1.519756889895163
+      ]
+    },
+    {
+      "batch": 78,
+      "candidate": "live_eager",
+      "baseline": "wavefront",
+      "gain_percent": -0.10827238619605106,
+      "pairs": [
+        {
+          "episode": "egypt",
+          "repeat": 0,
+          "ratio": 0.9997735862746074
+        },
+        {
+          "episode": "egypt",
+          "repeat": 1,
+          "ratio": 0.9976559469078643
+        },
+        {
+          "episode": "egypt",
+          "repeat": 2,
+          "ratio": 0.9987100623617559
+        },
+        {
+          "episode": "racing",
+          "repeat": 0,
+          "ratio": 0.9994187308834634
+        },
+        {
+          "episode": "racing",
+          "repeat": 1,
+          "ratio": 0.9985169928943458
+        },
+        {
+          "episode": "racing",
+          "repeat": 2,
+          "ratio": 0.9994298603443427
+        }
+      ],
+      "pair_range_percent": [
+        -0.23440530921357006,
+        -0.02264137253925602
+      ]
+    },
+    {
+      "batch": 78,
+      "candidate": "ordinary",
+      "baseline": "native",
+      "gain_percent": 0.12413037252636538,
+      "pairs": [
+        {
+          "episode": "egypt",
+          "repeat": 0,
+          "ratio": 1.0051097815892132
+        },
+        {
+          "episode": "egypt",
+          "repeat": 1,
+          "ratio": 0.9998809205782815
+        },
+        {
+          "episode": "egypt",
+          "repeat": 2,
+          "ratio": 0.9998774908327573
+        },
+        {
+          "episode": "racing",
+          "repeat": 0,
+          "ratio": 1.0026202121982863
+        },
+        {
+          "episode": "racing",
+          "repeat": 1,
+          "ratio": 0.9996620177228585
+        },
+        {
+          "episode": "racing",
+          "repeat": 2,
+          "ratio": 1.0003093377095555
+        }
+      ],
+      "pair_range_percent": [
+        -0.03379822771415464,
+        0.5109781589213158
+      ]
+    },
+    {
+      "batch": 78,
+      "candidate": "wavefront",
+      "baseline": "native",
+      "gain_percent": 1.658173656380968,
+      "pairs": [
+        {
+          "episode": "egypt",
+          "repeat": 0,
+          "ratio": 1.0177392682320856
+        },
+        {
+          "episode": "egypt",
+          "repeat": 1,
+          "ratio": 1.017461663918956
+        },
+        {
+          "episode": "egypt",
+          "repeat": 2,
+          "ratio": 1.0159413352614686
+        },
+        {
+          "episode": "racing",
+          "repeat": 0,
+          "ratio": 1.0163919107606323
+        },
+        {
+          "episode": "racing",
+          "repeat": 1,
+          "ratio": 1.0162570357375325
+        },
+        {
+          "episode": "racing",
+          "repeat": 2,
+          "ratio": 1.015700897806302
+        }
+      ],
+      "pair_range_percent": [
+        1.5700897806302017,
+        1.7739268232085603
+      ]
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "borrowed_eager",
+      "gain_percent": 0.46828447166196163,
+      "pairs": [
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.0064797645019676
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.0056589120834245
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0039624037707902
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.0035353213076577
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.00331415484573
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0038105057152977
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.005634166823757
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0049068865952102
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.004314323215493
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.0058157686067208
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0049847309096345
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.003783132833327
+        }
+      ],
+      "pair_range_percent": [
+        0.3314154845730055,
+        0.6479764501967633
+      ]
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "ordinary",
+      "gain_percent": 1.5308776612912078,
+      "pairs": [
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.0185976909279868
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.0156695896772079
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0147623093417553
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.0147911360833526
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.0143447572921938
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0137996791641402
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.0156399191614505
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0154777636125998
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.0149747226897896
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.0159036855650176
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0155268615936945
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.0142253426277357
+        }
+      ],
+      "pair_range_percent": [
+        1.3799679164140155,
+        1.8597690927986799
+      ]
+    },
+    {
+      "batch": 81,
+      "candidate": "live_eager",
+      "baseline": "wavefront",
+      "gain_percent": -0.07804158375942505,
+      "pairs": [
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 0.9999071407661183
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 0.9988513045820578
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 0.9991046384852799
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 0.9994378561396323
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 0.9987204861001846
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 0.999083650179178
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 0.9998499653136238
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 0.9987357457835465
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 0.9990480777996534
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 0.9998566151309105
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 0.999756376127739
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 0.9982847376070415
+        }
+      ],
+      "pair_range_percent": [
+        -0.17152623929584943,
+        -0.009285923388169248
+      ]
+    },
+    {
+      "batch": 81,
+      "candidate": "wavefront",
+      "baseline": "ordinary",
+      "gain_percent": 1.6101758517866882,
+      "pairs": [
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.018692285913218
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.016837626399444
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0156717026959396
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 0,
+          "ratio": 1.0153619155502303
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 1,
+          "ratio": 1.0156442882763115
+        },
+        {
+          "episode": "racing_tidekv67_e11",
+          "repeat": 2,
+          "ratio": 1.0147295263838247
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.0157923232440917
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0167632107889746
+        },
+        {
+          "episode": "ancient-egypt_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.0159418202627581
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 0,
+          "ratio": 1.0160493716711632
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 1,
+          "ratio": 1.0157743284689393
+        },
+        {
+          "episode": "racing_tidekv67_e12",
+          "repeat": 2,
+          "ratio": 1.0159679943208437
+        }
+      ],
+      "pair_range_percent": [
+        1.4729526383824743,
+        1.869228591321792
+      ]
+    }
+  ],
+  "attribution81": {
+    "mean_elapsed_ns": {
+      "ordinary": 4616482299.583333,
+      "wavefront": 4543329621.083333,
+      "borrowed_eager": 4568169178.666667,
+      "live_eager": 4546880122.416667
+    },
+    "old_ms_per_block": 0.4357817119883152,
+    "new_ms_per_block": 0.062289497076034546,
+    "removed_percent": 85.70626179060383
+  },
+  "geometry": {
+    "block_bytes": 74649600,
+    "codec_bytes": 30481920,
+    "old_log_bytes": 254430720,
+    "new_log_bytes": 30481920,
+    "reduction_percent": 88.0195599022005,
+    "eliminated_KV_checkpoint_payload_bytes": 12765081600
+  },
+  "browser82": [
+    {
+      "visit": 0,
+      "arm": "live_eager",
+      "host_fps": 48.38888366888317,
+      "rtc_fps": 48.37419466433876,
+      "callback_rate": 27.573333333333334,
+      "callback_p95_ms": 52.0,
+      "native_progress": 0.8075191774672511
+    },
+    {
+      "visit": 0,
+      "arm": "ordinary",
+      "host_fps": 47.886703809005475,
+      "rtc_fps": 47.89571060386096,
+      "callback_rate": 28.786666666666665,
+      "callback_p95_ms": 50.60000014305115,
+      "native_progress": 0.7982139213299014
+    },
+    {
+      "visit": 0,
+      "arm": "borrowed_eager",
+      "host_fps": 47.76318468596505,
+      "rtc_fps": 47.786754311692924,
+      "callback_rate": 27.96,
+      "callback_p95_ms": 66.5,
+      "native_progress": 0.7975364638918535
+    },
+    {
+      "visit": 0,
+      "arm": "wavefront",
+      "host_fps": 48.54877660949555,
+      "rtc_fps": 48.54257408074353,
+      "callback_rate": 29.8,
+      "callback_p95_ms": 50.299999952316284,
+      "native_progress": 0.8099905352922294
+    },
+    {
+      "visit": 1,
+      "arm": "wavefront",
+      "host_fps": 48.54131315202948,
+      "rtc_fps": 48.541590088371784,
+      "callback_rate": 29.64,
+      "callback_p95_ms": 50.5,
+      "native_progress": 0.8094394114930491
+    },
+    {
+      "visit": 1,
+      "arm": "ordinary",
+      "host_fps": 47.80093372929947,
+      "rtc_fps": 47.783719211251835,
+      "callback_rate": 26.173333333333332,
+      "callback_p95_ms": 82.70000004768372,
+      "native_progress": 0.7973534273516254
+    },
+    {
+      "visit": 1,
+      "arm": "live_eager",
+      "host_fps": 48.36385808389845,
+      "rtc_fps": 48.38014359986522,
+      "callback_rate": 29.106666666666666,
+      "callback_p95_ms": 50.8949998617172,
+      "native_progress": 0.8066724638614088
+    },
+    {
+      "visit": 1,
+      "arm": "borrowed_eager",
+      "host_fps": 47.90031867172066,
+      "rtc_fps": 47.89046812118716,
+      "callback_rate": 28.0,
+      "callback_p95_ms": 67.11000013351439,
+      "native_progress": 0.7995097999965177
+    }
+  ],
+  "waypoint21_memory": [
+    {
+      "arm": "native_P4",
+      "sampled_owned_highwater_bytes": 0,
+      "sampled_scratch_highwater_bytes": 0,
+      "max_correction_payload_bytes": 0
+    },
+    {
+      "arm": "atomic_P4",
+      "sampled_owned_highwater_bytes": 66476566,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_correction_payload_bytes": 50331648
+    },
+    {
+      "arm": "private_progressive_P4",
+      "sampled_owned_highwater_bytes": 50332182,
+      "sampled_scratch_highwater_bytes": 12916736,
+      "max_correction_payload_bytes": 50331648
+    },
+    {
+      "arm": "progressive_P4",
+      "sampled_owned_highwater_bytes": 41310742,
+      "sampled_scratch_highwater_bytes": 38082560,
+      "max_correction_payload_bytes": 12582912
+    }
+  ],
+  "waypoint22_timing": [
+    {
+      "reference": "native_P4",
+      "pairs": [
+        {
+          "episode": 466,
+          "repeat": 0,
+          "fps_percent": -0.24716584739803427,
+          "p95_reduction_percent": 13.357488029657583,
+          "max_reduction_percent": 13.42362033263581
+        },
+        {
+          "episode": 466,
+          "repeat": 1,
+          "fps_percent": -0.5109984066047124,
+          "p95_reduction_percent": 13.254509939083192,
+          "max_reduction_percent": 13.28224007274661
+        },
+        {
+          "episode": 467,
+          "repeat": 0,
+          "fps_percent": -0.7911964434609398,
+          "p95_reduction_percent": 13.262321475343574,
+          "max_reduction_percent": 13.286419066764898
+        },
+        {
+          "episode": 467,
+          "repeat": 1,
+          "fps_percent": -0.4286212631660624,
+          "p95_reduction_percent": 13.322744312893898,
+          "max_reduction_percent": 13.407992409496106
+        }
+      ],
+      "fps_range": [
+        -0.7911964434609398,
+        -0.24716584739803427
+      ],
+      "p95_reduction_range": [
+        13.254509939083192,
+        13.357488029657583
+      ]
+    },
+    {
+      "reference": "atomic_P4",
+      "pairs": [
+        {
+          "episode": 466,
+          "repeat": 0,
+          "fps_percent": 0.27315242818166663,
+          "p95_reduction_percent": 0.00857463229279043,
+          "max_reduction_percent": -0.031030787476260535
+        },
+        {
+          "episode": 466,
+          "repeat": 1,
+          "fps_percent": -0.07765161430408618,
+          "p95_reduction_percent": -0.08183932803849103,
+          "max_reduction_percent": -0.11401062406988238
+        },
+        {
+          "episode": 467,
+          "repeat": 0,
+          "fps_percent": -0.36962188950505626,
+          "p95_reduction_percent": -0.0812749613193331,
+          "max_reduction_percent": -0.053256622381403496
+        },
+        {
+          "episode": 467,
+          "repeat": 1,
+          "fps_percent": 0.011499475663856451,
+          "p95_reduction_percent": -0.005301799435186716,
+          "max_reduction_percent": 0.11670404021584257
+        }
+      ],
+      "fps_range": [
+        -0.36962188950505626,
+        0.27315242818166663
+      ],
+      "p95_reduction_range": [
+        -0.08183932803849103,
+        0.00857463229279043
+      ]
+    },
+    {
+      "reference": "private_progressive_P4",
+      "pairs": [
+        {
+          "episode": 466,
+          "repeat": 0,
+          "fps_percent": -0.1313615434464288,
+          "p95_reduction_percent": 14.445446338904377,
+          "max_reduction_percent": 14.425319046338036
+        },
+        {
+          "episode": 466,
+          "repeat": 1,
+          "fps_percent": -0.13462877608551027,
+          "p95_reduction_percent": 14.390242761326844,
+          "max_reduction_percent": 14.391504592548564
+        },
+        {
+          "episode": 467,
+          "repeat": 0,
+          "fps_percent": -0.3986133125006064,
+          "p95_reduction_percent": 14.395842478924015,
+          "max_reduction_percent": 14.461424407861468
+        },
+        {
+          "episode": 467,
+          "repeat": 1,
+          "fps_percent": -0.028661890330183848,
+          "p95_reduction_percent": 14.456123509889828,
+          "max_reduction_percent": 14.516866543125529
+        }
+      ],
+      "fps_range": [
+        -0.3986133125006064,
+        -0.028661890330183848
+      ],
+      "p95_reduction_range": [
+        14.390242761326844,
+        14.456123509889828
+      ]
+    }
+  ],
+  "waypoint_P4_same_visibility_reduction_percent": 17.92380072058072,
+  "evidence_sha256": {
+    "evidence/TideKV_Default_Comparison_78_summary.json": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad",
+    "evidence/TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+    "evidence/TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+    "evidence/Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "evidence/TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb",
+    "evidence/Waypoint_Review_21_Verbal_01_summary.json": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+    "evidence/Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "evidence/TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685"
+  },
+  "new_GPU_runs": 0,
+  "new_human_labels": 0
+}

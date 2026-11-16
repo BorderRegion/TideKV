@@ -1,0 +1,177 @@
+{
+  "schema": "tidekv_writing_materials90/v1",
+  "snapshot_commit": "418ba67abae97e60e4e179cac21828676633034f",
+  "original_plan": {
+    "source_name": "RTX5080_KV_Video_Experiment_Plan_v1.md",
+    "sha256": "c683750181f8ef2887e70e010bba5327eb48a41805a7996a0aec9ec00ac7221b",
+    "bytes": 53049
+  },
+  "source_files_total": 1375,
+  "archived_files": 1306,
+  "excluded_files": 69,
+  "result_catalog_rows": 33,
+  "quality_rows": 44,
+  "quality_cohorts": 8,
+  "study_exports": [
+    {
+      "table": "qwen_active_kv_profile",
+      "rows": 9,
+      "source": "Active_KV_Scheduling_Headroom_01_analysis.json",
+      "json_selector": "rows",
+      "endpoint": "nine profiled query ranges, one input context; restricted diagnostic, not arbitrary ROB upper bound",
+      "source_sha256": "2ebee022b361fae6cfc07647a18b1134a5df395f35a316c4045eeb70f96d7892"
+    },
+    {
+      "table": "matrix58_runs",
+      "rows": 48,
+      "source": "Matrix_Borrowed_Tail_58_analysis.json",
+      "json_selector": "scenes.*.runs",
+      "endpoint": "offline service, fixed inputs",
+      "source_sha256": "66d91ad42acaf49923b3ffd3f1f7571f4744a47084628265c5bf599964294e9b"
+    },
+    {
+      "table": "matrix67_runs",
+      "rows": 108,
+      "source": "Matrix_Transfer_67_analysis.json",
+      "json_selector": "all_runs",
+      "endpoint": "offline service, six trajectories",
+      "source_sha256": "6f171e9214559e9754eed3e76fd5fad2af2658997c40069479ab72a2aa4f5f2b"
+    },
+    {
+      "table": "matrix75_runs",
+      "rows": 26,
+      "source": "TideKV_Elision_75_summary.json",
+      "json_selector": "rows",
+      "endpoint": "capacity tradeoff, not final77",
+      "source_sha256": "341b928d5f91e25315ebe6f1fd3be81a30921397b77bad0b7bc5f0052f2612e9"
+    },
+    {
+      "table": "matrix76_runs",
+      "rows": 26,
+      "source": "TideKV_Elision_76_summary.json",
+      "json_selector": "rows",
+      "endpoint": "two uncommitted candidates",
+      "source_sha256": "3c4408f28c09a59a821815d4a42a08d066d178cd26f78f2bbde94142c28f654b"
+    },
+    {
+      "table": "matrix77_runs",
+      "rows": 28,
+      "source": "TideKV_Immediate_Live_77_summary.json",
+      "json_selector": "rows",
+      "endpoint": "single unpublished candidate, qualification and timing",
+      "source_sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a"
+    },
+    {
+      "table": "matrix78_runs",
+      "rows": 26,
+      "source": "TideKV_Default_Comparison_78_summary.json",
+      "json_selector": "rows",
+      "endpoint": "matched default comparison",
+      "source_sha256": "069a5082c6dded5e51d9c84f8a81c810937138a9c2ddef5ea705c356961dbdad"
+    },
+    {
+      "table": "matrix81_runs",
+      "rows": 56,
+      "source": "TideKV_Transfer_81_summary.json",
+      "json_selector": "rows",
+      "endpoint": "final77 four-trajectory service confirmation",
+      "source_sha256": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2"
+    },
+    {
+      "table": "matrix82_runs",
+      "rows": 8,
+      "source": "TideKV_Browser_82_summary.json",
+      "json_selector": "runs",
+      "endpoint": "real engine/WebRTC/software callback, descriptive visits",
+      "source_sha256": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d"
+    },
+    {
+      "table": "matrix82_resource_and_delivery",
+      "rows": 8,
+      "source": "TideKV_Supplement_83_summary.json",
+      "json_selector": "browser",
+      "endpoint": "endpoint/resource metadata, same B82 records",
+      "source_sha256": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685"
+    },
+    {
+      "table": "waypoint21_memory",
+      "rows": 8,
+      "source": "Waypoint_Continuation_21_summary.json",
+      "json_selector": "memory",
+      "endpoint": "owned/scratch/allocator distinguished",
+      "source_sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834"
+    },
+    {
+      "table": "waypoint22_windows",
+      "rows": 16,
+      "source": "Waypoint_Cost_22_summary.json",
+      "json_selector": "metrics",
+      "endpoint": "host production gaps and complete service windows",
+      "source_sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c"
+    },
+    {
+      "table": "waypoint22_comparisons",
+      "rows": 12,
+      "source": "Waypoint_Cost_22_summary.json",
+      "json_selector": "comparisons",
+      "endpoint": "paired timing contrasts",
+      "source_sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c"
+    },
+    {
+      "table": "waypoint33_windows",
+      "rows": 12,
+      "source": "Waypoint_Cost_P8_33_summary.json",
+      "json_selector": "windows",
+      "endpoint": "P8 timing, separate quality32 cohort",
+      "source_sha256": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107"
+    },
+    {
+      "table": "waypoint33_pairs",
+      "rows": 8,
+      "source": "Waypoint_Cost_P8_33_summary.json",
+      "json_selector": "paired",
+      "endpoint": "P8 paired timing contrasts",
+      "source_sha256": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107"
+    },
+    {
+      "table": "lingbot_shared_groups",
+      "rows": 4,
+      "source": "Lingbot_Shared_Prefix_01_summary.json",
+      "json_selector": "groups",
+      "endpoint": "legacy implementation and strong-control results",
+      "source_sha256": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b"
+    },
+    {
+      "table": "lingbot_shared_freshness",
+      "rows": 8,
+      "source": "Lingbot_Shared_Prefix_01_summary.json",
+      "json_selector": "freshness_pairs",
+      "endpoint": "timestamp playback, phases not independent",
+      "source_sha256": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b"
+    },
+    {
+      "table": "lingbot_irregular_cancel_runs",
+      "rows": 96,
+      "source": "Lingbot_Cancel_Irregular_Analysis_01.json",
+      "json_selector": "runs",
+      "endpoint": "real irregular arrivals, single-candidate cancellation",
+      "source_sha256": "3c72d9d505b66d5d723f2d3c108f590a8e4e9485f99b7945732a6de719a53c9a"
+    },
+    {
+      "table": "lingbot_irregular_cancel_groups",
+      "rows": 6,
+      "source": "Lingbot_Cancel_Irregular_Analysis_01.json",
+      "json_selector": "groups",
+      "endpoint": "response/continuity tradeoff",
+      "source_sha256": "3c72d9d505b66d5d723f2d3c108f590a8e4e9485f99b7945732a6de719a53c9a"
+    }
+  ],
+  "related_work_papers": 17,
+  "bibliography_entries": 21,
+  "remote_locators": 2098,
+  "new_experiments": 0,
+  "new_labels": 0,
+  "new_figures": 0,
+  "new_manuscript_text": 0,
+  "note": "Assembly notes are structured author reference material, not a manuscript; originals are frozen and errata explicit."
+}

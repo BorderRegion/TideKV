@@ -1,0 +1,28 @@
+Current exact-execution contract
+
+Matrix upstream is pinned by Matrix_Transfer_67_protocol.json. The RTX5080 Sage
+runtime, resolution, codec, full maintenance and actual two-step schedule are
+shared by all arms. Original per-worker model_config/launch manifests are indexed
+in ENVIRONMENT_INDEX.json; no historical launch metadata is backfilled.
+
+The six trajectories are captured with native40 engine cadence and independent
+command/model/noise seeds. During L1 timing every conditioning image is already
+available. No future user action predictor is present; replay FPS does not measure
+independent input arrival or intended local presentation latency.
+
+Native encode, denoise, decode, owned host copies and required clean updates are
+retained. Publication and clean-owner fences remain distinct. Two logical ROB
+entries include their pending writers/leases; cancellation does not free a slot
+before those owners finish. Formal historical dependencies are preserved.
+
+The borrowed journal uses the canonical ring's existing relocated tail. Sink K
+and the overwritten ring destination still have private protection. After owner
+fences, restore youngest first, restore tail from the still-live borrowed source
+before restoring its overwritten destination, restore metadata/codec/RNG and
+invalidate derived attention state. Unsupported lifetime/geometry is rejected.
+
+Fixed rejection at40/64/88 qualifies rollback of the two unpublished entries.
+It is not an online quality/confidence decision. Each fresh97chunk stream,
+discarded suffix and final complete recorded state matches its own native
+reference. All timed preparation and final drain are charged; post-run hashing
+is outside the timer. No new per-frame Q or semantic-action labels are inferred.

@@ -1,0 +1,29 @@
+TideKV 论文写作材料包90
+
+用途：供作者自行组织论文。包含想法、做过的工作、正负结果、比较、标签、相关文献、证据与代码；本轮没有写论文正文或画新图。
+
+建议阅读顺序：
+1. 01_ideas/idea_and_evolution_notes.txt：研究目标、澄清、实际机制与演化。
+2. 02_results/all_result_comparisons.csv：33项结果及各自基线/范围；core_tables是当前可直接重算的主要表，study_rows覆盖更早机制和失败分支。
+3. 02_results/baseline_dictionary.csv、measurement_and_statistics.txt：每个强基线和数字到底表示什么。
+4. 03_quality/cohort_index.csv与quality_rows.csv：分批质量、接受性、原话来源；不跨批合并。
+5. 04_related_work/comparison.csv与references.bib：17项具体相关工作对照、21条引文；原文链接与已读版本保留。
+6. 05_claims：主张对应证据、已回答问题、尚未建立的边界。
+7. 07_provenance：本轮复核、勘误、Git来源、硬件/配置/原始记录索引。
+8. 08_archive/repository：冻结的小型证据、全部研究源码与历史记录，可离线搜索。历史“running/pending”应结合05_claims当前状态解释。
+
+常用查找：
+默认/强普通/保护比较：core_tables/service_runs.csv，existing_table_values86.json。
+私有日志88.02%与时间差归因：08_archive/repository/evidence/TideKV_Supplement_83_summary.json及core_tables。
+Waypoint同可见性17.92%：08_archive/repository/evidence/TideKV_P4_Same_Visibility_86_audit.json、Waypoint_Continuation_21_summary.json。
+版本必要性与普通最小备份：08_archive/repository/evidence/TideKV_Dependency_02_summary.json、Waypoint_Last_Reader_55_summary.json。
+投机信号负结果：all_result_comparisons，08_archive/repository/evidence/Matrix_Consumer_Value_61_*和Matrix_Direct_Change_64_*。
+原始v1计划是历史设计；后续用户要求、实际协议与当前结果优先。
+
+离线核验（Python3标准库，不用GPU）：
+  python3 06_reproduction/verify_package.py
+  python3 06_reproduction/recompute_core_tables.py
+第一条检查所有包内文件哈希；第二条重算主要计时/内存/端点对照，打印结果，不改包内数据。
+
+数据完整性以MANIFEST.json为准。CSV为UTF-8 BOM，适合表格软件；JSON保留null、嵌套字段和原始精度。数值必须保留其工作点、比较基线、端点及质量批次。
+这是作者内部材料，非匿名投稿包。大媒体和模型不搬运，原始位置/哈希可由07_provenance查找。

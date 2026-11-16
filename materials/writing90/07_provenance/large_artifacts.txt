@@ -1,0 +1,6 @@
+本包完整保存当前小型研究档案、可重算数值、标签与源码快照；模型权重、环境、实验视频、原始张量和大体积trace留在5080，以遵守空间及计费流量约束。
+远端根目录：/home/ws/work/kv_video_exp。
+已收录的专用索引：remote_metadata/evidence68_raw_record_index.json（67系列648原记录）、supplement83_raw_record_index.json（78/81/82系列516原记录）、input_identity/model_configs/environment/source索引。专用索引来自原交付包并已校验清单。
+remote_artifact_locator从冻结JSON提取全部已知路径，供搜索；其中可能包含历史失败/已清理中间件，不能把出现过的路径当作刚刚验证仍存在。09/21/29/31/32/50/54视频的定位和哈希在对应receipt/manifest内。
+已有论文PDF和绘图产物不用于本轮重新写作/绘图，故未加入本包主材料；省略项和原Git哈希列于repository_file_catalog.csv，可从固定私人提交恢复。
+所有核对/复制发生在数据层，不启动GPU，不下载模型，不自动执行archive中的启动脚本。旧脚本可能含原绝对路径和run目录，直接重跑会破坏独立实验条件；需要复现实验时先按协议建立新输出目录。

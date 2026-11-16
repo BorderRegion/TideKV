@@ -39,3 +39,5 @@
 - 最新阅读交付88：paper/chinese88/TideKV_Chinese_88.pdf是英文87全文中文译本（13页），ac6有独立PDF及双语ZIP。只是翻译/排版，科学证据不变；英文paper/submission整目录哈希保持。后续按用户审读意见修改，不自动重启实验。
 
 - 最新复核入口89：evidence/TideKV_Repository_Review_89.txt、TideKV_Related_Work_89.json。补入ReplaySSM/KVTether/PLDI2012等近邻，承认基础原理与波前先例，未证实具体规则完整重复；不可把多个论文能力拼成一篇。当前77 accept-all与强制恢复不等于在线Q选择器收益，29/Lingbot用途证据仍保留。81协议require遗留19次/scene，实际81为4次、77为38次，89有勘误，冻结协议不得改写。本轮用户要求暂不改文章；无新实验。
+
+- 最新材料入口90：materials/writing90/00_START_HERE.txt及evidence/TideKV_Materials_90_summary.json。先审查1375文件，再完成写作包（ac6 FTP）。旧CURRENT_RESULTS消费者未实现措辞已更正：59/63资格、61/64选择筛查均完成；无数值改变。原始全部小型档案在ZIP及固定Git418ba67，新增材料在当前Git；不要把Git子目录误当完整解压包。用户本轮要求材料，不是新图/稿件/实验。

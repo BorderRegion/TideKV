@@ -1,0 +1,72 @@
+[
+  {
+    "rule": "R1",
+    "name": "Retain required historical views",
+    "implementation": [
+      "sources/waypoint_versioned_pool_03.py",
+      "sources/waypoint_masked_pool_04.py",
+      "sources/waypoint_progressive_pool_20.py"
+    ],
+    "evidence": [
+      "TideKV_Dependency_02_summary.json",
+      "Waypoint_Last_Reader_55_summary.json",
+      "Waypoint_Continuation_21_summary.json"
+    ],
+    "boundary": "Fixed model read views and schedule; ordinary minimal backup can attain the same set."
+  },
+  {
+    "rule": "R2",
+    "name": "Borrow an already valid ring copy",
+    "implementation": [
+      "sources/matrix_borrowed_tail_journal_58.py"
+    ],
+    "evidence": [
+      "Matrix_Borrowed_Tail_58_CPU_audit.json",
+      "Matrix_Borrowed_Tail_58_summary.json",
+      "Matrix_Transfer_67_analysis.json"
+    ],
+    "boundary": "Borrowed-copy lifetime and restore ordering must hold; not arbitrary old checkpoints."
+  },
+  {
+    "rule": "R3",
+    "name": "Omit versions overwritten before retry reads",
+    "implementation": [
+      "sources/matrix_replay_live_journal_76.py",
+      "sources/matrix_live_immediate_77.py"
+    ],
+    "evidence": [
+      "TideKV_Replay_76_CPU.json",
+      "TideKV_Immediate_Live_77_summary.json",
+      "TideKV_Transfer_81_summary.json"
+    ],
+    "boundary": "Same-position prepublication retry; one unpublished candidate in77, two in76 require different live sets."
+  },
+  {
+    "rule": "R4",
+    "name": "Release protection at commit, reclaim slots after events",
+    "implementation": [
+      "sources/rob_pool_publish_v3.py",
+      "sources/matrix_immediate_commit_70.py",
+      "sources/matrix_live_immediate_77.py"
+    ],
+    "evidence": [
+      "Matrix_Immediate_70_summary.json",
+      "TideKV_Transfer_81_summary.json",
+      "TideKV_Browser_82_summary.json"
+    ],
+    "boundary": "Accept-all normal path; no postpublication rollback, automatic quality gate, or general multi-parent out-of-order execution."
+  },
+  {
+    "rule": "S1",
+    "name": "Dependency-respecting layer-group wavefront",
+    "implementation": [
+      "sources/matrix_causal_wavefront_01.py"
+    ],
+    "evidence": [
+      "TideKV_Matrix_History_57_metrics.json",
+      "Matrix_Transfer_67_analysis.json",
+      "TideKV_Transfer_81_summary.json"
+    ],
+    "boundary": "Known scheduling principle; preserve actual A-to-B dependencies and compare pure wavefront separately."
+  }
+]

@@ -1,0 +1,10 @@
+﻿model,arm,meaning,role,has_recovery,shared_optimization,source
+Matrix,native,同rtx5080-sage两步默认路径,默认端到端参照,False,官方原有优化,sources/Matrix_Default_Comparison_78_protocol.json
+Matrix,ordinary,强普通整栈准备并行,共享通用优化后的净收益参照,False,共同底座及输入准备优化,sources/Matrix_Transfer_81_protocol.json
+Matrix,wavefront,依赖就绪的精确波前,隔离调度收益与保护代价,False,相同调度、无恢复日志,sources/matrix_causal_wavefront_01.py
+Matrix,borrowed_eager,同早释放旧保护,77保留集合消除的同功能对照,True,相同波前、原回调、提交后及时释放,sources/matrix_live_immediate_77.py
+Matrix,live_eager,当前TideKV77,单未发布候选下省略死KV备份,True,与borrowed_eager同调度和释放时机,sources/matrix_live_immediate_77.py
+Waypoint,native_P4,强普通完整P4维护,固定工作量的普通时序参照,,共同模型/精度/输入/维护预算,evidence/Waypoint_Cost_22_summary.json
+Waypoint,atomic_P4,原子修正提交ROB,交错已有，隔离渐进回收的增量,,可见性与progressive不同,evidence/Waypoint_Continuation_21_summary.json
+Waypoint,private_progressive_P4,提前私算、相同可见性参考,同输出/事件的存储与时序对照,,保持渐进可见性,evidence/TideKV_P4_Same_Visibility_86_audit.json
+Waypoint,progressive_P4,渐进执行及分组回收,已接受P4生命周期实现,,原维护量不变,sources/waypoint_progressive_pool_20.py

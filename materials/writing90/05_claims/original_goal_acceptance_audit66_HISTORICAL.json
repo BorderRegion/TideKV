@@ -1,0 +1,921 @@
+{
+  "schema": "tidekv_requirements66/v1",
+  "status": "completed_read_only_audit",
+  "checked_utc": "2026-11-15T18:58:25.574934+00:00",
+  "protocol_sha256": "8bfee8e5fd0530d4cb5cd6549a42561928d4c51698878cc65fac33ea36f1763c",
+  "evidence_files": {
+    "research/TideKV_Matrix_History_57_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/TideKV_Matrix_History_57_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/TideKV_Matrix_History_57_summary.json",
+      "bytes": 1904,
+      "sha256": "b848f4e36128b877ad3b48db1146927a5de41af54ea61f1d25ad1d0b9d37b9b5"
+    },
+    "research/Matrix_Borrowed_Tail_58_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_summary.json",
+      "bytes": 13451,
+      "sha256": "fe65d55b9cf190dc8ba708a1266ccee36c5f97c4e2ec2ed841c134315ba848ef"
+    },
+    "research/Matrix_Borrowed_Tail_58_attribution.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_attribution.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_attribution.json",
+      "bytes": 14852,
+      "sha256": "87ac29ab9ae9e79e5e472e037b4f7216666bb1efab031b802f09e6251c2456aa"
+    },
+    "research/Waypoint_Continuation_21_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Continuation_21_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Waypoint_Continuation_21_summary.json",
+      "bytes": 12906,
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834"
+    },
+    "research/Waypoint_Cost_22_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Cost_22_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Waypoint_Cost_22_summary.json",
+      "bytes": 20623,
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c"
+    },
+    "research/Waypoint_Review_21_Verbal_01_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_21_Verbal_01_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Waypoint_Review_21_Verbal_01_summary.json",
+      "bytes": 3373,
+      "sha256": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7"
+    },
+    "research/Waypoint_Review_31_Resolved_01_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Review_31_Resolved_01_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Waypoint_Review_31_Resolved_01_summary.json",
+      "bytes": 6870,
+      "sha256": "aae892cb4892ecb206e11a3670775f519511f0c79ac6a11b66866d842b325588"
+    },
+    "research/TideKV_Dependency_02_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/TideKV_Dependency_02_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/TideKV_Dependency_02_summary.json",
+      "bytes": 3324,
+      "sha256": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922"
+    },
+    "research/Waypoint_Last_Reader_55_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Waypoint_Last_Reader_55_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Waypoint_Last_Reader_55_summary.json",
+      "bytes": 6836,
+      "sha256": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5"
+    },
+    "research/Matrix_Consumer_Value_61_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Consumer_Value_61_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Consumer_Value_61_summary.json",
+      "bytes": 4697,
+      "sha256": "fdf981ff19e7bbf18fcc8e7de202fd720fa42922f6569bb6041c5762535905b3"
+    },
+    "research/Matrix_Direct_Change_64_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Direct_Change_64_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Direct_Change_64_summary.json",
+      "bytes": 4591,
+      "sha256": "0a922e02927b41bc50f3d07009c08204584f1ff48ecf2918aa633aaca076a42a"
+    },
+    "research/TideKV_Application_Closure_65_summary.json": {
+      "path": "/home/ws/work/kv_video_exp/research/TideKV_Application_Closure_65_summary.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/TideKV_Application_Closure_65_summary.json",
+      "bytes": 12870,
+      "sha256": "c13aa6969eb42542e71c464195c76da4b54482b73845413844edb927bf76d315"
+    },
+    "research/TideKV_Claim_Evidence_04.json": {
+      "path": "/home/ws/work/kv_video_exp/research/TideKV_Claim_Evidence_04.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/TideKV_Claim_Evidence_04.json",
+      "bytes": 2663,
+      "sha256": "32b26da0e3fefa1b873d1714f8811c97460cb479a9de0ed666159f2b26efe9d5"
+    },
+    "research/Local_Realtime_Completion_Gates_55.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Local_Realtime_Completion_Gates_55.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Local_Realtime_Completion_Gates_55.json",
+      "bytes": 19560,
+      "sha256": "b5fea1dea5dc069c047449a1a82d9657d7b3ae9a8bb3116d2c634a8c29e4a097"
+    },
+    "research/Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json",
+      "bytes": 1302,
+      "sha256": "67607924090aff70c2ff77f6b48a78af16589f7e1609d8a6d7647653e8cda768"
+    },
+    "research/Matrix_Owned_Experiments_Reproduce_01.md": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Owned_Experiments_Reproduce_01.md",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Owned_Experiments_Reproduce_01.md",
+      "bytes": 6811,
+      "sha256": "19c4011407aa885ce615c6e5124bfd91db691307a3d802d3b75d0673e55c27f7"
+    },
+    "research/Matrix_Borrowed_Tail_58_protocol.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_protocol.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Matrix_Borrowed_Tail_58_protocol.json",
+      "bytes": 6054,
+      "sha256": "04fb7f60bd0e47f85607793859e0b77d4092746942b5edb01fa50a6f78d7d6b5"
+    },
+    "research/Remaining_Experiment_Requirements_20261113_Phase137.json": {
+      "path": "/home/ws/work/kv_video_exp/research/Remaining_Experiment_Requirements_20261113_Phase137.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/Remaining_Experiment_Requirements_20261113_Phase137.json",
+      "bytes": 43043,
+      "sha256": "5c094d3132f4c95247b81fa5837be66cf14bbf92c14c899b9590ac0c3e8199a6"
+    },
+    "research/audit_tidekv_requirements_66.py": {
+      "path": "/home/ws/work/kv_video_exp/research/audit_tidekv_requirements_66.py",
+      "resolved": "/home/ws/work/kv_video_exp/research/audit_tidekv_requirements_66.py",
+      "bytes": 5418,
+      "sha256": "ead7204552b1dc21bf26f223a5dcf7c67717a2555163463c4888ecb74ce2dde2"
+    },
+    "research/kv_policy_v3_protocol.json": {
+      "path": "/home/ws/work/kv_video_exp/research/kv_policy_v3_protocol.json",
+      "resolved": "/home/ws/work/kv_video_exp/research/kv_policy_v3_protocol.json",
+      "bytes": 6598,
+      "sha256": "39af27001f1d2e9c5d4ee951fa3647b10f3d4ea13efa81c40174938bc6117833"
+    },
+    "research/capture_kv_policy_v3.py": {
+      "path": "/home/ws/work/kv_video_exp/research/capture_kv_policy_v3.py",
+      "resolved": "/home/ws/work/kv_video_exp/research/capture_kv_policy_v3.py",
+      "bytes": 6124,
+      "sha256": "ca66d741aa4e8982fe316a4b4155737d8b2f8ac6f1934fbf74d2c812aa5ccaba"
+    }
+  },
+  "root_deliverables": {
+    "VERDICT.md": {
+      "path": "/home/ws/work/kv_video_exp/VERDICT.md",
+      "resolved": "/home/ws/work/kv_video_exp/VERDICT.md",
+      "bytes": 11786,
+      "sha256": "a283c0a22f4be1fc2625ac4c6168d812022be3ab1c7f27dbf001b8502bfff419"
+    },
+    "DECISIONS.md": {
+      "path": "/home/ws/work/kv_video_exp/DECISIONS.md",
+      "resolved": "/home/ws/work/kv_video_exp/DECISIONS.md",
+      "bytes": 73525,
+      "sha256": "5bd1aaa7c117b2fdff5f03765bb7e621bb1fddd656b56ffc13612c89d7a66510"
+    },
+    "SEMANTICS_AUDIT.md": {
+      "path": "/home/ws/work/kv_video_exp/SEMANTICS_AUDIT.md",
+      "resolved": "/home/ws/work/kv_video_exp/SEMANTICS_AUDIT.md",
+      "bytes": 11115,
+      "sha256": "0904ada8f48068ad54ffab8a386fa4141c5a8260ffec0c21c7ab5029b90312f4"
+    },
+    "ENVIRONMENT.json": {
+      "path": "/home/ws/work/kv_video_exp/ENVIRONMENT.json",
+      "resolved": "/home/ws/work/kv_video_exp/ENVIRONMENT.json",
+      "bytes": 88905,
+      "sha256": "5e61c734a46ecdf7e9aa5ff11cf9ad5da65eaf37611af54cbb0aec7a834d7e5e"
+    },
+    "MEMORY_BREAKDOWN.json": {
+      "path": "/home/ws/work/kv_video_exp/MEMORY_BREAKDOWN.json",
+      "resolved": "/home/ws/work/kv_video_exp/MEMORY_BREAKDOWN.json",
+      "bytes": 36451,
+      "sha256": "743be9144e2b213eb287531a8dfd5f01ab49dc8a3bb17c88ac0351a286251aec"
+    },
+    "MEASUREMENT_CALIBRATION.md": {
+      "path": "/home/ws/work/kv_video_exp/MEASUREMENT_CALIBRATION.md",
+      "resolved": "/home/ws/work/kv_video_exp/MEASUREMENT_CALIBRATION.md",
+      "bytes": 1238,
+      "sha256": "5a6e4a1e5e5bb025808f8471fc20dffa516209ae21fc8becd1b3adb34a9b9038"
+    },
+    "run_manifest.jsonl": {
+      "path": "/home/ws/work/kv_video_exp/run_manifest.jsonl",
+      "resolved": "/home/ws/work/kv_video_exp/run_manifest.jsonl",
+      "bytes": 2544793,
+      "sha256": "1bf255a4635ad260503e10bd54242430ac7cd892cf7f22ec72df1aae8f931ed3"
+    },
+    "events.jsonl.gz": {
+      "path": "/home/ws/work/kv_video_exp/events.jsonl.gz",
+      "resolved": "/home/ws/work/kv_video_exp/deliverables/browser_export_01/events.jsonl.gz",
+      "bytes": 558647369,
+      "sha256": "17cae104b09bcdb5bfc13681b534e808eec18f304e34a25dc2d6adc8a3a45201"
+    },
+    "responses.jsonl": {
+      "path": "/home/ws/work/kv_video_exp/responses.jsonl",
+      "resolved": "/home/ws/work/kv_video_exp/deliverables/browser_export_01/responses.jsonl",
+      "bytes": 17016856,
+      "sha256": "f3d573a4da161320487c0e0194326b18946fa0e9f3dee059443aebae94532a83"
+    },
+    "results.csv": {
+      "path": "/home/ws/work/kv_video_exp/results.csv",
+      "resolved": "/home/ws/work/kv_video_exp/deliverables/browser_export_01/results.csv",
+      "bytes": 9960546,
+      "sha256": "9db8d7f5454a4930762922317bf415850b052825611f0b480988a475e9beb181"
+    },
+    "json_results.csv.gz": {
+      "path": "/home/ws/work/kv_video_exp/json_results.csv.gz",
+      "resolved": "/home/ws/work/kv_video_exp/deliverables/json_results_01/json_results.csv.gz",
+      "bytes": 78325811,
+      "sha256": "1245d6d5f2b86373629b7f5d89622ed136f9cceddb84235265f033fa315d8cac"
+    },
+    "REPRODUCE_DEVELOPMENT.md": {
+      "path": "/home/ws/work/kv_video_exp/REPRODUCE_DEVELOPMENT.md",
+      "resolved": "/home/ws/work/kv_video_exp/REPRODUCE_DEVELOPMENT.md",
+      "bytes": 40757,
+      "sha256": "1b8e46a416de36da86d35c6eab2d803592afd505ccf9696fa9acbcb788771317"
+    }
+  },
+  "existing_response_records": {
+    "status_counts": {
+      "unresolved": 13922
+    },
+    "method_counts": {
+      "None": 1854,
+      "baseline": 2888,
+      "B0_burst_browser_old": 472,
+      "B0_burst_browser_quality": 472,
+      "B0_burst_server_trace_off": 708,
+      "B0_burst_server_trace_on": 708,
+      "overlap": 1942,
+      "serial": 1954,
+      "baseline_observer_off": 164,
+      "baseline_observer_on": 164,
+      "BQ_pacing_clock": 236,
+      "BQ_pacing_burst": 236,
+      "BQ_queue_4": 236,
+      "BQ_queue_5": 236,
+      "BQ_queue_8": 236,
+      "B0_light_trace_off": 236,
+      "B0_light_trace_on": 236,
+      "B0_server_trace_off": 472,
+      "B0_server_trace_on": 472
+    },
+    "image_label_sources": {
+      "None": 13922
+    },
+    "scope": "Historical original export; existence does not certify later TideKV arms."
+  },
+  "original_figure_inventory": [
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/browser_counter_coverage/coverage.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/browser_counter_coverage/coverage.png",
+      "bytes": 93553,
+      "sha256": "8cae9f24ff8b1b6dd4a3c8a6c297cbb6a55a0392afd0c9fc430f8974a392841d"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/browser_counter_coverage/coverage.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/browser_counter_coverage/coverage.svg",
+      "bytes": 78941,
+      "sha256": "9aceda39648cdefaeed6a3e57b8fcc63ac086ae1a51bda83b03eb599f6f74aba"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/common_clock_oracles/latency.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/common_clock_oracles/latency.png",
+      "bytes": 201456,
+      "sha256": "22b2eb6f93e6530b7cbad695099f00c784dfb26cc8db6ea227752a6a8b10be7b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/common_clock_oracles/latency.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/common_clock_oracles/latency.svg",
+      "bytes": 81740,
+      "sha256": "c74ce7d30611a45f130c4e7f936f383f916a0f4522380e34e2b424e23c61ff7c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/decoded_capture_overhead_01/capture_overhead.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/decoded_capture_overhead_01/capture_overhead.pdf",
+      "bytes": 22054,
+      "sha256": "1dc69e0a2c50838ccc39a47d1bb14e1f09d5af176acca2acce7f89a5b347df43"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/decoded_capture_overhead_01/capture_overhead.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/decoded_capture_overhead_01/capture_overhead.png",
+      "bytes": 81851,
+      "sha256": "068da6f4019bf726224f0d244880ad66171a4676afe299580d247739e7c6b7f3"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/development_wavefront/timeline.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/development_wavefront/timeline.png",
+      "bytes": 134741,
+      "sha256": "5f9ba703c457e7ad376d6051edce3a6881729aaca869415da5d161b05f6179a8"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/development_wavefront/timeline.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/development_wavefront/timeline.svg",
+      "bytes": 82397,
+      "sha256": "09453649b31a3a2a76470ca7752f3722d3d50ed2760366eed1ddbb9c1f09e6c7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_latent.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_latent.png",
+      "bytes": 259034,
+      "sha256": "8a2ddc8ab3041aa4cdaf9e5d149bc23d38d45ce67ab393405cd4f3a3c4b8a461"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_latent.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_latent.svg",
+      "bytes": 243068,
+      "sha256": "da9c4564b1bb9fe305199c99944198b38dc1b8201eb557c38442854b81ec52de"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_rgb.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_rgb.png",
+      "bytes": 255724,
+      "sha256": "0d11be8b9f4c258a91f335be573793fb461ae17cdb078450085908fbb646c9a1"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_rgb.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/ancient-egypt_rgb.svg",
+      "bytes": 253085,
+      "sha256": "0fcbfa215995123018392d7ce8729ac4a31ec0e577ecfbb5edc81c2442ba44af"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_latent.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_latent.png",
+      "bytes": 250478,
+      "sha256": "f0b62251b920dc8a10a852955f4b0b0fe1bbb054b6a842d44d3b1068eccb60e7"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_latent.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_latent.svg",
+      "bytes": 242758,
+      "sha256": "8f13654c5e1b56b8a14839aac8f37e590b13d6d9c944e9058a2a836539c0c536"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_rgb.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_rgb.png",
+      "bytes": 254072,
+      "sha256": "bb6df9e42c886071d1f51d02edaaad2c9899a60f4e1f41fbdc93224407a39f7e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_rgb.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor/racing_rgb.svg",
+      "bytes": 246551,
+      "sha256": "622e9f3a4dc981ef91188aef70af036bddf6f05d1d9b928b7b259dbad256f929"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_latent.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_latent.png",
+      "bytes": 258847,
+      "sha256": "30ee9e3c260e1f7100303ca12baf977c2145af27a743265d423d077d7f5d404e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_latent.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_latent.svg",
+      "bytes": 243068,
+      "sha256": "9e5548aa1020f988e4cde8940edf47cc422df95f734f3f6215ab1fe592e86f22"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_rgb.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_rgb.png",
+      "bytes": 255581,
+      "sha256": "7a7155e2b4ea157a9874341175d33f25fc6b53c2bb1705fb6cbf8d689dfdec3c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_rgb.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/ancient-egypt_rgb.svg",
+      "bytes": 253085,
+      "sha256": "0e6911beefff14b2148bb6bf93eb4f42b938c6f3a21236548c2885d3d9386c6e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_latent.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_latent.png",
+      "bytes": 190928,
+      "sha256": "86d012973a27e6aa40868bca2f0c3ce7c9d3247bdd186d06a19354bd9bf13f30"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_latent.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_latent.svg",
+      "bytes": 162635,
+      "sha256": "a5c8c38795e54e6469a2fd36ca5730ed91806716959d342eb449e61a45a3c7ce"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_rgb.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_rgb.png",
+      "bytes": 194892,
+      "sha256": "fe7627455fa28ec7703b5a68a676529ba8009ef69779cb6d067818995a997f5f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_rgb.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/e5_successor_partial/racing_rgb.svg",
+      "bytes": 166465,
+      "sha256": "14738bdd2bb7f92e4ca426c97e8097338268b5e1692dd59db5bc49ba7e80fc5f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/egypt_prefetch_pipeline_screen/screen.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/egypt_prefetch_pipeline_screen/screen.png",
+      "bytes": 117199,
+      "sha256": "8a813174f704d676ff2732d5e9bc34878d0ce7908e4c26c78aebf532a0bfb74b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/egypt_prefetch_pipeline_screen/screen.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/egypt_prefetch_pipeline_screen/screen.svg",
+      "bytes": 79753,
+      "sha256": "b156981bbd44bbd0bce761a391fd6aa25a835f86c667230e089255b16e121d10"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/guarded_prefetch_pipeline_screen/screen.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/guarded_prefetch_pipeline_screen/screen.png",
+      "bytes": 115394,
+      "sha256": "6dd470e86fa248675e9f7ee2e24fbadf9271b0f8aba19532d3f3440b87f1c23d"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/guarded_prefetch_pipeline_screen/screen.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/guarded_prefetch_pipeline_screen/screen.svg",
+      "bytes": 78764,
+      "sha256": "30dceddedcb2fbe03d26b6a9a75c666d2c6fcbf8d2da96b56a02ae1aa30bcf10"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/local_boundary_recovery/recovery.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/local_boundary_recovery/recovery.png",
+      "bytes": 268017,
+      "sha256": "7bcca0c7bb440f5bb7f11a5eb8138b0ff3a0d13452373e374e5224944047e62e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/local_boundary_recovery/recovery.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/local_boundary_recovery/recovery.svg",
+      "bytes": 141831,
+      "sha256": "58911139a16552e0f73ed4c48365f9ac91af65f34040fdcc884a0188fcfa5ffb"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_baseline_01/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_baseline_01/allocator_history.pdf",
+      "bytes": 21491,
+      "sha256": "009cc38b388be6930131ade7211ae6b2b3161462a5b00389927242a941921507"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_baseline_01/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_baseline_01/allocator_history.png",
+      "bytes": 110344,
+      "sha256": "8fe891b45dd0c9e37ee87c2b632d77d76caf62be9de401f74c016dc3f1e91920"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_final_01/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_final_01/allocator_history.pdf",
+      "bytes": 28593,
+      "sha256": "58c4c67ed5418f8ce170a0d516b24fe805db9de09c38b5a6642f6791c03b42bf"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_final_01/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_final_01/allocator_history.png",
+      "bytes": 145101,
+      "sha256": "441da8da7a4d4467bdf3e01a1901dafe376d0f7fdc2c5bf1989191e244720dd0"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_01/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_01/allocator_history.pdf",
+      "bytes": 20993,
+      "sha256": "a97e3b4b5dfa552641be9971a9ae62773a6d7af58c215ce8a93512fd31ad428b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_01/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_01/allocator_history.png",
+      "bytes": 106418,
+      "sha256": "bd2f55f95de5426a6316ef7e2754fe5eb8c9d287fdb451288dbfb59d57cfdf25"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_02/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_02/allocator_history.pdf",
+      "bytes": 20993,
+      "sha256": "e4722df1512cb751507e15a622571046d351d7a0b9ccca6cbd6448fd3973955f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_02/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_partial_02/allocator_history.png",
+      "bytes": 106418,
+      "sha256": "bd2f55f95de5426a6316ef7e2754fe5eb8c9d287fdb451288dbfb59d57cfdf25"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_01/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_01/allocator_history.pdf",
+      "bytes": 24543,
+      "sha256": "33a9954f208d7b801153a1e6cd5e7bda9cb87fd04a94a4b9addd638bc22a7cd5"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_01/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_01/allocator_history.png",
+      "bytes": 126536,
+      "sha256": "8f072ca968c3f6df3da93194986f984cabf401d5d737953daf1977cda0748c2e"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_serial_01/allocator_history.pdf",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_serial_01/allocator_history.pdf",
+      "bytes": 23177,
+      "sha256": "dda3c5136c2cc39eafa02fd56f1c013ee9447309fbf659a68da36092a65022c9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_serial_01/allocator_history.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/long_state_resources_racing_serial_01/allocator_history.png",
+      "bytes": 120092,
+      "sha256": "8fa764e3d07f22459daeb73af413f8db229d2b84a65d78abd37d885daa010ef0"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/observer_toggle/calibration.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/observer_toggle/calibration.png",
+      "bytes": 204286,
+      "sha256": "91902d0f6c1b853ec31393a012bf19bfdda03dd6640ea5a7b0b51ec38c549299"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/observer_toggle/calibration.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/observer_toggle/calibration.svg",
+      "bytes": 95186,
+      "sha256": "972cd263c8f194fcf476e4c9e0f75e507c2df457e560984645aac254f1114719"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/oinput_clocked_replay/release_latency.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/oinput_clocked_replay/release_latency.png",
+      "bytes": 201142,
+      "sha256": "8b79d036941dd48a4c1a37182c9c9bfa4fb06b1ad718b83349c753bd3bb4aee9"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/oinput_clocked_replay/release_latency.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/oinput_clocked_replay/release_latency.svg",
+      "bytes": 88312,
+      "sha256": "29cb0cd796aafd9db559f404c4c6758f992d1be599a0dda3685fdc3f6f308023"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_development/delivery_proxy.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_development/delivery_proxy.png",
+      "bytes": 192793,
+      "sha256": "f4636108b03efceb4331bac796d25176d9cf6b2dfe993a8923294339cfc9b587"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_development/delivery_proxy.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_development/delivery_proxy.svg",
+      "bytes": 132720,
+      "sha256": "9fd1d1c748a3d62c3cbe32a1f661bb35d74e26e637aea694cebb59e115746c2b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_development/memory.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_development/memory.png",
+      "bytes": 113004,
+      "sha256": "48b0188b6a334fad64bb217de4f4f708f8fdf85c5ecf7a8b202d737cfc3f79fc"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_development/memory.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_development/memory.svg",
+      "bytes": 96327,
+      "sha256": "8d178e7cbc99507d91d9cc45722d254fbd37fc0a7c4c0fd082d79cd8040fab81"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_long/episode_delivery_proxy.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_long/episode_delivery_proxy.png",
+      "bytes": 86052,
+      "sha256": "9a82b950883907d5a5e2255159fd13387e85e4a295b420e0e66f5d2187c0867b"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_long/episode_delivery_proxy.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_long/episode_delivery_proxy.svg",
+      "bytes": 70867,
+      "sha256": "3cb20393ee4e11728d96057990deaf5d1a0f9d9c8d95b1fb7599251cdf735b7a"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_long/time_counters.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_long/time_counters.png",
+      "bytes": 306659,
+      "sha256": "1df62ae4998145b327efec3a241f9e7ec7580d2409d03affb4a6d4e98c1bc72f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/online_long/time_counters.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/online_long/time_counters.svg",
+      "bytes": 136251,
+      "sha256": "5fbae582edbed337ec2e4cfeb4906c25e6716c8a21877e2cf6bcead61601c9e5"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/prefetch_pipeline_screen/screen.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/prefetch_pipeline_screen/screen.png",
+      "bytes": 117408,
+      "sha256": "2c13e236b9bc4fdbf71a444f6b7ea1e1639d4ca436e107c6e348b9e73a34fada"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/prefetch_pipeline_screen/screen.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/prefetch_pipeline_screen/screen.svg",
+      "bytes": 82614,
+      "sha256": "df019398c0e04ed809f8dd565eaf86935ab7331cdf919e76c773082c807c87e4"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/racing_load_calibration/calibration.png",
+      "resolved": "/home/ws/work/kv_video_exp/figures/racing_load_calibration/calibration.png",
+      "bytes": 170642,
+      "sha256": "c62a2c8cb9cec9912eebe6d96d6938a145e32a08d6d2530554fff558cc9bb3cf"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/figures/racing_load_calibration/calibration.svg",
+      "resolved": "/home/ws/work/kv_video_exp/figures/racing_load_calibration/calibration.svg",
+      "bytes": 102472,
+      "sha256": "3c78de3503a46d17182371b3b94ba6dabbb33d916ecf09caa6825da78d440d00"
+    }
+  ],
+  "existing_native_inputs": [
+    {
+      "episode": {
+        "id": "racing_e08",
+        "scene": "racing",
+        "index": 8,
+        "split": "confirmation",
+        "command_seed": 472809,
+        "engine_seed": null,
+        "model_seed": 874857,
+        "noise_seed_base": 12080000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "manifest": {
+        "path": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/racing_e08/COMPLETE.json",
+        "resolved": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/racing_e08/COMPLETE.json",
+        "bytes": 9227,
+        "sha256": "ff4a85f105ac13b7ddfcf102d96bbee5b2b15de34338f9c445aea708d604312b"
+      },
+      "frames": 385,
+      "chunks": 97,
+      "existing_manifest_only": true,
+      "raw_arrays_rehashed_this_audit": false
+    },
+    {
+      "episode": {
+        "id": "racing_e09",
+        "scene": "racing",
+        "index": 9,
+        "split": "confirmation",
+        "command_seed": 472910,
+        "engine_seed": null,
+        "model_seed": 874964,
+        "noise_seed_base": 12090000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "manifest": {
+        "path": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/racing_e09/COMPLETE.json",
+        "resolved": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/racing_e09/COMPLETE.json",
+        "bytes": 9227,
+        "sha256": "739697c606e9d441588730561a17d9a623979065abb39eeff1b1faf0fa5a8ac5"
+      },
+      "frames": 385,
+      "chunks": 97,
+      "existing_manifest_only": true,
+      "raw_arrays_rehashed_this_audit": false
+    },
+    {
+      "episode": {
+        "id": "ancient-egypt_e08",
+        "scene": "ancient-egypt",
+        "index": 8,
+        "split": "confirmation",
+        "command_seed": 473809,
+        "engine_seed": 673825,
+        "model_seed": 875857,
+        "noise_seed_base": 13080000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "manifest": {
+        "path": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/ancient-egypt_e08/COMPLETE.json",
+        "resolved": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/ancient-egypt_e08/COMPLETE.json",
+        "bytes": 9250,
+        "sha256": "7ec2784d0cc27a7983bd691d8143c2a7b30f1144dfd79a89621b4c85a958fe48"
+      },
+      "frames": 385,
+      "chunks": 97,
+      "existing_manifest_only": true,
+      "raw_arrays_rehashed_this_audit": false
+    },
+    {
+      "episode": {
+        "id": "ancient-egypt_e09",
+        "scene": "ancient-egypt",
+        "index": 9,
+        "split": "confirmation",
+        "command_seed": 473910,
+        "engine_seed": 673928,
+        "model_seed": 875964,
+        "noise_seed_base": 13090000,
+        "chunks": 97,
+        "fps": 40
+      },
+      "manifest": {
+        "path": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/ancient-egypt_e09/COMPLETE.json",
+        "resolved": "/home/ws/work/kv_video_exp/datasets/kv_policy_v3/ancient-egypt_e09/COMPLETE.json",
+        "bytes": 9250,
+        "sha256": "544f72cfb39291bbc650f87643912b06f950934737222d2b20128231446efe7d"
+      },
+      "frames": 385,
+      "chunks": 97,
+      "existing_manifest_only": true,
+      "raw_arrays_rehashed_this_audit": false
+    }
+  ],
+  "upstream_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "upstream_clean": true,
+  "current_sessions": [
+    {
+      "id": "10553",
+      "properties": {
+        "Name": "ws",
+        "Remote": "yes",
+        "Type": "tty",
+        "Class": "user",
+        "Active": "yes"
+      }
+    },
+    {
+      "id": "11589",
+      "properties": {
+        "Name": "ws",
+        "Remote": "yes",
+        "Type": "tty",
+        "Class": "user",
+        "Active": "yes"
+      }
+    },
+    {
+      "id": "2",
+      "properties": {
+        "Name": "ws",
+        "Remote": "no",
+        "Type": "unspecified",
+        "Class": "manager",
+        "Active": "yes"
+      }
+    },
+    {
+      "id": "3",
+      "properties": {
+        "Name": "gdm-greeter",
+        "Remote": "no",
+        "Type": "unspecified",
+        "Class": "manager-early",
+        "Active": "yes"
+      }
+    },
+    {
+      "id": "5183",
+      "properties": {
+        "Name": "ws",
+        "Remote": "yes",
+        "Type": "tty",
+        "Class": "user",
+        "Active": "yes"
+      }
+    },
+    {
+      "id": "c1",
+      "properties": {
+        "Name": "gdm-greeter",
+        "Remote": "no",
+        "Type": "wayland",
+        "Class": "greeter",
+        "Active": "yes"
+      }
+    }
+  ],
+  "GPU_compute_processes": "",
+  "disk_free_bytes": 355060031488,
+  "requirements": [
+    {
+      "id": "H0/E0",
+      "original": "Exposed KV dependency, optimized baseline, environment, measurement/calibration.",
+      "status": "completed_scoped_bottleneck_diagnoses",
+      "evidence": [
+        "TideKV_Matrix_History_57_summary.json",
+        "TideKV_Application_Closure_65_summary.json",
+        "ENVIRONMENT.json",
+        "SEMANTICS_AUDIT.md"
+      ],
+      "decision": "40FPS ordinary already meets tested host deadlines; full two-step60 exceeds average capacity. Local presentation and final observer-overhead calibration remain separate gaps."
+    },
+    {
+      "id": "H1/E1",
+      "original": "Exact DAG scheduling completion and net strong-baseline effect.",
+      "status": "positive_L1_cost_not_joint_response",
+      "evidence": [
+        "TideKV_Matrix_History_57_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json"
+      ],
+      "decision": "Native layer-producer dependencies and fullstream cost measured; holdout trajectories for latest58 are missing. Confirm frozen implementation once; do not resweep boundaries."
+    },
+    {
+      "id": "H2/E2",
+      "original": "Legal cancellation and recovery; preserve required history.",
+      "status": "completed_mechanism_boundary_and_directed_correctness",
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Forced rejection demonstrates recoverability, not frequency of useful online cancellation. Ordinary historical maintenance is not invalidated just by new input."
+    },
+    {
+      "id": "H3/E3",
+      "original": "Causal future-action speculation.",
+      "status": "superseded_by_explicit_user_no_action_prediction",
+      "evidence": [
+        "research_memory/REQUIREMENTS.md"
+      ],
+      "decision": "Do not implement future actions. Internal-generation-information availability/value handled in H4/H7; oracle timing remains diagnostic only."
+    },
+    {
+      "id": "H4/E3/E6",
+      "original": "Information gain beyond fixed/context/random at matched work.",
+      "status": "completed_negative_for_three_frozen_candidates",
+      "evidence": [
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json",
+        "TideKV_Claim_Evidence_04.json"
+      ],
+      "decision": "137 parent residual,61 old affinity,64 direct local change failed their controls. No required positive predictor outcome and no new grid."
+    },
+    {
+      "id": "H5/E4",
+      "original": "Bounded ROB/version lifetime, actual model isolation, long operation.",
+      "status": "supported_scoped_correctness_and_memory",
+      "evidence": [
+        "Waypoint_Continuation_21_summary.json",
+        "TideKV_Dependency_02_summary.json",
+        "Waypoint_Last_Reader_55_summary.json",
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Actual correctness including historical long cyclic qualification completed; current58 full joint quality-policy long run is not completed. No promise of arbitrary ROB depth."
+    },
+    {
+      "id": "H6/E2/E6",
+      "original": "Recover actual work with legal checkpoints; memory and cost.",
+      "status": "supported_finite_recovery_and_liveness",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "Waypoint_Continuation_21_summary.json"
+      ],
+      "decision": "Separate saved logging from pure wavefront and whole allocation. Latest58 independent input confirmation still needed for performance generalization."
+    },
+    {
+      "id": "H7/E5",
+      "original": "Continuous-KV approximation error, downstream effect, cost/Q.",
+      "status": "completed_diagnostics_no_independent_signal_success",
+      "evidence": [
+        "Matrix_Consumer_Value_61_summary.json",
+        "Matrix_Direct_Change_64_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json"
+      ],
+      "decision": "Fixed complete P8 accepted in31, half-layer policies rejected. Reference distance is not human Q. Propagation and signal-cost tested; online extension is conditional and not automatically required."
+    },
+    {
+      "id": "H8/E7",
+      "original": "Stable native-time local correct-response/smoothness evidence on independent episodes.",
+      "status": "not_established_for_complete_joint_method",
+      "evidence": [
+        "TideKV_Application_Closure_65_summary.json",
+        "Original_Presentation_Endpoint_Scope_Recheck_20261113_Phase137.json"
+      ],
+      "decision": "Historical live/long runs and host timing are scoped. No intended local callback evidence for latest method; not a photon requirement. New L1 confirmation cannot close this."
+    },
+    {
+      "id": "Q",
+      "original": "Adjustable composite Q, weights/floors and explicit acceptance.",
+      "status": "implemented_review_scoring_and_batchwise_evidence_online_gate_unestablished",
+      "evidence": [
+        "Waypoint_Review_21_Verbal_01_summary.json",
+        "Waypoint_Review_31_Resolved_01_summary.json",
+        "TideKV_Application_Closure_65_summary.json"
+      ],
+      "decision": "Keep human acceptance separate and cohorts separate. No per-frame confidence inferred; existing racing40 clip acceptance applies only to identical original frames/cadence."
+    },
+    {
+      "id": "E6",
+      "original": "Discriminating ablation against strongest ordinary shared optimizations.",
+      "status": "completed_existing_workpoints_confirmation_pending",
+      "evidence": [
+        "Waypoint_Cost_22_summary.json",
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "TideKV_Dependency_02_summary.json"
+      ],
+      "decision": "No-log ordinary preparation, plain wavefront, private and borrowed journal distinguish components. Fixed-minimal backup remains an ordinary alternative for known schedules."
+    },
+    {
+      "id": "E7/statistics",
+      "original": "Independent paired episodes, valid intervals, long trace and resource accounting.",
+      "status": "partially_complete_latest58_independent_inputs_missing",
+      "evidence": [
+        "Matrix_Borrowed_Tail_58_attribution.json",
+        "Local_Realtime_Completion_Gates_55.json"
+      ],
+      "decision": "Three repeats per scene are not six independent episodes. Minimum decisive confirmation now uses six new input/noise episodes, not original suggested full deployment confirmation matrix; report this scope explicitly."
+    },
+    {
+      "id": "Deliverables",
+      "original": "Verdict, decisions, semantics, environment, logs, CSV, code, reruns, figures, failures.",
+      "status": "historical_artifacts_exist_current_assembled_package_missing",
+      "evidence": [
+        "Matrix_Owned_Experiments_Reproduce_01.md",
+        "TideKV_Claim_Evidence_04.json"
+      ],
+      "decision": "Create current indexed result package after confirmation. Preserve exact endpoint names; mark unavailable current response plots, never invent response rows."
+    },
+    {
+      "id": "Operations",
+      "original": "Remote resources, metered network/IPv6, no action prediction, reflect.",
+      "status": "continuing_compliant",
+      "evidence": [],
+      "decision": "No new model, media transfer, new labels, human messaging or deletion. All new raw native fixtures stay on5080; only small records/source sync."
+    }
+  ],
+  "current_design": {
+    "next": "Independent input confirmation of frozen Matrix58 implementation, then assembled scoped result package.",
+    "reason": "58 has two fixed episodes and only technical timing repeats. Test transfer, not another load or predictor search.",
+    "planned_new_episode_indices": [
+      10,
+      11,
+      12
+    ],
+    "scenes": [
+      "ancient-egypt",
+      "racing"
+    ],
+    "old_e09_excluded_from_fresh_holdout": "Already inspected in prior signal development.",
+    "endpoint_scope": "L1 exact execution/cost generalization; not new native live QoS or absolute human Q."
+  },
+  "full_goal_complete": false,
+  "new_GPU_runs": 0,
+  "new_human_labels": 0,
+  "model_download_bytes": 0,
+  "raw_media_network_bytes": 0
+}

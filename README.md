@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：仓库与相关工作复核89完成。核对实现/证据并补查17项近邻；现有性能与接受性保留，新增基础原理边界和81协议勘误。按用户要求本轮不改稿件、不跑新实验。
+当前：写作材料包90已完成并放ac6 FTP。先复核全仓库，再整理想法、实现、数值、强基线、分批人评、相关工作和来源；本轮没有新实验、图或论文正文。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 
@@ -10,7 +10,7 @@
 
 贡献定位：按允许读取/重试行为管理历史版本，借用已有副本、消除死备份、分离发布与退休。通用事务KV、普通活跃性分析、原生早RGB回调不是新发明；没有独立选择器或通用多父乱序收益。77仅一个未发布候选、同位置重试，双退休槽不能写成双投机候选。
 
-精简Git保存经过筛选的证据和源码；模型、视频、原张量、追踪及完整运行环境留5080。必要大传输优先IPv6。当前实验补包：/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83（zip498978B）。本地/远端根状态的提交后回执为TideKV_Review89_remote_sync.json，不在提交内形成自引用。
+精简Git保存经过筛选的证据和源码；模型、视频、原张量、追踪及完整运行环境留5080。必要大传输优先IPv6。当前实验补包：/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83（zip498978B）。本地/远端根状态的提交后回执为TideKV_Materials90_remote_sync.json，不在提交内形成自引用。
 
 相关工作当前以[复核89](evidence/TideKV_Related_Work_89.json)为准，[85](evidence/TideKV_Overlap_Reassessment_85.txt)保留历史依据。补入ReplaySSM、KVTether、PLDI幂等处理、DeltaLog、Windowed-MTP、KVGuard和DSpark。宽泛活跃性/重执行/事务/波前原理已有先例；未发现所审原文完整覆盖具体保留规则。无完整重复不自动证明贡献强，共享组件也不自动等于方法重复。
 
@@ -19,3 +19,5 @@
 当前交付：[论文PDF](paper/submission/TideKV.pdf)、[中文导读](paper/submission/REVIEW_NOTES_zh.txt)、[源码与重建说明](paper/submission/README.txt)、[图册](paper/submission/figures/TideKV_Figure_Atlas.pdf)。ac6：/home/ubuntu/ftp/TideKV_OSDI2027_Paper_87.zip（约0.85MB）。[会议与政策](paper/submission/venue.json)、[本轮检查与反思](evidence/TideKV_Paper_87_reflection.txt)。旧86初稿保持可追溯。
 
 中文全文：[阅读PDF](paper/chinese88/TideKV_Chinese_88.pdf)、[重建说明](paper/chinese88/README.txt)。ac6：`/home/ubuntu/ftp/TideKV_Chinese_88.pdf`；双语合包`TideKV_Bilingual_Reading_88.zip`（约1.83MB）。英文87原文件及科学数据均未改动。
+
+材料90：[阅读入口](materials/writing90/00_START_HERE.txt)、[复核结果](evidence/TideKV_Materials_90_review.txt)、[交付与哈希](evidence/TideKV_Materials_90_delivery.json)。ac6 `/home/ubuntu/ftp/TideKV_Writing_Materials_90.zip`。Git此目录为新增资料，完整ZIP另含1306份冻结证据/源码；可离线核验和重算。
