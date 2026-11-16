@@ -164,3 +164,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | review84 | 全树结构/哈希与关键代码审查；当前别名、测量措辞、强对照与来源遗漏修复 | 无新GPU/新Q；TransKV具体契约对照，不宣称通用事务KV新颖 | evidence/TideKV_Repository_Review_84.txt；evidence/TideKV_Claim_Evidence_84.json |
 | recovered_long129 | 旧4832位置/worker、24定向恢复、44丢弃候选；143文件重核 | 重复fixture旧实现正确性，不是最终77长期性能 | evidence/Matrix_Long129_analysis.json；evidence/Matrix_Long129_manifest.json |
 | recovered_headroom | 旧长KV搬运9查询，普通异步隐藏H2D约83.35–84.29% | 单上下文profile；非任意ROB上界，无新性能实验 | evidence/Active_KV_Scheduling_Headroom_01_analysis.json |
+
+| overlap85 | 具名相关工作按具体操作/保证/收益来源重核，纠正把共有构件扩大为核心重复的表述 | 原文方法对照、非全域新颖性证明；不新增GPU或Q | evidence/TideKV_Overlap_Reassessment_85.txt；evidence/TideKV_Overlap_Reassessment_85.json |

@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：最终方法77的80–83验证已完成；全仓库审查84已完成，无GPU实验排队，无需新标注。
+当前：最终方法77的80–83验证已完成；全仓库审查84及重合程度复核85已完成，无GPU实验排队，无需新标注。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 
@@ -10,4 +10,6 @@
 
 贡献定位：按允许读取/重试行为管理历史版本，借用已有副本、消除死备份、分离发布与退休。通用事务KV、普通活跃性分析、原生早RGB回调不是新发明；没有独立选择器或通用多父乱序收益。77仅一个未发布候选、同位置重试，双退休槽不能写成双投机候选。
 
-精简Git保存经过筛选的证据和源码；模型、视频、原张量、追踪及完整运行环境留5080。必要大传输优先IPv6。当前实验补包：/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83（zip498978B）。本地/远端根状态的提交后回执为TideKV_Review84_remote_sync.json，不在提交内形成自引用。
+精简Git保存经过筛选的证据和源码；模型、视频、原张量、追踪及完整运行环境留5080。必要大传输优先IPv6。当前实验补包：/home/ws/work/kv_video_exp/deliverables/TideKV_Final77_Supplement_83（zip498978B）。本地/远端根状态的提交后回执为TideKV_Review85_remote_sync.json，不在提交内形成自引用。
+
+相关工作判断以[复核85](evidence/TideKV_Overlap_Reassessment_85.txt)为准：共有系统构件不等于核心贡献重复。当前未见所核对近邻给出完整历史版本/重试规则；波前调度有直接组件先例。既有规则与数值保留，不要求将所有近邻强行改造成新基线。

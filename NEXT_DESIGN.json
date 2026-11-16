@@ -1,7 +1,7 @@
 {
   "schema": "tidekv_next_design/v26",
-  "status": "review84_complete_no_experiments_queued",
-  "updated_utc": "2026-11-16T07:54:35.927638+00:00",
+  "status": "related_work85_complete_no_experiments_queued",
+  "updated_utc": "2026-11-16T08:34:58.221344+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
@@ -20,5 +20,7 @@
   ],
   "new_human_review_required": false,
   "required_remaining_experiments": [],
-  "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first."
+  "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first.",
+  "related_work_entry": "evidence/TideKV_Overlap_Reassessment_85.json",
+  "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim."
 }
