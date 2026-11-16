@@ -35,3 +35,5 @@
 - 最新论文入口86：paper/TideKV_Draft_86.html及TideKV_Mechanism_86_zh.txt，当前claim86。统一机制、条件正确性、强对照归因已经写成完整初稿；下一步为稿件审读/格式，非新实验清单。P4连续21本来就有同可见性owned−17.9238%且直接对应review21接受视频，86已回查原记录；scratch单列，不能写成整卡显存下降。
 
 - 最新稿件入口87：paper/submission/TideKV.pdf，OSDI2027 Research Track官方USENIX模板，9页/五图/三表；data与scripts可无GPU重建。没有新实验或标签。ac6 FTP包已校验，Git保留小型PDF/SVG/PNG是本次用户明确要求的论文资产，实验视频/权重禁令保持。当前是实质AI起草的working draft；OSDI禁止主要AI生成正文，作者需实质修订，不能把披露误当合规终稿或已投稿。
+
+- 最新阅读交付88：paper/chinese88/TideKV_Chinese_88.pdf是英文87全文中文译本（13页），ac6有独立PDF及双语ZIP。只是翻译/排版，科学证据不变；英文paper/submission整目录哈希保持。后续按用户审读意见修改，不自动重启实验。

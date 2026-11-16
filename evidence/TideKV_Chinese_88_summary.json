@@ -1,0 +1,41 @@
+{
+  "schema": "tidekv_chinese_reading_88/v1",
+  "status": "complete",
+  "updated_utc": "2026-11-16T13:28:06.988021+00:00",
+  "request": "Place English paper in ac6 FTP and provide a complete Chinese translation.",
+  "english_source_commit": "436fcf12c3804243b2d84984294f7af6495c4120",
+  "english_pdf": "paper/submission/TideKV.pdf",
+  "chinese_pdf": "paper/chinese88/TideKV_Chinese_88.pdf",
+  "pages": 13,
+  "sections": 9,
+  "figures": 5,
+  "tables": 3,
+  "citations": 13,
+  "scientific_claims": "Unchanged from English87; no new experiments or labels.",
+  "english_original_unchanged": true,
+  "translation_audit": "paper/chinese88/TRANSLATION_AUDIT.json",
+  "visual_review": "paper/chinese88/VISUAL_REVIEW.json",
+  "delivery": "evidence/TideKV_Chinese_88_delivery.json",
+  "ftp_files": [
+    {
+      "path": "/home/ubuntu/ftp/TideKV_OSDI2027_Draft_87.pdf",
+      "bytes": 260619,
+      "sha256": "f628a270abcdd6b371bbfdf47b2b294c0b386713708db375137cfe29c85e7bb6"
+    },
+    {
+      "path": "/home/ubuntu/ftp/TideKV_Chinese_88.pdf",
+      "bytes": 400847,
+      "sha256": "7bfe45b8d9d09070df6edddae63e08c284cf85f7e73d66272d052e6d41449b8c"
+    },
+    {
+      "path": "/home/ubuntu/ftp/TideKV_Bilingual_Reading_88.zip",
+      "bytes": 1828143,
+      "sha256": "14df076a2043af493043fbfc40be02b9691057b2b2b1ae00b178c1253553b269"
+    }
+  ],
+  "new_GPU_experiments": 0,
+  "new_quality_labels": 0,
+  "new_downloads_bytes": 0,
+  "model_video_transfer_bytes": 0,
+  "next_action": "用户对照中英文审读；按具体修改意见修订正文。"
+}

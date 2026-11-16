@@ -1,0 +1,38 @@
+% Chinese reading edition; deliberately separate from the English venue template.
+\documentclass[UTF8,a4paper,zihao=-4,fontset=none]{ctexart}
+\usepackage[left=23mm,right=23mm,top=22mm,bottom=22mm]{geometry}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage{amsmath,amsthm,graphicx,booktabs,array,tabularx,placeins}
+\usepackage{xcolor,hyperref}
+\definecolor{tide}{HTML}{087F8C}
+\hypersetup{colorlinks=true,linkcolor=tide,citecolor=tide,urlcolor=tide,
+ pdftitle={TideKV：面向实时生成的版本化KV维护——中文阅读译本},pdfauthor={}}
+\usepackage{cite}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.18}
+\linespread{1.22}
+\raggedbottom
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.8}
+\setcounter{totalnumber}{5}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{18pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\newtheorem{proposition}{命题}
+\renewcommand{\proofname}{证明}
+\newcommand{\method}{TideKV}
+\newcommand{\MiB}{\,\mathrm{MiB}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\need}{\mathsf{Need}}
+\input{../submission/data/metrics}
+\date{}
