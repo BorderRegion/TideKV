@@ -1,0 +1,192 @@
+{
+  "borrowed_tail": {
+    "cases": 57,
+    "ring_phases_covered": 19,
+    "wrong_restore_order_failures": 57,
+    "actual_token_block": 405,
+    "actual_capacity": 8505,
+    "matrix_BF16_payload_prediction": {
+      "layers": 30,
+      "heads": 24,
+      "head_dim": 128,
+      "bytes_per_element": 2,
+      "saved_private_bytes_per_journal": 149299200,
+      "saved_private_bytes_at_two_live_journals": 298598400,
+      "scope": "Removed tail clones only; not measured allocator or FPS benefit."
+    }
+  },
+  "borrowed_tail_measured": {
+    "baseline_bytes": 807459840,
+    "candidate_bytes": 508861440,
+    "saved_bytes": 298598400,
+    "saved_percent": 36.97996918335902
+  },
+  "cancellation29": {
+    "accepted_clips": 8,
+    "all_finish_total_clean_groups": 128,
+    "all_stop_total_clean_groups": 120,
+    "maintenance_group_reduction_percent": 6.25,
+    "hindsight_total_clean_groups": 120,
+    "clean_groups_saved_over_best_simple": 0,
+    "policycases": [
+      {
+        "id": "case01",
+        "context": "mouse_plus12",
+        "groups": {
+          "F": 32,
+          "S": 30
+        },
+        "acceptable": {
+          "F": true,
+          "S": true
+        }
+      },
+      {
+        "id": "case02",
+        "context": "neutral",
+        "groups": {
+          "F": 32,
+          "S": 30
+        },
+        "acceptable": {
+          "F": true,
+          "S": true
+        }
+      },
+      {
+        "id": "case03",
+        "context": "mouse_plus12",
+        "groups": {
+          "F": 32,
+          "S": 30
+        },
+        "acceptable": {
+          "F": true,
+          "S": true
+        }
+      },
+      {
+        "id": "case04",
+        "context": "neutral",
+        "groups": {
+          "F": 32,
+          "S": 30
+        },
+        "acceptable": {
+          "F": true,
+          "S": true
+        }
+      }
+    ]
+  },
+  "quality31_policies": [
+    {
+      "arm": "full_P4",
+      "accepted_episodes": [
+        467,
+        466
+      ],
+      "rejected_episodes": [],
+      "feasible_in_both": true,
+      "groups_per_episode": 216,
+      "Q": [
+        1,
+        1
+      ],
+      "visual": [
+        5,
+        5
+      ],
+      "temporal": [
+        5,
+        5
+      ],
+      "response": [
+        5,
+        5
+      ]
+    },
+    {
+      "arm": "full_P8",
+      "accepted_episodes": [
+        467,
+        466
+      ],
+      "rejected_episodes": [],
+      "feasible_in_both": true,
+      "groups_per_episode": 108,
+      "Q": [
+        1,
+        1
+      ],
+      "visual": [
+        5,
+        5
+      ],
+      "temporal": [
+        5,
+        5
+      ],
+      "response": [
+        5,
+        5
+      ]
+    },
+    {
+      "arm": "half_immediate_P4",
+      "accepted_episodes": [],
+      "rejected_episodes": [
+        467,
+        466
+      ],
+      "feasible_in_both": false,
+      "groups_per_episode": 108,
+      "Q": [
+        0.75,
+        0.75
+      ],
+      "visual": [
+        2,
+        2
+      ],
+      "temporal": [
+        5,
+        5
+      ],
+      "response": [
+        5,
+        5
+      ]
+    },
+    {
+      "arm": "half_progressive_P4",
+      "accepted_episodes": [],
+      "rejected_episodes": [
+        467,
+        466
+      ],
+      "feasible_in_both": false,
+      "groups_per_episode": 108,
+      "Q": [
+        0.75,
+        0.75
+      ],
+      "visual": [
+        2,
+        2
+      ],
+      "temporal": [
+        5,
+        5
+      ],
+      "response": [
+        5,
+        5
+      ]
+    }
+  ],
+  "waypoint21_runtime": {
+    "torch_version": "2.12.1+cu130",
+    "gpu": "NVIDIA GeForce RTX 5080"
+  }
+}

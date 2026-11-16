@@ -1,14 +1,13 @@
 {
-  "schema": "tidekv_next_design/v27",
-  "status": "paper86_first_draft_complete_no_experiments_queued",
-  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
+  "schema": "tidekv_next_design/v28",
+  "status": "paper87_artifact_complete_author_revision_next",
+  "updated_utc": "2026-11-16T12:49:02.636472+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "按目标会议整理稿件并进行最终主张/证据审读；已有机制问题已写成初稿，不重复列为待做实验。",
+  "next_action": "作者实质审订OSDI2027工作稿；现有主张不要求追加GPU实验或视频标注。",
   "next_required_work": [
-    "Venue formatting, bibliography and artifact presentation.",
-    "Final reviewer-oriented check of the completed manuscript and scoped evidence."
+    "Substantive author revision of the AI-assisted working draft under the OSDI policy."
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -22,6 +21,8 @@
   "new_experiment_entry_condition": "Only a specific new paper claim not resolved by existing evidence; freeze matching contracts, baseline and stop rule first.",
   "related_work_entry": "evidence/TideKV_Overlap_Reassessment_85.json",
   "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
-  "completed_paper": "paper/TideKV_Draft_86.html",
-  "completed_mechanism": "paper/TideKV_Mechanism_86_zh.txt"
+  "completed_paper": "paper/submission/TideKV.pdf",
+  "completed_mechanism": "paper/TideKV_Mechanism_86_zh.txt",
+  "completed_artifact": "paper/submission/MANIFEST.json",
+  "venue": "OSDI 2027 Research Track"
 }

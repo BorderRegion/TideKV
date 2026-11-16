@@ -168,3 +168,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | overlap85 | 具名相关工作按具体操作/保证/收益来源重核，纠正把共有构件扩大为核心重复的表述 | 原文方法对照、非全域新颖性证明；不新增GPU或Q | evidence/TideKV_Overlap_Reassessment_85.txt；evidence/TideKV_Overlap_Reassessment_85.json |
 
 论文86：paper/TideKV_Draft_86.html、paper/TideKV_Draft_86.txt、paper/TideKV_Draft_86_source.txt；重算器sources/build_tidekv_paper_86.py；数据paper/TideKV_Paper_Tables_86.json；中文反思paper/TideKV_Mechanism_86_zh.txt；证据映射evidence/TideKV_Claim_Evidence_86.json；原P4强对照复核evidence/TideKV_P4_Same_Visibility_86_audit.json；完成摘要evidence/TideKV_Paper_86_summary.json。
+
+论文87：[PDF](paper/submission/TideKV.pdf)、[数据及脚本说明](paper/submission/README.txt)、[图册](paper/submission/figures/TideKV_Figure_Atlas.pdf)；完成摘要evidence/TideKV_Paper_87_summary.json，FTP回执TideKV_Paper_87_delivery.json，反思TideKV_Paper_87_reflection.txt。47文件匿名包通过重建/数值哈希/版面检查；当前稿待作者实质审订，未投稿。

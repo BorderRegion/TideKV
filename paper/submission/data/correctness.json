@@ -1,0 +1,64 @@
+{
+  "waypoint_dependency": {
+    "cases_per_arm": 19,
+    "arms": {
+      "existing": {
+        "cases": 19,
+        "mismatched_cases": 0,
+        "mismatched_layer_reads": 0,
+        "peak_old_slots": 21
+      },
+      "minimal": {
+        "cases": 19,
+        "mismatched_cases": 0,
+        "mismatched_layer_reads": 0,
+        "peak_old_slots": 21
+      },
+      "unprotected": {
+        "cases": 19,
+        "mismatched_cases": 15,
+        "mismatched_layer_reads": 212,
+        "peak_old_slots": 0
+      },
+      "upfront": {
+        "cases": 19,
+        "mismatched_cases": 0,
+        "mismatched_layer_reads": 0,
+        "peak_old_slots": 0
+      }
+    },
+    "reads": 1824,
+    "witness": {
+      "layer": 6,
+      "parent": 160,
+      "at": 161,
+      "group": 1,
+      "mismatched_slots": [
+        {
+          "slot": 1,
+          "expected_marker": 60146.0,
+          "actual_marker": 60162.0
+        }
+      ]
+    },
+    "warm_minimum": {
+      "minimum_peak_old_slots": 18,
+      "minimum_peak_old_payload_MiB": 36,
+      "old_slot_consumptions_per_parent": 26,
+      "old_payload_copied_over_parent_MiB": 52,
+      "immediate_group_correction_payload_MiB": 12,
+      "upfront_all_group_correction_payload_MiB": 48
+    }
+  },
+  "waypoint_same_visibility_blocks": 486,
+  "matrix_two_candidate_positive_cases": 76,
+  "matrix_two_candidate_negative_controls": 19,
+  "matrix_single_candidate_qualification_recoveries": 38,
+  "matrix_transfer": {
+    "retained_runs": 56,
+    "timed_runs": 48,
+    "recoveries": 4,
+    "output_blocks": 5044,
+    "callbacks": 5432
+  }
+}

@@ -15,3 +15,13 @@ __pycache__/
 *.npz
 trace.json
 events.json
+
+# Rebuildable LaTeX intermediates; final PDF and vector figures stay tracked.
+paper/submission/*.aux
+paper/submission/*.bbl
+paper/submission/*.blg
+paper/submission/*.fdb_latexmk
+paper/submission/*.fls
+paper/submission/*.log
+paper/submission/*.out
+paper/submission/*.synctex.gz

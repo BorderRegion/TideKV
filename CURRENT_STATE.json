@@ -1,12 +1,12 @@
 {
   "snapshot_utc": "2026-11-16T08:34:58.221344+00:00",
   "goal_status": "complete",
-  "phase": "paper86_first_draft_complete_final77_bridges83_preserved",
+  "phase": "paper87_osdi2027_working_draft_complete_author_revision_next",
   "active_GPU_job_at_last_check": null,
-  "last_job_check": "2026-11-16T11:19:11.800123+00:00",
+  "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "按目标会议整理稿件并进行最终主张/证据审读；已有机制问题已写成初稿，不重复列为待做实验。",
+  "next_action": "作者实质审订OSDI2027工作稿；现有主张不要求追加GPU实验或视频标注。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -53,7 +53,8 @@
     "related_work85": {
       "status": "claim_specific_overlap_recalibrated",
       "source": "evidence/TideKV_Overlap_Reassessment_85.json"
-    }
+    },
+    "current_manuscript_scope": "Final77 80–83 and accepted Waypoint P4/W21 evidence. Older method_evidence entries describe historical branches; do not overwrite current claims with old FP8 failures."
   },
   "latest_stages": {
     "fp8_opportunity12": {
@@ -2349,9 +2350,9 @@
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "remote_snapshot_sync": {
     "status": "completion_receipt_external",
-    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Paper86_remote_sync.json",
-    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Paper86_remote_sync.json",
-    "note": "Written after Git commit; prior receipts preserved."
+    "receipt_local": "/home/jiu/vedio_kv_exp/TideKV_Paper87_remote_sync.json",
+    "receipt_remote": "/home/ws/work/kv_video_exp/research/TideKV_Paper87_remote_sync.json",
+    "note": "Post-commit external receipt; prior receipts preserved."
   },
   "remote_access": {
     "status": "recovered_authenticated",
@@ -2857,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-16T11:19:11.800123+00:00",
+  "updated_utc": "2026-11-16T12:49:02.636472+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4562,7 +4563,7 @@
     "remote_run": "/home/ws/work/kv_video_exp/runs/matrix_consumer_query_59_r1",
     "remote_report": "/home/ws/work/kv_video_exp/reports/TideKV_Matrix_Consumer_Query_59_r1"
   },
-  "current_phase_remote_sync_receipt": "TideKV_Paper86_remote_sync.json",
+  "current_phase_remote_sync_receipt": "TideKV_Paper87_remote_sync.json",
   "counterfactual60_preparation": {
     "status": "CPU_inventory_complete_no_GPU_experiment",
     "summary": "Matrix_Consumer_Counterfactual_60_preparation.json",
@@ -4611,7 +4612,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "paper86_first_draft_complete_final77_bridges83_preserved",
+  "current_phase": "paper87_osdi2027_working_draft_complete_author_revision_next",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -4943,5 +4944,14 @@
     "draft": "paper/TideKV_Draft_86.html",
     "summary": "evidence/TideKV_Paper_86_summary.json",
     "scope": "First draft and evidence assembly, not final submission; no new GPU or labels."
+  },
+  "paper87": {
+    "status": "osdi2027_working_draft_artifact_complete",
+    "pdf": "paper/submission/TideKV.pdf",
+    "archive_ac6": "/home/ubuntu/ftp/TideKV_OSDI2027_Paper_87.zip",
+    "summary": "evidence/TideKV_Paper_87_summary.json",
+    "venue": "OSDI 2027 Research Track",
+    "author_revision_required": true,
+    "submitted": false
   }
 }

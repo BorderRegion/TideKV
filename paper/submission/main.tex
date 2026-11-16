@@ -1,0 +1,263 @@
+\input{venue}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{placeins}
+% Float placement only; text dimensions, fonts and line spacing are unchanged.
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\textfraction}{0.1}
+\raggedbottom
+\input{data/metrics}
+\newcommand{\method}{TideKV}
+\newcommand{\MiB}{\,\mathrm{MiB}}
+\newcommand{\GiB}{\,\mathrm{GiB}}
+\newcommand{\need}{\mathsf{Need}}
+\newtheorem{proposition}{Proposition}
+
+\title{TideKV: Versioned KV Maintenance for Real-Time Generation}
+\author{\rm Anonymous working draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+Continuous generation overwrites historical key--value (KV) state while producing new outputs. Deferred maintenance and rejected candidates may still require overwritten values, but full snapshots preserve values that no permitted execution reads. \method{} derives protection from continuation and retry operations: retain live historical versions, borrow existing ring-buffer copies, and omit backups reconstructed before any legal read. Acceptance ends retry obligations; resource retirement waits for outstanding GPU accesses. In Waypoint, progressive execution reduces task-owned private storage by 17.92\% against an exact same-visibility reference whose outputs were accepted in human review. Separate timing runs reduce host output-gap P95 by 13.25--13.36\% against strong ordinary execution, with a small throughput cost. In Matrix-Game-4, \method{} reduces private recovery logs by \JournalSaved\% and removes \TaxRemoved\% of net protection overhead. Across four trajectories, service throughput improves by \StrongGain\% over strong ordinary execution and \ProtectedGain\% over a reference sharing scheduling and publication policies. Actual engine/WebRTC delivery retains a small throughput gain but remains below native 60\,FPS capacity. These results show how operation-specific version lifetimes reduce the cost of correct deferred execution.
+\end{abstract}
+
+\section{Introduction}
+Interactive video and world models produce a continuing stream of outputs conditioned on controls and historical state~\cite{waypoint,matrixgame}. Their execution must balance compute capacity, output cadence and state maintenance. A maintenance operation can delay an individual output even when its average cost is manageable. Interleaving that operation with foreground generation exposes scheduling freedom, provided unfinished work retains the history it is entitled to read.
+
+The resulting state problem is easy to underestimate. A deferred reader can need a parent view after foreground execution reuses its physical slots. A candidate can make RGB available before its background state writes retire. Rejection can require replay of an unpublished position without requiring every byte of the former physical cache. Full snapshots are sufficient for many of these operations, but may preserve substantially more state than their legal reads require. Merely increasing the pool size does not identify the redundant copies.
+
+\method{} asks a specific question: \emph{which old values must remain available so that every permitted future read sees its reference value?} We derive the answer for continuously overwritten video caches. The resulting rules retain the live subset needed by deferred maintenance, borrow canonical ring-buffer copies with adequate lifetimes, and eliminate private restoration copies when retry writes dominate all possible reads of the affected rows. Acceptance shrinks the remaining retry obligations, while memory retirement follows actual GPU accesses.
+
+These rules build on established versioning, liveness, commit and dependency-scheduling ideas~\cite{mvcc,precise}. The contribution is their concrete derivation for historical-cache mutation and bounded replay, the implementation of the resulting copy and ownership rules, and evidence separating their benefits. In particular, wavefront execution has direct precedents~\cite{realtimewam_one,realtimewam_fast}. We isolate it as a control rather than attributing all overlap gains to the version manager.
+
+The evaluation isolates state-lifetime savings with same-output and same-publication controls. Waypoint needs 17.92\% less private state; Matrix eliminates private KV checkpoints under its single-candidate retry contract. The resulting executor retains nearly all the existing wavefront gain, remaining only \ResidualCost\% slower than unprotected wavefront execution. Actual engine/WebRTC delivery confirms a small throughput benefit and exposes the remaining native-time capacity limit.
+
+\begin{figure*}[!tp]
+ \centering
+ \includegraphics[width=\textwidth]{figures/fig01_version_lifetimes.pdf}
+ \caption{\method{} derives protection from future legal reads. (a) A delayed reader requires the old version after a destructive write. (b) An existing ring copy can replace a private backup, provided recovery reads it before overwriting its source. (c) A retry that reconstructs a row before every legal read need not restore its dead old value. (d) Acceptance can end retry protection before background accesses permit slot retirement. This is a logical schematic, not a measured timing trace.}
+% Figure description: Three diagrams show retaining an old value, restoring a borrowed ring value before its source is overwritten, and removing a dead backup. Two lifetime bars distinguish acceptance from later resource retirement.
+ \label{fig:mechanism}
+\end{figure*}
+
+\section{Problem and Execution Contract}
+\subsection{Logical versions and physical slots}
+A logical generation position consumes input $u$ and noise $z$, reads a specified history view, and produces an output block. Maintenance updates history used by subsequent positions. A physical slot can hold several logical versions over time. A version is live while an allowed continuation can still require its value; a physical allocation remains busy until its final GPU access completes. This distinction separates the need to preserve a value from the ability to reuse its storage.
+
+The reference contract fixes the model, precision, denoising work, input/noise stream and visibility schedule. Tasks execute only when their required versions are available. Publication follows logical output order and occurs at most once. Rejection happens before publication; published outputs cannot be withdrawn. Recovery restores state needed by the declared retry operation. It need not restore otherwise unobservable physical rows that retry deterministically rewrites before reading.
+
+The supported operations determine the live set (Table~\ref{tab:contracts}). Waypoint permits one pending maintenance task spanning four layer groups, while foreground generation continues. The second backend, Matrix, also has a variant allowing two adjacent uncommitted positions. The final Matrix implementation permits only one unpublished candidate, but has two slots for retiring resources. Neither a four-boundary task span nor two retirement slots implies a corresponding number of speculative candidates.
+
+\begin{table}[t]
+ \caption{Operation sets and the resulting protection obligations.}
+ \label{tab:contracts}
+ \centering\small
+ \begin{tabular}{@{}L{.22\columnwidth}L{.29\columnwidth}L{.37\columnwidth}@{}}
+ \toprule
+ Backend & Permitted outstanding work & Old values that remain live \\
+ \midrule
+ Waypoint & One maintenance task; four layer groups & Parent-history rows still read by unfinished groups \\
+ Matrix, two candidates & Two adjacent uncommitted positions & A younger eviction needed by parent replay \\
+ Matrix, final & One unpublished candidate; two retirement slots & No private KV rows under same-position replay; codec/RNG retained \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\subsection{Real-time objective and content quality}
+Real-time utility combines timely production and acceptable content. A useful objective is to maximize acceptable outputs meeting a deadline under a memory budget. Our measurements distinguish complete service FPS, host output gaps, received video frames, software callbacks and native simulation-time advance. They do not collapse these endpoints into a single ``real-time FPS.''
+
+For the recorded human evaluations, a rating $s_k\in\{1,\ldots,5\}$ is normalized to $(s_k-1)/4$. Nonnegative user-selected weights give
+\begin{equation}
+ Q=\frac{\sum_k w_k(s_k-1)/4}{\sum_k w_k},\qquad \sum_k w_k>0,
+\end{equation}
+over visual quality, temporal consistency and response. Missing or unjudgeable ratings yield no composite result. Higher scores are better, but explicit acceptability is separately recorded: an unacceptable visual component must not disappear inside an average. The evaluated executor does not contain a validated online predictor of these judgments. Its exact comparisons fix numerical work and identify the appropriate visibility reference.
+
+\section{Contract-Derived Version Retention}
+\subsection{Read-before-reconstruction rule}
+At boundary $t$, let $\Pi_t$ be the allowed continuation and retry traces. For an old logical value $v$ on trace $\pi$, let $R(v,\pi)$ be its first required read and $W(v,\pi)$ its first correct reconstruction from retained valid state. A missing event has time $\infty$. Writing an unrelated newer version is not reconstruction of $v$. Then
+\begin{equation}
+ \need_t(v)\iff\exists\pi\in\Pi_t:\ R(v,\pi)<W(v,\pi).
+ \label{eq:need}
+\end{equation}
+If this predicate is false, no restoration backup of $v$ is required. If true, some valid representation must cover the required read. We prefer a canonical copy already present in the backend if its protected lifetime suffices; otherwise we save a private version. A physical row whose old value is never required on a permitted trace is not a restoration obligation.
+
+Equation~\ref{eq:need} specifies the analysis; the runtime does not enumerate arbitrary futures. Each implementation derives closed rules for its fixed cache mapping and allowed operations, asserts their bounds, and uses events to enforce the corresponding lifetimes. Admitting deeper rollback, a different retry input or a new reader requires revisiting the derivation.
+
+\paragraph{Execution rule.}
+Before a destructive write, identify old values it can invalidate. For every value needed before reconstruction, borrow an existing valid copy with a sufficient lifetime or retain a private copy. Execute ready work while enforcing true dependencies and ownership. On pre-publication rejection, restore required metadata and state, recovering borrowed values before overwriting their source, then retry as contracted. On acceptance, publish once in order and remove impossible retry paths. Release dead protection; reuse the task slot only after its remaining accesses retire.
+
+\subsection{Conditional correctness and necessity}
+\begin{proposition}[Read-view preservation]
+Assume matching initial reference state; an operation set containing every executed trace; correct backend read/write dependencies; deterministic replay with required non-KV state restored; and protected-copy lifetimes covering every required read. Applying the execution rule preserves the value of every required read.
+\end{proposition}
+\begin{proof}
+Proceed by induction over required reads. The next reference value either survives in canonical state, is available from a protected copy, or has been correctly reconstructed before the read using previously valid state. Equation~\ref{eq:need} prevents deletion of a value needed before reconstruction. Recovery ordering prevents destruction of a borrowed value before use; retirement prevents premature reuse. Thus the next read matches, and deterministic computation preserves the induction.
+\end{proof}
+
+This is a conditional argument, complemented by executable counterexamples and replay checks, not a whole-stack formal verification. It deliberately does not require immediate byte equality of dead physical rows after rollback. It does require exact values at their next legal reads and exact outputs and recorded terminal state under the declared reference.
+
+A restricted necessity statement follows for a fixed schedule with exact uncompressed values, no valid alias and no alternative recomputation: every value read before reconstruction must be represented somewhere. The tested warm Waypoint schedule requires 18 old slots, or 36\,MiB. Both ordinary minimal backup and the versioned pool attain that set. This is a schedule-specific witness, not a universal memory optimum or an exclusive property of ROBs.
+
+\section{Backend Realizations}
+\subsection{Waypoint: progressive historical views}
+A pending maintenance task spans four groups of six transformer layers. It retains the parent-history slots required by groups not yet executed. Completing a group releases obsolete protection and publishes its corrections at the reference boundary. Ownership and epoch checks prevent stale work from updating a reused slot. Cancellation discards only remaining unpublished work; visible corrections are not withdrawn.
+
+The key control computes all corrections upfront into private storage and publishes them at exactly the same boundaries as progressive execution. This control separates state lifetime from the numerical effect of changing visibility. Comparing only with atomic publication would mix those effects. We also retain an atomic maintenance arm and the strong ordinary P4 arm, where P4 denotes the maintenance period.
+
+\subsection{Matrix: borrow, then eliminate dead copies}
+The fixed Matrix cache uses 21 physical blocks, including 19 rotating history positions. Normal execution already moves the preceding tail into its ring destination. If this copy remains valid, recovery can borrow it instead of allocating another private tail snapshot. Recovery must restore the tail before writing an older value back into that ring destination. A reduced-state CPU audit checks all 19 phases across 57 cases; reversing this order fails all 57 cases. In the earlier two-slot implementation, borrowing saves 284.766\,MiB of private logs.
+
+With two uncommitted candidates, a younger candidate's eviction can remain live for parent replay. It must stay protected until the parent commits. With one unpublished candidate and same-input, same-position retry, the retry reconstructs the affected dead rows before any legal read. The final implementation omits these private KV backups, while retaining canonical KV, normal ring moves, codec and random-state recovery. It explicitly asserts the single-candidate bound.
+
+Concretely, replay recomputes rotated sink keys from unchanged absolute sink state and overwrites the eviction destination before consuming it. The prior tail is restored from the borrowed ring copy first. Derived attention layouts are invalidated and rebuilt from this valid state. Thus omission concerns specific old physical values; the attention history needed by replay remains available.
+
+\subsection{Scheduling, acceptance and retirement}
+Parent clean-history work and successor denoising execute through layer/group dependency events on two streams of one GPU. This wavefront exploits ready work without removing true dependencies or predicting future user actions. Its overlap opportunity is distinct from the protection rules.
+
+The final adapter preserves the upstream early RGB callback interface. At acceptance, it releases recovery payload no longer needed by any permitted retry. Slot reuse waits for outstanding canonical writers and output readers. Early RGB availability is an existing interface capability; the contribution is supporting its lifetime obligations with cheaper protection. The corresponding protected control shares immediate publication and timely release, so their benefit is not incorrectly assigned to copy elimination.
+
+\subsection{Byte-level cost}
+For the measured Matrix geometry, one K or V block is
+\begin{align}
+ B&=30\cdot405\cdot24\cdot128\cdot2\ \text{bytes}\nonumber\\
+  &=74{,}649{,}600\ \text{bytes}=71.19140625\MiB.
+\end{align}
+The codec GPU log is $C=30{,}481{,}920$ bytes. The protected reference saves rotated sink K and evicted ring K/V, totaling $3B+C$, or 242.644\,MiB; the final implementation retains $C$, or 29.070\,MiB. This is a \JournalSaved\% private recovery-log reduction. Over a 57-block timing window, logical KV checkpoint-copy payload falls from $57\cdot3B=12{,}765{,}081{,}600$ bytes to zero. These quantities count logical saves and copies, not measured DRAM/PCIe traffic or all model KV memory.
+
+\begin{figure*}[!tp]
+ \centering\includegraphics[width=\textwidth]{figures/fig02_performance_attribution.pdf}
+ \caption{Complete-path attribution. Left: all technical pairs for \method{} against the configured default (M78) and three controls (M81); diamonds are geometric means and lines span observed pairs, not confidence intervals. Right: arithmetic mean full-run cost above pure wavefront, expressed per four-frame block. The version rules remove 85.71\% of this net protection tax; this is not an 85.71\% FPS improvement or a direct DMA microbenchmark.}
+% Figure description: Four rows of paired throughput changes show positive gains against default, strong ordinary and protected execution, and a small negative change against pure wavefront. Two bars show protection time falling from 0.436 to 0.062 milliseconds per block.
+ \label{fig:performance}
+\end{figure*}
+
+\section{Evaluation Methodology}
+\label{sec:methodology}
+\paragraph{Platform and workloads.}
+All reported GPU measurements use the existing single 16\,GB RTX\,5080 host. Waypoint runs on PyTorch 2.12.1 (CUDA 13.0) and uses BF16 without weight quantization, four denoising steps with the recorded sigma schedule $[1,.9,.75,.3,0]$, and $1024\times512$ output. Both continuous trajectories start from the same seed image and differ in their recorded control sequences. Matrix uses the pinned upstream \texttt{rtx5080-sage} preset, fixed prompts, the TAEHV codec, and two denoising steps $[1000,500]$. It produces four-frame blocks at $864\times480$. All arms within a study share weights, inputs, noise, precision and numerical work. We compare the configured native path rather than an obsolete many-step or unoptimized model.
+
+\paragraph{Matrix controls.}
+\emph{Native default} is the configured upstream path. \emph{Strong ordinary} shares general input-preparation optimizations. \emph{Pure wavefront} adds exact dependency overlap without recovery logs. \emph{Protected} shares wavefront execution, immediate publication and post-commit release but retains the prior KV recovery copies. \method{} changes private protection according to the bounded replay contract. The first two comparisons assess overall service cost; the protected comparison isolates the retention change; pure wavefront exposes residual protection cost.
+
+\begin{figure*}[!tp]
+ \centering\includegraphics[width=\textwidth]{figures/fig03_storage_obligations.pdf}
+ \caption{The two storage mechanisms have distinct denominators. Left: Matrix same-function recovery storage separates retained codec state from eliminated private KV checkpoints. Right: Waypoint W21 task-owned high-water marks, with scratch shown as separate diamonds. Owned and scratch maxima are not simultaneous measurements and must not be added. The exact same-visibility reference isolates a 17.92\% owned-state reduction; the atomic reference has different publication visibility.}
+% Figure description: Matrix recovery logs fall from 242.64 to 29.07 MiB. Waypoint owned state falls from 48.00 to 39.40 MiB against the same-visibility reference; its atomic control owns 63.40 MiB. Independent scratch peaks are shown without stacking.
+ \label{fig:storage}
+\end{figure*}
+
+\paragraph{Studies and statistics.}
+Table~\ref{tab:studies} names the frozen studies used throughout. M78 compares the default on two e10 trajectories, with three technical repeats per arm. M81 bridges the final implementation to four e11/e12 trajectories across racing and ancient-Egypt, again with three repeats. The latter trajectories existed in earlier implementation tests; they provide additional final-method coverage, not an unseen population benchmark. The first 40 blocks are prefix; the next 57 four-frame blocks are timed. Arm order follows the frozen randomized protocols. FPS is recomputed from integer elapsed time. Paired speed changes use the geometric mean of ratios matched by trajectory and repeat. All fixed comparisons are retained. Technical repeats are displayed individually and are not treated as independent population samples.
+
+\begin{table}[t]
+ \caption{Frozen evidence cohorts. Human ratings stay within their original cohort.}
+ \label{tab:studies}
+ \centering\small
+ \begin{tabular}{@{}llL{.55\columnwidth}@{}}
+ \toprule Study & Purpose & Coverage \\
+ \midrule
+ W21 & State and quality & Two continuous trajectories, four arms; six reviewed clips \\
+ W22 & Timing & Two trajectories, four arms, two repeats; 16 windows of 64 blocks \\
+ M78 & Default control & Two trajectories, four arms, three repeats; 24 timed runs \\
+ M81 & Transfer/control & Four trajectories, four arms, three repeats; 48 timed of 56 retained runs \\
+ B82 & Actual delivery & Four arms, two visits; 90\,s per visit, measured at 15--90\,s \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\FloatBarrier
+W21 checks 486 progressive versus upfront-private blocks, final signatures, correction hashes and visibility events. W22 independently times the same policies and verifies 256 same-visibility blocks. W21 human review covers two native, two atomic and two progressive clips. Its private reference is not separately rated; exact output/event equality connects it to the progressive arm. Later frames in the separate W22 process are not identical to the reviewed clips, so ratings are not transferred to timed frames.
+
+B82 uses the actual engine, WebRTC and a headless browser on the same host. Clock-offset intersection widths are below 1\,ms. Actual timing changes the generated trajectories, making the two cross-arm visits descriptive rather than exact paired trajectories. Software callbacks, received-frame counts and host production are reported separately. The endpoint is neither a WAN nor a physical-display measurement.
+
+\begin{figure*}[!tp]
+ \centering\includegraphics[width=\textwidth]{figures/fig04_cadence_tradeoff.pdf}
+ \caption{Waypoint W22 exposes a cadence/throughput tradeoff. Each mark is a measured 64-block window; shapes distinguish methods, and filled/hollow marks distinguish repeats. Arrows connect ordinary runs to their matched progressive runs. P95 gaps improve by 13.255--13.357\% against ordinary execution, with FPS decreasing by 0.247--0.791\%. Atomic scheduling already achieves similar cadence; the progressive-lifetime increment primarily saves storage. Axes show the measured local range.}
+% Figure description: Two trajectory panels plot host output-gap P95 against service FPS for ordinary, atomic, same-visibility upfront-private, and progressive execution. Progressive and atomic runs have shorter P95 gaps, while ordinary runs have slightly higher FPS.
+ \label{fig:cadence}
+\end{figure*}
+
+\section{Results}
+\subsection{Complete cost and protection attribution}
+
+
+Table~\ref{tab:service} reports complete service throughput. Against the configured default, \method{} gains \DefaultGain\% in M78. In M81, the gain over strong ordinary is \StrongGain\%; all 12 technical pairs are positive and the four trajectory medians span 1.434--1.567\%. The gain over same-function protection is \ProtectedGain\%, while performance remains \ResidualCost\% below pure wavefront (Figure~\ref{fig:performance}). These contrasts isolate the contribution: overlap supplies most of the scheduling benefit, and the version rules recover much of the overhead protection would consume.
+
+\begin{table}[t]
+ \caption{Complete Matrix service throughput (geometric mean) and private GPU recovery-log high-water mark. Log storage is not whole-process allocation.}
+ \label{tab:service}
+ \centering
+ \input{data/service_table}
+\end{table}
+
+Using M81 arithmetic mean full-window times, the protected reference adds 0.435782\,ms per four-frame block over pure wavefront; \method{} adds 0.062289\,ms. Thus the retention change removes \TaxRemoved\% of the measured net protection cost. This contrast includes complete-path effects rather than timing copy instructions in isolation. Logical byte savings need not produce proportional wall-clock savings: copies can be cheap or overlapped, while denoising still dominates execution.
+
+Whole-process memory provides a separate check. M81 framework allocated peaks span 11.598--11.786\,GiB for strong ordinary, 11.753--11.972\,GiB for pure wavefront, 11.991--12.241\,GiB for protected execution, and 11.783--12.002\,GiB for \method{}. The large relative private-log reduction therefore does not imply an equally large total-memory reduction.
+
+\begin{figure*}[!tp]
+ \centering\includegraphics[width=\textwidth]{figures/fig05_actual_delivery.pdf}
+ \caption{Actual engine/WebRTC delivery (B82). Each arm has two visits, marked separately. \method{} retains a host-rate gain over strong ordinary in both visits, but remains below native 60\,FPS. Callback-gap P95 improves against the protected reference in both visits and is mixed against strong ordinary. These are descriptive actual-path comparisons; software callback rate and physical displayed FPS are different endpoints.}
+% Figure description: Host service rates cluster near 48 FPS with a 60 FPS target marked. A separate panel shows callback-gap P95 in two visits: 50.6/82.7 milliseconds for ordinary, 66.5/67.1 for protected, and 52.0/50.9 for TideKV.
+ \label{fig:delivery}
+\end{figure*}
+
+\subsection{State lifetime versus output cadence}
+
+
+In W21, progressive lifetime management reduces task-owned storage from 63.397 to 39.397\,MiB against atomic maintenance, a 37.857\% reduction; correction payload falls from 48 to 12\,MiB. Since publication visibility differs, the upfront-private reference is needed to isolate the same-behavior contribution. Against that reference, owned state falls from 48.0005 to 39.3970\,MiB, or 17.9238\%, with exact outputs, terminal signatures, correction hashes and events. The same values hold for both trajectories. Scratch high-water marks differ, as shown separately in Figure~\ref{fig:storage}; this result concerns owned state rather than an aggregate of independent maxima.
+
+
+
+W22 independently evaluates timing (Figure~\ref{fig:cadence}). Progressive execution reduces P95 host output gaps by 13.255--13.357\% against strong ordinary P4, while service FPS falls by 0.247--0.791\%. Atomic scheduling already obtains a similar tail improvement. The shorter gaps therefore support maintenance scheduling; they should not all be credited to the additional reclamation rule. Against the same-visibility upfront-private reference, P95 gaps fall by 14.390--14.456\%, again with a small throughput cost.
+
+\subsection{Necessity and recovery correctness}
+The Waypoint dependency audit executes 76 cases and 1,824 layer-read checks. Unprotected deferral fails in 15 of 19 mature cases; ordinary minimal backup and the versioned pool both preserve the required reads. A concrete witness occurs at layer 6 for parent position 160: generation 161 overwrites slot 1, replacing required marker 60146 with 60162. This is an observed history hazard, rather than a hypothetical justification for versioning.
+
+Matrix's two-candidate CPU audit has 76 positive cases and 19 negative controls. Qualification of the final single-candidate implementation forces 38 pre-publication recoveries, poisoning dead rows with NaNs to expose illegal reads. M81 adds four fixed recoveries and verifies 5,044 output blocks plus recorded final state exactly, with 5,432 original callbacks checked. Recovery qualification is separate from normal all-accept timing.
+
+\FloatBarrier
+\subsection{Actual delivery and quality evidence}
+
+
+In B82, \method{} improves host FPS over strong ordinary by 1.049\% and 1.178\% in the two visits; received-frame rates improve by 0.999\% and 1.248\%. Callback P95 against ordinary is mixed: 52.000 versus 50.600\,ms in one visit, and 50.895 versus 82.700\,ms in the other. Against the protected reference, it improves in both visits.
+
+Host production remains approximately 48.4\,FPS. Native simulation time advances about 0.807 seconds per wall-clock second. A finite queue can absorb variation but cannot close this sustained mean-capacity gap against native 60\,FPS.
+
+Within W21, one reviewer rates all six native/atomic/progressive clips 5/5 on all three dimensions, accepts them all, and reports no clear preference. This is direct within-cohort evidence, not a population study. A separate cancellation study accepts all eight sides of four continue/stop pairs, where stopping remaining maintenance reduces the tested total from 128 to 120 groups (6.25\%). The simple stop rule already matches finite hindsight in those cases. Other partial-maintenance configurations were rejected in separate reviews. We retain those outcomes without pooling scoring standards across sessions or claiming a learned safe-cancellation policy.
+
+\FloatBarrier
+\section{Interpretation and Scope}
+Complete-path improvement consists of work removed from the critical path and useful overlap, minus protection, synchronization, validation and retry costs. A larger pool helps only when it exposes ready work and the GPU can overlap it. Renaming storage cannot eliminate a true data dependency. The positive result here is more specific: remove unnecessary protection work and retain most of the available scheduling advantage.
+
+Pure wavefront bounds one remaining opportunity under fixed numerical work and schedule. In M81, the final executor is only \ResidualCost\% slower, leaving little additional throughput headroom from eliminating its remaining protection cost alone. This is not a bound on other models, hardware or altered computation. The large reduction in private storage comes from copies that the permitted retry cannot read, while the small FPS percentage reflects their share of complete execution.
+
+The contracts are deliberately explicit. Waypoint preserves a progressive visibility reference, rather than claiming numerical identity with every native schedule. Matrix preserves bounded same-position retry, rather than arbitrary rollback of published output. The conditional argument assumes complete operation coverage and correct event dependencies. CPU reduced-state audits cannot alone prove neural correctness, which is why output and terminal-state checks are also used.
+
+External validity is bounded by one GPU model, a small number of trajectories, technical repeats and two actual-path visits. Human judgments come from one reviewer and are batch-specific. The work does not establish a validated online composite-$Q$ controller or an independent benefit from learned internal-signal selection. Those claims would require separate policies and evaluation; they are not needed to explain the observed version-lifetime and execution-cost results.
+
+\section{Related Work}
+\paragraph{Versioning and recoverable execution.}
+Multiversion concurrency control formalizes preserving appropriate read views across interleaved operations~\cite{mvcc}; precise-interrupt mechanisms preserve architectural recovery despite overlapped execution~\cite{precise}. These are foundational principles, not inventions of this work. Our contribution lies in deriving which historical KV values are observable under concrete generation/retry operations, and realizing the resulting copy-elision and lifetime rules on the GPU.
+
+\paragraph{Paged and transactional KV.}
+PagedAttention provides paged allocation and flexible KV sharing for serving~\cite{pagedattention}. TransKV organizes packed speculative suffix storage separately from a stable committed paged prefix and commits accepted tokens~\cite{transkv}. Its transactional organization is directly relevant. Our specific question concerns historical values overwritten during deferred maintenance or bounded replay, including borrowing existing ring copies and deleting backups based on subsequent reads. Shared commit/private-state abstractions alone do not establish identical mutation and recovery rules.
+
+\paragraph{Speculative serving and overlap.}
+SpecStream retains a GPU frontier, streams committed CPU history across verification queries and schedules drafting around target/transfer work~\cite{specstream}. It is a neighbor to speculative offload, not a measured comparator for our current local-history implementation. The two RealtimeWAM works expose progressively available layer KV to overlap computation~\cite{realtimewam_one,realtimewam_fast}; they are direct precedents for the wavefront component. We retain a pure-wavefront control and attribute the incremental result to historical/retry-state protection. Different operation sets are compared explicitly rather than ranked globally as stronger or weaker.
+
+\paragraph{Video reuse and state representations.}
+ARCache uses history-guided reuse with residual correction, while WAM-Cache chooses sparse refresh using attention, surprise and age~\cite{arcache,wamcache}. These are maintenance-policy decisions. FlashForward couples in-flight KV with clean anchors to alter reuse and execution opportunities~\cite{flashforward}. ReelCache compresses persistent states and shares chunk structure for resume, rewind and fork~\cite{reelcache}. These mechanisms address state with different lifetimes or numerical contracts; a direct performance comparison would require aligning their operation sets.
+
+\section{Conclusion}
+Safe deferred generation depends on values that future legal reads require, not all bytes a candidate modified. \method{} turns that distinction into concrete retention, borrowing and retirement rules. Exact same-visibility controls demonstrate a 17.92\% task-owned storage reduction in Waypoint; same-function Matrix controls demonstrate an \JournalSaved\% recovery-log reduction and removal of \TaxRemoved\% of net protection overhead. Complete service throughput improves modestly but consistently in the tested Matrix trajectory pairs, and the actual delivery path retains a small gain. The result is a cheaper correct continuous-generation executor with explicit lifetime and retry boundaries.
+
+\section*{Use of Generative Tools}
+Generative AI was used substantially in preparing this working draft, including prose, implementation assistance, analysis scripts and figure authoring. Figures visualize recorded measurements; no synthetic measurements or new video examples were added for this manuscript. The package identifies frozen inputs and reproducible analysis steps. Author revision is required before submission under the venue's authorship policy.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
