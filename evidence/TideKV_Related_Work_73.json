@@ -1,0 +1,65 @@
+{
+  "schema": "tidekv_related_work_review/v1",
+  "reviewed_utc": "2026-11-16T02:34:07.065637+00:00",
+  "status": "completed_scoped_disclosure_comparison",
+  "new_experiments": 0,
+  "article": {
+    "author": "是石科技 / Meta-Stone",
+    "publisher": "量子位，作者授权刊载",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247944165&idx=1&sn=cc3d8c876bf90ad7779fe4ec97b390e9",
+    "source": "User supplied article body after direct access returned CAPTCHA.",
+    "reported_speedup": "2.48x average end-to-end vs Dense; model/hardware/steps/quality thresholds not present in supplied text; images omitted.",
+    "associated_paper_or_code": "Not established; do not identify this product as ARCache, DiCache or TeaCache without evidence."
+  },
+  "comparison": {
+    "high_overlap": [
+      "Internal historical/residual signals deciding cache reuse and refresh",
+      "Quality/error-risk-aware compute and memory tradeoff"
+    ],
+    "not_disclosed_in_article": [
+      "Bounded concurrent KV versions and exact rollback of inference state",
+      "Borrowing already-existing ring history copies to avoid private rollback duplication",
+      "Separate RGB publication and KV writer/reader retirement boundaries"
+    ],
+    "distinction_caution": "No direct mechanism equivalence established by this disclosure; undisclosed does not prove absent or prove TideKV novelty. Local/realtime alone is not a novelty argument.",
+    "noncore": [
+      "AudioCLIP modality-aware token compression",
+      "Context Engine material and shot assembly"
+    ]
+  },
+  "primary_sources": [
+    {
+      "name": "ARCache",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Nan_Accelerating_Autoregressive_Video_Diffusion_via_History-Guided_Cache_and_Residual_Correction_CVPR_2026_paper.pdf",
+      "conference": "CVPR2026",
+      "read_scope": "Downloaded primary PDF; methods3.2/3.3, implementation/evaluation4.1/Table1, limitations5.",
+      "pdf_sha256": "827347323be76ea4d7ec8d709b029e4fd2edd6bc9ad9592c1d117572fae639f0",
+      "pdf_bytes": 4777864,
+      "core": "History-token cumulative normalized-change scheduling, plus residual trajectory correction using first-segment reference.",
+      "evaluation": "FramePack-F1 25steps; SkyReels-V2 30steps; Matrix-Game original [arxiv2506.18701],113frames,50steps,1280x720; H10080GB cluster; segment generation time and fidelity/task scores.",
+      "relevance": "Strong baseline/related work for adaptive feature reuse and temporal error accumulation; not evidence that the product is this method; not same Matrix-Game4 two-step RTX5080 configuration."
+    },
+    {
+      "name": "DiCache",
+      "url": "https://arxiv.org/abs/2508.17356",
+      "core": "Shallow-layer online probes guide cache timing and multi-step trajectory approximation."
+    },
+    {
+      "name": "TeaCache",
+      "url": "https://arxiv.org/abs/2411.19108",
+      "core": "Training-free timestep-aware feature caching for video diffusion."
+    },
+    {
+      "name": "SGLang official caching documentation",
+      "url": "https://github.com/sgl-project/sglang/blob/main/docs/docs/sglang-diffusion/caching-acceleration.mdx",
+      "core": "Distinguishes exact conditioning reuse from approximate denoising caches; includes Cache-DiT, TeaCache and Spectrum."
+    }
+  ],
+  "implications": [
+    "Do not claim novelty for generic historical-signal adaptive cache refresh.",
+    "Position supported TideKV mechanism around live-version ownership, precise recovery, memory geometry and publication/retirement.",
+    "Any future decisive comparison should hold cache/quality policy fixed and compare an ordinary execution engine with and without version management; existing related methods are substantive controls.",
+    "Current version-specific novelty remains a claim to substantiate against exact mechanisms, not guaranteed by this product article comparison."
+  ],
+  "experimental_state_unchanged": "Current finite series complete; positive Waypoint memory/tail and Matrix67 cost evidence retained. Matrix71 native60 protected net speedup absent. No new GPU run/model download/media transfer."
+}
