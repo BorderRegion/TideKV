@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-16T03:59:07.585081+00:00",
+  "updated_utc": "2026-11-16T05:17:51.678208+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -359,6 +359,18 @@
       "scope": "单未发布候选，两退休槽；复用e10技术对照，非原生60/新Q",
       "sources": [
         "TideKV_Immediate_Live_77_summary.json"
+      ]
+    },
+    {
+      "id": "default_comparison78",
+      "topic": "当前整体与默认总对照",
+      "model": "Matrix",
+      "baseline": "同rtx5080-sage两步默认；强普通另比",
+      "result": "当前50.192FPS；默认+1.548%，强普通+1.422%",
+      "quality": "24计时运行，全部输出/完整记录状态精确",
+      "scope": "两e10固定轨迹各3技术重复；服务FPS，非新浏览器/Q；未合并75容量分支",
+      "sources": [
+        "TideKV_Default_Comparison_78_summary.json"
       ]
     }
   ],

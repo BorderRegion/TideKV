@@ -1,0 +1,57 @@
+{
+  "schema": "tidekv_default_comparison78_protocol/v1",
+  "created_utc": "2026-11-16T05:09:30.049039+00:00",
+  "status": "frozen_before_GPU",
+  "mechanism": "Reuse frozen77. Native/ordinary/wavefront/live_eager in three shuffled technical blocks per scene. Original native reference precedes timing. No repeated forced-recovery study.",
+  "contract": "Only reject current input before publication, then same-position retry. No arbitrary immediate physical cache inspection; no post-publication rollback.",
+  "scenes": [
+    "ancient-egypt",
+    "racing"
+  ],
+  "episodes": [
+    "ancient-egypt_tidekv67_e10",
+    "racing_tidekv67_e10"
+  ],
+  "arms": [
+    "native",
+    "ordinary",
+    "wavefront",
+    "live_eager"
+  ],
+  "steps": [
+    1000,
+    500
+  ],
+  "prefix_chunks": 40,
+  "timed_chunks": 57,
+  "repeats": 3,
+  "order_seed": 78001,
+  "rejection_points": [],
+  "native_source_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "qualification_first": false,
+  "require": [
+    "exact all97 outputs and callbacks plus full recorded final state",
+    "one callback per input,no rejected output published",
+    "no captured CUDA graph inside measured region",
+    "all fixed pairs reported",
+    "Defaults included in all 3 timed randomized repetitions; source and output equivalence unchanged."
+  ],
+  "predicted_private_bytes": {
+    "borrowed_eager": 254430720,
+    "live_eager": 30481920,
+    "live_KV": 0
+  },
+  "not_claimed": [
+    "new perceptualQ",
+    "quality-gated acceptance",
+    "actualbrowser/native60 performance",
+    "independent fresh-input population"
+  ],
+  "stops": [
+    "any nonexact output/state or premature publication",
+    "no benefit: report and stop,no expandedgrid"
+  ],
+  "network": "existing remote resources only,no media/model transfer",
+  "purpose": "User requests total current method versus strong and default baselines. Existing stage77 native rows were reference-only, not randomized repeated timing. Fill this comparator gap; no implementation changes or favorable repetitions.",
+  "default_definition": "Pinned Matrix-Game-4 rtx5080-sage original runtime, full two-step [1000,500], same inputs/weights/VAE/sink policies; not old50-step or dense unoptimized model."
+}

@@ -146,3 +146,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 | elision75 | 派生BF16排列去重 | 精确释放1.46GiB；吞吐约−1%，容量选项 | evidence/TideKV_Elision_75_summary.json |
 | replay_live76 | 有界重试未来读取集合 | 日志−58.680%；38恢复精确；强普通服务+1.291% | evidence/TideKV_Elision_76_summary.json；TideKV_Reflection_16.txt |
 | immediate_live77 | 原即时RGB回调、单未发布候选 | KV私有备份归零；GPU日志−88.020%；强普通服务+1.338%；38恢复精确 | evidence/TideKV_Immediate_Live_77_summary.json；TideKV_Reflection_17.txt |
+
+| default_comparison78 | 当前整体与默认/强普通同批配对 | 默认+1.548%，强普通+1.422%；完整服务、输出精确 | evidence/TideKV_Overall_Comparison_78.txt |

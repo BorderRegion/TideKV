@@ -1,0 +1,1758 @@
+{
+  "schema": "tidekv_default_comparison78_summary/v1",
+  "status": "completed_independent_audit",
+  "retained_rollouts": 26,
+  "measured_rollouts": 24,
+  "output_chunks_compared": 2328,
+  "recoveries": 0,
+  "original_callbacks_verified": 2522,
+  "all_outputs_and_final_states_exact": true,
+  "measured_live_pending_clean_publications": 342,
+  "measured_live_retirement_slot_waits": 0,
+  "new_journal_bytes": 30481920,
+  "private_KV_snapshot_bytes": 0,
+  "contrasts": {
+    "live_eager_vs_native": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4605745990,
+          "candidate_elapsed_ns": 4526492368,
+          "baseline_fps": 49.50338131869057,
+          "candidate_fps": 50.37012800724996,
+          "fps_ratio": 1.017508838092887,
+          "fps_percent": 1.7508838092886947,
+          "allocated_MiB_saved": -188.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4610818589,
+          "candidate_elapsed_ns": 4542335255,
+          "baseline_fps": 49.448920099337265,
+          "candidate_fps": 50.19444563212893,
+          "fps_ratio": 1.0150766797595172,
+          "fps_percent": 1.5076679759517209,
+          "allocated_MiB_saved": -252.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4616321539,
+          "candidate_elapsed_ns": 4549754830,
+          "baseline_fps": 49.389973829550435,
+          "candidate_fps": 50.1125903524784,
+          "fps_ratio": 1.014630834294867,
+          "fps_percent": 1.463083429486689,
+          "allocated_MiB_saved": -284.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4610395300,
+          "candidate_elapsed_ns": 4538679116,
+          "baseline_fps": 49.453460097011636,
+          "candidate_fps": 50.234879834584895,
+          "fps_ratio": 1.0158011135326095,
+          "fps_percent": 1.580111353260949,
+          "allocated_MiB_saved": -189.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4614841560,
+          "candidate_elapsed_ns": 4547762431,
+          "baseline_fps": 49.405813186791185,
+          "candidate_fps": 50.13454494584614,
+          "fps_ratio": 1.0147499193323628,
+          "fps_percent": 1.4749919332362804,
+          "allocated_MiB_saved": -253.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4618970813,
+          "candidate_elapsed_ns": 4550164112,
+          "baseline_fps": 49.36164553330768,
+          "candidate_fps": 50.108082782927106,
+          "fps_ratio": 1.015121806446176,
+          "fps_percent": 1.5121806446176,
+          "allocated_MiB_saved": -285.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        }
+      ],
+      "geometric_mean_fps_percent": 1.5481059259998986,
+      "pair_fps_percent_range": [
+        1.463083429486689,
+        1.7508838092886947
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": 1.5076679759517209,
+        "racing": 1.5121806446176
+      },
+      "allocated_MiB_saved_range": [
+        -285.39013671875,
+        -188.97216796875
+      ]
+    },
+    "live_eager_vs_ordinary": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4582331278,
+          "candidate_elapsed_ns": 4526492368,
+          "baseline_fps": 49.756332785156616,
+          "candidate_fps": 50.37012800724996,
+          "fps_ratio": 1.0123360221249356,
+          "fps_percent": 1.2336022124935564,
+          "allocated_MiB_saved": -316.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4611367708,
+          "candidate_elapsed_ns": 4542335255,
+          "baseline_fps": 49.44303175052723,
+          "candidate_fps": 50.19444563212893,
+          "fps_ratio": 1.0151975688989516,
+          "fps_percent": 1.519756889895163,
+          "allocated_MiB_saved": -188.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4616887150,
+          "candidate_elapsed_ns": 4549754830,
+          "baseline_fps": 49.383923104986444,
+          "candidate_fps": 50.1125903524784,
+          "fps_ratio": 1.0147551511033837,
+          "fps_percent": 1.4755151103383657,
+          "allocated_MiB_saved": -252.97216796875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4598346656,
+          "candidate_elapsed_ns": 4538679116,
+          "baseline_fps": 49.58303865640529,
+          "candidate_fps": 50.234879834584895,
+          "fps_ratio": 1.0131464548330056,
+          "fps_percent": 1.3146454833005583,
+          "allocated_MiB_saved": -317.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4616401822,
+          "candidate_elapsed_ns": 4547762431,
+          "baseline_fps": 49.389114897546285,
+          "candidate_fps": 50.13454494584614,
+          "fps_ratio": 1.0150930027769518,
+          "fps_percent": 1.5093002776951803,
+          "allocated_MiB_saved": -189.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4617542433,
+          "candidate_elapsed_ns": 4550164112,
+          "baseline_fps": 49.37691495167685,
+          "candidate_fps": 50.108082782927106,
+          "fps_ratio": 1.0148078880984326,
+          "fps_percent": 1.4807888098432587,
+          "allocated_MiB_saved": -253.39013671875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        }
+      ],
+      "geometric_mean_fps_percent": 1.422210158705428,
+      "pair_fps_percent_range": [
+        1.2336022124935564,
+        1.519756889895163
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": 1.4755151103383657,
+        "racing": 1.4807888098432587
+      },
+      "allocated_MiB_saved_range": [
+        -317.39013671875,
+        -188.97216796875
+      ]
+    },
+    "live_eager_vs_wavefront": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4525467508,
+          "candidate_elapsed_ns": 4526492368,
+          "baseline_fps": 50.381535078298036,
+          "candidate_fps": 50.37012800724996,
+          "fps_ratio": 0.9997735862746074,
+          "fps_percent": -0.02264137253925602,
+          "allocated_MiB_saved": 34.09423828125,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4531687780,
+          "candidate_elapsed_ns": 4542335255,
+          "baseline_fps": 50.31238052326721,
+          "candidate_fps": 50.19444563212893,
+          "fps_ratio": 0.9976559469078643,
+          "fps_percent": -0.23440530921357006,
+          "allocated_MiB_saved": -29.90576171875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4543885930,
+          "candidate_elapsed_ns": 4549754830,
+          "baseline_fps": 50.17731596092246,
+          "candidate_fps": 50.1125903524784,
+          "fps_ratio": 0.9987100623617559,
+          "fps_percent": -0.1289937638244143,
+          "allocated_MiB_saved": -29.90576171875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4536040922,
+          "candidate_elapsed_ns": 4538679116,
+          "baseline_fps": 50.26409680172634,
+          "candidate_fps": 50.234879834584895,
+          "fps_ratio": 0.9994187308834634,
+          "fps_percent": -0.058126911653655355,
+          "allocated_MiB_saved": 33.67626953125,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4541018067,
+          "candidate_elapsed_ns": 4547762431,
+          "baseline_fps": 50.20900525741071,
+          "candidate_fps": 50.13454494584614,
+          "fps_ratio": 0.9985169928943458,
+          "fps_percent": -0.14830071056541883,
+          "allocated_MiB_saved": -30.32373046875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4547569883,
+          "candidate_elapsed_ns": 4550164112,
+          "baseline_fps": 50.13666768537705,
+          "candidate_fps": 50.108082782927106,
+          "fps_ratio": 0.9994298603443427,
+          "fps_percent": -0.05701396556573313,
+          "allocated_MiB_saved": -30.32373046875,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 30481920,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 1737469440
+        }
+      ],
+      "geometric_mean_fps_percent": -0.10827238619605106,
+      "pair_fps_percent_range": [
+        -0.23440530921357006,
+        -0.02264137253925602
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": -0.1289937638244143,
+        "racing": -0.058126911653655355
+      },
+      "allocated_MiB_saved_range": [
+        -30.32373046875,
+        34.09423828125
+      ]
+    },
+    "ordinary_vs_native": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4605745990,
+          "candidate_elapsed_ns": 4582331278,
+          "baseline_fps": 49.50338131869057,
+          "candidate_fps": 49.756332785156616,
+          "fps_ratio": 1.0051097815892132,
+          "fps_percent": 0.5109781589213158,
+          "allocated_MiB_saved": 128.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4610818589,
+          "candidate_elapsed_ns": 4611367708,
+          "baseline_fps": 49.448920099337265,
+          "candidate_fps": 49.44303175052723,
+          "fps_ratio": 0.9998809205782815,
+          "fps_percent": -0.011907942171851538,
+          "allocated_MiB_saved": -64.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4616321539,
+          "candidate_elapsed_ns": 4616887150,
+          "baseline_fps": 49.389973829550435,
+          "candidate_fps": 49.383923104986444,
+          "fps_ratio": 0.9998774908327573,
+          "fps_percent": -0.012250916724265704,
+          "allocated_MiB_saved": -32.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4610395300,
+          "candidate_elapsed_ns": 4598346656,
+          "baseline_fps": 49.453460097011636,
+          "candidate_fps": 49.58303865640529,
+          "fps_ratio": 1.0026202121982863,
+          "fps_percent": 0.26202121982863424,
+          "allocated_MiB_saved": 128.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4614841560,
+          "candidate_elapsed_ns": 4616401822,
+          "baseline_fps": 49.405813186791185,
+          "candidate_fps": 49.389114897546285,
+          "fps_ratio": 0.9996620177228585,
+          "fps_percent": -0.03379822771415464,
+          "allocated_MiB_saved": -64.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4618970813,
+          "candidate_elapsed_ns": 4617542433,
+          "baseline_fps": 49.36164553330768,
+          "candidate_fps": 49.37691495167685,
+          "fps_ratio": 1.0003093377095555,
+          "fps_percent": 0.030933770955554607,
+          "allocated_MiB_saved": -32.0,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        }
+      ],
+      "geometric_mean_fps_percent": 0.12413037252636538,
+      "pair_fps_percent_range": [
+        -0.03379822771415464,
+        0.5109781589213158
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": -0.011907942171851538,
+        "racing": 0.030933770955554607
+      },
+      "allocated_MiB_saved_range": [
+        -64.0,
+        128.0
+      ]
+    },
+    "wavefront_vs_native": {
+      "pairs": [
+        {
+          "scene": "egypt",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4605745990,
+          "candidate_elapsed_ns": 4525467508,
+          "baseline_fps": 49.50338131869057,
+          "candidate_fps": 50.381535078298036,
+          "fps_ratio": 1.0177392682320856,
+          "fps_percent": 1.7739268232085603,
+          "allocated_MiB_saved": -223.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4610818589,
+          "candidate_elapsed_ns": 4531687780,
+          "baseline_fps": 49.448920099337265,
+          "candidate_fps": 50.31238052326721,
+          "fps_ratio": 1.017461663918956,
+          "fps_percent": 1.7461663918955983,
+          "allocated_MiB_saved": -223.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "egypt",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4616321539,
+          "candidate_elapsed_ns": 4543885930,
+          "baseline_fps": 49.389973829550435,
+          "candidate_fps": 50.17731596092246,
+          "fps_ratio": 1.0159413352614686,
+          "fps_percent": 1.594133526146857,
+          "allocated_MiB_saved": -255.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 0,
+          "baseline_elapsed_ns": 4610395300,
+          "candidate_elapsed_ns": 4536040922,
+          "baseline_fps": 49.453460097011636,
+          "candidate_fps": 50.26409680172634,
+          "fps_ratio": 1.0163919107606323,
+          "fps_percent": 1.639191076063229,
+          "allocated_MiB_saved": -223.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 1,
+          "baseline_elapsed_ns": 4614841560,
+          "candidate_elapsed_ns": 4541018067,
+          "baseline_fps": 49.405813186791185,
+          "candidate_fps": 50.20900525741071,
+          "fps_ratio": 1.0162570357375325,
+          "fps_percent": 1.6257035737532455,
+          "allocated_MiB_saved": -223.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        },
+        {
+          "scene": "racing",
+          "repeat": 2,
+          "baseline_elapsed_ns": 4618970813,
+          "candidate_elapsed_ns": 4547569883,
+          "baseline_fps": 49.36164553330768,
+          "candidate_fps": 50.13666768537705,
+          "fps_ratio": 1.015700897806302,
+          "fps_percent": 1.5700897806302017,
+          "allocated_MiB_saved": -255.06640625,
+          "baseline_journal_bytes": 0,
+          "candidate_journal_bytes": 0,
+          "baseline_copy_payload_bytes": 0,
+          "candidate_copy_payload_bytes": 0
+        }
+      ],
+      "geometric_mean_fps_percent": 1.658173656380968,
+      "pair_fps_percent_range": [
+        1.5700897806302017,
+        1.7739268232085603
+      ],
+      "per_scene_median_fps_percent": {
+        "egypt": 1.7461663918955983,
+        "racing": 1.6257035737532455
+      },
+      "allocated_MiB_saved_range": [
+        -255.06640625,
+        -223.06640625
+      ]
+    }
+  },
+  "rows": [
+    {
+      "label": "r-2_native",
+      "arm": "native",
+      "repeat": -2,
+      "timing_eligible": false,
+      "started_ns": 2064239389867722,
+      "ended_ns": 2064243975423404,
+      "fps": 49.72134585454588,
+      "output_frames": 228,
+      "peak_allocated": 12252017152,
+      "peak_reserved": 12836667392,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        48,
+        0
+      ],
+      "captures_after": [
+        48,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4585555682
+    },
+    {
+      "label": "r0_ordinary",
+      "arm": "ordinary",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064253889377883,
+      "ended_ns": 2064258471709161,
+      "fps": 49.756332785156616,
+      "output_frames": 228,
+      "peak_allocated": 12319126016,
+      "peak_reserved": 12949913600,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        72,
+        144
+      ],
+      "captures_after": [
+        72,
+        144
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4582331278
+    },
+    {
+      "label": "r0_live_eager",
+      "arm": "live_eager",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064268454246243,
+      "ended_ns": 2064272980738611,
+      "fps": 50.37012800724996,
+      "output_frames": 228,
+      "peak_allocated": 12651495424,
+      "peak_reserved": 13757317120,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        96,
+        6
+      ],
+      "captures_after": [
+        96,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4526492368
+    },
+    {
+      "label": "r0_wavefront",
+      "arm": "wavefront",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064283016206103,
+      "ended_ns": 2064287541673611,
+      "fps": 50.381535078298036,
+      "output_frames": 228,
+      "peak_allocated": 12687245824,
+      "peak_reserved": 13818134528,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        120,
+        6
+      ],
+      "captures_after": [
+        120,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4525467508
+    },
+    {
+      "label": "r0_native",
+      "arm": "native",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064297515548133,
+      "ended_ns": 2064302121294123,
+      "fps": 49.50338131869057,
+      "output_frames": 228,
+      "peak_allocated": 12453343744,
+      "peak_reserved": 13037993984,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        144,
+        0
+      ],
+      "captures_after": [
+        144,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4605745990
+    },
+    {
+      "label": "r1_wavefront",
+      "arm": "wavefront",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064312134761647,
+      "ended_ns": 2064316666449427,
+      "fps": 50.31238052326721,
+      "output_frames": 228,
+      "peak_allocated": 12620136960,
+      "peak_reserved": 13751025664,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        168,
+        6
+      ],
+      "captures_after": [
+        168,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4531687780
+    },
+    {
+      "label": "r1_native",
+      "arm": "native",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064326615082583,
+      "ended_ns": 2064331225901172,
+      "fps": 49.448920099337265,
+      "output_frames": 228,
+      "peak_allocated": 12386234880,
+      "peak_reserved": 12970885120,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        192,
+        0
+      ],
+      "captures_after": [
+        192,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4610818589
+    },
+    {
+      "label": "r1_live_eager",
+      "arm": "live_eager",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064341254240436,
+      "ended_ns": 2064345796575691,
+      "fps": 50.19444563212893,
+      "output_frames": 228,
+      "peak_allocated": 12651495424,
+      "peak_reserved": 13757317120,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        216,
+        6
+      ],
+      "captures_after": [
+        216,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4542335255
+    },
+    {
+      "label": "r1_ordinary",
+      "arm": "ordinary",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064355768365187,
+      "ended_ns": 2064360379732895,
+      "fps": 49.44303175052723,
+      "output_frames": 228,
+      "peak_allocated": 12453343744,
+      "peak_reserved": 13084131328,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        240,
+        480
+      ],
+      "captures_after": [
+        240,
+        480
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4611367708
+    },
+    {
+      "label": "r2_native",
+      "arm": "native",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064370347851643,
+      "ended_ns": 2064374964173182,
+      "fps": 49.389973829550435,
+      "output_frames": 228,
+      "peak_allocated": 12453343744,
+      "peak_reserved": 13037993984,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        264,
+        0
+      ],
+      "captures_after": [
+        264,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4616321539
+    },
+    {
+      "label": "r2_ordinary",
+      "arm": "ordinary",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064384932148486,
+      "ended_ns": 2064389549035636,
+      "fps": 49.383923104986444,
+      "output_frames": 228,
+      "peak_allocated": 12486898176,
+      "peak_reserved": 13117685760,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        288,
+        576
+      ],
+      "captures_after": [
+        288,
+        576
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4616887150
+    },
+    {
+      "label": "r2_live_eager",
+      "arm": "live_eager",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064399575683287,
+      "ended_ns": 2064404125438117,
+      "fps": 50.1125903524784,
+      "output_frames": 228,
+      "peak_allocated": 12752158720,
+      "peak_reserved": 13857980416,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        312,
+        6
+      ],
+      "captures_after": [
+        312,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4549754830
+    },
+    {
+      "label": "r2_wavefront",
+      "arm": "wavefront",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064414158516912,
+      "ended_ns": 2064418702402842,
+      "fps": 50.17731596092246,
+      "output_frames": 228,
+      "peak_allocated": 12720800256,
+      "peak_reserved": 13851688960,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        336,
+        6
+      ],
+      "captures_after": [
+        336,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "egypt",
+      "elapsed_ns": 4543885930
+    },
+    {
+      "label": "r-2_native",
+      "arm": "native",
+      "repeat": -2,
+      "timing_eligible": false,
+      "started_ns": 2064486307522670,
+      "ended_ns": 2064490901394241,
+      "fps": 49.631339595845226,
+      "output_frames": 228,
+      "peak_allocated": 12252285440,
+      "peak_reserved": 12834570240,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        48,
+        0
+      ],
+      "captures_after": [
+        48,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4593871571
+    },
+    {
+      "label": "r0_ordinary",
+      "arm": "ordinary",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064500650155251,
+      "ended_ns": 2064505248501907,
+      "fps": 49.58303865640529,
+      "output_frames": 228,
+      "peak_allocated": 12319394304,
+      "peak_reserved": 12947816448,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        72,
+        144
+      ],
+      "captures_after": [
+        72,
+        144
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4598346656
+    },
+    {
+      "label": "r0_live_eager",
+      "arm": "live_eager",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064515084909484,
+      "ended_ns": 2064519623588600,
+      "fps": 50.234879834584895,
+      "output_frames": 228,
+      "peak_allocated": 12652201984,
+      "peak_reserved": 13755219968,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        96,
+        6
+      ],
+      "captures_after": [
+        96,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4538679116
+    },
+    {
+      "label": "r0_wavefront",
+      "arm": "wavefront",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064529474898097,
+      "ended_ns": 2064534010939019,
+      "fps": 50.26409680172634,
+      "output_frames": 228,
+      "peak_allocated": 12687514112,
+      "peak_reserved": 13816037376,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        120,
+        6
+      ],
+      "captures_after": [
+        120,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4536040922
+    },
+    {
+      "label": "r0_native",
+      "arm": "native",
+      "repeat": 0,
+      "timing_eligible": true,
+      "started_ns": 2064543774020445,
+      "ended_ns": 2064548384415745,
+      "fps": 49.453460097011636,
+      "output_frames": 228,
+      "peak_allocated": 12453612032,
+      "peak_reserved": 13035896832,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        144,
+        0
+      ],
+      "captures_after": [
+        144,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4610395300
+    },
+    {
+      "label": "r1_wavefront",
+      "arm": "wavefront",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064558227965747,
+      "ended_ns": 2064562768983814,
+      "fps": 50.20900525741071,
+      "output_frames": 228,
+      "peak_allocated": 12620405248,
+      "peak_reserved": 13748928512,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        168,
+        6
+      ],
+      "captures_after": [
+        168,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4541018067
+    },
+    {
+      "label": "r1_native",
+      "arm": "native",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064572532094847,
+      "ended_ns": 2064577146936407,
+      "fps": 49.405813186791185,
+      "output_frames": 228,
+      "peak_allocated": 12386503168,
+      "peak_reserved": 12968787968,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        192,
+        0
+      ],
+      "captures_after": [
+        192,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4614841560
+    },
+    {
+      "label": "r1_live_eager",
+      "arm": "live_eager",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064586974317768,
+      "ended_ns": 2064591522080199,
+      "fps": 50.13454494584614,
+      "output_frames": 228,
+      "peak_allocated": 12652201984,
+      "peak_reserved": 13755219968,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        216,
+        6
+      ],
+      "captures_after": [
+        216,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4547762431
+    },
+    {
+      "label": "r1_ordinary",
+      "arm": "ordinary",
+      "repeat": 1,
+      "timing_eligible": true,
+      "started_ns": 2064601291874519,
+      "ended_ns": 2064605908276341,
+      "fps": 49.389114897546285,
+      "output_frames": 228,
+      "peak_allocated": 12453612032,
+      "peak_reserved": 13082034176,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        240,
+        480
+      ],
+      "captures_after": [
+        240,
+        480
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4616401822
+    },
+    {
+      "label": "r2_native",
+      "arm": "native",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064615668906954,
+      "ended_ns": 2064620287877767,
+      "fps": 49.36164553330768,
+      "output_frames": 228,
+      "peak_allocated": 12453612032,
+      "peak_reserved": 13035896832,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        264,
+        0
+      ],
+      "captures_after": [
+        264,
+        0
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4618970813
+    },
+    {
+      "label": "r2_ordinary",
+      "arm": "ordinary",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064630066955695,
+      "ended_ns": 2064634684498128,
+      "fps": 49.37691495167685,
+      "output_frames": 228,
+      "peak_allocated": 12487166464,
+      "peak_reserved": 13115588608,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        288,
+        576
+      ],
+      "captures_after": [
+        288,
+        576
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4617542433
+    },
+    {
+      "label": "r2_live_eager",
+      "arm": "live_eager",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064644538141568,
+      "ended_ns": 2064649088305680,
+      "fps": 50.108082782927106,
+      "output_frames": 228,
+      "peak_allocated": 12752865280,
+      "peak_reserved": 13855883264,
+      "peak_journal_bytes": 30481920,
+      "peak_live_slots": 2,
+      "checkpoint_payload_bytes": 1737469440,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 57,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        312,
+        6
+      ],
+      "captures_after": [
+        312,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4550164112
+    },
+    {
+      "label": "r2_wavefront",
+      "arm": "wavefront",
+      "repeat": 2,
+      "timing_eligible": true,
+      "started_ns": 2064658963340123,
+      "ended_ns": 2064663510910006,
+      "fps": 50.13666768537705,
+      "output_frames": 228,
+      "peak_allocated": 12721068544,
+      "peak_reserved": 13849591808,
+      "peak_journal_bytes": 0,
+      "peak_live_slots": 0,
+      "checkpoint_payload_bytes": 0,
+      "checkpoint_KV_payload_bytes": 0,
+      "rejected_before_publication": 0,
+      "callback_count": 97,
+      "pending_clean_publications": 0,
+      "retirement_slot_waits": 0,
+      "captures_before": [
+        336,
+        6
+      ],
+      "captures_after": [
+        336,
+        6
+      ],
+      "exact_outputs": true,
+      "exact_complete_state_after_retry": true,
+      "callbacks_inside_original_push": true,
+      "scene": "racing",
+      "elapsed_ns": 4547569883
+    }
+  ],
+  "audit": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r-2_native",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "6eb90021e19151db3c79dcbcac4fb1b2e88e9a1b5f172c9084e17541119bdaa4"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r0_ordinary",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "6ec8528add759ec398396e40d54871a707535a54f27594c24503d78e4a7f1953",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "08cbf7122732626a0abe13f954600abd71d6e1f5584892bb91419a0aa5a9ea1e"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r0_live_eager",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "c22fee661018bf0a991b0165ad63005bb69ca3960f3ed494bf9907bf2ff1628c",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "6077f0aa2167bc49a3c6ff0ba06de4e8f528b349bfff8d92bba4c522a354fb49"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r0_wavefront",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "7a34627197970d48cdb1bb1c60e995d0c70e646d365f9a3b5b8af12d77162191",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "f395a69c0371dac7cb0cd712469f7d4aa8e74ce2f7a8282020585f257ddc9cd2"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r0_native",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "270293e325a2cbceae90bde9c4202f03225a974c9809bcc4bcf4d25463d354b5"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r1_wavefront",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "2188545aa7a280d5d2ca10f45bd5910fc7365f5baf54df593f1235816e2a6911",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "a6807459d6e3cb1518d240bcb3a28906dbd5f47ee3cc191f32fedcf2e6c073b8"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r1_native",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "fe9100b6852326395b78a2af0e69f0908c4ec03502b6e9e1e81d6c0610927621"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r1_live_eager",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "d1529ecdf6249d0c2b57a7b8f2289df2f937543063c3e6d06b1f272713dbdec5",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "49d2ff848ffa414d48702b059cb03a0d5964fab3ff3b47a6a39ead42c7040a9a"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r1_ordinary",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "d7255f30c86114da520db0df865e8d7065b0f74d95a84d68ef4e23fb8d75c340",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "8b840f28316adcd0f03afb830fbc2e03716f0478655ee7528132ae38a1aa8ee5"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r2_native",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "aae7ee5099a4005e6b1f7d44d2f00b801ec432e11bb3796dc33581296e6c155b"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r2_ordinary",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "7de186b02b8c5b0968a3da7ee373f07f709cb435d4b4df16647496d775f76d79",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "39ec342164a24bc9e0fd61c3aff7b5433afb967d0c5470631658e21386551a58"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r2_live_eager",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "a5d16aa705fb405b558983bc085a6a82d13a2a9e09a92bc2d2406c031a9ca900",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "c6dd665c76a66fbe5740e16f81174ca2876ea4b428f312a0608b2823fb782049"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_egypt/r2_wavefront",
+      "sha256": {
+        "outputs.json": "746547e01b56f54c1c2d7a31377eb332965f674dca337adad84a3e896324148f",
+        "final_state.json": "6914c7ecb3f9cda3c009a29950366256e310bbdcfbcaa5d16fd9ebeef0ae524e",
+        "attempts.json": "e9ec5ebbdf5254ae62ab239a102bf4f6d29eab275dbbbd43a32475cf76e68ee3",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "c511bcbd2de10969667521ff1e9b31d4f186a3a3c2363541d7e387e2de594394"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r-2_native",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "f2f3fa2e630e1994cfd2728f878a589da7bfe610fe24793661703563d675b34b"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r0_ordinary",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "23c54c503a1c4b3c4eb759640ff8268d646e666486f77dfe13a4ddffe7e32bb0",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "d2359a2334600b748ab78d74ea667556f40d446f5140a3ca7a73c9ae2b928819"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r0_live_eager",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "43e362e4d4bb8be5f5f42f9673f7b5813908549b9b5f10e67235c5d0ebf9d95f",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "b27a0bea4efb6a26397a2cb3afb4cd948761e875a69997f60660dcf429a6772e"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r0_wavefront",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "3a2656e43248b3893281b21221f541edced8c4f5223733fbef747923478c9ad9",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "1c7742a476c978414afa4af9016d51679b0f46604d66450b37b10c27f4bba752"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r0_native",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "90c2b3b9223d46ca2a9f98163e84918880a5cdf94150ff3fb1aef1675520fac8"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r1_wavefront",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "9a23dfb0492dc31180da2129d27cef791248f2865d60a415a63c0920ed477691",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "c11179afb48b140f88c3fa8b9fd24c289758b92f97e44696595fe238bb620d55"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r1_native",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "ddd1a74ba4118c79f53029e26a9a880feed18797f8811ea6a39ae8f92db5e693"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r1_live_eager",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "ec9e043d1c75c5e03187e9fa49fef53d013f7cb03f19f263e3160491383d17b6",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "b667ab434d391a356068716d73b414bf91a8bee4b2b8b14705b078efa101711b"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r1_ordinary",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "f8e1bf4c2ba926fd13868b9e0efbe50a632dfcb6ebd15946a4a0e069ff437b87",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "64089ba1298c0c1d6c9854e2c6e9130ccbbff19ca0f0fdbed2440fc4ddf255ba"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r2_native",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "19a9ec244f11e072f7b7c11a853d31a27811e6a9404a4f9d1fc918d76973c5ae"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r2_ordinary",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "23fdc8e3b3c6e1d7440ea6ab0144cdbf183e93976175188bfecf6bf699522ed2",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "150efc5ae9a1157c25d068b3ce85e3187776e6a6ddd4949d3592007d5f0109c3"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r2_live_eager",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "3537e2c8d9d7878d5f491a470a1eb2472d5733cf0e1a29e6bc1f7d2b2f9fba07",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "d1e7b1892bd684b949dcb20abbd2ff4cd1e240ccd202d20bf6e40a1a49263bcd",
+        "result.json": "fdb0ab7bc284723156ee5d43c11d3029d4db4ba222d2516f127a2b581b275604"
+      }
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/matrix_default_78_racing/r2_wavefront",
+      "sha256": {
+        "outputs.json": "66281de5676fd8b59c56057cc8827947716110050ee2fcfb4160ccfaebb20fcb",
+        "final_state.json": "73c79c775ee56495a602b4bdeea18994a32ea88d86e7773abd7e0717f930d04d",
+        "attempts.json": "b36ce9e78302507b43729b2bcf56304f91d516bd361ff29464a7c77e13c7a145",
+        "rejections.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "snapshot_payloads.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "result.json": "4c054e11d1b7e09933aac9c23e63eb0fae793ca973a1ebec2119794ef0ae6354"
+      }
+    }
+  ],
+  "scope": "Pinned rtx5080-sage two-step native baseline included in randomized measured repeats; same two e10 fixtures,3 technical repeats/arm/scene. No changed model/adapter implementation and no new recovery/quality/browser claim. Current full method77; optional capacity75 not composed.",
+  "aggregate_arms": {
+    "native": {
+      "n": 6,
+      "fps_geometric_mean": 49.4271769180031,
+      "fps_range": [
+        49.36164553330768,
+        49.50338131869057
+      ],
+      "allocated_GiB_range": [
+        11.535580158233643,
+        11.598330020904541
+      ],
+      "journal_MiB": 0.0,
+      "checkpoint_payload_bytes_per57": 0
+    },
+    "ordinary": {
+      "n": 6,
+      "fps_geometric_mean": 49.48853105684068,
+      "fps_range": [
+        49.37691495167685,
+        49.756332785156616
+      ],
+      "allocated_GiB_range": [
+        11.473080158233643,
+        11.629580020904541
+      ],
+      "journal_MiB": 0.0,
+      "checkpoint_payload_bytes_per57": 0
+    },
+    "wavefront": {
+      "n": 6,
+      "fps_geometric_mean": 50.24676534475024,
+      "fps_range": [
+        50.13666768537705,
+        50.381535078298036
+      ],
+      "allocated_GiB_range": [
+        11.753418445587158,
+        11.847418308258057
+      ],
+      "journal_MiB": 0.0,
+      "checkpoint_payload_bytes_per57": 0
+    },
+    "live_eager": {
+      "n": 6,
+      "fps_geometric_mean": 50.192361972925134,
+      "fps_range": [
+        50.108082782927106,
+        50.37012800724996
+      ],
+      "allocated_GiB_range": [
+        11.782623291015625,
+        11.877031326293945
+      ],
+      "journal_MiB": 29.06982421875,
+      "checkpoint_payload_bytes_per57": 1737469440
+    }
+  }
+}

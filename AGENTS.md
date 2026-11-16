@@ -21,3 +21,5 @@
 - 最新75/76见evidence/TideKV_Reflection_16.txt：75显存去重约1.46GiB但慢约1%；76日志200.52MiB是有界同位置重试契约，不能说恢复瞬间物理缓存全等或所有FIFO/深ROB均适用。
 
 - 最新77：单未发布候选的零私有KV备份，双退休槽不等于双未提交候选；双方共享提交后及时释放。见evidence/TideKV_Reflection_17.txt。未重测71浏览器，旧端点结论不更新。
+
+- 当前默认/强普通总表读evidence/TideKV_Overall_Comparison_78.txt。78已把默认纳入随机重复计时；不要用77单次native资格参考合算正式收益。当前77方法未改，75容量分支未合并。
