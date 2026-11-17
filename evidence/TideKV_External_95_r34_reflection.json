@@ -1,0 +1,46 @@
+{
+  "schema": "external95_compiler_reset_reflection/v1",
+  "updated_utc": "2026-11-17T19:27:35.312892+00:00",
+  "source": "TideKV_External_95_r34_math_reset.json",
+  "status": "diagnostic_completed_not_equivalent",
+  "native_repeat_and_return_exact": true,
+  "pairs": [
+    {
+      "left": "native_cold",
+      "right": "native_repeat",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    },
+    {
+      "left": "native_repeat",
+      "right": "ring",
+      "RGB_exact": false,
+      "latent_exact": false,
+      "RGB_relative_RMS": 0.025660701096057892,
+      "latent_relative_RMS": 0.031005773693323135,
+      "first_network_input_exact": true,
+      "first_flow_exact": false,
+      "first_flow_relative_RMS": 0.01340231392532587
+    },
+    {
+      "left": "native_repeat",
+      "right": "native_after",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    }
+  ],
+  "result": "Dynamo.reset alone did not remove native8192 vsring2048 reductionhint difference; native reused oldgeneratedFXmodule and external_scaled_mm path. It did notfixwholefirstchunk mismatch.",
+  "interpretation": "Candidate compile-cache explanation is concrete but needs controlledFXcache-disabled run. Do not yet claim all difference explained or corrected.",
+  "next_launch": "TideKV_External_95_r35_launch.json",
+  "next_stop_rule": "If freshFXgraphs still differ, inspect actualspecializations. No full32chunk qualification orFPS until meaningfully aligned; no arbitraryQgate relaxation."
+}
