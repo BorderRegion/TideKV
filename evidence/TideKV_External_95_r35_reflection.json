@@ -1,0 +1,45 @@
+{
+  "schema": "external95_fresh_compile_reflection/v1",
+  "updated_utc": "2026-11-17T19:40:37.884572+00:00",
+  "source": "TideKV_External_95_r35_fresh_compile.json",
+  "status": "completed_not_equivalent",
+  "pairs": [
+    {
+      "left": "native_cold",
+      "right": "native_repeat",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    },
+    {
+      "left": "native_repeat",
+      "right": "ring",
+      "RGB_exact": false,
+      "latent_exact": false,
+      "RGB_relative_RMS": 0.027578381821513176,
+      "latent_relative_RMS": 0.03334799036383629,
+      "first_network_input_exact": true,
+      "first_flow_exact": false,
+      "first_flow_relative_RMS": 0.01442114356905222
+    },
+    {
+      "left": "native_repeat",
+      "right": "native_after",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    }
+  ],
+  "finding": "FreshFX compilation aligns both first reduction hints to2048 and complete kernel source SHA2567b2dd0b88e09585a33c10c0c610fb30e3c2fefceb68e12825523c8e7aa044247, but first difference remains at launch6 normalization/FP8quantization. OldFXcache reuse is not a sufficient explanation.",
+  "scope": "Rawfirstchunk difference ~3.33%latent is not humanquality refusal. Sameinputattention checks fromR32 remain exact; no fullmodel correctness/performance claim.",
+  "next": "R36observe all actualarguments and chosenlaunch configuration at firstdifferent reduction; no GPUkernel source changes.",
+  "governance": "Do not turn a common Vmovement optimization into a ROBexclusive claim. Afterthis bounded diagnosis, reassess effort against fresh-maintenance protection mechanism."
+}

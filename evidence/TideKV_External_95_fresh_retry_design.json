@@ -1,0 +1,29 @@
+{
+  "schema": "external95_fresh_retry_design/v1",
+  "updated_utc": "2026-11-17T19:40:37.884572+00:00",
+  "status": "KV_only_CPU_preflight_passed_no_GPU_pipeline_retry_launched",
+  "motivation": "R20P4staleness savesmaintenance butcreatesmoredenoisingcalls. Isolateversionprotection without loweringfreshness: externalTF+P1clean and same currentinput.",
+  "contract": "One unpublished candidate, whole-chunk retry atsameposition beginningwithfullquery step; never rewind publishedoutput or predictfutureinput. Keep canonical committedhistory. Two retirement slots are nottwo speculativecandidates.",
+  "proof": "evidence/TideKV_External_95_fresh_retry_CPU.json",
+  "CPU_result": "ActualBlockKVCache/SelectedKV;34positions,102rejectedattempts,102stepreadviewpairs/historysumsexact vsfullparentrestore.34partial-first and33destroyed-history counterexamples detected.",
+  "remaining_state": [
+    "Snapshot/restore RNG",
+    "TF history/reference/rows atcorrectpublicationboundary",
+    "Encoder/I2V andcamera caches",
+    "Causal decoder state",
+    "Pipeline autoregressive counters; do not reroll history on sameposition retry"
+  ],
+  "baseline_rules": [
+    "OfficialnativeTFunprotected as throughputreference",
+    "Samecontract conventionalprotectedTF with explicitimplementationorigin",
+    "Optimized write-set/borrowed-copy control; do notuse onlyfull-cachecopy asstrongbaseline",
+    "Information-equivalent minimumlivecopy maymatchTide; reporthonestly"
+  ],
+  "performance_questions": [
+    "Private protectionbytes andactualcopytraffic",
+    "End-to-end accepted-outputFPS andinputdeadline/tailmetrics withsamefreshness",
+    "Rejection/retrycost separately; syntheticrejects arenotobservedqualityfailure rates"
+  ],
+  "entry_condition": "Read currentlifecyclecode andcompleteCPUfullstatepreflight before a smallsameparentGPUretry qualification; no newmodel/large download, no deepROBgrid, no inheritedqualitylabels.",
+  "attribution": "Samecontractread-set elision extends existing77mechanism; not newselector/decoderalgorithm. GenericVlayout and TFstepreductions remaincommon optimizations."
+}

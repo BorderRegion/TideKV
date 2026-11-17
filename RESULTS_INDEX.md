@@ -216,3 +216,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [已编译中间量定位](evidence/TideKV_External_95_r33_math_prefix.json)、[源代码与形状提示审计](evidence/TideKV_External_95_r33_cause.json)、[相同实际形状重新编译](evidence/TideKV_External_95_r34_launch.json)。
 
 - [重置前端图结果](evidence/TideKV_External_95_r34_math_reset.json)、[反思](evidence/TideKV_External_95_r34_reflection.json)、[禁用旧FX图复用诊断](evidence/TideKV_External_95_r35_launch.json)。
+
+- [新编译结果](evidence/TideKV_External_95_r35_fresh_compile.json)、[反思](evidence/TideKV_External_95_r35_reflection.json)、[实际参数诊断](evidence/TideKV_External_95_r36_launch.json)、[鲜维护重试CPU条件](evidence/TideKV_External_95_fresh_retry_CPU.json)、[后续机制设计](evidence/TideKV_External_95_fresh_retry_design.json)。
