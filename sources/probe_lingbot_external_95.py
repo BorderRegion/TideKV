@@ -100,6 +100,9 @@ class Probe(base.ShortChunk):
     def run_one(self, arm, text, conditioning, image):
         pipeline = self._pipeline
         model = pipeline.diffusion_model
+        if args.attention == 'bf16_flash':
+            from lingbot_bf16_attention_95 import configure_storage
+            configure_storage(model.transformer)
         torch.manual_seed(20261108)
         model._rng = None
         pipeline.text_encoder = base.PreparedPromptEncoder(text['prompt'], text['embedding']).to('cuda')
@@ -176,7 +179,7 @@ if __name__ == '__main__':
     parser.add_argument('--reference', type=Path)
     parser.add_argument('--only', choices=['paper','forced_sparse','native','all_active','calibration'])
     parser.add_argument('--shadow', action='store_true')
-    parser.add_argument('--attention', choices=['sage','bf16_sdpa'], default='sage')
+    parser.add_argument('--attention', choices=['sage','bf16_sdpa','bf16_flash'], default='sage')
     parser.add_argument('--eager', action='store_true')
     parser.add_argument('--thresholds', type=Path)
     parser.add_argument('--teacher-audit', action='store_true')
@@ -196,6 +199,9 @@ if __name__ == '__main__':
                 query.transpose(1,2), key.transpose(1,2), value.transpose(1,2),
                 dropout_p=0., is_causal=False).transpose(1,2)
         attention_module._call_sage_attention = bf16_attention
+    elif args.attention == 'bf16_flash':
+        from lingbot_bf16_attention_95 import install_attention
+        install_attention()
     base.ARGS = argparse.Namespace(length=1, decoder='compiled', scene=args.scene,
         blocks=args.blocks, warmup=18, compare_native=False)
     original_config = base.config
@@ -215,7 +221,7 @@ if __name__ == '__main__':
         comparisons=[], scene=args.scene, blocks=args.blocks,
         purpose='Independent Speculative Forcing TF local-scene adaptation qualification; not official code or performance reproduction.',
         sources={n:base.file_sha(Path(__file__).with_name(n)) for n in
-            ['probe_lingbot_external_95.py','lingbot_speculative_forcing_95.py']},
+            ['probe_lingbot_external_95.py','lingbot_speculative_forcing_95.py','lingbot_bf16_attention_95.py']},
         original_commit=base.COMMIT, local_latent_chunk=1, local_history_total=18,
         paper_latent_chunk=4, performance_eligible=False, quality_accepted=False)
     base.state.update(single_arm=ONLY, same_parent_sparse_shadow=SHADOW,

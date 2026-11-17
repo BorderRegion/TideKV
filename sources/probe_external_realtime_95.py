@@ -20,6 +20,7 @@ from torch._dynamo.utils import counters
 from flashdreams.recipes.taehv import TaehvVAEDecoderConfig
 from lingbot_speculative_forcing_95 import SpeculativeForcing
 from lingbot_tf_version_bank_95 import VersionBankForcing
+from lingbot_bf16_attention_95 import configure_storage,install_attention
 from lingbot_shared_prefix_01 import SharedPrefixControl
 from lingbot_sliced_clean_01 import SlicedClean
 from lingbot_timed_input_01 import TimedPoseInputs, readiness_responses
@@ -30,6 +31,7 @@ class Live(base.ShortChunk):
     def rollout(self, trial, kind, text, conditioning, image):
         if trial:
             return base.state['runs'][0]
+        configure_storage(self._pipeline.diffusion_model.transformer)
         self.sliced = SlicedClean(self._pipeline.diffusion_model.transformer,[0,8,16,23,30])
         for round_index, order in enumerate(PROTOCOL['round_orders']):
             for arm in order:
@@ -163,11 +165,7 @@ if __name__ == '__main__':
     assert not subprocess.check_output(['nvidia-smi','--query-compute-apps=pid','--format=csv,noheader'],text=True).strip()
     assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=base.SOURCE,text=True).strip()==base.COMMIT
     assert not subprocess.check_output(['git','status','--porcelain'],cwd=base.SOURCE,text=True).strip()
-    import lingbot.impl.transformer.impl.modules as attention_module
-    def bf16_attention(query,key,value,use_tma=True,key_mean=None):
-        return torch.nn.functional.scaled_dot_product_attention(query.transpose(1,2),
-            key.transpose(1,2),value.transpose(1,2),dropout_p=0.,is_causal=False).transpose(1,2)
-    attention_module._call_sage_attention=bf16_attention
+    install_attention()
     base.ARGS=argparse.Namespace(length=1,decoder='compiled',scene='01',
         blocks=PROTOCOL['max_blocks'],warmup=PROTOCOL['warmup_chunks'],compare_native=False)
     original=base.config
@@ -182,9 +180,9 @@ if __name__ == '__main__':
         scene='01',protocol=PROTOCOL,thresholds=THRESHOLDS,
         source_sha256={n:base.file_sha(Path(__file__).with_name(n)) for n in
             ['probe_external_realtime_95.py','lingbot_speculative_forcing_95.py','lingbot_tf_version_bank_95.py',
-             'lingbot_shared_prefix_01.py','lingbot_sliced_clean_01.py','lingbot_timed_input_01.py']},
+             'lingbot_shared_prefix_01.py','lingbot_sliced_clean_01.py','lingbot_timed_input_01.py','lingbot_bf16_attention_95.py']},
         protocol_sha256=base.file_sha(args.protocol),original_commit=base.COMMIT,
-        common_attention='BF16SDPA',common_linears='rowwiseFP8',quality_accepted=False,
+        common_attention='BF16 flash only, native contiguous V cache',common_linears='rowwiseFP8',quality_accepted=False,
         author_external_implementation=False)
     base.save();app=Live()
     try:

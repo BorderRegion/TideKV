@@ -1,0 +1,63 @@
+"""Summarize the preregistered live pilot without mixing baseline origins."""
+import argparse
+import hashlib
+import json
+import statistics
+from pathlib import Path
+
+
+def summarize(state, source):
+    arms=list(state['protocol']['arms'])
+    result=dict(schema='tidekv_external95_live_summary/v1',source=str(source),
+        source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),status=state['status'],
+        source_sha256_by_file=state['source_sha256'],quality_accepted=False,
+        external_author_implementation=False,performance_scope='CPU RGB readiness in fixed8s interactive windows',
+        physical_display_measured=False,arms={},comparisons={})
+    eligible=[x for x in state['runs'] if x['timing_eligible']]
+    result['excluded_runs']=[dict(round=x['round'],arm=x['arm'],
+        newly_compiled_graphs=x['newly_compiled_graphs'],reason='warmup or new compilation')
+        for x in state['runs'] if not x['timing_eligible']]
+    for arm in arms:
+        rows=[x for x in eligible if x['arm']==arm]
+        out=dict(description=state['protocol']['arms'][arm],eligible_rounds=[x['round'] for x in rows])
+        if rows:
+            metrics=dict(service_fps=[x['service_fps'] for x in rows],
+                release_p95_ms=[x['release_gap_ms']['p95'] for x in rows],
+                release_max_ms=[x['release_gap_ms']['max'] for x in rows],
+                mean_steps=[x['mean_steps'] for x in rows],
+                allocated_GiB=[x['peak_allocated_bytes']/2**30 for x in rows],
+                reserved_GiB=[x['peak_reserved_bytes']/2**30 for x in rows],
+                private_version_MiB=[x.get('version_bank_bytes',0)/2**20 for x in rows],
+                history_rescue_MiB=[x.get('history_rescue_bytes',0)/2**20 for x in rows])
+            out['metrics']={k:dict(median=statistics.median(v),minimum=min(v),maximum=max(v),per_round=v)
+                            for k,v in metrics.items()}
+            responses=[r for x in rows for r in x['responses']]
+            out['input_responses']=dict(events=len(responses),missing=sum(r['missing_conditioned_output'] for r in responses),
+                late=sum(r['arrival_budget_exceeded'] for r in responses),
+                dispatch_lag_max_ms=max(r['input_dispatch_lag_ms'] for r in responses),budget_ms=200)
+        result['arms'][arm]=out
+    for name,left,right,credit in [
+        ('external_vs_native','native_four','external_tf','external tokenwise early commitment, not TideKV'),
+        ('ordinary_p4_vs_external','external_tf','external_tf_p4_ordinary','shared maintenance frequency/history policy'),
+        ('tide_vs_ordinary_p4','external_tf_p4_ordinary','external_tf_p4_tide','versioned maintenance scheduling with different publication age; quality unresolved'),
+        ('combined_vs_external','external_tf','external_tf_p4_tide','combined ordinary policy and TideKV; not all ROB'),
+        ('combined_vs_native','native_four','external_tf_p4_tide','external method plus shared policy plus TideKV')]:
+        pairs=[]
+        for i in range(1,4):
+            a=next((x for x in eligible if x['round']==i and x['arm']==left),None)
+            b=next((x for x in eligible if x['round']==i and x['arm']==right),None)
+            if a and b and a['service_fps']>0:
+                pairs.append(dict(round=i,fps_change_percent=100*(b['service_fps']/a['service_fps']-1),
+                    p95_change_percent=100*(b['release_gap_ms']['p95']/a['release_gap_ms']['p95']-1),
+                    late_count_change=b['response_misses']-a['response_misses']))
+        result['comparisons'][name]=dict(baseline=left,method=right,attribution=credit,pairs=pairs,
+            interpretation='Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds.')
+    result['all_timing_rounds_complete']=all(len(x['eligible_rounds'])==3 for x in result['arms'].values())
+    return result
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('input',type=Path);p.add_argument('--output',type=Path,required=True)
+    args=p.parse_args();state=json.loads(args.input.read_text());out=summarize(state,args.input)
+    args.output.write_text(json.dumps(out,indent=2)+'\n')
+    print(json.dumps(out,indent=2))
