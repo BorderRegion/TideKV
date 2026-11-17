@@ -1,0 +1,76 @@
+{
+  "source": "R33unchangedcompiledkernelobserver",
+  "first_six_launches_exact": true,
+  "first_difference": {
+    "index": 6,
+    "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+    "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+    "shapes": {
+      "buf10": [
+        1560,
+        1536
+      ],
+      "buf12": [
+        1560,
+        1536
+      ],
+      "buf13": [
+        1560,
+        1
+      ],
+      "buf5": [
+        1,
+        9216
+      ],
+      "buf6": [
+        1560,
+        1536
+      ]
+    },
+    "reference_kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+    "buffer_names_equal": true,
+    "exact": {
+      "buf10": false,
+      "buf12": false,
+      "buf13": false,
+      "buf5": true,
+      "buf6": true
+    },
+    "relative_RMS": {
+      "buf10": 5.675345704503343e-08,
+      "buf12": 1.847890962380916e-05,
+      "buf13": 5.6401454173737875e-08,
+      "buf5": 0.0,
+      "buf6": 0.0
+    }
+  },
+  "same_reduction_body": true,
+  "kernel_sources": [
+    {
+      "arm": "native",
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/o6/co6y5bvo2wxqskrt3x5h56gg2rpal53jcuetnbwpi3m3c3uifawa.py",
+      "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+      "kernel_body_sha256": "b56dca91a80be475494199481497991c8977d4a07b457c27367c5daaf0920a09",
+      "size_hints": {
+        "x": 8192,
+        "r0_": 2048
+      }
+    },
+    {
+      "arm": "ring",
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+      "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+      "kernel_body_sha256": "b56dca91a80be475494199481497991c8977d4a07b457c27367c5daaf0920a09",
+      "size_hints": {
+        "x": 2048,
+        "r0_": 2048
+      }
+    }
+  ],
+  "next_gemm": {
+    "native": "extern_kernels._scaled_mm",
+    "ring": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run"
+  },
+  "interpretation": "Different specialization/autotuning context; numericdifference occurs in same reduction arithmetic body before KVwrites/attention. Exact launchconfig causal attribution not yet collected.",
+  "next": "R34resetDynamo startupgraphs before native/ring actual1560query qualification; thresholds/precision unchanged."
+}

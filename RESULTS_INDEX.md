@@ -210,3 +210,7 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [完整模型初次接入失败](evidence/TideKV_External_95_r28_failure.json)、[编译接口资格](evidence/TideKV_External_95_r29_compiled_qualification.json)、[修正模型运行](evidence/TideKV_External_95_r30_launch.json)。
 
 - [完整模型配对失败与停止](evidence/TideKV_External_95_r30_failure.json)、[首块定位启动](evidence/TideKV_External_95_r32_launch.json)、[CTA资源约束审计](evidence/TideKV_External_95_resource_packing.json)。
+
+- [首块逐层诊断](evidence/TideKV_External_95_r32_first_chunk.json)、[定位反思](evidence/TideKV_External_95_r32_reflection.json)、[编译前缀定位](evidence/TideKV_External_95_r33_launch.json)。
+
+- [已编译中间量定位](evidence/TideKV_External_95_r33_math_prefix.json)、[源代码与形状提示审计](evidence/TideKV_External_95_r33_cause.json)、[相同实际形状重新编译](evidence/TideKV_External_95_r34_launch.json)。

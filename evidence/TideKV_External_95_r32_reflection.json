@@ -1,0 +1,29 @@
+{
+  "schema": "external95_first_chunk_reflection/v1",
+  "updated_utc": "2026-11-17T19:19:55.706665+00:00",
+  "source": "TideKV_External_95_r32_first_chunk.json",
+  "completed": true,
+  "native_repeat_and_after_exact": true,
+  "same_noise_bank_and_reference_and_network_input": true,
+  "all30_sameinput_native_vs_ring_attention_exact": true,
+  "first_attention_input_relative_RMS": {
+    "Q": 6.475186091847718e-05,
+    "K": 4.089638605364598e-05,
+    "V": 4.165860082139261e-05,
+    "mean": 3.31807168549858e-05,
+    "output": 0.0002520041598472744
+  },
+  "paired_output": {
+    "left": "native_repeat",
+    "right": "ring",
+    "RGB_exact": false,
+    "latent_exact": false,
+    "RGB_relative_RMS": 0.027350498363375664,
+    "latent_relative_RMS": 0.03301902860403061,
+    "first_network_input_exact": true,
+    "first_flow_exact": false,
+    "first_flow_relative_RMS": 0.014276047237217426
+  },
+  "interpretation": "First difference exists before first attention, while exact same-input native and ring attention outputs match at all30observed firstchunk layers. Isolates upstream math/compilation path; does not yet identify precise operation, imply quality rejection, or qualify wraparound.",
+  "next": "R33CPU snapshots after existing compiled GPU launches before first attention; identify first changed buffer without changing GPU kernels. No repeated32chunkrun/no FPSclaim."
+}

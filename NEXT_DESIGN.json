@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
   "status": "active_finite_external_validation",
-  "updated_utc": "2026-11-17T19:09:13.396591+00:00",
+  "updated_utc": "2026-11-17T19:23:53.346745+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Verify actualR32PID2018153/status/log. It runs four singlechunks, not timing. R30PID2016283 stopped; R31notlaunched. Do not blindlyrestart.",
+  "next_action": "Inspect actualR34resetstartupgraph diagnostic. R33first sixmath launches exact; firstnormalization/quant differs beforeKVwrites, samekernelbody but8192vs2048hints; laterGEMM differs.",
   "next_required_work": [
-    "Identify firstchunk difference using native-repeat controls and sameinput attention comparison",
-    "Only if justified fix then qualify fullmodel before finite endpoint comparisons",
-    "Separate externalTF, genericlayout savings, and ROB increments; preserve all prior quality evidence"
+    "R34verifysharedactualshape compilation fixes firstchunk differences",
+    "If needed inspect exact kernel launch specialization before furthermodelruns",
+    "Conditionalfullmodelqualification and finiteperformance; genericlayout andROB separate"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -40,9 +40,9 @@
   "new_quality_status": "Current external branches unassessed; prepare only useful matched review, no old label transfer",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "R32firstchunkdiagnosis",
-    "evidence-guidedfixonly",
-    "conditionalmodelqualificationandfinitefourarmtiming"
+    "R34compilercontextqualification",
+    "conditionalfullmodelqualification",
+    "conditionalfinitefourarmtiming"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",

@@ -1,0 +1,27 @@
+{
+  "pid": 2019037,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_ring_math_reset_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r34_math_reset",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T19:22:51.204359+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r34_math_reset_launch/job.log",
+  "source_sha256": {
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "probe_ring_math_reset_95.py": "2242b5e23f3c474a82abb1fbf088f4cbd9488e48d3ac9980197a93e73fc78115",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "instrument_compiled_prefix_95.py": "0c415de696297a7aac4403ecf5ea139efae72ecbc0f52a822a516d54ae9ad57a",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "observer_AST_preflight_launches": 16,
+  "scope": "Untimed firstchunk after reset of startup Dynamo graph caches. Same actual query shape compile context for native and ring; no threshold or precision changes.",
+  "models_or_media_bytes": 0
+}
