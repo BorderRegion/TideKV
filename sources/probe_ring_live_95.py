@@ -54,6 +54,18 @@ class Live(base.ShortChunk):
                 base.state['runs'].append(row)
                 base.save()
                 gc.collect(); torch.cuda.empty_cache()
+            if round_index==0:
+                checks=[]
+                for native,ring in [('native_four','native_four_ring'),('external_tf','external_tf_ring')]:
+                    a=next(r for r in base.state['runs'] if r['round']==0 and r['arm']==native)
+                    b=next(r for r in base.state['runs'] if r['round']==0 and r['arm']==ring)
+                    n=PROTOCOL['warmup_chunks']
+                    checks.append(dict(native=native,ring=ring,static_chunks=n,
+                        RGB_exact=all(x['sha256']==y['sha256'] for x,y in zip(a['chunks'][:n],b['chunks'][:n],strict=True)),
+                        policy_exact=all(x['policy']==y['policy'] for x,y in zip(a['chunks'][:n],b['chunks'][:n],strict=True))))
+                base.state['ring_static_qualification']=dict(checks=checks,passed=all(c['RGB_exact'] and c['policy_exact'] for c in checks))
+                base.save()
+                assert base.state['ring_static_qualification']['passed'],base.state['ring_static_qualification']
         return base.state['runs'][0]
 
     def live(self, round_index, arm, text, conditioning, image):
@@ -63,7 +75,7 @@ class Live(base.ShortChunk):
         pipe.text_encoder = base.PreparedPromptEncoder(text['prompt'],text['embedding']).to('cuda')
         cache = pipe.initialize_cache(text=[conditioning.prompt],image=image)
         spec = PROTOCOL['arm_config'][arm]
-        if spec['cache_layout']=='circular_V': install_cache(cache.transformer_cache)
+        metadata=install_cache(cache.transformer_cache) if spec['cache_layout']=='circular_V' else None
         controller = SharedPrefixControl(self.sliced,spec['maintenance']) if spec['maintenance'] else None
         verifier = None
         if not arm.startswith('native_four'):
@@ -82,6 +94,7 @@ class Live(base.ShortChunk):
         row['started_wallclock'] = time.time()
         row['verifier_history_source'] = spec['verifier_history']
         row['cache_layout']=spec['cache_layout']
+        row['circular_v_metadata_bytes']=sum(t.numel()*t.element_size() for t in (metadata.arange,metadata.positions,metadata.offset)) if metadata else 0
         source = None
         videos = []
         component_events = []

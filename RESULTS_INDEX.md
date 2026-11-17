@@ -206,3 +206,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [剖析脚本勘误](evidence/TideKV_External_95_r25_harness_audit.json)、[R26修正启动](evidence/TideKV_External_95_r26_launch.json)、[搬运候选与边界](evidence/TideKV_External_95_copy_opportunity.json)。
 
 - [V搬运算子实测](evidence/TideKV_External_95_r27_ring_value.json)、[完整模型资格启动](evidence/TideKV_External_95_r28_launch.json)、[范围与反思](evidence/TideKV_External_95_ring_reflection.json)、[后续四组协议](evidence/TideKV_External_95_ring_live_protocol.json)。
+
+- [完整模型初次接入失败](evidence/TideKV_External_95_r28_failure.json)、[编译接口资格](evidence/TideKV_External_95_r29_compiled_qualification.json)、[修正模型运行](evidence/TideKV_External_95_r30_launch.json)。

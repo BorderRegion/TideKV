@@ -1,0 +1,34 @@
+{
+  "pid": 2015975,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_ring_compiled_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r29_ring_compiled",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T18:34:43.173748+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r29_ring_compiled_launch/job.log",
+  "CPU_check": {
+    "status": "passed",
+    "cache_transition_checks": 102,
+    "chunks": 34,
+    "updates_per_chunk": 3,
+    "sparse_current_tail_and_dummy_discard_checked": true,
+    "all12wraps_checked": true,
+    "GPU_initialized": false
+  },
+  "source_sha256": {
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "probe_ring_compiled_95.py": "d9c659332320665355232dea0d54ace5ed565515bbb8ce194a2b2f1fad3e8c2d"
+  },
+  "previous_failure": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r28_ring_model/status.json",
+    "sha256": "57bb0920aef308ab83714b5be44ebcb3111fb31600a42ddbdf9b089e8ea7c683",
+    "native_chunks": 32,
+    "ring_chunks": 0,
+    "cause": "compiled Vtemporary doesnot preserve sequence-stride1; filling path assertion was too strict; indexed fullwrite can alter layout"
+  },
+  "models_or_media_bytes": 0
+}

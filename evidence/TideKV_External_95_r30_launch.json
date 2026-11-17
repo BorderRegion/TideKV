@@ -1,0 +1,30 @@
+{
+  "pid": 2016283,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_ring_model_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T18:37:31.395386+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model_launch/job.log",
+  "CPU_check": {
+    "status": "passed",
+    "cache_transition_checks": 102,
+    "chunks": 34,
+    "updates_per_chunk": 3,
+    "sparse_current_tail_and_dummy_discard_checked": true,
+    "all12wraps_checked": true,
+    "GPU_initialized": false
+  },
+  "source_sha256": {
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "probe_ring_model_95.py": "7f5b051bfaf97c74ee0e855aea8869e160738d590f355602778d836630edef20",
+    "TideKV_External_95_ring_model_protocol.json": "710444b98b86f0e3de181becf242c3127849c1e4af9cc6895153bae23d1b3ed8"
+  },
+  "models_or_media_bytes": 0
+}

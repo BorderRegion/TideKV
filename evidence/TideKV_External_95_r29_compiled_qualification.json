@@ -1,0 +1,243 @@
+{
+  "status": "completed_compiled_qualification",
+  "source_sha256": "d9c659332320665355232dea0d54ace5ed565515bbb8ce194a2b2f1fad3e8c2d",
+  "module_sha256": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+  "updated_utc": "2026-11-17T18:34:56.696040+00:00",
+  "cases": [
+    {
+      "index": 0,
+      "sparse": false,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 17,
+      "sparse": false,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 18,
+      "sparse": false,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 29,
+      "sparse": false,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 30,
+      "sparse": false,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 1,
+      "sparse": true,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 18,
+      "sparse": true,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 29,
+      "sparse": true,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    },
+    {
+      "index": 30,
+      "sparse": true,
+      "output_exact": true,
+      "output_relative_RMS": 0.0,
+      "K_exact": true,
+      "V_exact": true
+    }
+  ],
+  "all_passed": true,
+  "fallback_checks": [
+    {
+      "phase": 0,
+      "exact": true
+    },
+    {
+      "phase": 1,
+      "exact": true
+    },
+    {
+      "phase": 2,
+      "exact": true
+    },
+    {
+      "phase": 3,
+      "exact": true
+    },
+    {
+      "phase": 4,
+      "exact": true
+    },
+    {
+      "phase": 5,
+      "exact": true
+    },
+    {
+      "phase": 6,
+      "exact": true
+    },
+    {
+      "phase": 7,
+      "exact": true
+    },
+    {
+      "phase": 8,
+      "exact": true
+    },
+    {
+      "phase": 9,
+      "exact": true
+    },
+    {
+      "phase": 10,
+      "exact": true
+    },
+    {
+      "phase": 11,
+      "exact": true
+    }
+  ],
+  "actual_V_layouts": [
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1,
+        3594240,
+        28080
+      ],
+      "fallback": false
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1,
+        3594240,
+        28080
+      ],
+      "fallback": false
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1,
+        3594240,
+        28080
+      ],
+      "fallback": false
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1,
+        3594240,
+        28080
+      ],
+      "fallback": false
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1536,
+        128,
+        1
+      ],
+      "fallback": true
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1536,
+        128,
+        1
+      ],
+      "fallback": true
+    },
+    {
+      "shape": [
+        1,
+        28080,
+        12,
+        128
+      ],
+      "stride": [
+        43130880,
+        1536,
+        128,
+        1
+      ],
+      "fallback": true
+    }
+  ],
+  "fullmodel_runs": 0,
+  "performance_claim": false,
+  "scope": "Compiled mutatingcache + real frozenSage attention; filling/full/wrap and sparse writes, not fullmodelFPS.",
+  "status_source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r29_ring_compiled/status.json",
+  "status_source_sha256": "b399fe3d6ef960272afc5c24a71967e1ac4a7957b96c22bfe88bf26bc2396f82"
+}

@@ -42,18 +42,42 @@ def quantize(value,offset,sink,window):
                            n,padded,h,d,sink,window,triton.next_power_of_2(n),num_warps=16)
     return out,scale
 
+@triton.jit
+def reorder_quantized(value_ptr,output_ptr,offset_ptr,
+                      LENGTH:tl.constexpr,PADDED:tl.constexpr,SINK:tl.constexpr,
+                      WINDOW:tl.constexpr,BLOCK:tl.constexpr):
+    channel=tl.program_id(0);sequence=tl.arange(0,BLOCK);offset=tl.load(offset_ptr)
+    physical=tl.where(sequence<SINK,sequence,SINK+(sequence-SINK+offset)%WINDOW)
+    bits=tl.load(value_ptr+channel*PADDED+physical,mask=sequence<LENGTH,other=0)
+    tl.store(output_ptr+channel*PADDED+sequence,bits,mask=sequence<LENGTH)
+
+
+def quantize_any_layout(value,offset,sink,window):
+    if value.stride(1)==1:return quantize(value,offset,sink,window)
+    # Inductor may materialize an indexed-write temporary in sequence-major
+    # layout. Native quantization handles it efficiently. Per-channel max is
+    # permutation invariant; reorder the resulting FP8 bits without rerounding.
+    physical,scale=_quantize_value_channels(value,scale_max=2.,transpose_output=True)
+    b,n,h,d=physical.shape;padded=triton.cdiv(n,64)*64
+    out=torch.empty((b,h,d,padded),device=value.device,dtype=torch.float8_e4m3fn)[...,:n].permute(0,3,1,2)
+    assert physical.stride(1)==1 and physical.stride(3)==padded
+    reorder_quantized[(b*h*d,)](physical.view(torch.uint8),out.view(torch.uint8),offset,
+        n,padded,sink,window,triton.next_power_of_2(n),num_warps=16)
+    return out,scale
+
+
 @torch.library.custom_op("tidekv95::ring_v_sage",mutates_args=())
 def ring_sage(query:torch.Tensor,key:torch.Tensor,value:torch.Tensor,offset:torch.Tensor,
               sink:int,window:int,key_mean:torch.Tensor|None=None)->torch.Tensor:
     query=query.contiguous();key=key.contiguous()
-    assert value.stride(1)==1 and key.shape[1]<=32768
+    assert key.shape[1]<=32768
     q,qs=_quantize_qk_rows(query,block_size=128)
     mean=key.mean(dim=1,keepdim=True) if key_mean is None else key_mean
     k,ks=_quantize_qk_rows(key,mean,block_size=64)
     if value.shape[1]<sink+window:
         v,vs=_quantize_value_channels(value,scale_max=2.,transpose_output=True)
     else:
-        v,vs=quantize(value,offset,sink,window)
+        v,vs=quantize_any_layout(value,offset,sink,window)
     return flash_attention_2_tma(q,k,v,scale=None,output_dtype=query.dtype,
         query_scale=qs,key_scale=ks,value_scale=vs,query_scale_block=128,key_scale_block=64,use_fp16_pv=True)
 
@@ -102,7 +126,9 @@ class RingVCache(BlockKVCache):
         start,end=self._current_write_bounds()
         assert end-start==self.chunk_size
         self._k[:,start:end].copy_(k)
-        self._v.index_copy_(1,self.v_ring_meta.positions,v)
+        index=self._curr_chunk_idx
+        v_start=index*self.chunk_size if index<6 else self.sink_size+((index-6)%12)*self.chunk_size
+        self._v[:,v_start:v_start+self.chunk_size].copy_(v)
 
 
 class RingSelfAttention(OptimizedSelfAttention):

@@ -1,7 +1,7 @@
 {
-  "schema": "external95_ring_model_qualification/v1",
-  "frozen_utc": "2026-11-17T18:20:55.189770+00:00",
-  "prerequisite": "R27all12wraps logicalV/quantizedV/scales exact; five alternating warm timing pairs allfaster, median0.24567ms/layer-update saved.",
+  "schema": "external95_ring_model_qualification/v2",
+  "frozen_utc": "2026-11-17T18:37:29.579166+00:00",
+  "prerequisite": "R29compiledcache/realattention9cases exact plus12fallbackphases exact; R27all12wraps logicalV/quantizedV/scales exact; five alternating warm timing pairs allfaster, median0.24567ms/layer-update saved.",
   "scope": "32chunk paired nativeTF/ringTF; P1freshclean both, same currentcamera/RNG/thresholds. No FPS from this run.",
   "noise_rule": "Both config and application --total-blocks192; assert actual transformer.config.reference_noise_steps==192 before generation. Actual loop32 independent.",
   "qualification": [

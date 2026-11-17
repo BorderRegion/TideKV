@@ -1,21 +1,21 @@
 {
-  "snapshot_utc": "2026-11-17T18:26:12.958782+00:00",
+  "snapshot_utc": "2026-11-17T18:39:00.057960+00:00",
   "goal_status": "active_external_validation",
   "phase": "external95_ring_model_qualification",
   "active_GPU_job_at_last_check": {
-    "pid": 2015367,
+    "pid": 2016283,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
       "/home/ws/work/kv_video_exp/research/probe_ring_model_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r28_ring_model",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model",
       "--thresholds",
       "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
       "--attention-profiles",
       "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
     ],
-    "launched_utc": "2026-11-17T18:20:56.837296+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r28_ring_model_launch/job.log",
+    "launched_utc": "2026-11-17T18:37:31.395386+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model_launch/job.log",
     "CPU_check": {
       "status": "passed",
       "cache_transition_checks": 102,
@@ -26,16 +26,16 @@
       "GPU_initialized": false
     },
     "source_sha256": {
-      "lingbot_ring_value_95.py": "315db87603cce0de95e26364ab363426fee8cf1dd52535c2f0dbc26e0d98f576",
-      "probe_ring_model_95.py": "70f0b82b6263e5f1014489069a80bd16e505addfe921e6aa214e4a7b1499190e",
-      "TideKV_External_95_ring_model_protocol.json": "c8d3f3f86772f7511ed7236afa902c8b6ecd40509f581d288e0009ac07a1461d"
+      "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+      "probe_ring_model_95.py": "7f5b051bfaf97c74ee0e855aea8869e160738d590f355602778d836630edef20",
+      "TideKV_External_95_ring_model_protocol.json": "710444b98b86f0e3de181becf242c3127849c1e4af9cc6895153bae23d1b3ed8"
     },
     "models_or_media_bytes": 0
   },
-  "last_job_check": "2026-11-17T18:26:12.958782+00:00",
+  "last_job_check": "2026-11-17T18:37:31.395386+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Check actualR28PID2015367; do notrestart from summary. R27qualified; R26notmatchedR20. R29prepared notlaunched.",
+  "next_action": "Check actualR30PID2016283; R28failedABI, R29compiledqualificationpassed. ConditionalR31notlaunched. /tmp/tidekv95_launch_ring_live.py gates on completedR30.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2887,7 +2887,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T18:26:12.958782+00:00",
+  "updated_utc": "2026-11-17T18:39:00.057960+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -5518,7 +5518,7 @@
     "status": "ring_operator_passed_fullmodel_qualification_running",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
-    "latest_qualification": "evidence/TideKV_External_95_r24_xcache_qualification.json",
+    "latest_qualification": "evidence/TideKV_External_95_r29_compiled_qualification.json",
     "latest_result": "evidence/TideKV_External_95_r27_ring_value.json",
     "live_protocol": "evidence/TideKV_External_95_bucketed_live_protocol.json",
     "performance_comparison_complete": false,
@@ -5542,11 +5542,11 @@
     "latest_backend": "ScopedcuDNNBF16fused + native contiguousV; no padding, no repeatedVhistorycopy; VAEpolicy unchanged.",
     "latest_numeric": "evidence/TideKV_External_95_r12_numeric.json",
     "latest_numeric_repair": "R9 stopped in first warmup due math fallback; R10 scope failure before generation; R11 max2.392%query-shape numericgatefail; R12 max0.319%passed. No valid liveFPS in those diagnostics.",
-    "latest_result_summary": "V环形存储与量化融合的独立算子验证：12位置逻辑V/量化结果及scale精确；五组稳态对照均加速，约0.416→0.170ms/-59.1%，仅算子不是端到端。102项CPU缓存转换检查通过。R28完整模型32块双路径验证中，实际noisebank192已断言；随后才做四组实时比较。",
+    "latest_result_summary": "V搬运算子12环绕位置精确，五组重复0.416→0.170ms/-59.1%仅算子收益。R28在首个ring块因编译临时V布局断言失败，保留。修正后R29九项编译缓存+真实注意力及12fallback位置全部精确；R30重新做32块完整模型双路径资格，实际noisebank192。四组端到端R31已准备但未启动。",
     "reflection": "evidence/TideKV_External_95_reflection.txt",
     "native_quantization_gate": "Known failure retained; deployed approximation must be quality-evaluated, not relabeled numerical equality.",
     "latest_runtime_diagnostic": "evidence/TideKV_External_95_r15_runtime_diagnostic.json",
-    "active_launch": "evidence/TideKV_External_95_r28_launch.json",
+    "active_launch": "evidence/TideKV_External_95_r30_launch.json",
     "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "GPU_xcache_qualified": true,
@@ -5559,6 +5559,7 @@
     "xcache_reuse_opportunities_observed": 0,
     "xcache_timing_started": false,
     "profile_harness_audit": "evidence/TideKV_External_95_r25_harness_audit.json",
-    "prepared_not_launched": "sources/probe_ring_live_95.py"
+    "prepared_not_launched": "sources/probe_ring_live_95.py",
+    "latest_failure": "evidence/TideKV_External_95_r28_failure.json"
   }
 }

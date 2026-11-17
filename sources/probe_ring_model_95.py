@@ -24,6 +24,8 @@ class Probe(base.ShortChunk):
         assert model.transformer.config.reference_noise_steps==192
         base.state['actual_reference_noise_steps']=model.transformer.config.reference_noise_steps
         install_attention(model.transformer)
+        native_outputs=[]
+        saved_mismatch=False
         for arm in ['native_tf','ring_tf']:
             torch.manual_seed(20261108);model._rng=None
             pipe.text_encoder=base.PreparedPromptEncoder(text['prompt'],text['embedding']).to('cuda')
@@ -44,6 +46,7 @@ class Probe(base.ShortChunk):
                     camera=base.CamCtrlInput(poses=pose,world_scale=1.,intrinsics=conditioning.base_intrinsics.repeat(count,1).to('cuda'))
                     video=pipe.generate(index,cache,input=camera);cpu=video.cpu()
                     latent_sha=base.tensor_sha(method.last_clean)
+                    if arm=='native_tf':native_outputs.append((cpu,method.last_clean.detach().cpu()))
                     pipe.finalize(index,cache)
                     row['chunks'].append(dict(index=index,frames=count,sha256=base.tensor_sha(cpu),latent_sha256=latent_sha,
                                                policy=method.rows[-1]))
@@ -51,6 +54,17 @@ class Probe(base.ShortChunk):
                         ref=base.state['runs'][0]['chunks'][index]
                         row['chunks'][-1]['paired_RGB_exact']=row['chunks'][-1]['sha256']==ref['sha256']
                         row['chunks'][-1]['paired_latent_exact']=latent_sha==ref['latent_sha256']
+                        if not row['chunks'][-1]['paired_RGB_exact'] or not row['chunks'][-1]['paired_latent_exact']:
+                            expected_rgb,expected_latent=native_outputs[index]
+                            observed_latent=method.last_clean.detach().cpu()
+                            def relative(a,b):return float((a.float()-b.float()).square().mean().sqrt()/a.float().square().mean().sqrt().clamp_min(1e-8))
+                            row['chunks'][-1]['RGB_relative_RMS']=relative(expected_rgb,cpu)
+                            row['chunks'][-1]['latent_relative_RMS']=relative(expected_latent,observed_latent)
+                            if not saved_mismatch:
+                                path=base.OUT/'first_mismatch.pt'
+                                torch.save(dict(index=index,native_RGB=expected_rgb,ring_RGB=cpu,
+                                    native_latent=expected_latent,ring_latent=observed_latent),path)
+                                base.state['first_mismatch_remote_only']=str(path);saved_mismatch=True
                     if index%4==0:base.state['active_chunk']=index;base.save()
                     del video,cpu,camera,pose
             torch.cuda.synchronize()

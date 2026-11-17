@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：V环形存储与量化融合的独立算子验证：12位置逻辑V/量化结果及scale精确；五组稳态对照均加速，约0.416→0.170ms/-59.1%，仅算子不是端到端。102项CPU缓存转换检查通过。R28完整模型32块双路径验证中，实际noisebank192已断言；随后才做四组实时比较。
+当前：V搬运算子12环绕位置精确，五组重复0.416→0.170ms/-59.1%仅算子收益。R28在首个ring块因编译临时V布局断言失败，保留。修正后R29九项编译缓存+真实注意力及12fallback位置全部精确；R30重新做32块完整模型双路径资格，实际noisebank192。四组端到端R31已准备但未启动。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 

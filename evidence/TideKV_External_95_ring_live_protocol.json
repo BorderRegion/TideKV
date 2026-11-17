@@ -3,7 +3,7 @@
   "status": "prepared_not_launched",
   "frozen_utc": "2026-11-17T18:23:42.889762+00:00",
   "question": "Does eliminating unchanged Vhistory movement yield a real end-to-end benefit while preserving per-chunk freshclean maintenance?",
-  "prerequisite": "Completed R28paired fullmodel qualification; no launch before passed.",
+  "prerequisite": "Completed R30paired fullmodel qualification; additionally both66chunkstatic nativefour/TF pairs exact inround0 beforemeasuredrounds.",
   "backend": "native_Sage_FP8_bucket128_frozen_tiles",
   "scene": "01, held out from thresholdfit; localRTX5080,832x480,one-latent-framechunk; nofutureactionprediction",
   "warmup_chunks": 66,
@@ -73,5 +73,6 @@
     "external_tf": "IndependentlocallycalibratedTF, P1fullclean, ordinary shiftingKV",
     "native_four_ring": "Same native4step+Vlogical-address fusedquantization",
     "external_tf_ring": "Same independentTF+Vlogical-address fusedquantization"
-  }
+  },
+  "planned_run": "external_baseline95_r31_ring_live"
 }
