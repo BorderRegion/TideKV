@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T22:39:05.985638+00:00",
+  "updated_utc": "2026-11-17T22:53:25.527699+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -636,5 +636,63 @@
       "deletions": []
     },
     "priority": "Fix usable ordinary configuration first; then simplest step-count baseline and missing common runtime optimization. Preserve established read-set/recovery benefits separately."
+  },
+  "external95_grouping_diagnosis": {
+    "schema": "external95_chunk_grouping_reflection/v1",
+    "checked_utc": "2026-11-17T22:53:25.527699+00:00",
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline",
+    "status": "completed",
+    "input_equality": {
+      "initial_noise_shape": [
+        192,
+        16,
+        60,
+        104
+      ],
+      "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+      "frames": 125
+    },
+    "generated_latents_per_arm": 32,
+    "generated_frames_per_arm": 125,
+    "denoising_steps": 4,
+    "full_WAN_decode_separate_process": true,
+    "performance_eligible": false,
+    "new_human_labels": 0,
+    "observation": {
+      "observer": "assistant",
+      "fixed_frame_indices": [
+        0,
+        32,
+        64,
+        96,
+        124
+      ],
+      "four_latent": "All five sampled frames retain coherent stones/grass/sky; full-size last frame has ordinary appearance.",
+      "one_latent": "Starts coherent; visible color/texture drift by frame64, severe blue/yellow/black structural distortion by96/124.",
+      "independent_fullsize_last_frames_inspected": true,
+      "contact_sheet": {
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline/fixed_frame_audit.jpg",
+        "bytes": 141428,
+        "sha256": "c53071edeb36d698f393e1a4ecdbadb4b1feb63f1152629156f18675bba875a0"
+      }
+    },
+    "causal_interpretation": "At matched125-frame horizon, initial192-latent noise bank, image, prompt, native4steps, preparedI2V and same full-WAN decoder, changing grouping reproduces a large quality divergence. This supports restoring releasedfour-latent grouping. Grouping also changes autoregressive conditioning, shape and subsequent RNG layout; not a pixel-paired path or proof of a unique internal attention cause.",
+    "scope": "One static scene and seed, offline generation/decode. No human acceptability, motion responsiveness, realtime throughput, co-resident full-WAN feasibility or long-horizon claim.",
+    "decision": "Stop single-latent performance optimization in this Lingbot branch. Preserve R41/R42/R45 recovery/cost evidence with its quality scope. Extend external TF and uniform-prefix controls to releasedfour-latent grouping, qualify semantics/history first, then consider full-cycle performance.",
+    "next_critical": [
+      "Four-latent TF history must reflect actual remaining physical cache rows at rollover, not count chunks as frames",
+      "Include simple uniform prefix1 alongside published TF thresholds, no threshold grid",
+      "Shared clean/next-first merge remains an explicit external runtime optimization gap",
+      "Do not claim200ms feasibility until correct-grouping generation cost is measured"
+    ],
+    "network": {
+      "PNG_bytes": 789855,
+      "contact_sheet_bytes": 141428,
+      "media_payload_total": 931283,
+      "full_videos_or_models": 0,
+      "transport": "existing SSH IPv4 fallback;5080 DNS has no genuine IPv6 AAAA",
+      "raw_assets_remain_remote": true
+    }
   }
 }

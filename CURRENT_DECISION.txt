@@ -1,6 +1,3 @@
-实际运行：R47在生成前因I2V需要解码器几何接口而停止；原源代码和失败保留。R48使用无参数latent捕获器保留原时空比例，CPU接口检查通过；四个独立子进程顺序生成/完整解码，父PID2028377，当前四latent生成中。无新FPS或质量结论。
-外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。
-
-Preserve R46 OOM and all R45 measured costs; run only the finite matched chunk grouping diagnosis with generation and full-WAN decoding in separate processes. Then reassess usable application configuration before any FPS sweep or human review. Include a fixed-one-step alternative and shared clean/next-first merge when making an adaptive/strongest-runtime claim.
-
-R45同期限恢复FPS+2.562%、私有保护−81.081%、迟到5/45→0/45是该本地工作点的实测。对未保护TF吞吐−4.269%、间隔P95+48.478%也必须报告。不得把当前画质失败外推覆盖所有历史接受结果。
+分块诊断完成：同一初始噪声库/图像、125帧、原生四步及同一完整WAN解码器，四latent分块的五个固定抽帧保持结构；单latent从约第64帧明显变色，96/124帧严重失真。恢复四latent是下一步；这是静态单场景配置诊断，无新FPS/人评。R45成本数值保留但不代表可接受画质下实时收益。
+Qualify a four-latent TF adaptation and uniform-prefix control on the coherent grouping. Handle history by actual cache rows, retain paper thresholds and existing native precision; no parameter grid. Then measure applicable shared clean/next-first optimization before claiming a complete strong external runtime. No more single-latent FPS on the failed-quality workpoint.
+旧Matrix/Waypoint已接受证据及R41精确恢复不受此新配置诊断覆盖。当前无GPU任务；新运行必须核实状态。
