@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T20:49:29.308508+00:00",
+  "updated_utc": "2026-11-17T21:10:26.859628+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -436,6 +436,20 @@
         "TideKV_External_95_r41_qualification.json",
         "TideKV_External_95_r41_reflection.json"
       ]
+    },
+    {
+      "id": "lingbot_external95_fresh_live",
+      "topic": "外部TF与同功能实时保护",
+      "model": "Lingbot1.3B",
+      "baseline": "官方原生、外部TF独立适配、内部优化单帧undo分列",
+      "result": "R42六组18个计时窗口全部有效：原生完整周期11.332、外部TF22.910FPS；同功能普通保护23.216、Tide23.433FPS（配对+0.912%）。私有保护−81.081%，实际allocated峰值少274.016MiB；取消恢复16.273→0.200ms。盲取消时Tide多触发重算（14对9次），净FPS相对普通取消−1.971%、响应P95+10.50%。下一步固定相同已观察工作做因果成本对照；新绝对Q未评。",
+      "quality": "保护预热同TF输出/策略一致；该TF工作点人类绝对接受性未评",
+      "scope": "三轮技术重复；CPU输出就绪和完整排空周期；相同到达计划但实际采样轨迹不同，未测物理显示",
+      "sources": [
+        "TideKV_External_95_r42_live.json",
+        "TideKV_External_95_r42_components.json",
+        "TideKV_External_95_r42_reflection.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -529,6 +543,6 @@
     "quality_accepted": false,
     "author_implementation": false,
     "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
-    "current_followup": "鲜维护TF上的完整模型恢复验证通过：原生、优化单帧undo和Tide各32块；两保护组各6次带NaN死槽的拒绝恢复，输出、TF决策、完整终态与RNG精确一致。私有GPU保护快照338.203→63.984MiB（−81.081%），不是整卡显存或FPS。R42六组有限真实到达性能验证已启动，尚无新性能/人评结论。"
+    "current_followup": "R42六组18个计时窗口全部有效：原生完整周期11.332、外部TF22.910FPS；同功能普通保护23.216、Tide23.433FPS（配对+0.912%）。私有保护−81.081%，实际allocated峰值少274.016MiB；取消恢复16.273→0.200ms。盲取消时Tide多触发重算（14对9次），净FPS相对普通取消−1.971%、响应P95+10.50%。下一步固定相同已观察工作做因果成本对照；新绝对Q未评。"
   }
 }

@@ -226,3 +226,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [优化单帧undo CPU对照](evidence/TideKV_External_95_fresh_controls_CPU.json)、[真实模型首次重试失败](evidence/TideKV_External_95_r40_failure.json)、[反思](evidence/TideKV_External_95_r40_reflection.json)、[原生位置重试CPU](evidence/TideKV_External_95_retry_position_CPU.json)、[三臂GPU启动](evidence/TideKV_External_95_r41_launch.json)、[有限性能设计，未启动](evidence/TideKV_External_95_fresh_performance_design.json)。
 
 - [鲜维护完整模型资格](evidence/TideKV_External_95_r41_qualification.json)、[反思与保护存储重算](evidence/TideKV_External_95_r41_reflection.json)、[有限真实输入启动](evidence/TideKV_External_95_r42_launch.json)、[冻结协议](evidence/TideKV_External_95_fresh_performance_design.json)、[计量手算检查](evidence/TideKV_External_95_fresh_metrics_checks.json)。
+
+- [六组真实输入完整重算](evidence/TideKV_External_95_r42_live.json)、[分项成本](evidence/TideKV_External_95_r42_components.json)、[完成及资格回执](evidence/TideKV_External_95_r42_receipt.json)、[结果反思](evidence/TideKV_External_95_r42_reflection.json)。原始状态、视频留5080。

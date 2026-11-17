@@ -1,0 +1,69 @@
+{
+  "schema": "external95_fresh_live_reflection/v1",
+  "updated_utc": "2026-11-17T21:10:26.859628+00:00",
+  "result": "complete_finite_live_batch_18_valid_windows",
+  "sources": [
+    "TideKV_External_95_r42_live.json",
+    "TideKV_External_95_r42_components.json",
+    "TideKV_External_95_r42_receipt.json"
+  ],
+  "positives": {
+    "private_protection_MiB": [
+      338.20318603515625,
+      63.98443603515625
+    ],
+    "private_reduction_percent": 81.08106644846774,
+    "peak_allocated_GiB": [
+      8.337584972381592,
+      8.06999158859253
+    ],
+    "peak_allocated_reduction_MiB": 274.015625,
+    "recovery_stream_mean_ms": [
+      16.272682825724285,
+      0.19960319995880127
+    ],
+    "recovery_stream_reduction_percent": 98.77338480632545,
+    "no_cancel_same_function_paired_FPS_change_percent": 0.9119995562244965
+  },
+  "negative": {
+    "same_cancel_policy_paired_FPS_change_percent": -1.97123601210627,
+    "response_P95_change_percent": 10.500011014094234,
+    "output_gap_P95_change_percent": 11.795900995112675,
+    "actual_cancellations_row_vs_tide": [
+      9,
+      14
+    ],
+    "deadline_misses_row_vs_tide": [
+      5,
+      6
+    ],
+    "deadline_events_each": 45
+  },
+  "external_comparison": {
+    "native_cycle_FPS": 11.332302609908309,
+    "TF_cycle_FPS": 22.909754516496637,
+    "TF_vs_native_paired_percent": 102.1638178512454,
+    "Tide_protected_cycle_FPS": 23.433421817982936,
+    "Tide_vs_TF_observed_paired_percent": 2.2855103695555545,
+    "caution": "New actual input trajectories differ. Do not attribute the observed +2.286% vs unprotected TF solely to protection: both protected implementations appear faster than no protection, with different per-attempt generation and sampled inputs. TF step reduction belongs to the external method."
+  },
+  "mechanism": {
+    "direct_evidence": "Snapshots and source-counted undo copies fall; measured recovery stream interval falls ~16ms. All warmup accepted outputs/policies remain equal to TF with 24 forced rejects across protected arms.",
+    "cost_accounting": "Cancellation Tide spends more generation per accepted chunk (~120.82 vs115.26ms), exceeding its saved recovery (~1.06ms/chunk) and snapshot (~0.78ms/chunk). This accounts for the observed net regression at component level; intervals include CPU enqueue gaps.",
+    "causal_limit": "A periodic actual-arrival policy changes the number/placement of rejected candidates when service timing changes. Same policy is not same executed work. Matched recorded-work replay is needed to isolate mechanism cost before changing policy.",
+    "hypotheses": [
+      "Timing/input-phase coupling changes which drafts are superseded; no future actions are predicted.",
+      "Blind cancellation can discard useful work even when the next ordinary output could meet the input deadline. A common deadline-aware decision is a candidate, not yet validated."
+    ]
+  },
+  "next": {
+    "question": "Does read-set protection reduce complete execution cost under exactly the same already-observed inputs and rejection decisions?",
+    "design": "Replay all unique logical cancellation traces from the six valid R42 cancel runs; two optimized protection implementations, identical warmup/seed/backend/output boundary. Qualify outputs, policies and final state, then two alternating measured repeats. Component replay is not a new online response/FPS result.",
+    "trace_selection": "All traces deduplicated only by ordered index/attempt/current-input/rejection contents; no performance-based selection.",
+    "after": "Only after this causal comparison decide whether one shared deadline-aware cancellation intervention is justified. No threshold/backend/scene grid."
+  },
+  "baseline_origin": "Official pinned runtime; independent locally calibrated Speculative Forcing adaptation; optimized row undo is an internal same-function control, not an external author system.",
+  "quality": "Absolute quality at this external TF workpoint is not assessed. Execution equivalence does not replace acceptance; historical accepted batches retain their original scope.",
+  "stop": "R42 is complete and must not be rerun as a grid. Preserve all positive and negative rows.",
+  "artifact_transfer": "Only 17189 compressed response bytes for derived analysis/components/receipt; no model, video or raw tensor transfer."
+}
