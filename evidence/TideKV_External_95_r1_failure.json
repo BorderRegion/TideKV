@@ -1,0 +1,7 @@
+{
+  "status": "adapter_shape_guard_failed_before_first_forward",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r1_qualification/status.json",
+  "reason": "Pinned Lingbot scheduler operates on unpatchified B,T,C,H,W; adapter assumed tokens. Native24chunks completed. All-activeguard stopped before first method forward.",
+  "fix": "Maintain native scheduler shape/RNG layout; patchify only scoring/masking; useactual I2VCamCtrlEmbeddings interface. Also correct bank evicted-frame membership.",
+  "external_results": null
+}

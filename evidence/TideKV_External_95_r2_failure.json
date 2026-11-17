@@ -1,0 +1,11 @@
+{
+  "status": "cross_process_bitwise_gate_failed",
+  "runs": [
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_qualification",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r1_qualification",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r2_qualification"
+  ],
+  "observation": "Two untouched native process first-frame hashes already differ despite equal initial RNG state; external all-active differed as well. Cannot attribute cross-process mismatch solely to adapter. Root numerical cause not yet isolated.",
+  "fix": "Each all-active scheduler call now compares untouched native sampler and adapter from identical parent state, initial noise and restored RNG; directly check clean output and each layer current-tail KV. Reused prior native only as record, not exact comparator.",
+  "external_performance_claim": false
+}

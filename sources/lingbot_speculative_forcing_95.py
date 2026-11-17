@@ -86,21 +86,25 @@ class SpeculativeForcing:
         self.transformer, self.scheduler = transformer, scheduler
         self.mode, self.dense = mode, dense
         self.frames, self.height, self.width = frames, height, width
+        assert frames == 1, 'This initial adapter is qualified for one-latent-frame interactive chunks only'
         self.active = None
         self.history = []
         self.reference = None
         self.rows = []
         self.last_clean = None
+        self.last_cache = None
         self.native_predict = transformer._predict_flow
         self.native_sample = scheduler.sample
         self.native_flow = getattr(transformer, 'predict_flow', None)
 
     def capture_reference(self, noisy_latent, timestep, cache, input=None,
                           network_extra_kwargs=None):
+        self.last_cache = cache
         if self.reference is None and input is not None and cache.autoregressive_index == 0:
-            self.reference = input.latent[..., :self.height * self.width, :].detach()
+            self.reference = input.i2v.latent[..., :self.height * self.width, :].detach()
+        assert network_extra_kwargs is None
         return self.native_flow(noisy_latent=noisy_latent, timestep=timestep,
-            cache=cache, input=input, network_extra_kwargs=network_extra_kwargs)
+            cache=cache, input=input)
 
     def predict(self, *, network_input, timestep, cache, autoregressive_index,
                 network_extra_kwargs, uncond):
@@ -126,8 +130,23 @@ class SpeculativeForcing:
     def sample(self, initial_noise, predict_flow, rng=None):
         s = self.scheduler
         assert s.config.reference_sampling
-        n = initial_noise.shape[-2]
-        assert initial_noise.shape[0] == 1 and n == self.frames * self.height * self.width
+        native_clean = expected_rng = expected_tail = None
+        if self.mode == 'all_active':
+            saved_rng = rng.get_state()
+            native_clean = self.native_sample(initial_noise, predict_flow, rng)
+            expected_rng = rng.get_state()
+            if self.last_cache is not None:
+                expected_tail = []
+                for b in self.last_cache.network_cache.block_caches:
+                    start, end = b.self_attn._current_write_bounds()
+                    expected_tail.append((start, end,
+                        b.self_attn._k[:, start:end].clone(), b.self_attn._v[:, start:end].clone()))
+            rng.set_state(saved_rng)
+        unpatchified = initial_noise.ndim > 3
+        patchify = self.transformer.patchify_and_maybe_split_cp if unpatchified else lambda x: x
+        unpatchify = self.transformer.unpatchify_and_maybe_gather_cp if unpatchified else lambda x: x
+        n = patchify(initial_noise).shape[-2]
+        assert initial_noise.shape[0] == 1 and n == self.frames * self.height * self.width, tuple(initial_noise.shape)
         active = torch.arange(n, device=initial_noise.device)
         clean = previous = None
         counts, score_rows = [], []
@@ -144,11 +163,15 @@ class SpeculativeForcing:
                 self.active = active
                 flow = predict_flow(noisy, timestep)
                 estimate = (noisy - sigma * flow).to(flow.dtype)
-                if clean is None:
+                if clean is None or active.numel() == n:
                     clean = estimate
                 else:
-                    clean = clean.clone()
-                    clean.index_copy_(-2, active, estimate.index_select(-2, active))
+                    merged = patchify(clean).clone()
+                    merged.index_copy_(-2, active, patchify(estimate).index_select(-2, active))
+                    # Preserve the native layout used by empty_like(...).normal_
+                    # in the next step; layout changes change logical RNG draws.
+                    clean = torch.empty_like(estimate).copy_(unpatchify(merged))
+                token_clean = patchify(clean)
                 if k == len(s.denoising_step_list) - 1:
                     continue
                 if self.mode == 'all_active':
@@ -158,12 +181,15 @@ class SpeculativeForcing:
                     active = active[active.remainder(4) > k]
                 else:
                     if k == 0:
-                        bank = ([self.reference] if self.reference is not None else []) + self.history
-                        score = nearest_clean(clean, torch.cat(bank, dim=-2)) if bank else torch.full(
+                        # before_update has already evicted one rolling frame
+                        # when full. The current chunk occupies its own slot.
+                        history = self.history if len(self.history) < 18 else self.history[:6] + self.history[-11:]
+                        bank = ([self.reference] if self.reference is not None else []) + history
+                        score = nearest_clean(token_clean, torch.cat(bank, dim=-2)) if bank else torch.full(
                             (n,), float('inf'), device=clean.device)
                         threshold = 0.375
                     else:
-                        score = (clean.float() - previous.float()).norm(dim=-1).flatten()
+                        score = (token_clean.float() - previous.float()).norm(dim=-1).flatten()
                         threshold = 0.300
                     score = smooth_scores(score, self.frames, self.height, self.width)
                     candidate = score.index_select(0, active)
@@ -171,18 +197,27 @@ class SpeculativeForcing:
                         median=float(candidate.median()), maximum=float(candidate.max()),
                         threshold=threshold))
                     active = active[candidate > threshold]
-                previous = clean.clone()
+                previous = token_clean.clone()
         finally:
             self.active = None  # clean-cache forward is always full and native
         assert clean is not None
         self.last_clean = clean.detach()
-        self.history.append(clean.detach())
+        self.history.append(patchify(clean).detach())
         # Existing local scene: six sink frames plus twelve rolling frames.
         # Only frames in the generator attention history are eligible evidence.
         if len(self.history) > 18:
             self.history = self.history[:6] + self.history[-12:]
-        self.rows.append(dict(active_tokens=counts, mean_steps=sum(counts) / n,
-                              score_summary=score_rows))
+        row = dict(active_tokens=counts, mean_steps=sum(counts) / n, score_summary=score_rows)
+        if native_clean is not None:
+            row['same_parent_native_output_equal'] = torch.equal(clean, native_clean)
+            row['same_parent_native_rng_equal'] = torch.equal(rng.get_state(), expected_rng)
+            row['same_parent_native_kv_equal'] = all(
+                torch.equal(b.self_attn._k[:, start:end], k) and
+                torch.equal(b.self_attn._v[:, start:end], v)
+                for b, (start, end, k, v) in zip(self.last_cache.network_cache.block_caches, expected_tail)
+            ) if expected_tail is not None else True
+            assert all(row[k] for k in row if k.startswith('same_parent_')), row
+        self.rows.append(row)
         return clean
 
     @contextlib.contextmanager

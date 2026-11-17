@@ -1,0 +1,6 @@
+{
+  "r1_note": "R1 policy screen uses one too-old clean frame once history fills: comparison bank retained18 previous frames, while current write preparation already evicts one (6sink+11past+1current). R1 all-active and synthetic-mask adapter checks remain applicable; R1 paper-policy rows cannot serve as a faithful external result.",
+  "fix": "At full history, match generator view:6sink+11recentpast; retain original firstframe reference, which is already a sink. Enforceframes1scope.",
+  "execution": "Local source fixed; do not overwrite running process provenance. Apply afterR1 completes; preserve original qualification rows.",
+  "baseline_claim": "No new FPS or external win claimed."
+}

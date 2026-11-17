@@ -32,14 +32,21 @@ def digest_cache(cache):
 class Probe(base.ShortChunk):
     def rollout(self, trial, kind, text, conditioning, image):
         if trial == 0:
+            if REFERENCE is not None:
+                record = json.loads(REFERENCE.read_text())
+                assert record['scene'] == base.ARGS.scene and record['blocks'] == base.ARGS.blocks
+                row = next(r for r in record['runs'] if r['arm'] == 'native')
+                assert row['status'] == 'completed' and len(row['chunks']) == base.ARGS.blocks
+                row = dict(row, reused_from=str(REFERENCE), source_record_sha256=base.file_sha(REFERENCE))
+                base.state['runs'].append(row)
+                base.save()
+                return row
             return self.run_one('native', text, conditioning, image)
         if trial == 1:
             row = self.run_one('all_active', text, conditioning, image)
-            native = base.state['runs'][0]
-            proof = dict(output_equal=[x['sha256'] for x in native['chunks']] ==
-                         [x['sha256'] for x in row['chunks']],
-                         cache_equal=native['cache_sha256'] == row['cache_sha256'],
-                         rng_equal=native['rng_after'] == row['rng_after'])
+            proof = dict(same_parent_output_equal=all(x['policy']['same_parent_native_output_equal'] for x in row['chunks']),
+                         same_parent_cache_equal=all(x['policy']['same_parent_native_kv_equal'] for x in row['chunks']),
+                         same_parent_rng_equal=all(x['policy']['same_parent_native_rng_equal'] for x in row['chunks']))
             base.state['all_active_proof'] = proof
             base.save()
             assert all(proof.values()), proof
@@ -129,7 +136,9 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--blocks', type=int, default=24)
     parser.add_argument('--scene', default='00', choices=['00', '01'])
+    parser.add_argument('--reference', type=Path)
     args = parser.parse_args()
+    REFERENCE = args.reference
     base.ARGS = argparse.Namespace(length=1, decoder='compiled', scene=args.scene,
         blocks=args.blocks, warmup=18, compare_native=False)
     original_config = base.config
