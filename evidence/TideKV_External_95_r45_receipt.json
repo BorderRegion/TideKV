@@ -1,0 +1,76 @@
+{
+  "schema": "external95_deadline_live_receipt/v1",
+  "status": "completed_deadline_live",
+  "pid": 2025444,
+  "process_exited": true,
+  "raw_status_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r45_deadline_live/status.json",
+  "raw_status_bytes": 5540000,
+  "raw_status_sha256": "33c89c3b45289c89c821bdcbbb78f085c29084304d20e07fc20423f8da9280b8",
+  "protocol_sha256": "e8e63fcff3708bf8708d5a9fea1b1bf8b507dac9773228be6bb74a4e53517812",
+  "source_sha256": {
+    "probe_deadline_live_95.py": "d98b14c2cb8545cbf58b74be20a491afeca30c74652abe153bcc1d5e719c290d",
+    "lingbot_deadline_policy_95.py": "b33d67e3c732bc9debe9b023a87ee3d4bf4892647110d67f95426c5dcc391cb9",
+    "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
+    "lingbot_fresh_row_control_95.py": "58cb41665779f06399f251b5d67787c7368c98de2b79bca6f7861bad6d064ef7",
+    "lingbot_retry_position_95.py": "f20160b85948ff5a87ee2ae1ae28e3705d35e601853f09f40f170f12d6a5d365",
+    "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb"
+  },
+  "completed_arm_runs": 24,
+  "protected_warmup_qualification_passed": true,
+  "warmup": [
+    {
+      "arm": "external_tf",
+      "exact_to_TF": null,
+      "forced_rejections": 0,
+      "total_new_torch_graphs": 15,
+      "total_new_triton_kernels": 93
+    },
+    {
+      "arm": "native_four",
+      "exact_to_TF": null,
+      "forced_rejections": 0,
+      "total_new_torch_graphs": 0,
+      "total_new_triton_kernels": 0
+    },
+    {
+      "arm": "row_greedy",
+      "exact_to_TF": true,
+      "forced_rejections": 6,
+      "total_new_torch_graphs": 1,
+      "total_new_triton_kernels": 7
+    },
+    {
+      "arm": "tide_greedy",
+      "exact_to_TF": true,
+      "forced_rejections": 6,
+      "total_new_torch_graphs": 0,
+      "total_new_triton_kernels": 0
+    },
+    {
+      "arm": "row_deadline",
+      "exact_to_TF": true,
+      "forced_rejections": 6,
+      "total_new_torch_graphs": 0,
+      "total_new_triton_kernels": 0
+    },
+    {
+      "arm": "tide_deadline",
+      "exact_to_TF": true,
+      "forced_rejections": 6,
+      "total_new_torch_graphs": 0,
+      "total_new_triton_kernels": 0
+    }
+  ],
+  "valid_measured_windows": 18,
+  "final_updated_utc": "2026-11-17T22:10:43.202293+00:00",
+  "original_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "quality_accepted": false,
+  "external_author_implementation": false,
+  "models_or_media_transfer_bytes": 0
+}

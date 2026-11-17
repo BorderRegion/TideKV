@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T21:41:08.324382+00:00",
+  "updated_utc": "2026-11-17T22:15:23.520357+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -555,6 +555,10 @@
     "quality_accepted": false,
     "author_implementation": false,
     "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
-    "current_followup": "R42实际在线前缀审计：三轮相同记录匹配至69块，首次取消68块完整耗时约402.9→371.2ms（−7.868%，三轮均正）。私有保护−81.081%、恢复16.273→0.200ms及整批盲取消−1.971%同时保留。R43回放在重试前已不符；R44原始未保护Live路径也未跨进程复现源前缀，均无有效回放成本结论。按停止条件关闭跨进程精确回放支线，保留R42同进程及在线匹配证据。"
+    "current_followup": "R45六组18个正式窗口全部有效。相同期限取消：优化普通22.396→Tide22.970FPS，配对中位+2.562%（三轮全正）；响应P95−18.634%、200ms迟到5/45→0/45，私有保护−81.081%/整路径allocated少274.016MiB。对外部TF24.010FPS，Tide吞吐−4.269%，但迟到16/45→0/45、响应P95−28.036%；输出间隔P95代价+48.478%。新绝对Q未评，旧接受结果不变。",
+    "latest_evidence": "evidence/TideKV_External_95_r45_live.json",
+    "latest_reflection": "evidence/TideKV_External_95_r45_reflection.json",
+    "quality_status": "not_assessed_at_new_TF_workpoint",
+    "GPU_active": false
   }
 }

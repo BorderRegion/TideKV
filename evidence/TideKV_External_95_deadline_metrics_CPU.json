@@ -1,0 +1,17 @@
+{
+  "schema": "external95_deadline_metrics_CPU/v1",
+  "passed": true,
+  "checks": [
+    "8 fixed-windowFPS and10 complete-cycleFPS",
+    "Rejected draft costs count; rejected frames do not",
+    "200ms equality is on time; manual rescue estimates196ms and171ms",
+    "Stored FPS, publication order, prediction and fence corruption rejected",
+    "Triton-contaminated window excluded from paired estimate"
+  ],
+  "CUDA_used": false,
+  "source_sha256": {
+    "check_deadline_metrics_95.py": "43f7cab371e30cd364df2abc0570d8efd781090b09ba7c95a39fcf0c97352c50",
+    "analyze_deadline_live_95.py": "d78e6da7cc6a59e1b76ae9964e482c9ca5c5508c0cb416a800e287f1bee35559",
+    "lingbot_deadline_policy_95.py": "b33d67e3c732bc9debe9b023a87ee3d4bf4892647110d67f95426c5dcc391cb9"
+  }
+}

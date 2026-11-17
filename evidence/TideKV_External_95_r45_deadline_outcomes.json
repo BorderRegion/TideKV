@@ -1,0 +1,1597 @@
+{
+  "schema": "external95_deadline_outcomes/v1",
+  "arms": {
+    "row_deadline": {
+      "events": 45,
+      "misses": 5,
+      "missed_input_decision_reasons": {
+        "neither_path_predicted_on_time": 4,
+        "normal_completion_predicted_on_time": 1
+      },
+      "rescue_prediction_errors_ms": [
+        0.05950317427573282,
+        -0.5321478257242802,
+        -0.25111082572428245,
+        -0.4461228257243022,
+        -1.1516718257242928,
+        -3.989668825724266,
+        0.012303174275729134,
+        -0.3158638257242785,
+        -0.2139498257242849,
+        -0.38009782572430595,
+        -0.27716082572425194,
+        -3.0337608257243005,
+        -1.8314228257242746,
+        -1.5888688257242904,
+        -1.3243238257242922,
+        -4.052408825724285,
+        -4.697011825724303,
+        -3.9342938257242963,
+        -1.4296848257243084
+      ],
+      "rescue_prediction_error_median_ms": -1.1516718257242928,
+      "rescue_prediction_error_min_ms": -4.697011825724303,
+      "rescue_prediction_error_max_ms": 0.05950317427573282
+    },
+    "tide_deadline": {
+      "events": 45,
+      "misses": 0,
+      "missed_input_decision_reasons": {},
+      "rescue_prediction_errors_ms": [
+        -2.2911826540603784,
+        -1.677058654060346,
+        -1.51199265406035,
+        -1.812607654060372,
+        -1.952035654060353,
+        -1.7500776540603624,
+        -1.0649676540603537,
+        -0.7390446540603648,
+        -0.8599756540603778,
+        -2.4179346540603603,
+        -1.6134876540603784,
+        -1.5138666540603651,
+        -1.65553665406037,
+        -1.0990936540603684,
+        -0.7198876540603578,
+        -0.640145654060376,
+        -0.6661866540603683,
+        -0.7117836540603832
+      ],
+      "rescue_prediction_error_median_ms": -1.5129296540603576,
+      "rescue_prediction_error_min_ms": -2.4179346540603603,
+      "rescue_prediction_error_max_ms": -0.640145654060376
+    }
+  },
+  "rows": [
+    {
+      "round": 1,
+      "arm": "tide_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 143.925142,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 59.551487,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 223.100839,
+                "predicted_retry_response_ms": 146.21632465406037,
+                "current_attempt_ms": 100.775644,
+                "clean_estimate_ms": 62.773708,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 181.097573,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 71,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 2,
+                "input_age_ms": 96.229272,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 259.873606,
+                "predicted_retry_response_ms": 182.77463165406036,
+                "current_attempt_ms": 100.656166,
+                "clean_estimate_ms": 62.988168,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 3,
+          "response_ms": 120.745435,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 4,
+          "response_ms": 153.339411,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 5,
+          "response_ms": 169.446848,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 79,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 5,
+                "input_age_ms": 6.377774,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 169.988002,
+                "predicted_retry_response_ms": 93.10551165406036,
+                "current_attempt_ms": 100.838544,
+                "clean_estimate_ms": 62.771684,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 6,
+          "response_ms": 183.723163,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 83,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 6,
+                "input_age_ms": 98.819514,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 261.821846,
+                "predicted_retry_response_ms": 185.23515565406035,
+                "current_attempt_ms": 100.526448,
+                "clean_estimate_ms": 62.475884,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 7,
+          "response_ms": 176.484654,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 86,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 7,
+                "input_age_ms": 13.20147,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 176.4800395,
+                "predicted_retry_response_ms": 99.90686565406037,
+                "current_attempt_ms": 100.816202,
+                "clean_estimate_ms": 62.4623675,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 8,
+          "response_ms": 156.312305,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 9,
+          "response_ms": 112.891769,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 10,
+          "response_ms": 170.748427,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 96,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 10,
+                "input_age_ms": 85.877771,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 249.096948,
+                "predicted_retry_response_ms": 172.56103465406036,
+                "current_attempt_ms": 100.79407,
+                "clean_estimate_ms": 62.425107,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 11,
+          "response_ms": 185.793381,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 99,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 100.834047,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 264.301913,
+                "predicted_retry_response_ms": 187.74541665406036,
+                "current_attempt_ms": 101.022176,
+                "clean_estimate_ms": 62.44569,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 162.171538,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 13,
+          "response_ms": 177.344407,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 104,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 13,
+                "input_age_ms": 92.571388,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 255.681816,
+                "predicted_retry_response_ms": 179.09448465406035,
+                "current_attempt_ms": 100.633903,
+                "clean_estimate_ms": 62.476525,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 14,
+          "response_ms": 116.926503,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 15,
+          "response_ms": 136.389725,
+          "on_time": true,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "arm": "row_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 171.79113,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 55.826756,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 217.7311885,
+                "predicted_retry_response_ms": 171.73162682572428,
+                "current_attempt_ms": 99.632188,
+                "clean_estimate_ms": 62.2722445,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 120.487862,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 3,
+          "response_ms": 175.405631,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 74,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 3,
+                "input_age_ms": 59.711243,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 221.8670055,
+                "predicted_retry_response_ms": 175.93777882572428,
+                "current_attempt_ms": 99.953853,
+                "clean_estimate_ms": 62.2019095,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 4,
+          "response_ms": 159.570034,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 77,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 4,
+                "input_age_ms": 43.939548,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 205.7503715,
+                "predicted_retry_response_ms": 159.82114482572428,
+                "current_attempt_ms": 99.608914,
+                "clean_estimate_ms": 62.2019095,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 5,
+          "response_ms": 176.540871,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 78,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 5,
+                "input_age_ms": 11.473136,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 173.58932249999998,
+                "predicted_retry_response_ms": 127.66009582572428,
+                "current_attempt_ms": 99.914277,
+                "clean_estimate_ms": 62.2019095,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 6,
+          "response_ms": 105.832692,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 7,
+          "response_ms": 259.359152,
+          "on_time": false,
+          "decisions": [
+            {
+              "index": 86,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "neither_path_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 7,
+                "input_age_ms": 97.179829,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 259.2175865,
+                "predicted_retry_response_ms": 213.24721082572427,
+                "current_attempt_ms": 99.794699,
+                "clean_estimate_ms": 62.243058500000004,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 8,
+          "response_ms": 191.884647,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 89,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 8,
+                "input_age_ms": 76.124814,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 238.30114550000002,
+                "predicted_retry_response_ms": 192.3307698257243,
+                "current_attempt_ms": 99.933273,
+                "clean_estimate_ms": 62.243058500000004,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 9,
+          "response_ms": 149.131216,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 10,
+          "response_ms": 122.231135,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 11,
+          "response_ms": 170.458622,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 98,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 54.398264,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 217.5807495,
+                "predicted_retry_response_ms": 171.61029382572428,
+                "current_attempt_ms": 100.939347,
+                "clean_estimate_ms": 62.2431385,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 150.157228,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 13,
+          "response_ms": 246.442146,
+          "on_time": false,
+          "decisions": [
+            {
+              "index": 103,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "neither_path_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 13,
+                "input_age_ms": 82.982496,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 249.0839725,
+                "predicted_retry_response_ms": 203.0936488257243,
+                "current_attempt_ms": 103.83847,
+                "clean_estimate_ms": 62.2630065,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 14,
+          "response_ms": 189.267634,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 106,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 14,
+                "input_age_ms": 25.873328,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 191.7257285,
+                "predicted_retry_response_ms": 145.65845782572427,
+                "current_attempt_ms": 103.512447,
+                "clean_estimate_ms": 62.3399535,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 15,
+          "response_ms": 165.270082,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 109,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 15,
+                "input_age_ms": 49.408815,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 215.3692175,
+                "predicted_retry_response_ms": 169.25975082572427,
+                "current_attempt_ms": 103.578253,
+                "clean_estimate_ms": 62.3821495,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "arm": "row_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 173.119429,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 57.170344,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 219.107529,
+                "predicted_retry_response_ms": 173.10712582572427,
+                "current_attempt_ms": 99.664099,
+                "clean_estimate_ms": 62.273086,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 121.934017,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 3,
+          "response_ms": 175.728347,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 74,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 3,
+                "input_age_ms": 60.067834,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 222.04521999999997,
+                "predicted_retry_response_ms": 176.0442108257243,
+                "current_attempt_ms": 99.703694,
+                "clean_estimate_ms": 62.273692,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 4,
+          "response_ms": 160.170953,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 77,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 4,
+                "input_age_ms": 44.434314,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 206.347168,
+                "predicted_retry_response_ms": 160.38490282572428,
+                "current_attempt_ms": 99.677906,
+                "clean_estimate_ms": 62.234948,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 5,
+          "response_ms": 176.564936,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 78,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 5,
+                "input_age_ms": 11.941821,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 173.83168,
+                "predicted_retry_response_ms": 127.87565682572429,
+                "current_attempt_ms": 99.661153,
+                "clean_estimate_ms": 62.228706,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 6,
+          "response_ms": 107.126056,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 7,
+          "response_ms": 261.279264,
+          "on_time": false,
+          "decisions": [
+            {
+              "index": 86,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "neither_path_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 7,
+                "input_age_ms": 98.800218,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 261.0314055,
+                "predicted_retry_response_ms": 215.07571782572427,
+                "current_attempt_ms": 100.002817,
+                "clean_estimate_ms": 62.2283705,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 8,
+          "response_ms": 193.871285,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 89,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 8,
+                "input_age_ms": 78.22528,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 240.2193895,
+                "predicted_retry_response_ms": 194.2513828257243,
+                "current_attempt_ms": 99.75342,
+                "clean_estimate_ms": 62.2406895,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 9,
+          "response_ms": 150.883206,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 10,
+          "response_ms": 121.72633,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 11,
+          "response_ms": 165.897802,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 98,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 49.996349,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 212.155789,
+                "predicted_retry_response_ms": 166.17496282572426,
+                "current_attempt_ms": 99.905931,
+                "clean_estimate_ms": 62.253509,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 142.549142,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 13,
+          "response_ms": 186.322362,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 103,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 13,
+                "input_age_ms": 70.716814,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 235.292528,
+                "predicted_retry_response_ms": 189.3561228257243,
+                "current_attempt_ms": 102.366626,
+                "clean_estimate_ms": 62.209087999999994,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 14,
+          "response_ms": 125.391467,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 15,
+          "response_ms": 146.280255,
+          "on_time": true,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "arm": "tide_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 137.070376,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 52.685199,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 214.500765,
+                "predicted_retry_response_ms": 138.13534365406036,
+                "current_attempt_ms": 99.560951,
+                "clean_estimate_ms": 62.254615,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 168.358455,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 71,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 2,
+                "input_age_ms": 83.534359,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 245.498474,
+                "predicted_retry_response_ms": 169.09749965406036,
+                "current_attempt_ms": 99.673947,
+                "clean_estimate_ms": 62.290167999999994,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 3,
+          "response_ms": 104.768488,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 4,
+          "response_ms": 133.121937,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 5,
+          "response_ms": 146.544719,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 6,
+          "response_ms": 156.476729,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 83,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 6,
+                "input_age_ms": 71.872814,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 233.7683525,
+                "predicted_retry_response_ms": 157.33670465406038,
+                "current_attempt_ms": 99.574697,
+                "clean_estimate_ms": 62.3208415,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 7,
+          "response_ms": 143.620529,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 8,
+          "response_ms": 123.701425,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 9,
+          "response_ms": 165.038228,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 92,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 9,
+                "input_age_ms": 80.493506,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 243.8563855,
+                "predicted_retry_response_ms": 167.45616265406036,
+                "current_attempt_ms": 101.073463,
+                "clean_estimate_ms": 62.2894165,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 10,
+          "response_ms": 139.323925,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 11,
+          "response_ms": 154.396602,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 99,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 69.378656,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 232.57160599999997,
+                "predicted_retry_response_ms": 156.01008965406038,
+                "current_attempt_ms": 100.74224,
+                "clean_estimate_ms": 62.45071,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 131.257913,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 13,
+          "response_ms": 145.873887,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 104,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 13,
+                "input_age_ms": 60.941364,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 224.0228855,
+                "predicted_retry_response_ms": 147.38775365406036,
+                "current_attempt_ms": 100.557196,
+                "clean_estimate_ms": 62.5243255,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 14,
+          "response_ms": 170.71398,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 107,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 14,
+                "input_age_ms": 85.687156,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 249.0303675,
+                "predicted_retry_response_ms": 172.36951665406036,
+                "current_attempt_ms": 100.793167,
+                "clean_estimate_ms": 62.5500445,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 15,
+          "response_ms": 190.646979,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 109,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 15,
+                "input_age_ms": 27.458708,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 190.778605,
+                "predicted_retry_response_ms": 114.12897565406037,
+                "current_attempt_ms": 100.781074,
+                "clean_estimate_ms": 62.538822999999994,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "arm": "tide_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 138.371693,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 53.937613,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 215.824721,
+                "predicted_retry_response_ms": 139.47078665406036,
+                "current_attempt_ms": 99.64398,
+                "clean_estimate_ms": 62.243128,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 169.981709,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 71,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 2,
+                "input_age_ms": 85.183883,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 247.19415649999996,
+                "predicted_retry_response_ms": 170.70159665406035,
+                "current_attempt_ms": 99.62852,
+                "clean_estimate_ms": 62.3817535,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 3,
+          "response_ms": 106.446607,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 4,
+          "response_ms": 133.989615,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 5,
+          "response_ms": 148.155068,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 6,
+          "response_ms": 159.404216,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 83,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 6,
+                "input_age_ms": 74.473336,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 236.54643950000002,
+                "predicted_retry_response_ms": 160.04436165406037,
+                "current_attempt_ms": 99.681832,
+                "clean_estimate_ms": 62.3912715,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 7,
+          "response_ms": 147.526526,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 8,
+          "response_ms": 122.779263,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 9,
+          "response_ms": 160.835312,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 92,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 9,
+                "input_age_ms": 76.260574,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 237.961837,
+                "predicted_retry_response_ms": 161.50149865406036,
+                "current_attempt_ms": 99.351731,
+                "clean_estimate_ms": 62.349531999999996,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 10,
+          "response_ms": 127.231505,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 11,
+          "response_ms": 137.428521,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 99,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 52.33473,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 214.517328,
+                "predicted_retry_response_ms": 138.14030465406037,
+                "current_attempt_ms": 99.916381,
+                "clean_estimate_ms": 62.266217,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 112.581195,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 13,
+          "response_ms": 199.285184,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 104,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 13,
+                "input_age_ms": 37.968051,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 199.89655850000003,
+                "predicted_retry_response_ms": 123.52465965406037,
+                "current_attempt_ms": 99.667415,
+                "clean_estimate_ms": 62.261092500000004,
+                "recovery_estimate_ms": 0.19960319995880127,
+                "retained_roll_saving_estimate_ms": 14.310409545898438
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 14,
+          "response_ms": 138.930953,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 15,
+          "response_ms": 158.46988,
+          "on_time": true,
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "arm": "row_deadline",
+      "outcomes": [
+        {
+          "input_id": 1,
+          "response_ms": 178.30911,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 68,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 1,
+                "input_age_ms": 62.490817,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 226.3596935,
+                "predicted_retry_response_ms": 180.14053282572428,
+                "current_attempt_ms": 101.377033,
+                "clean_estimate_ms": 62.4918435,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 2,
+          "response_ms": 132.831592,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 3,
+          "response_ms": 192.623708,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 74,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 3,
+                "input_age_ms": 76.765418,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 240.5912825,
+                "predicted_retry_response_ms": 194.21257682572428,
+                "current_attempt_ms": 101.174476,
+                "clean_estimate_ms": 62.651388499999996,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 4,
+          "response_ms": 182.078126,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 77,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 4,
+                "input_age_ms": 66.12754,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 229.7811555,
+                "predicted_retry_response_ms": 183.4024498257243,
+                "current_attempt_ms": 101.002227,
+                "clean_estimate_ms": 62.651388499999996,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 5,
+          "response_ms": 201.582597,
+          "on_time": false,
+          "decisions": [
+            {
+              "index": 78,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 5,
+                "input_age_ms": 35.682983,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 199.3906825,
+                "predicted_retry_response_ms": 153.01197682572428,
+                "current_attempt_ms": 101.056311,
+                "clean_estimate_ms": 62.651388499999996,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 6,
+          "response_ms": 133.996209,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 7,
+          "response_ms": 129.96466,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 8,
+          "response_ms": 112.646299,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 9,
+          "response_ms": 187.840734,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 91,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 9,
+                "input_age_ms": 72.147399,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 238.046643,
+                "predicted_retry_response_ms": 191.89314282572428,
+                "current_attempt_ms": 103.473061,
+                "clean_estimate_ms": 62.426182999999995,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 10,
+          "response_ms": 164.744376,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 94,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "normal_completion_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 10,
+                "input_age_ms": 1.109471,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 167.2964695,
+                "predicted_retry_response_ms": 121.11007182572429,
+                "current_attempt_ms": 103.727918,
+                "clean_estimate_ms": 62.4590805,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 11,
+          "response_ms": 262.024095,
+          "on_time": false,
+          "decisions": [
+            {
+              "index": 98,
+              "attempt": 0,
+              "decision": {
+                "reject": false,
+                "reason": "neither_path_predicted_on_time",
+                "mode": "deadline",
+                "latest_input_id": 11,
+                "input_age_ms": 98.138311,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 261.7445715,
+                "predicted_retry_response_ms": 215.5408448257243,
+                "current_attempt_ms": 101.129851,
+                "clean_estimate_ms": 62.4764095,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 12,
+          "response_ms": 195.295146,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 100,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 12,
+                "input_age_ms": 79.282962,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 246.21342750000002,
+                "predicted_retry_response_ms": 199.9921578257243,
+                "current_attempt_ms": 104.436513,
+                "clean_estimate_ms": 62.4939525,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 13,
+          "response_ms": 129.803913,
+          "on_time": true,
+          "decisions": []
+        },
+        {
+          "input_id": 14,
+          "response_ms": 188.914076,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 106,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 14,
+                "input_age_ms": 73.053532,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 239.09468700000002,
+                "predicted_retry_response_ms": 192.8483698257243,
+                "current_attempt_ms": 103.522155,
+                "clean_estimate_ms": 62.519000000000005,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "input_id": 15,
+          "response_ms": 162.332234,
+          "on_time": true,
+          "decisions": [
+            {
+              "index": 108,
+              "attempt": 0,
+              "decision": {
+                "reject": true,
+                "reason": "retry_predicted_to_rescue_deadline",
+                "mode": "deadline",
+                "latest_input_id": 15,
+                "input_age_ms": 46.380014,
+                "deadline_ms": 200,
+                "predicted_normal_response_ms": 210.046519,
+                "predicted_retry_response_ms": 163.7619188257243,
+                "current_attempt_ms": 101.109222,
+                "clean_estimate_ms": 62.557283,
+                "recovery_estimate_ms": 16.272682825724285,
+                "retained_roll_saving_estimate_ms": 0.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Observed controller choices and outcomes only. A predicted infeasible retry is not an executed counterfactual. One fixed schedule, three technical repetitions; no guarantee of zero future misses.",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r45_deadline_live/status.json",
+  "source_sha256": "33c89c3b45289c89c821bdcbbb78f085c29084304d20e07fc20423f8da9280b8",
+  "analyzer_sha256": "67ea542b7de29ed75b6b74076586a8d6f21a91ea949af3794cd2d57d75a4d196"
+}

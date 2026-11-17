@@ -1,0 +1,535 @@
+{
+  "schema": "external95_deadline_live_reflection/v1",
+  "updated_utc": "2026-11-17T22:15:23.520357+00:00",
+  "result": "six_arms_18_valid_windows_complete",
+  "sources": {
+    "TideKV_External_95_r45_live.json": "91c1d046424da6c0da5fe657d77b3af451c8f884100fbdadce96a9bff240e924",
+    "TideKV_External_95_r45_components.json": "8d70886120cbd2aa2b1f53d39d1f9cf8629ee60f9425acfda4d01ace9fbb7024",
+    "TideKV_External_95_r45_receipt.json": "6629e3e57de47783b17a53e9a9e2f38346b91c147e183b6b48f64a24fabc5b60",
+    "TideKV_External_95_r45_deadline_outcomes.json": "be9328e2fb34b97bfeba307fcc1bd6bf39b1d0de415401dc74794726175e98a6",
+    "TideKV_External_95_deadline_metrics_CPU.json": "577f2b18258870df1b96b10d43e40459290a1400fac4809059c188991f1cc833"
+  },
+  "positive": {
+    "same_deadline_rule": {
+      "baseline": "row_deadline",
+      "method": "tide_deadline",
+      "meaning": "Same deadline rule with each implementation measured cost",
+      "matched_rounds": 3,
+      "pairs": [
+        {
+          "round": 1,
+          "complete_cycle_FPS_change_pct": 2.561522439163677,
+          "gap_P95_change_pct": -10.688830764603786,
+          "response_P95_change_pct": -26.35576252928106,
+          "response_misses_change": -2,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        },
+        {
+          "round": 2,
+          "complete_cycle_FPS_change_pct": 1.4908703185805727,
+          "gap_P95_change_pct": -10.64089177323222,
+          "response_P95_change_pct": -17.468894563863667,
+          "response_misses_change": -1,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        },
+        {
+          "round": 3,
+          "complete_cycle_FPS_change_pct": 6.767709375957831,
+          "gap_P95_change_pct": -12.298140755888165,
+          "response_P95_change_pct": -18.634269965045046,
+          "response_misses_change": -2,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        }
+      ],
+      "median": {
+        "complete_cycle_FPS_change_pct": 2.561522439163677,
+        "gap_P95_change_pct": -10.688830764603786,
+        "response_P95_change_pct": -18.634269965045046,
+        "response_misses_change": -2,
+        "GPU_peak_change_MiB": -274.015625,
+        "private_snapshot_change_MiB": -274.21875
+      }
+    },
+    "same_blind_rule": {
+      "baseline": "row_greedy",
+      "method": "tide_greedy",
+      "meaning": "Same blind cancellation rule",
+      "matched_rounds": 3,
+      "pairs": [
+        {
+          "round": 1,
+          "complete_cycle_FPS_change_pct": 7.610080194118818,
+          "gap_P95_change_pct": -11.167287108273927,
+          "response_P95_change_pct": -15.387107653276978,
+          "response_misses_change": -1,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        },
+        {
+          "round": 2,
+          "complete_cycle_FPS_change_pct": 7.784278591413907,
+          "gap_P95_change_pct": -11.064328386644684,
+          "response_P95_change_pct": -25.060351294805137,
+          "response_misses_change": -2,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        },
+        {
+          "round": 3,
+          "complete_cycle_FPS_change_pct": 7.647118779817141,
+          "gap_P95_change_pct": -11.211754486818926,
+          "response_P95_change_pct": -14.645869424575775,
+          "response_misses_change": -1,
+          "GPU_peak_change_MiB": -274.015625,
+          "private_snapshot_change_MiB": -274.21875
+        }
+      ],
+      "median": {
+        "complete_cycle_FPS_change_pct": 7.647118779817141,
+        "gap_P95_change_pct": -11.167287108273927,
+        "response_P95_change_pct": -15.387107653276978,
+        "response_misses_change": -1,
+        "GPU_peak_change_MiB": -274.015625,
+        "private_snapshot_change_MiB": -274.21875
+      }
+    },
+    "private_protection_MiB": [
+      338.20318603515625,
+      63.98443603515625
+    ],
+    "private_protection_reduction_pct": 81.08106644846774,
+    "whole_GPU_allocated_reduction_MiB": 274.015625,
+    "deadline_misses_row_vs_Tide": [
+      5,
+      0
+    ],
+    "events_each": 45
+  },
+  "external_tradeoff": {
+    "comparison": {
+      "baseline": "external_tf",
+      "method": "tide_deadline",
+      "meaning": "Whole-system real-time tradeoff including added bounded recovery",
+      "matched_rounds": 3,
+      "pairs": [
+        {
+          "round": 1,
+          "complete_cycle_FPS_change_pct": -4.269234655936094,
+          "gap_P95_change_pct": 48.549759165018756,
+          "response_P95_change_pct": -27.64830761296666,
+          "response_misses_change": -5,
+          "GPU_peak_change_MiB": 71.04296875,
+          "private_snapshot_change_MiB": 63.98443603515625
+        },
+        {
+          "round": 2,
+          "complete_cycle_FPS_change_pct": -5.541005201319216,
+          "gap_P95_change_pct": 48.47805867340709,
+          "response_P95_change_pct": -28.80490330998472,
+          "response_misses_change": -6,
+          "GPU_peak_change_MiB": 71.04296875,
+          "private_snapshot_change_MiB": 63.98443603515625
+        },
+        {
+          "round": 3,
+          "complete_cycle_FPS_change_pct": -2.5595677660037564,
+          "gap_P95_change_pct": 47.606730733057475,
+          "response_P95_change_pct": -28.03554355340381,
+          "response_misses_change": -5,
+          "GPU_peak_change_MiB": 71.04296875,
+          "private_snapshot_change_MiB": 63.98443603515625
+        }
+      ],
+      "median": {
+        "complete_cycle_FPS_change_pct": -4.269234655936094,
+        "gap_P95_change_pct": 48.47805867340709,
+        "response_P95_change_pct": -28.03554355340381,
+        "response_misses_change": -5,
+        "GPU_peak_change_MiB": 71.04296875,
+        "private_snapshot_change_MiB": 63.98443603515625
+      }
+    },
+    "misses_TF_vs_Tide": [
+      16,
+      0
+    ],
+    "events_each": 45,
+    "description": "Tide improves input response at a throughput and output-gap cost relative to unprotected TF. Shared early CPU-RGB publication belongs to all arms."
+  },
+  "external_algorithm_credit": {
+    "baseline": "native_four",
+    "method": "external_tf",
+    "meaning": "External adaptive generation, not Tide credit",
+    "matched_rounds": 3,
+    "pairs": [
+      {
+        "round": 1,
+        "complete_cycle_FPS_change_pct": 111.19602620908667,
+        "gap_P95_change_pct": -52.61861507609091,
+        "response_P95_change_pct": -57.33631409258009,
+        "response_misses_change": -10,
+        "GPU_peak_change_MiB": 3.80859375,
+        "private_snapshot_change_MiB": 0.0
+      },
+      {
+        "round": 2,
+        "complete_cycle_FPS_change_pct": 112.76690591227671,
+        "gap_P95_change_pct": -52.83991317382952,
+        "response_P95_change_pct": -58.58882512716438,
+        "response_misses_change": -9,
+        "GPU_peak_change_MiB": 3.80859375,
+        "private_snapshot_change_MiB": 0.0
+      },
+      {
+        "round": 3,
+        "complete_cycle_FPS_change_pct": 111.4938674233076,
+        "gap_P95_change_pct": -52.609092977450786,
+        "response_P95_change_pct": -58.51897468399034,
+        "response_misses_change": -10,
+        "GPU_peak_change_MiB": 3.80859375,
+        "private_snapshot_change_MiB": 0.0
+      }
+    ],
+    "median": {
+      "complete_cycle_FPS_change_pct": 111.4938674233076,
+      "gap_P95_change_pct": -52.61861507609091,
+      "response_P95_change_pct": -58.51897468399034,
+      "response_misses_change": -10,
+      "GPU_peak_change_MiB": 3.80859375,
+      "private_snapshot_change_MiB": 0.0
+    }
+  },
+  "common_deadline_policy": {
+    "row": {
+      "baseline": "row_greedy",
+      "method": "row_deadline",
+      "meaning": "Common deadline policy under row undo",
+      "matched_rounds": 3,
+      "pairs": [
+        {
+          "round": 1,
+          "complete_cycle_FPS_change_pct": 6.741113626911477,
+          "gap_P95_change_pct": -0.5089212981142732,
+          "response_P95_change_pct": 31.45706844798093,
+          "response_misses_change": 1,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        },
+        {
+          "round": 2,
+          "complete_cycle_FPS_change_pct": 6.981668219939019,
+          "gap_P95_change_pct": -0.23171336909594276,
+          "response_P95_change_pct": -0.10485054370228397,
+          "response_misses_change": -1,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        },
+        {
+          "round": 3,
+          "complete_cycle_FPS_change_pct": 4.517932228175048,
+          "gap_P95_change_pct": 0.7096284553038235,
+          "response_P95_change_pct": 13.739180101083726,
+          "response_misses_change": 1,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        }
+      ],
+      "median": {
+        "complete_cycle_FPS_change_pct": 6.741113626911477,
+        "gap_P95_change_pct": -0.23171336909594276,
+        "response_P95_change_pct": 13.739180101083726,
+        "response_misses_change": 1,
+        "GPU_peak_change_MiB": 0.0,
+        "private_snapshot_change_MiB": 0.0
+      }
+    },
+    "Tide": {
+      "baseline": "tide_greedy",
+      "method": "tide_deadline",
+      "meaning": "Common deadline policy under read-set protection",
+      "matched_rounds": 3,
+      "pairs": [
+        {
+          "round": 1,
+          "complete_cycle_FPS_change_pct": 1.73332368751562,
+          "gap_P95_change_pct": 0.02694140599477368,
+          "response_P95_change_pct": 14.415844884690298,
+          "response_misses_change": 0,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        },
+        {
+          "round": 2,
+          "complete_cycle_FPS_change_pct": 0.7351235047386995,
+          "gap_P95_change_pct": 0.2432990151430392,
+          "response_P95_change_pct": 10.014621829482806,
+          "response_misses_change": 0,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        },
+        {
+          "round": 3,
+          "complete_cycle_FPS_change_pct": 3.6640863146454095,
+          "gap_P95_change_pct": -0.5226242700939854,
+          "response_P95_change_pct": 8.424412036205675,
+          "response_misses_change": 0,
+          "GPU_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0
+        }
+      ],
+      "median": {
+        "complete_cycle_FPS_change_pct": 1.73332368751562,
+        "gap_P95_change_pct": 0.02694140599477368,
+        "response_P95_change_pct": 10.014621829482806,
+        "response_misses_change": 0,
+        "GPU_peak_change_MiB": 0.0,
+        "private_snapshot_change_MiB": 0.0
+      }
+    },
+    "caveat": "Common cost rule, not exclusive novelty. Tide cancels24→18 with +1.733% pairedFPS and0→0misses, while responseP95 worsens10.015%. Row cancels30→19 and gains6.741%FPS, but misses4→5; preserve tradeoff."
+  },
+  "component_attribution": [
+    {
+      "baseline": "row_deadline",
+      "method": "tide_deadline",
+      "saved_ms_per_accepted_chunk_median": {
+        "mean_cycle_ms_per_accepted_chunk": 4.4606100235892825,
+        "input_stream_total_ms_per_accepted_chunk": 5.7737302520982636e-05,
+        "snapshot_stream_total_ms_per_accepted_chunk": 0.8339901844265283,
+        "generation_stream_total_ms_per_accepted_chunk": 2.433957727169357,
+        "copy_wait_stream_total_ms_per_accepted_chunk": -0.5456904302472653,
+        "recovery_stream_total_ms_per_accepted_chunk": 2.094370483525035,
+        "maintenance_stream_total_ms_per_accepted_chunk": -0.13248078719429657
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "mean_cycle_ms_per_accepted_chunk": 4.4606100235892825,
+          "input_stream_total_ms_per_accepted_chunk": -0.003335296621789108,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.8339901844265283,
+          "generation_stream_total_ms_per_accepted_chunk": 2.433957727169357,
+          "copy_wait_stream_total_ms_per_accepted_chunk": -0.6966820255018404,
+          "recovery_stream_total_ms_per_accepted_chunk": 2.094370483525035,
+          "maintenance_stream_total_ms_per_accepted_chunk": -0.20181288705943956
+        },
+        {
+          "round": 2,
+          "mean_cycle_ms_per_accepted_chunk": 2.6175307391304443,
+          "input_stream_total_ms_per_accepted_chunk": 5.7737302520982636e-05,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.8329746065580326,
+          "generation_stream_total_ms_per_accepted_chunk": 0.3715103812839686,
+          "copy_wait_stream_total_ms_per_accepted_chunk": -0.5456904302472653,
+          "recovery_stream_total_ms_per_accepted_chunk": 2.089844197358774,
+          "maintenance_stream_total_ms_per_accepted_chunk": -0.13248078719429657
+        },
+        {
+          "round": 3,
+          "mean_cycle_ms_per_accepted_chunk": 11.571185248611073,
+          "input_stream_total_ms_per_accepted_chunk": 0.003281866779757864,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.865461868709988,
+          "generation_stream_total_ms_per_accepted_chunk": 6.999751419491233,
+          "copy_wait_stream_total_ms_per_accepted_chunk": 0.9882075176470809,
+          "recovery_stream_total_ms_per_accepted_chunk": 2.506647622999218,
+          "maintenance_stream_total_ms_per_accepted_chunk": 0.2068855868445496
+        }
+      ]
+    },
+    {
+      "baseline": "row_greedy",
+      "method": "tide_greedy",
+      "saved_ms_per_accepted_chunk_median": {
+        "mean_cycle_ms_per_accepted_chunk": 13.553838484327628,
+        "input_stream_total_ms_per_accepted_chunk": 0.006188360362099937,
+        "snapshot_stream_total_ms_per_accepted_chunk": 0.9252333554342254,
+        "generation_stream_total_ms_per_accepted_chunk": 8.673316662424853,
+        "copy_wait_stream_total_ms_per_accepted_chunk": 0.14921187459518515,
+        "recovery_stream_total_ms_per_accepted_chunk": 3.7488074596929843,
+        "maintenance_stream_total_ms_per_accepted_chunk": 0.12462085612020246
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "mean_cycle_ms_per_accepted_chunk": 13.481821041961581,
+          "input_stream_total_ms_per_accepted_chunk": 0.0069574104778325485,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.9252333554342254,
+          "generation_stream_total_ms_per_accepted_chunk": 8.60539596989615,
+          "copy_wait_stream_total_ms_per_accepted_chunk": 0.14921187459518515,
+          "recovery_stream_total_ms_per_accepted_chunk": 3.7487216681483058,
+          "maintenance_stream_total_ms_per_accepted_chunk": 0.043894388798634054
+        },
+        {
+          "round": 2,
+          "mean_cycle_ms_per_accepted_chunk": 13.767377336198223,
+          "input_stream_total_ms_per_accepted_chunk": 0.005565168974493578,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.9242902483538743,
+          "generation_stream_total_ms_per_accepted_chunk": 8.702058867328205,
+          "copy_wait_stream_total_ms_per_accepted_chunk": 0.2286023265551268,
+          "recovery_stream_total_ms_per_accepted_chunk": 3.7488074596929843,
+          "maintenance_stream_total_ms_per_accepted_chunk": 0.1547540813172148
+        },
+        {
+          "round": 3,
+          "mean_cycle_ms_per_accepted_chunk": 13.553838484327628,
+          "input_stream_total_ms_per_accepted_chunk": 0.006188360362099937,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.9257148623963699,
+          "generation_stream_total_ms_per_accepted_chunk": 8.673316662424853,
+          "copy_wait_stream_total_ms_per_accepted_chunk": 0.07171943877174836,
+          "recovery_stream_total_ms_per_accepted_chunk": 3.749290192972481,
+          "maintenance_stream_total_ms_per_accepted_chunk": 0.12462085612020246
+        }
+      ]
+    },
+    {
+      "baseline": "tide_greedy",
+      "method": "tide_deadline",
+      "saved_ms_per_accepted_chunk_median": {
+        "mean_cycle_ms_per_accepted_chunk": 3.018392849676218,
+        "input_stream_total_ms_per_accepted_chunk": 0.0027252251039380504,
+        "snapshot_stream_total_ms_per_accepted_chunk": 0.00727088125655212,
+        "generation_stream_total_ms_per_accepted_chunk": 3.804293845121123,
+        "copy_wait_stream_total_ms_per_accepted_chunk": -0.3710768715195033,
+        "recovery_stream_total_ms_per_accepted_chunk": 0.009153761114377209,
+        "maintenance_stream_total_ms_per_accepted_chunk": -0.06691659015157825
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "mean_cycle_ms_per_accepted_chunk": 3.018392849676218,
+          "input_stream_total_ms_per_accepted_chunk": 0.0027252251039380504,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.00727088125655212,
+          "generation_stream_total_ms_per_accepted_chunk": 3.804293845121123,
+          "copy_wait_stream_total_ms_per_accepted_chunk": -0.6347015020088616,
+          "recovery_stream_total_ms_per_accepted_chunk": 0.009153761114377209,
+          "maintenance_stream_total_ms_per_accepted_chunk": -0.1711004276610879
+        },
+        {
+          "round": 2,
+          "mean_cycle_ms_per_accepted_chunk": 1.2906611304347564,
+          "input_stream_total_ms_per_accepted_chunk": 0.0014914774700351408,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.004572520761386201,
+          "generation_stream_total_ms_per_accepted_chunk": 1.7181517559549064,
+          "copy_wait_stream_total_ms_per_accepted_chunk": -0.3710768715195033,
+          "recovery_stream_total_ms_per_accepted_chunk": 0.004306782522927162,
+          "maintenance_stream_total_ms_per_accepted_chunk": -0.06691659015157825
+        },
+        {
+          "round": 3,
+          "mean_cycle_ms_per_accepted_chunk": 6.264722546195628,
+          "input_stream_total_ms_per_accepted_chunk": 0.0027358261058511857,
+          "snapshot_stream_total_ms_per_accepted_chunk": 0.011910376665384886,
+          "generation_stream_total_ms_per_accepted_chunk": 5.810611814692393,
+          "copy_wait_stream_total_ms_per_accepted_chunk": 0.404130006559949,
+          "recovery_stream_total_ms_per_accepted_chunk": 0.014010086601627041,
+          "maintenance_stream_total_ms_per_accepted_chunk": 0.02160966223564742
+        }
+      ]
+    }
+  ],
+  "first_principles": {
+    "deadline_band": "At an old draft completion, let a be latest delivered input age, G observed generation cost, C fresh maintenance, R recovery, S retained-roll saving. Keep path predicts a+C+G; retry predicts a+R+max(G-S,0). Cancel only when the former exceeds D and latter meets D.",
+    "opportunity": "Reducing R and avoiding duplicate rolling enlarge the input-age interval in which retry can still meet the deadline. TF first lowers generation cost into this feasible region; Tide reduces the added recovery/state cost.",
+    "measured_why": "Native generation~288ms/chunk already exceeds200ms. TF generation~102ms plus~63ms maintenance permits a meaningful deadline choice. Under deadline policies, source-counted snapshots and recovery save~0.834 and2.094ms per accepted chunk; generation saves~2.434ms; paired complete-cycle savings median4.461ms. Individual component medians do not add exactly; intervals include host gaps.",
+    "cap": "Fresh maintenance remains~62–63ms and ordinary generation still dominates. One bounded unpublished candidate, not a wider ROB or GPU-utilization proof. Cancelled generation is paid; elimination of recovery cannot turn this workload into an order-of-magnitude FPS gain.",
+    "readset": "Committed rolled history is reused; dead candidate tail is overwritten by dense retry, avoiding evicted-row backup, inverse rolling, and duplicate forward rolling. Common decoder/encoder/RNG/TF state still requires~64MiB. An information-equivalent minimum-read-set control may match this optimization."
+  },
+  "deadline_audit": {
+    "arms": {
+      "row_deadline": {
+        "events": 45,
+        "misses": 5,
+        "missed_input_decision_reasons": {
+          "neither_path_predicted_on_time": 4,
+          "normal_completion_predicted_on_time": 1
+        },
+        "rescue_prediction_errors_ms": [
+          0.05950317427573282,
+          -0.5321478257242802,
+          -0.25111082572428245,
+          -0.4461228257243022,
+          -1.1516718257242928,
+          -3.989668825724266,
+          0.012303174275729134,
+          -0.3158638257242785,
+          -0.2139498257242849,
+          -0.38009782572430595,
+          -0.27716082572425194,
+          -3.0337608257243005,
+          -1.8314228257242746,
+          -1.5888688257242904,
+          -1.3243238257242922,
+          -4.052408825724285,
+          -4.697011825724303,
+          -3.9342938257242963,
+          -1.4296848257243084
+        ],
+        "rescue_prediction_error_median_ms": -1.1516718257242928,
+        "rescue_prediction_error_min_ms": -4.697011825724303,
+        "rescue_prediction_error_max_ms": 0.05950317427573282
+      },
+      "tide_deadline": {
+        "events": 45,
+        "misses": 0,
+        "missed_input_decision_reasons": {},
+        "rescue_prediction_errors_ms": [
+          -2.2911826540603784,
+          -1.677058654060346,
+          -1.51199265406035,
+          -1.812607654060372,
+          -1.952035654060353,
+          -1.7500776540603624,
+          -1.0649676540603537,
+          -0.7390446540603648,
+          -0.8599756540603778,
+          -2.4179346540603603,
+          -1.6134876540603784,
+          -1.5138666540603651,
+          -1.65553665406037,
+          -1.0990936540603684,
+          -0.7198876540603578,
+          -0.640145654060376,
+          -0.6661866540603683,
+          -0.7117836540603832
+        ],
+        "rescue_prediction_error_median_ms": -1.5129296540603576,
+        "rescue_prediction_error_min_ms": -2.4179346540603603,
+        "rescue_prediction_error_max_ms": -0.640145654060376
+      }
+    },
+    "interpretation": "Four of five ordinary-deadline misses followed a prediction that neither route could meet200ms; one followed199.391ms predicted normal response but201.583ms actual. All19ordinary and18Tide chosen rescue attempts actually met200ms. Infeasible alternate retries were not executed; do not claim a counterfactual guarantee."
+  },
+  "measurement": {
+    "technical_repeats": 3,
+    "window_seconds": 8,
+    "one_fixed_aperiodic_schedule": true,
+    "independently_arriving_current_inputs": true,
+    "same_process_qualification": "Four protected warmups each66accepted chunks and6poisoned rejections: RGB/latent/TFpolicy exact to reference; R41 separately supplies full-state recovery qualification.",
+    "endpoint": "Accepted CPU-RGB callback before clean enqueue, all arms; final clean drained for complete-cycleFPS. No physical display claim.",
+    "publication_lag_mean_ms_range": [
+      0.026809282608695653,
+      0.03239373913043478
+    ],
+    "model_calls": "No in-window Torch compilation, Triton load, or online attention tuning; all rejected work and final clean drain counted.",
+    "scope": "Timing/actual-input trajectories may differ across arms; results are system-level measurements, not bitwise-paired timed video or population-level guarantees."
+  },
+  "historical_context": "R42 periodic blind cancellation had−1.971%FPS; retain it. R42 matched recorded prefix cancels saved7.868% full chunk time. R45 uses a new predeclared nonperiodic schedule and a common earlier publication endpoint; no cross-batch speed ratios or selective deletion.",
+  "baseline_origin": {
+    "native_four": "Pinned official FlashDreams runtime plus shared measurement/input-admission harness",
+    "external_tf": "Independent locally calibrated Speculative Forcing TF paper adaptation",
+    "row_greedy": "Internal optimized evicted-row undo with blind cancel",
+    "tide_greedy": "Read-set protection with same blind rule",
+    "row_deadline": "Same optimized row undo with common deadline gate",
+    "tide_deadline": "Same read-set protection with common deadline gate; information-equivalent minimum backup may match"
+  },
+  "quality": "Absolute quality of this newly adapted TF workpoint remains unassessed. Execution restoration is validated; old accepted video labels keep their original scope. The new data support execution/QoS claims, not a new same-human-quality superiority claim.",
+  "conclusion": "The requested local current-input real-time use now has a positive same-function performance/storage result and a measured tradeoff against the external TF adaptation. The strongest numerical claim is joint deadline responsiveness and low protection cost, not fastest unconstrainedFPS.",
+  "stop": "Finite R45 finished; no deadline/schedule/threshold/backend tuning grid. No active GPUjob. Preserve all runs, negative tradeoffs and source evidence.",
+  "remaining": "Consolidate external-baseline account and targeted quality provenance for any expanded application claim; no new mandatory label quota or automatic GPUexperiment.",
+  "transfer": {
+    "derived_collection_compressed_response_bytes": 20361,
+    "outcome_audit_compressed_response_bytes": 5835,
+    "models_or_media_bytes": 0
+  }
+}
