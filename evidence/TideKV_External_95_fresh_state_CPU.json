@@ -1,0 +1,165 @@
+{
+  "status": "passed_CPU_auxiliary_lifecycle",
+  "rows": [
+    {
+      "index": 18,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 19,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 20,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 21,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 22,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 23,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 24,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 25,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 26,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 27,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 28,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 29,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 30,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 31,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 32,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    },
+    {
+      "index": 33,
+      "rejected_attempts": 3,
+      "RGB_and_latent_exact": true,
+      "final_KV_RNG_TF_encoder_decoder_exact": true,
+      "private_KV_copy_bytes": 0,
+      "auxiliary_bytes": 192
+    }
+  ],
+  "rejected_attempts": 48,
+  "negative_omissions_detected": [
+    "rng",
+    "decoder",
+    "encoder_counter",
+    "camera_modulation",
+    "TF_history"
+  ],
+  "source_sha256": {
+    "check_lingbot_fresh_state_95.py": "b350c792b5d8f48679f295348b7518bfe571b2e5751b2c1f140746a887201a0e",
+    "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54"
+  },
+  "real_components": [
+    "BlockKVCache",
+    "CamCtrlBlockCache history sum",
+    "SpeculativeForcing forced-mask sampler",
+    "PreparedImageEncoder",
+    "I2VCamCtrlEncoder camera anchors",
+    "TAEHV MemBlock"
+  ],
+  "surrogate": "Tiny deterministic flow instead of the trained transformer; CPU tiny shapes. No GPU inference or performance/quality claim.",
+  "contract": "Mature history only; reject after generate and before clean finalize, same-position dense-first retry, newly arrived camera inputs allowed.",
+  "remaining": [
+    "Full trained-model same-parent retry qualification",
+    "GPU costs and same-contract strong controls"
+  ],
+  "recorded_utc": "2026-11-17T20:07:40.673510+00:00",
+  "development_corrections": [
+    "Local AST preflight caught an extra closing parenthesis before transfer.",
+    "Initial CPU harness omitted required MemBlock act_func; fixed to ReLU before successful run."
+  ],
+  "byte_scope": "192-byte auxiliary snapshot refers only to tiny CPU test tensors; no deployment memory estimate."
+}

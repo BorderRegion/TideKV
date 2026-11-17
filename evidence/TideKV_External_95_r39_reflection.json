@@ -1,0 +1,19 @@
+{
+  "schema": "external95_r39_reflection/v1",
+  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
+  "status": "completed_not_exact_no_performance",
+  "evidence": "evidence/TideKV_External_95_r39_shared_reductions.json",
+  "native_controls_exact": true,
+  "shared_reduction_profiles": 15,
+  "ring_reused_kernels": 30,
+  "ring_unmatched_kernels": 2,
+  "first_attention_input_difference_call": 6,
+  "first_attention_output_difference_call": 11,
+  "same_input_native_ring_attention_exact_all30": true,
+  "RGB_relative_RMS": 0.018355857580900192,
+  "latent_relative_RMS": 0.02088356763124466,
+  "decision": "Stop successive compiler-configuration diagnostics here. Common V layout remains operator-only -59.1%; no full-model/FPS/Q claim. Prioritize original version-lifetime mechanism without P4 staleness.",
+  "causal_limit": "Shared reduction configs align the observed first prefix but do not eliminate later upstream arithmetic differences. This does not establish that ring KV reads are wrong, nor that human quality is unacceptable. No global exact-output requirement is added.",
+  "future_ring_entry": "Only a specific remaining cause or an explicitly defined matched quality/performance study; do not restart the same config grid.",
+  "raw_tensors_remote_only": true
+}

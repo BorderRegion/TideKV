@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-16T12:49:02.636472+00:00",
+  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -511,10 +511,11 @@
     "historical_numbers_changed": false
   },
   "external95_diagnostic": {
-    "evidence": "evidence/TideKV_External_95_r13_live.json",
-    "summary": "BF16共同后端四组已完成12个有效计时窗口：原生6.5、外部TF15.5、普通P4+TF14.0、TideKV+TF12.5FPS中位数；各组45/45输入响应超过200ms。当前接法没有ROB收益。实际模型调用约1.03→3.43→3.76次/块，token加权步数掩盖了额外小规模调用。",
+    "evidence": "evidence/TideKV_External_95_r20_live.json",
+    "summary": "原生Sage六组18计时窗口：原生11FPS、外部TF23FPS、普通P4+TF12.5FPS、TideP4+TF12FPS；P4省维护却增加生成，分支关闭。新质量未评。",
     "quality_accepted": false,
     "author_implementation": false,
-    "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json"
+    "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
+    "current_followup": "R39共享原生归约配置仍有约2.09% latent数值差异，停止连续编译诊断；V搬运-59.1%仅算子。鲜维护重试已通过48次CPU辅助状态恢复与5类遗漏反例；R40在原生TF+P1上验证32块、6次带NaN死槽的真实模型重试，不做FPS或新Q声明。"
   }
 }

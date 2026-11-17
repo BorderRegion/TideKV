@@ -2,70 +2,72 @@
   "schema": "tidekv_current_state/v3",
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
-  "snapshot_utc": "2026-11-17T19:55:41.011976+00:00",
-  "updated_utc": "2026-11-17T19:55:41.011976+00:00",
+  "snapshot_utc": "2026-11-17T20:11:13.726684+00:00",
+  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
   "goal_status": "active",
   "full_goal_complete": false,
-  "phase": "external95_shared_reduction_intervention",
-  "current_phase": "external95_shared_reduction_intervention",
+  "phase": "external95_fresh_retry_fullmodel",
+  "current_phase": "external95_fresh_retry_fullmodel",
   "active_GPU_job_at_last_check": {
-    "pid": 2020700,
+    "pid": 2021891,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
-      "/home/ws/work/kv_video_exp/research/probe_ring_shared_reductions_95.py",
+      "/home/ws/work/kv_video_exp/research/probe_fresh_retry_model_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry",
       "--thresholds",
       "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
       "--attention-profiles",
       "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
     ],
-    "launched_utc": "2026-11-17T19:54:07.013256+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions_launch/job.log",
+    "launched_utc": "2026-11-17T20:09:54.327569+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry_launch/job.log",
     "source_sha256": {
-      "probe_ring_shared_reductions_95.py": "e93220b1492b02be4fee517fa684d7f29b97694e98585588cb089123fc866aba",
-      "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+      "check_lingbot_fresh_state_95.py": "b350c792b5d8f48679f295348b7518bfe571b2e5751b2c1f140746a887201a0e",
+      "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
       "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+      "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+      "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
       "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
-      "instrument_compiled_prefix_args_95.py": "868340cc33f1b06497d16d24047dd9e03e503117b7ba015ed21ddf4b5054373e",
+      "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+      "probe_fresh_retry_model_95.py": "2ca7dfad04deec618f8250f295a018c747fd96a767675b4960a5edf9d76118f2",
       "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
-      "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
-      "lingbot_shared_reductions_95.py": "abc71a16bb0b5e9622cd762bb895cceb700202328eeaab5b1fc4bf8e4e252a3a"
+      "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
     },
-    "observer_AST_preflight_launches": 16,
-    "scope": "Intervene by sharing observed native configurations for generated reduction kernels with identical fullsource except name. Four firstchunks, untimed. No threshold/precision changes.",
+    "scope": "32chunks unprotected TF vs sameTF+P1fresh retry protection; six rejected attempts with poisoned deadKV at18/19/23; untimed trainedmodel qualification, no ringlayout, no newQ.",
     "models_or_media_bytes": 0
   },
   "active_gpu_job": {
-    "pid": 2020700,
+    "pid": 2021891,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
-      "/home/ws/work/kv_video_exp/research/probe_ring_shared_reductions_95.py",
+      "/home/ws/work/kv_video_exp/research/probe_fresh_retry_model_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry",
       "--thresholds",
       "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
       "--attention-profiles",
       "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
     ],
-    "launched_utc": "2026-11-17T19:54:07.013256+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions_launch/job.log",
+    "launched_utc": "2026-11-17T20:09:54.327569+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry_launch/job.log",
     "source_sha256": {
-      "probe_ring_shared_reductions_95.py": "e93220b1492b02be4fee517fa684d7f29b97694e98585588cb089123fc866aba",
-      "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+      "check_lingbot_fresh_state_95.py": "b350c792b5d8f48679f295348b7518bfe571b2e5751b2c1f140746a887201a0e",
+      "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
       "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+      "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+      "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
       "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
-      "instrument_compiled_prefix_args_95.py": "868340cc33f1b06497d16d24047dd9e03e503117b7ba015ed21ddf4b5054373e",
+      "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+      "probe_fresh_retry_model_95.py": "2ca7dfad04deec618f8250f295a018c747fd96a767675b4960a5edf9d76118f2",
       "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
-      "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
-      "lingbot_shared_reductions_95.py": "abc71a16bb0b5e9622cd762bb895cceb700202328eeaab5b1fc4bf8e4e252a3a"
+      "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
     },
-    "observer_AST_preflight_launches": 16,
-    "scope": "Intervene by sharing observed native configurations for generated reduction kernels with identical fullsource except name. Four firstchunks, untimed. No threshold/precision changes.",
+    "scope": "32chunks unprotected TF vs sameTF+P1fresh retry protection; six rejected attempts with poisoned deadKV at18/19/23; untimed trainedmodel qualification, no ringlayout, no newQ.",
     "models_or_media_bytes": 0
   },
-  "last_job_check": "2026-11-17T19:54:07.013256+00:00",
-  "next_action": "Verify actualR38PID2020700/status/log. R36complete first16launches+firstattentionexact butlayer1inputsdiffer; R37NOTlaunched(prerequisiteabsent). R38boundedsharednativeREDconfig intervention, notFPS. Ifpassedconditionalfullmodel; ifnotreassesseffort.",
+  "last_job_check": "2026-11-17T20:09:54.327569+00:00",
+  "next_action": "Verify actual R40 PID2021891/status/log; finite32chunk TF uninterrupted vsP1fresh protected retry. No ring/FXconfig changes. Onpass inspect state/bytes, then concrete samecontract performancecontrols; onfailure preserve firstmismatch and localize. R39compiler grid closed.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -78,7 +80,7 @@
     "warning": "Historicalrunningstates are notcurrent; preserve for provenance only."
   },
   "external_baseline95": {
-    "status": "shared_reduction_intervention_running",
+    "status": "fresh_retry_fullmodel_running",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
@@ -86,8 +88,8 @@
     "latest_result": "evidence/TideKV_External_95_r27_ring_value.json",
     "latest_qualification": "evidence/TideKV_External_95_r29_compiled_qualification.json",
     "latest_failure": "evidence/TideKV_External_95_r30_failure.json",
-    "latest_result_summary": "R36原生重复精确，新旧首层前16次计算及首层注意力均精确，差异从第二层前出现；首个归约配置本次相同。R37单核对照因无配置差异未启动。R38仅共享原生已选、完整源码除函数名外一致的归约配置，做四次首块干预。V搬运-59.1%仍只算子；鲜维护重试KV-only CPU已过，未做完整回退/FPS。",
-    "active_launch": "evidence/TideKV_External_95_r38_launch.json",
+    "latest_result_summary": "R39共享原生归约配置仍有约2.09% latent数值差异，停止连续编译诊断；V搬运-59.1%仅算子。鲜维护重试已通过48次CPU辅助状态恢复与5类遗漏反例；R40在原生TF+P1上验证32块、6次带NaN死槽的真实模型重试，不做FPS或新Q声明。",
+    "active_launch": "evidence/TideKV_External_95_r40_launch.json",
     "performance_comparison_complete": false,
     "TF_finite_timing_complete": true,
     "quality_accepted": false,
@@ -99,20 +101,22 @@
     "xcache_timing_started": false,
     "profile_scope": "R26trajectorycostonly; profile_eligible false for R20pair; reference_noise_steps application CLI override documented. Future actualbank192 asserted.",
     "resource_packing": "evidence/TideKV_External_95_resource_packing.json",
-    "latest_reflection": "evidence/TideKV_External_95_r36_reflection.json",
+    "latest_reflection": "evidence/TideKV_External_95_r39_reflection.json",
     "prepared_not_launched": [
       "sources/probe_ring_live_95.py",
       "sources/probe_reduction_cause_95.py"
     ],
     "remaining": [
-      "R35test whether freshFXcompilation aligns actualkernel specialization andoutputs",
-      "Evidence-guidedfix only; preserve compilerfailures and noGPUtiming beforemeaningfulqualification",
-      "Conditionalfullmodelqualify/finiteperformance, commonlayout vsROB separate"
+      "R40fullmodel retry correctness and final state",
+      "Finite samecontract strongcontrols only after qualification",
+      "Separate externalTF, commonlayout and versionprotection attribution"
     ],
-    "latest_diagnostic": "evidence/TideKV_External_95_r36_kernel_args.json",
+    "latest_diagnostic": "evidence/TideKV_External_95_r39_shared_reductions.json",
     "quality_status": "not_assessed_for_new_external_or_layout_workpoint",
     "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
-    "fresh_retry_CPU": "evidence/TideKV_External_95_fresh_retry_CPU.json"
+    "fresh_retry_CPU": "evidence/TideKV_External_95_fresh_retry_CPU.json",
+    "fresh_retry_CPU_auxiliary": "evidence/TideKV_External_95_fresh_state_CPU.json",
+    "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json"
   },
   "advisor_report_current": {
     "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
@@ -152,5 +156,5 @@
   "storage": "Largecompute/rawdata/models/videos remain5080; meteredtraffic minimized, necessarylarge transfersIPv6first; small sanitizedGit only.",
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
-  "last_turn_classification": "progress: R35completed falsifies cache-only fix; actualKVretryCPUproof passed; R36launched."
+  "last_turn_classification": "progress: R38interface failure fixed; R39completed without exact qualification and compiler grid closed; 48CPU auxiliary recoveries passed; R40fullmodel launched."
 }

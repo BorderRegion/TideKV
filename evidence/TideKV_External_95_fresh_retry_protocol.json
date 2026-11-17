@@ -1,0 +1,33 @@
+{
+  "schema": "external95_fresh_retry_protocol/v1",
+  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
+  "method": "FreshRetryCheckpoint with externalTF and P1 clean maintenance",
+  "scope": "Mature continuous history, >=18; one unpublished candidate; reject after full generate before clean finalize; same-position dense-first retry; explicit already-arrived camera inputs may differ; never predict future actions.",
+  "CPU": "evidence/TideKV_External_95_fresh_state_CPU.json",
+  "GPU": "evidence/TideKV_External_95_r40_launch.json",
+  "comparison": "Uninterrupted sameTF accepted-input trajectory versus six synthetic rejections at chunks18/19/23 followed by the identical accepted trajectory. 32chunks each, actualnoisebank192, frozenR14thresholds and attention, same model/backend, no ringstorage.",
+  "state_rules": {
+    "KV": "Keep rolled committed history. Poisoned failed current tail must be overwritten by dense first retry step. Metadata-only finalize on abort prevents a second roll. No privateKV backup.",
+    "RNG": "Restore per-model generator state; mature reference_noise_bank is retained immutable. Startup bank allocation outside this implementation scope.",
+    "TF": "Restore history list, reference/lastclean/lastcache references and truncate attempt rows. Check accepted policies and history hashes.",
+    "encoder": "Snapshot actual PreparedImageCache counters and camera_last_pose with address-preserving MutableTreeSnapshot. Prepared image bank immutable/shared.",
+    "decoder": "Snapshot every TAEHV causal state storage, restore original addresses/aliases. This storage is still charged.",
+    "camera": "Invalidate camera_cache_chunk_idx, recompute current modulation on retry. Retain key_history_sum from unchanged rolled committed prefix.",
+    "pipeline": "Restore AR index, previous final_state and rope reference; no published frames may be rewound. Clean finalize after successful retry, then commit protection."
+  },
+  "CPU_limits": "Actual cache/sampler/encoder/decoder-block code with tiny surrogate flow; 48rejects and5omission counterexamples. Not trained-model output proof, not FPS, not192-byte deployment memory.",
+  "GPU_stop": "Stop first RGB/latent/policy discrepancy, preserve raw mismatch remotely. Check all finalKV/auxiliary/TF/RNG. No timing before checking implementation meaningfully.",
+  "next_performance_controls": [
+    "ExternalTF unprotected throughput reference",
+    "Samecontract conventional row-journal/optimizedcopy protection",
+    "Information-equivalent minimumlive-copy control (may equal TideKV)"
+  ],
+  "attribution": "TF step reduction and shared runtime optimization remain external/common. Measure incremental protection bytes/copy traffic and accepted-output deadlines/FPS separately. Synthetic rejects are not empirical quality rejection rates.",
+  "not_included": [
+    "No newmodel/download",
+    "No P4freshness reduction",
+    "No extra speculative candidates",
+    "No inherited human labels",
+    "No ring-V layout or shared-reduction intervention"
+  ]
+}

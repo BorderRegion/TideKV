@@ -220,3 +220,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [新编译结果](evidence/TideKV_External_95_r35_fresh_compile.json)、[反思](evidence/TideKV_External_95_r35_reflection.json)、[实际参数诊断](evidence/TideKV_External_95_r36_launch.json)、[鲜维护重试CPU条件](evidence/TideKV_External_95_fresh_retry_CPU.json)、[后续机制设计](evidence/TideKV_External_95_fresh_retry_design.json)。
 
 - [实际参数诊断结果](evidence/TideKV_External_95_r36_kernel_args.json)、[反思与未启动单核对照](evidence/TideKV_External_95_r36_reflection.json)、[共享配置干预](evidence/TideKV_External_95_r38_launch.json)。
+
+- [共享配置接口失败](evidence/TideKV_External_95_r38_failure.json)、[修复后结果](evidence/TideKV_External_95_r39_shared_reductions.json)、[反思与停止条件](evidence/TideKV_External_95_r39_reflection.json)、[辅助状态CPU恢复](evidence/TideKV_External_95_fresh_state_CPU.json)、[鲜维护恢复协议](evidence/TideKV_External_95_fresh_retry_protocol.json)、[真实模型资格启动](evidence/TideKV_External_95_r40_launch.json)。

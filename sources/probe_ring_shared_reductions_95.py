@@ -140,6 +140,7 @@ class Probe(base.ShortChunk):
             torch.save(outputs,base.OUT/'first_chunk_outputs_remote_only.pt')
             base.state['tensor_artifact_remote_only']=str(base.OUT/'first_chunk_outputs_remote_only.pt')
         finally:
+            base.state['shared_reductions']=shared.summary()
             _call_sage_attention._backend_fns[native_key]=native_backend
             ring.ring_sage._backend_fns[ring_key]=ring_backend
         return base.state['runs'][0]

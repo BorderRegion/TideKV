@@ -1,0 +1,6399 @@
+{
+  "status": "completed_first_chunk_diagnostic",
+  "pid": 2021211,
+  "runs": [
+    {
+      "arm": "native_cold",
+      "status": "completed",
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "chunks": [
+        {
+          "index": 0,
+          "sha256": "57ba597aba2d6d9027ab670b5100e2ab5ad45cf5fa4b94db549b43cc187d1662",
+          "latent_sha256": "b4f295ed7fe42748f1fb54cfef9748b37c6b8b19c545aa785b5402ec2507378b",
+          "policy": {
+            "active_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_steps": 1.0,
+            "score_summary": [],
+            "executed_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_executed_steps": 1.0
+          }
+        }
+      ],
+      "compiled_prefix": [
+        {
+          "index": 0,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "shapes": {
+            "buf0": [
+              256
+            ]
+          }
+        },
+        {
+          "index": 1,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "shapes": {
+            "buf0": [
+              256
+            ],
+            "buf1": [
+              1,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 2,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_silu_view_2.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ]
+          }
+        },
+        {
+          "index": 3,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ],
+            "buf3": [
+              1,
+              1536
+            ],
+            "buf4": [
+              1536
+            ]
+          }
+        },
+        {
+          "index": 4,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "shapes": {
+            "buf4": [
+              1536
+            ],
+            "buf5": [
+              1,
+              9216
+            ]
+          }
+        },
+        {
+          "index": 5,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "shapes": {
+            "buf6": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 6,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "shapes": {
+            "buf10": [
+              1560,
+              1536
+            ],
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf5": [
+              1,
+              9216
+            ],
+            "buf6": [
+              1560,
+              1536
+            ],
+            "actual_argument_0": [
+              1560,
+              1536
+            ],
+            "actual_argument_1": [
+              6,
+              1536
+            ],
+            "actual_argument_2": [
+              1,
+              9216
+            ],
+            "actual_argument_4": [
+              1560,
+              1536
+            ],
+            "actual_argument_5": [
+              1560,
+              1536
+            ],
+            "actual_argument_6": [
+              1560,
+              1
+            ]
+          },
+          "argument_metadata": [
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                6,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                1,
+                9216
+              ],
+              "stride": [
+                9216,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            448.0,
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float8_e4m3fn"
+            },
+            {
+              "shape": [
+                1560,
+                1
+              ],
+              "stride": [
+                1,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            1560,
+            1536
+          ],
+          "launcher_configurations": [
+            {
+              "kwargs": {
+                "XBLOCK": 1,
+                "R0_BLOCK": 512
+              },
+              "num_warps": 8,
+              "num_stages": 1
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "shapes": {
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf14": [
+              1560,
+              4608
+            ]
+          }
+        },
+        {
+          "index": 8,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf16": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 9,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 10,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 11,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf20": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 12,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 13,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          }
+        },
+        {
+          "index": 14,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ]
+          }
+        },
+        {
+          "index": 15,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ],
+            "buf26": [
+              1,
+              1,
+              12,
+              128,
+              13
+            ]
+          }
+        }
+      ],
+      "noise_bank_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "reference_I2V_sha256": "bb21a87ec555351f38d60acb108d156eb6278e889703dd9fe848557a1ca26bb0",
+      "network_input_sha256": [
+        "ffe21f427062d3de080b7e6e116b28aace186c48c31a8aea2853ec02c5cb59d3"
+      ],
+      "flow_sha256": [
+        "6f7d13fb850d75de49194a28e763254ff63d5f6a152961dcabf1b3572cbfa0be"
+      ],
+      "attention_observations": [
+        {
+          "call": 0,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 1,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 2,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 3,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 4,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 5,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 6,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 7,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 8,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 9,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 10,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 11,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 12,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 13,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 14,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 15,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 16,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 17,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 18,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 19,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 20,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 21,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 22,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 23,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 24,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 25,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 26,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 27,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 28,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        },
+        {
+          "call": 29,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ]
+        }
+      ],
+      "rng_after": "f1fbae02a3d7f34536ab124231de3d0c1b267a209b83763a043c77b6d2e4b7dc"
+    },
+    {
+      "arm": "native_repeat",
+      "status": "completed",
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "chunks": [
+        {
+          "index": 0,
+          "sha256": "57ba597aba2d6d9027ab670b5100e2ab5ad45cf5fa4b94db549b43cc187d1662",
+          "latent_sha256": "b4f295ed7fe42748f1fb54cfef9748b37c6b8b19c545aa785b5402ec2507378b",
+          "policy": {
+            "active_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_steps": 1.0,
+            "score_summary": [],
+            "executed_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_executed_steps": 1.0
+          }
+        }
+      ],
+      "compiled_prefix": [
+        {
+          "index": 0,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "shapes": {
+            "buf0": [
+              256
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0
+          }
+        },
+        {
+          "index": 1,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "shapes": {
+            "buf0": [
+              256
+            ],
+            "buf1": [
+              1,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true,
+            "buf1": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0,
+            "buf1": 0.0
+          }
+        },
+        {
+          "index": 2,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_silu_view_2.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_silu_view_2.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0
+          }
+        },
+        {
+          "index": 3,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ],
+            "buf3": [
+              1,
+              1536
+            ],
+            "buf4": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true,
+            "buf3": true,
+            "buf4": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0,
+            "buf3": 0.0,
+            "buf4": 0.0
+          }
+        },
+        {
+          "index": 4,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "shapes": {
+            "buf4": [
+              1536
+            ],
+            "buf5": [
+              1,
+              9216
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf4": true,
+            "buf5": true
+          },
+          "relative_RMS": {
+            "buf4": 0.0,
+            "buf5": 0.0
+          }
+        },
+        {
+          "index": 5,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "shapes": {
+            "buf6": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf6": true
+          },
+          "relative_RMS": {
+            "buf6": 0.0
+          }
+        },
+        {
+          "index": 6,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "shapes": {
+            "buf10": [
+              1560,
+              1536
+            ],
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf5": [
+              1,
+              9216
+            ],
+            "buf6": [
+              1560,
+              1536
+            ],
+            "actual_argument_0": [
+              1560,
+              1536
+            ],
+            "actual_argument_1": [
+              6,
+              1536
+            ],
+            "actual_argument_2": [
+              1,
+              9216
+            ],
+            "actual_argument_4": [
+              1560,
+              1536
+            ],
+            "actual_argument_5": [
+              1560,
+              1536
+            ],
+            "actual_argument_6": [
+              1560,
+              1
+            ]
+          },
+          "argument_metadata": [
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                6,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                1,
+                9216
+              ],
+              "stride": [
+                9216,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            448.0,
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float8_e4m3fn"
+            },
+            {
+              "shape": [
+                1560,
+                1
+              ],
+              "stride": [
+                1,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            1560,
+            1536
+          ],
+          "launcher_configurations": [
+            {
+              "kwargs": {
+                "XBLOCK": 1,
+                "R0_BLOCK": 512
+              },
+              "num_warps": 8,
+              "num_stages": 1
+            }
+          ],
+          "reference_kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf10": true,
+            "buf12": true,
+            "buf13": true,
+            "buf5": true,
+            "buf6": true,
+            "actual_argument_0": true,
+            "actual_argument_1": true,
+            "actual_argument_2": true,
+            "actual_argument_4": true,
+            "actual_argument_5": true,
+            "actual_argument_6": true
+          },
+          "relative_RMS": {
+            "buf10": 0.0,
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf5": 0.0,
+            "buf6": 0.0,
+            "actual_argument_0": 0.0,
+            "actual_argument_1": 0.0,
+            "actual_argument_2": 0.0,
+            "actual_argument_4": 0.0,
+            "actual_argument_5": 0.0,
+            "actual_argument_6": 0.0
+          }
+        },
+        {
+          "index": 7,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "shapes": {
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf12": true,
+            "buf13": true,
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 8,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 9,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 10,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 11,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 12,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 13,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 14,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 15,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ],
+            "buf26": [
+              1,
+              1,
+              12,
+              128,
+              13
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true,
+            "buf26": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0,
+            "buf26": 0.0
+          }
+        }
+      ],
+      "noise_bank_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "reference_I2V_sha256": "bb21a87ec555351f38d60acb108d156eb6278e889703dd9fe848557a1ca26bb0",
+      "network_input_sha256": [
+        "ffe21f427062d3de080b7e6e116b28aace186c48c31a8aea2853ec02c5cb59d3"
+      ],
+      "flow_sha256": [
+        "6f7d13fb850d75de49194a28e763254ff63d5f6a152961dcabf1b3572cbfa0be"
+      ],
+      "attention_observations": [
+        {
+          "call": 0,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 1,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 2,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 3,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 4,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 5,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 6,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 7,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 8,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 9,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 10,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 11,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 12,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 13,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 14,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 15,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 16,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 17,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 18,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 19,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 20,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 21,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 22,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 23,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 24,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 25,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 26,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 27,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 28,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 29,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        }
+      ],
+      "rng_after": "f1fbae02a3d7f34536ab124231de3d0c1b267a209b83763a043c77b6d2e4b7dc"
+    },
+    {
+      "arm": "ring",
+      "status": "completed",
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "chunks": [
+        {
+          "index": 0,
+          "sha256": "6d36413c48f12d28d8e8e3d868e8edbf0829f31612fbfa88420a2ab015aa927d",
+          "latent_sha256": "223f628ac9100284a30985c5727368375f7c4728c4cb55b7595ef1d5e558cbe8",
+          "policy": {
+            "active_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_steps": 1.0,
+            "score_summary": [],
+            "executed_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_executed_steps": 1.0
+          }
+        }
+      ],
+      "compiled_prefix": [
+        {
+          "index": 0,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "shapes": {
+            "buf0": [
+              256
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0
+          }
+        },
+        {
+          "index": 1,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "shapes": {
+            "buf0": [
+              256
+            ],
+            "buf1": [
+              1,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true,
+            "buf1": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0,
+            "buf1": 0.0
+          }
+        },
+        {
+          "index": 2,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_poi_fused_silu_view_2.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_silu_view_2.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0
+          }
+        },
+        {
+          "index": 3,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ],
+            "buf3": [
+              1,
+              1536
+            ],
+            "buf4": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true,
+            "buf3": true,
+            "buf4": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0,
+            "buf3": 0.0,
+            "buf4": 0.0
+          }
+        },
+        {
+          "index": 4,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "shapes": {
+            "buf4": [
+              1536
+            ],
+            "buf5": [
+              1,
+              9216
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf4": true,
+            "buf5": true
+          },
+          "relative_RMS": {
+            "buf4": 0.0,
+            "buf5": 0.0
+          }
+        },
+        {
+          "index": 5,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "shapes": {
+            "buf6": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf6": true
+          },
+          "relative_RMS": {
+            "buf6": 0.0
+          }
+        },
+        {
+          "index": 6,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "shapes": {
+            "buf10": [
+              1560,
+              1536
+            ],
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf5": [
+              1,
+              9216
+            ],
+            "buf6": [
+              1560,
+              1536
+            ],
+            "actual_argument_0": [
+              1560,
+              1536
+            ],
+            "actual_argument_1": [
+              6,
+              1536
+            ],
+            "actual_argument_2": [
+              1,
+              9216
+            ],
+            "actual_argument_4": [
+              1560,
+              1536
+            ],
+            "actual_argument_5": [
+              1560,
+              1536
+            ],
+            "actual_argument_6": [
+              1560,
+              1
+            ]
+          },
+          "argument_metadata": [
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                6,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                1,
+                9216
+              ],
+              "stride": [
+                9216,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            448.0,
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float8_e4m3fn"
+            },
+            {
+              "shape": [
+                1560,
+                1
+              ],
+              "stride": [
+                1,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            1560,
+            1536
+          ],
+          "launcher_configurations": [
+            {
+              "kwargs": {
+                "XBLOCK": 1,
+                "R0_BLOCK": 512
+              },
+              "num_warps": 8,
+              "num_stages": 1
+            }
+          ],
+          "reference_kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf10": true,
+            "buf12": true,
+            "buf13": true,
+            "buf5": true,
+            "buf6": true,
+            "actual_argument_0": true,
+            "actual_argument_1": true,
+            "actual_argument_2": true,
+            "actual_argument_4": true,
+            "actual_argument_5": true,
+            "actual_argument_6": true
+          },
+          "relative_RMS": {
+            "buf10": 0.0,
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf5": 0.0,
+            "buf6": 0.0,
+            "actual_argument_0": 0.0,
+            "actual_argument_1": 0.0,
+            "actual_argument_2": 0.0,
+            "actual_argument_4": 0.0,
+            "actual_argument_5": 0.0,
+            "actual_argument_6": 0.0
+          }
+        },
+        {
+          "index": 7,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "shapes": {
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf12": true,
+            "buf13": true,
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 8,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 9,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 10,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 11,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 12,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 13,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 14,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 15,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ],
+            "buf26": [
+              1,
+              1,
+              12,
+              128,
+              13
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true,
+            "buf26": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0,
+            "buf26": 0.0
+          }
+        }
+      ],
+      "noise_bank_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "reference_I2V_sha256": "bb21a87ec555351f38d60acb108d156eb6278e889703dd9fe848557a1ca26bb0",
+      "network_input_sha256": [
+        "ffe21f427062d3de080b7e6e116b28aace186c48c31a8aea2853ec02c5cb59d3"
+      ],
+      "flow_sha256": [
+        "b32fc12e28441934f0803415cafb09766bb5035ecc829583b145d646dd828d32"
+      ],
+      "attention_observations": [
+        {
+          "call": 0,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 1,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 2,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 3,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 4,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 5,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 6,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": false,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 9.781550943444017e-06,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 7,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 8,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 9,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 10,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 11,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": false,
+            "V": true,
+            "mean": true,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 9.79021660896251e-06,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 6.0824750107713044e-05
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 12,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.0011643549660220742,
+            "K": 0.0010238097747787833,
+            "V": 0.001831050030887127,
+            "mean": 0.000293525867164135,
+            "output": 0.0024955004919320345
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 13,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.027807647362351418,
+            "K": 0.025569340214133263,
+            "V": 0.03553638979792595,
+            "mean": 0.001953447936102748,
+            "output": 0.024649854749441147
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 14,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.04344486445188522,
+            "K": 0.0400787815451622,
+            "V": 0.067337766289711,
+            "mean": 0.0030504462774842978,
+            "output": 0.034217920154333115
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 15,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.052490897476673126,
+            "K": 0.052222635596990585,
+            "V": 0.07664795964956284,
+            "mean": 0.006222863215953112,
+            "output": 0.046739816665649414
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 16,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.057895999401807785,
+            "K": 0.05701970309019089,
+            "V": 0.08954550325870514,
+            "mean": 0.006333932746201754,
+            "output": 0.0408891998231411
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 17,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.04447821527719498,
+            "K": 0.042214032262563705,
+            "V": 0.0928194597363472,
+            "mean": 0.0045914314687252045,
+            "output": 0.05580425634980202
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 18,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.050184328109025955,
+            "K": 0.06374914199113846,
+            "V": 0.09297947585582733,
+            "mean": 0.0075011299923062325,
+            "output": 0.07247153669595718
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 19,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.04678494110703468,
+            "K": 0.04989403486251831,
+            "V": 0.09606563299894333,
+            "mean": 0.004395768977701664,
+            "output": 0.06083286181092262
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 20,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.04282552748918533,
+            "K": 0.02877866104245186,
+            "V": 0.0671481043100357,
+            "mean": 0.0031145410612225533,
+            "output": 0.045382704585790634
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 21,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.04995090886950493,
+            "K": 0.03895685449242592,
+            "V": 0.09987437725067139,
+            "mean": 0.003764444263651967,
+            "output": 0.07018322497606277
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 22,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.06320872157812119,
+            "K": 0.06568407267332077,
+            "V": 0.11985059082508087,
+            "mean": 0.006244355347007513,
+            "output": 0.07573390752077103
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 23,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.050853222608566284,
+            "K": 0.057322341948747635,
+            "V": 0.11451540142297745,
+            "mean": 0.006982765626162291,
+            "output": 0.05886324867606163
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 24,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.05757928267121315,
+            "K": 0.06634240597486496,
+            "V": 0.1275409311056137,
+            "mean": 0.00729233818128705,
+            "output": 0.09927494078874588
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 25,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.06041368469595909,
+            "K": 0.06269285827875137,
+            "V": 0.10711807757616043,
+            "mean": 0.005893141031265259,
+            "output": 0.04251602292060852
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 26,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.053248412907123566,
+            "K": 0.047591838985681534,
+            "V": 0.089014932513237,
+            "mean": 0.0050680129788815975,
+            "output": 0.05567752197384834
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 27,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.038984011858701706,
+            "K": 0.023215962573885918,
+            "V": 0.06729552894830704,
+            "mean": 0.0025868997909128666,
+            "output": 0.04375714808702469
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 28,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.022386938333511353,
+            "K": 0.008231556043028831,
+            "V": 0.06368627399206161,
+            "mean": 0.0016350116347894073,
+            "output": 0.047834668308496475
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        },
+        {
+          "call": 29,
+          "backend": "ring",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": false,
+            "K": false,
+            "V": false,
+            "mean": false,
+            "output": false
+          },
+          "relative_RMS": {
+            "Q": 0.021267784759402275,
+            "K": 0.01108221523463726,
+            "V": 0.06699205189943314,
+            "mean": 0.002278178697451949,
+            "output": 0.0479285828769207
+          },
+          "same_input_native_attention_exact": true,
+          "same_input_native_attention_relative_RMS": 0.0
+        }
+      ],
+      "rng_after": "f1fbae02a3d7f34536ab124231de3d0c1b267a209b83763a043c77b6d2e4b7dc"
+    },
+    {
+      "arm": "native_after",
+      "status": "completed",
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "chunks": [
+        {
+          "index": 0,
+          "sha256": "57ba597aba2d6d9027ab670b5100e2ab5ad45cf5fa4b94db549b43cc187d1662",
+          "latent_sha256": "b4f295ed7fe42748f1fb54cfef9748b37c6b8b19c545aa785b5402ec2507378b",
+          "policy": {
+            "active_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_steps": 1.0,
+            "score_summary": [],
+            "executed_tokens": [
+              1560,
+              0,
+              0,
+              0
+            ],
+            "mean_executed_steps": 1.0
+          }
+        }
+      ],
+      "compiled_prefix": [
+        {
+          "index": 0,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "shapes": {
+            "buf0": [
+              256
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_arange_cat_cos_div_mul_neg_pow_sin_unsqueeze_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0
+          }
+        },
+        {
+          "index": 1,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "shapes": {
+            "buf0": [
+              256
+            ],
+            "buf1": [
+              1,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__to_copy_addmm_arange_cat_cos_div_mul_neg_pow_sin_t_unsqueeze_view_1.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf0": true,
+            "buf1": true
+          },
+          "relative_RMS": {
+            "buf0": 0.0,
+            "buf1": 0.0
+          }
+        },
+        {
+          "index": 2,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_silu_view_2.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_silu_view_2.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0
+          }
+        },
+        {
+          "index": 3,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "shapes": {
+            "buf2": [
+              1536
+            ],
+            "buf3": [
+              1,
+              1536
+            ],
+            "buf4": [
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_3.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf2": true,
+            "buf3": true,
+            "buf4": true
+          },
+          "relative_RMS": {
+            "buf2": 0.0,
+            "buf3": 0.0,
+            "buf4": 0.0
+          }
+        },
+        {
+          "index": 4,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "shapes": {
+            "buf4": [
+              1536
+            ],
+            "buf5": [
+              1,
+              9216
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_silu_t_view_4.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf4": true,
+            "buf5": true
+          },
+          "relative_RMS": {
+            "buf4": 0.0,
+            "buf5": 0.0
+          }
+        },
+        {
+          "index": 5,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "shapes": {
+            "buf6": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_tem_fused_addmm_t_view_5.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf6": true
+          },
+          "relative_RMS": {
+            "buf6": 0.0
+          }
+        },
+        {
+          "index": 6,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "shapes": {
+            "buf10": [
+              1560,
+              1536
+            ],
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf5": [
+              1,
+              9216
+            ],
+            "buf6": [
+              1560,
+              1536
+            ],
+            "actual_argument_0": [
+              1560,
+              1536
+            ],
+            "actual_argument_1": [
+              6,
+              1536
+            ],
+            "actual_argument_2": [
+              1,
+              9216
+            ],
+            "actual_argument_4": [
+              1560,
+              1536
+            ],
+            "actual_argument_5": [
+              1560,
+              1536
+            ],
+            "actual_argument_6": [
+              1560,
+              1
+            ]
+          },
+          "argument_metadata": [
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                6,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            {
+              "shape": [
+                1,
+                9216
+              ],
+              "stride": [
+                9216,
+                1
+              ],
+              "dtype": "torch.bfloat16"
+            },
+            448.0,
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            {
+              "shape": [
+                1560,
+                1536
+              ],
+              "stride": [
+                1536,
+                1
+              ],
+              "dtype": "torch.float8_e4m3fn"
+            },
+            {
+              "shape": [
+                1560,
+                1
+              ],
+              "stride": [
+                1,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            1560,
+            1536
+          ],
+          "launcher_configurations": [
+            {
+              "kwargs": {
+                "XBLOCK": 1,
+                "R0_BLOCK": 512
+              },
+              "num_warps": 8,
+              "num_stages": 1
+            }
+          ],
+          "reference_kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf10": true,
+            "buf12": true,
+            "buf13": true,
+            "buf5": true,
+            "buf6": true,
+            "actual_argument_0": true,
+            "actual_argument_1": true,
+            "actual_argument_2": true,
+            "actual_argument_4": true,
+            "actual_argument_5": true,
+            "actual_argument_6": true
+          },
+          "relative_RMS": {
+            "buf10": 0.0,
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf5": 0.0,
+            "buf6": 0.0,
+            "actual_argument_0": 0.0,
+            "actual_argument_1": 0.0,
+            "actual_argument_2": 0.0,
+            "actual_argument_4": 0.0,
+            "actual_argument_5": 0.0,
+            "actual_argument_6": 0.0
+          }
+        },
+        {
+          "index": 7,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "shapes": {
+            "buf12": [
+              1560,
+              1536
+            ],
+            "buf13": [
+              1560,
+              1
+            ],
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_tem_fused__scaled_mm__to_copy_clamp_clamp_min_div_permute_7.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf12": true,
+            "buf13": true,
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf12": 0.0,
+            "buf13": 0.0,
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 8,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 9,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 10,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "shapes": {
+            "buf16": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_9.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf16": true
+          },
+          "relative_RMS": {
+            "buf16": 0.0
+          }
+        },
+        {
+          "index": 11,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ],
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true,
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0,
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 12,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "_rope_inference_kernel_0.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "_rope_inference_kernel_0.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 13,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ]
+          },
+          "reference_kernel": "triton_poi_fused__to_copy_add_copy_mean_mul_pow_rsqrt_slice_split_view_11.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0
+          }
+        },
+        {
+          "index": 14,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "shapes": {
+            "buf14": [
+              1560,
+              4608
+            ]
+          },
+          "reference_kernel": "triton_poi_fused_add_copy_slice_split_view_12.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf14": true
+          },
+          "relative_RMS": {
+            "buf14": 0.0
+          }
+        },
+        {
+          "index": 15,
+          "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+          "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "shapes": {
+            "buf20": [
+              1560,
+              1536
+            ],
+            "buf26": [
+              1,
+              1,
+              12,
+              128,
+              13
+            ]
+          },
+          "reference_kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13.run",
+          "buffer_names_equal": true,
+          "exact": {
+            "buf20": true,
+            "buf26": true
+          },
+          "relative_RMS": {
+            "buf20": 0.0,
+            "buf26": 0.0
+          }
+        }
+      ],
+      "noise_bank_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "reference_I2V_sha256": "bb21a87ec555351f38d60acb108d156eb6278e889703dd9fe848557a1ca26bb0",
+      "network_input_sha256": [
+        "ffe21f427062d3de080b7e6e116b28aace186c48c31a8aea2853ec02c5cb59d3"
+      ],
+      "flow_sha256": [
+        "6f7d13fb850d75de49194a28e763254ff63d5f6a152961dcabf1b3572cbfa0be"
+      ],
+      "attention_observations": [
+        {
+          "call": 0,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 1,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 2,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 3,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 4,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 5,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 6,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 7,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 8,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 9,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 10,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 11,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 12,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 13,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 14,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 15,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 16,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 17,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 18,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 19,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 20,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 21,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 22,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 23,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 24,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 25,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 26,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 27,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 28,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        },
+        {
+          "call": 29,
+          "backend": "native",
+          "shape": [
+            1,
+            1560,
+            12,
+            128
+          ],
+          "V_stride": [
+            43130880,
+            1,
+            3594240,
+            28080
+          ],
+          "exact": {
+            "Q": true,
+            "K": true,
+            "V": true,
+            "mean": true,
+            "output": true
+          },
+          "relative_RMS": {
+            "Q": 0.0,
+            "K": 0.0,
+            "V": 0.0,
+            "mean": 0.0,
+            "output": 0.0
+          }
+        }
+      ],
+      "rng_after": "f1fbae02a3d7f34536ab124231de3d0c1b267a209b83763a043c77b6d2e4b7dc"
+    }
+  ],
+  "rollouts": [],
+  "comparisons": [],
+  "performance_eligible": false,
+  "human_quality_accepted": false,
+  "source_sha256": {
+    "probe_ring_shared_reductions_95.py": "2b6c0cae0f90a6de0ccdb064a3f0944d1ba8b7558313e9601bc1291fc5b43f85",
+    "lingbot_shared_reductions_95.py": "2bbc6430f94c5292f2c7913a0ec0e3ca49e912904aa21a7b7d1b095adba2866f",
+    "instrument_compiled_prefix_args_95.py": "868340cc33f1b06497d16d24047dd9e03e503117b7ba015ed21ddf4b5054373e",
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381"
+  },
+  "updated_utc": "2026-11-17T20:08:29.166130+00:00",
+  "pipeline_construction_seconds": 7.84873106982559,
+  "image_preparation": {
+    "encoded_latents": 32,
+    "consecutive_equal_state_and_output_steps": 2,
+    "compared_state_tensors": 24,
+    "prepared_latent_bytes": 6389760,
+    "seconds": 5.446404431946576
+  },
+  "active_trial": null,
+  "compiler_startup_graphs_reset": true,
+  "fx_graph_cache_enabled": false,
+  "observed_backend_keys": {
+    "native": null,
+    "ring": null
+  },
+  "active_arm": "native_after",
+  "observed_compiled_modules": [
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+      "sha256": "7f19400d9a8cef8f59dcbcf63fc8a001d4d0bfe03e3f14eb2c775b1575f7bd3f",
+      "observed_launches": 16
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+      "sha256": "4b9e1a9b4d480fe18b32b8e33fb672341dd79c623204a8d5a542b5a629b32063",
+      "observed_launches": 16
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+      "sha256": "1a4f46412f64ad382cc28f9460b001af732fd3046ee8ea18638e1e7c93b5c612",
+      "observed_launches": 16
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+      "sha256": "a59a9275652f880ee84352182545c887e19a786485d8493816b01151913a90f0",
+      "observed_launches": 16
+    }
+  ],
+  "shared_reductions": {
+    "profiles": 15,
+    "events": [
+      {
+        "arm": "native_cold",
+        "key": "abf6d9e77d36f26ab1a2a81bedf76bb2e9b068bd23e465bddaeef0aa65ae53a1",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "09177b1067e63f97bf5067683b415e4abe8e1ec8fa5c6adf66d70940f2919e59",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "4e5a4d49a9cabfadf37df3f9dcff0b846371ba2c502e3cef9918cd171f147214",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "08e2fc33bd7e13f09ae8a2f7dc8391867c99350af36f3926bc1c34116ee627db",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64,
+            "R0_BLOCK": 128
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "5a48628b76137cb89b8998e60068fa69cd4de2b7892c1e9763e9cabeb01d36ad",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_rsqrt_sage_attention_slice_split_sum_view_14",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "be0ae72f523a3fd960d4b84d88c802c0e37f0557cecc6bfcb1c3eb6a656c5d2b",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_amax_clamp_clamp_min_div_permute_view_15",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "cf80c5fdeeac3939183c7c9838cfee058c0abcacb56d2668646ac0886ba2938e",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_17",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "5e182ec13ba7ac3e487b86655ccd75cbd03d7f8b292b93680163b0af7fda331a",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_18",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "258f240dae79688ae9aac5eff4fcbcfe13a543855a095e3f83c69ec10cb7922d",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_19",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "eb8be47deb405da7af3cf8f0820b12ffed49b6a18d489e1abda8db0891dfab36",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_gelu_permute_21",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "160263fe9b4ca109e2245ee17bd50c4abb749035aeb08920b1b5a495f57e078f",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_22",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "0d6cd5a624b4d235e9b19fc235ed34aa27dec36aa7ed0648f3e76dd7c27798cd",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_rsqrt_sage_attention_slice_split_sum_view_25",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "737d6613d59761621ae9fcd57226b1657d03994ca8d07fc0f33a95ec49d92642",
+        "kernel": "triton_red_fused_add_mul_native_layer_norm_split_squeeze_unsqueeze_view_26",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/5i/c5ixweugotivbijolfvh7akx2npnsiukzk4yi6jweyj2gxj6j37v.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "abf6d9e77d36f26ab1a2a81bedf76bb2e9b068bd23e465bddaeef0aa65ae53a1",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "09177b1067e63f97bf5067683b415e4abe8e1ec8fa5c6adf66d70940f2919e59",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "4e5a4d49a9cabfadf37df3f9dcff0b846371ba2c502e3cef9918cd171f147214",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "08e2fc33bd7e13f09ae8a2f7dc8391867c99350af36f3926bc1c34116ee627db",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64,
+            "R0_BLOCK": 128
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "5a48628b76137cb89b8998e60068fa69cd4de2b7892c1e9763e9cabeb01d36ad",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_rsqrt_sage_attention_slice_split_sum_view_14",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "be0ae72f523a3fd960d4b84d88c802c0e37f0557cecc6bfcb1c3eb6a656c5d2b",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_amax_clamp_clamp_min_div_permute_view_15",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "cf80c5fdeeac3939183c7c9838cfee058c0abcacb56d2668646ac0886ba2938e",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_17",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "5e182ec13ba7ac3e487b86655ccd75cbd03d7f8b292b93680163b0af7fda331a",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_18",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "258f240dae79688ae9aac5eff4fcbcfe13a543855a095e3f83c69ec10cb7922d",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_19",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "eb8be47deb405da7af3cf8f0820b12ffed49b6a18d489e1abda8db0891dfab36",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_gelu_permute_21",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "160263fe9b4ca109e2245ee17bd50c4abb749035aeb08920b1b5a495f57e078f",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_22",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "92acf4bfc3f1977b7200e559b117d4964bf813bdfb019d14f29aa90401b8bb9e",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_23",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "0d6cd5a624b4d235e9b19fc235ed34aa27dec36aa7ed0648f3e76dd7c27798cd",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_rsqrt_sage_attention_slice_split_sum_view_26",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "32fc02399435d1256a6b78ee20fa7b0f90e7800cd9f74bdf9f0a4e246ebb809e",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_27",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "record_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "native_cold",
+        "key": "737d6613d59761621ae9fcd57226b1657d03994ca8d07fc0f33a95ec49d92642",
+        "kernel": "triton_red_fused_add_mul_native_layer_norm_split_squeeze_unsqueeze_view_28",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/jj/cjjrrvjviqmyxh7bs2p454ytge2tqtbdtc5dh3aq27j2ga3hbk7o.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "abf6d9e77d36f26ab1a2a81bedf76bb2e9b068bd23e465bddaeef0aa65ae53a1",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "09177b1067e63f97bf5067683b415e4abe8e1ec8fa5c6adf66d70940f2919e59",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "4e5a4d49a9cabfadf37df3f9dcff0b846371ba2c502e3cef9918cd171f147214",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "08e2fc33bd7e13f09ae8a2f7dc8391867c99350af36f3926bc1c34116ee627db",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64,
+            "R0_BLOCK": 128
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "5a48628b76137cb89b8998e60068fa69cd4de2b7892c1e9763e9cabeb01d36ad",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_ring_v_sage_rsqrt_slice_split_sum_view_14",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "be0ae72f523a3fd960d4b84d88c802c0e37f0557cecc6bfcb1c3eb6a656c5d2b",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_amax_clamp_clamp_min_div_permute_view_15",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "cf80c5fdeeac3939183c7c9838cfee058c0abcacb56d2668646ac0886ba2938e",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_17",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "5e182ec13ba7ac3e487b86655ccd75cbd03d7f8b292b93680163b0af7fda331a",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_18",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "258f240dae79688ae9aac5eff4fcbcfe13a543855a095e3f83c69ec10cb7922d",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_19",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "eb8be47deb405da7af3cf8f0820b12ffed49b6a18d489e1abda8db0891dfab36",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_gelu_permute_21",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "160263fe9b4ca109e2245ee17bd50c4abb749035aeb08920b1b5a495f57e078f",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_22",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "ddeae91ebdca1b6ad92aac3fdcb97d71d5d8ec506500c85ffc4d7b2a21793c7e",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_24",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "unmatched_non_native",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": null
+      },
+      {
+        "arm": "ring",
+        "key": "0d6cd5a624b4d235e9b19fc235ed34aa27dec36aa7ed0648f3e76dd7c27798cd",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_ring_v_sage_rsqrt_slice_split_sum_view_27",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "32fc02399435d1256a6b78ee20fa7b0f90e7800cd9f74bdf9f0a4e246ebb809e",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_29",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "92acf4bfc3f1977b7200e559b117d4964bf813bdfb019d14f29aa90401b8bb9e",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_31",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "737d6613d59761621ae9fcd57226b1657d03994ca8d07fc0f33a95ec49d92642",
+        "kernel": "triton_red_fused_add_mul_native_layer_norm_split_squeeze_unsqueeze_view_32",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/hf/chffk6jhewbx35jxakd2bla7fjmnb33trkthwb3yfes2bnvg6ntw.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "abf6d9e77d36f26ab1a2a81bedf76bb2e9b068bd23e465bddaeef0aa65ae53a1",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_6",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "09177b1067e63f97bf5067683b415e4abe8e1ec8fa5c6adf66d70940f2919e59",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_8",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "4e5a4d49a9cabfadf37df3f9dcff0b846371ba2c502e3cef9918cd171f147214",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_10",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "08e2fc33bd7e13f09ae8a2f7dc8391867c99350af36f3926bc1c34116ee627db",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_sum_view_13",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64,
+            "R0_BLOCK": 128
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "5a48628b76137cb89b8998e60068fa69cd4de2b7892c1e9763e9cabeb01d36ad",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_ring_v_sage_rsqrt_slice_split_sum_view_14",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "be0ae72f523a3fd960d4b84d88c802c0e37f0557cecc6bfcb1c3eb6a656c5d2b",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_amax_clamp_clamp_min_div_permute_view_15",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "cf80c5fdeeac3939183c7c9838cfee058c0abcacb56d2668646ac0886ba2938e",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_17",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "5e182ec13ba7ac3e487b86655ccd75cbd03d7f8b292b93680163b0af7fda331a",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_18",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "258f240dae79688ae9aac5eff4fcbcfe13a543855a095e3f83c69ec10cb7922d",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_19",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "eb8be47deb405da7af3cf8f0820b12ffed49b6a18d489e1abda8db0891dfab36",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_gelu_permute_21",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "160263fe9b4ca109e2245ee17bd50c4abb749035aeb08920b1b5a495f57e078f",
+        "kernel": "triton_red_fused__scaled_mm__to_copy_abs_add_amax_clamp_clamp_min_div_mul_native_layer_norm_permute_split_view_22",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 256
+          },
+          "num_warps": 2,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "92acf4bfc3f1977b7200e559b117d4964bf813bdfb019d14f29aa90401b8bb9e",
+        "kernel": "triton_red_fused__scaled_dot_product_cudnn_attention__to_copy_add_mean_mul_pow_rsqrt_slice_transpose_view_24",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 2,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "ddeae91ebdca1b6ad92aac3fdcb97d71d5d8ec506500c85ffc4d7b2a21793c7e",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_view_25",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "unmatched_non_native",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 1024
+          },
+          "num_warps": 8,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": null
+      },
+      {
+        "arm": "ring",
+        "key": "32fc02399435d1256a6b78ee20fa7b0f90e7800cd9f74bdf9f0a4e246ebb809e",
+        "kernel": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_split_28",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 4,
+            "R0_BLOCK": 2048
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "0d6cd5a624b4d235e9b19fc235ed34aa27dec36aa7ed0648f3e76dd7c27798cd",
+        "kernel": "triton_per_fused__to_copy_add_div_mean_mul_pow_ring_v_sage_rsqrt_slice_split_sum_view_30",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 64
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      },
+      {
+        "arm": "ring",
+        "key": "737d6613d59761621ae9fcd57226b1657d03994ca8d07fc0f33a95ec49d92642",
+        "kernel": "triton_red_fused_add_mul_native_layer_norm_split_squeeze_unsqueeze_view_32",
+        "module": "/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/b2/cb2c3xnnxorhc7axa5qq5by5kipx3d2mppjjua6kywewbgfqrffh.py",
+        "origin": "reuse_native_config",
+        "config": {
+          "kwargs": {
+            "XBLOCK": 1,
+            "R0_BLOCK": 512
+          },
+          "num_warps": 4,
+          "num_stages": 1,
+          "num_ctas": 1,
+          "maxnreg": null
+        },
+        "source_first_arm": "native_cold"
+      }
+    ],
+    "new_ring_profiles": 2,
+    "reused_ring_profiles": 30,
+    "scope": "Common first-observed config for identical source except generated name; no GPU arithmetic edits and no steady observer wrapper."
+  },
+  "first_boundary_difference_remote_only": "/home/ws/work/kv_video_exp/runs/external_baseline95_r39_shared_reductions_reload/first_attention_boundary_difference.pt",
+  "diagnostic_pairs": [
+    {
+      "left": "native_cold",
+      "right": "native_repeat",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    },
+    {
+      "left": "native_repeat",
+      "right": "ring",
+      "RGB_exact": false,
+      "latent_exact": false,
+      "RGB_relative_RMS": 0.018355857580900192,
+      "latent_relative_RMS": 0.02088356763124466,
+      "first_network_input_exact": true,
+      "first_flow_exact": false,
+      "first_flow_relative_RMS": 0.009017501957714558
+    },
+    {
+      "left": "native_repeat",
+      "right": "native_after",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    }
+  ],
+  "tensor_artifact_remote_only": "/home/ws/work/kv_video_exp/runs/external_baseline95_r39_shared_reductions_reload/first_chunk_outputs_remote_only.pt"
+}

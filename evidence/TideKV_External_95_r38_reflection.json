@@ -1,0 +1,16 @@
+{
+  "schema": "external95_r38_reflection/v1",
+  "checked_utc": "2026-11-17T20:00:50.709919+00:00",
+  "status": "failed",
+  "remote_PID_gone": true,
+  "GPU_MiB": 15,
+  "scope": "No completed ring comparison or performance result",
+  "cause": "Async Inductor precompile strips JIT Python fn for serialization; requesting a missing selected config requires _reload_kernel() before _precompile_config(), following the installed Inductor reduction-retuning code.",
+  "error": "AttributeError: 'NoneType' object has no attribute '__code__'. Did you mean: '__bool__'?",
+  "decision": "One corrected run R39 with exact same intervention; preserve R38 source and failed evidence. No threshold, model or precision change.",
+  "completed_arms": [
+    "native_cold",
+    "native_repeat"
+  ],
+  "models_or_media_bytes": 0
+}

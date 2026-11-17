@@ -1,0 +1,29 @@
+{
+  "pid": 2021891,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_fresh_retry_model_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T20:09:54.327569+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry_launch/job.log",
+  "source_sha256": {
+    "check_lingbot_fresh_state_95.py": "b350c792b5d8f48679f295348b7518bfe571b2e5751b2c1f140746a887201a0e",
+    "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+    "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "probe_fresh_retry_model_95.py": "2ca7dfad04deec618f8250f295a018c747fd96a767675b4960a5edf9d76118f2",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "scope": "32chunks unprotected TF vs sameTF+P1fresh retry protection; six rejected attempts with poisoned deadKV at18/19/23; untimed trainedmodel qualification, no ringlayout, no newQ.",
+  "models_or_media_bytes": 0
+}

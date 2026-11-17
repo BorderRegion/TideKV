@@ -45,6 +45,13 @@ def prepare_kernel(kernel, source, name, path):
             result = next((r for r in kernel.compile_results
                            if config_record(r.config) == config_record(config)), None)
             if result is None:
+                # Async compilation removes the Python function for pickling.
+                # Follow Inductor's own reduction-retuning reload path before
+                # requesting a config absent from the compiled candidate set.
+                if kernel.fn.fn is None:
+                    assert callable(getattr(kernel, '_reload_kernel', None))
+                    kernel.fn = kernel._reload_kernel().fn
+                assert kernel.fn.fn is not None
                 result = kernel._precompile_config(config)
             kernel.configs = [config]
             kernel.compile_results = [result]
