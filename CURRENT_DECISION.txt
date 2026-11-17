@@ -1,3 +1,4 @@
+R50原生同父8块全部输出/RNG/当前KV精确；稀疏shadow仍在运行，已有12次比较、最大相对RMS约2.803%，超过既有1%诊断标记，需要结合后续画面审查，不记为已通过稀疏资格。另四帧恢复CPU检查64次NaN拒绝/32接受对照通过。
 R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。
 Poll actual R50 parent/child status on5080; never restart from this snapshot. Collect finite four-generation/two-decode results and inspect fixed frames. Account for same-parent sparse numerical differences, compare published TF thresholds with uniform prefix1. Only after coherent output assess co-resident realtime decode and shared clean/nextfirst optimization; do not resume failed one-latent FPS or old tuning grids.
 

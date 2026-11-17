@@ -1,0 +1,535 @@
+{
+  "returncode": 0,
+  "stderr": "",
+  "result": {
+    "status": "passed_chunk_recovery_CPU",
+    "grouping": [
+      1,
+      4
+    ],
+    "positions_per_group": 8,
+    "rejected_attempts": 64,
+    "accepted_comparisons": 32,
+    "GPU_used": false,
+    "rows": [
+      {
+        "frames_per_chunk": 1,
+        "index": 18,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 18,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 18,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 18,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 19,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 19,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 19,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 19,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 20,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 20,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 20,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 20,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 21,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 21,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 21,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 21,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 22,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 22,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 22,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 22,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 23,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 23,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 23,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 23,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 24,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 24,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 24,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 24,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 25,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 25,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 25,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 256,
+        "recovery_KV_copy_payload_bytes": 5888
+      },
+      {
+        "frames_per_chunk": 1,
+        "index": 25,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 5,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 5,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 5,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 5,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 6,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 6,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 6,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 6,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 7,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 7,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 7,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 7,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 8,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 8,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 8,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 8,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 9,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 9,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 9,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 9,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 10,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 10,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 10,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 10,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 11,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 11,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 11,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 11,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 12,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 12,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 12,
+        "arm": "row_undo",
+        "rejected": true,
+        "private_KV_copy_bytes": 1024,
+        "recovery_KV_copy_payload_bytes": 5120
+      },
+      {
+        "frames_per_chunk": 4,
+        "index": 12,
+        "arm": "readset_elision",
+        "rejected": true,
+        "private_KV_copy_bytes": 0,
+        "recovery_KV_copy_payload_bytes": 0
+      }
+    ],
+    "scope": "Actual cache, frame-aware TF sampler, row journal, native-position retry, prepared image/camera and TAEHV memory block. Tiny surrogate flow, not trained model or performance/quality result.",
+    "source_sha256": {
+      "lingbot_chunk_retry_95.py": "944c6a5dc088e8d6c9676c2456eb51a999d2527f97eea45c26f91fe325c8935e",
+      "chunk_retry_harness_95.py": "3a89cc01a46264907dc6d3870173a08650771b4490badb239f86c2efd8612822",
+      "check_chunk_retry_95.py": "0f7fd35b999430e1fd6fd648917dae3c988be0b08041a5e190d21e230969ea46"
+    }
+  }
+}

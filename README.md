@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。
+当前：R50原生同父8块全部输出/RNG/当前KV精确；稀疏shadow仍在运行，已有12次比较、最大相对RMS约2.803%，超过既有1%诊断标记，需要结合后续画面审查，不记为已通过稀疏资格。另四帧恢复CPU检查64次NaN拒绝/32接受对照通过。 R48四latent静态样帧正常、单latent明显失真；本轮仍无新FPS或人评。
 
 范围：R45计时/恢复成本有效，但其单latent工作点画质失败，且TF全为首步退出、缺论文共享维护合并；不是完整作者强运行时或已接受质量案例。历史Matrix/Waypoint已接受结果保持。详见[适配与画质审计](evidence/TideKV_External_95_scope_quality_audit.json)、[统一分块诊断](evidence/TideKV_External_95_r48_reflection.json)。
 

@@ -1,0 +1,38 @@
+{
+  "schema": "external95_fourframe_recovery_design/v1",
+  "prepared_utc": "2026-11-17T23:11:51.335670+00:00",
+  "question": "Does the exact live-read-set recovery benefit remain on the coherent four-latent grouping?",
+  "CPU": "TideKV_External_95_chunk_retry_CPU.json",
+  "CPU_status": "Passed both frames1and4,64poisoned rejects and32accepted comparisons. Realcache/sampler/encoder/decoder memory block; surrogate flow, not GPU model.",
+  "change": "Replace hardcoded18chunk maturity by existing full-cache invariants. Mature-only evicted-row journal permits sixsink/fourchunk alignment; saves exactly one chunk, never fullcache. Native-position skip retains original compiled branch.",
+  "fairness": "Same current input, one unpublished candidate, densefirst sameposition retry, P1clean. Ordinary row undo restores full physical parent; Tide preserves only future-readable history. Information-equivalent minimum-read-set ordinary implementation may match Tide.",
+  "geometry_assumptions": "30layers,1560tokens/latent,1536channels,BF16 K+V,6sink+12local=18capacity. Wholemodel VRAM and auxiliary checkpoint costs not derived here.",
+  "derived": [
+    {
+      "latent_frames_per_chunk": 1,
+      "private_KV_undo_bytes": 287539200,
+      "private_KV_undo_MiB": 274.21875,
+      "live_roll_frames": 11,
+      "restore_source_copy_payload_bytes": 6613401600,
+      "retry_roll_source_copy_payload_bytes": 6325862400,
+      "combined_elidable_source_copy_payload_bytes": 12939264000
+    },
+    {
+      "latent_frames_per_chunk": 4,
+      "private_KV_undo_bytes": 1150156800,
+      "private_KV_undo_MiB": 1096.875,
+      "live_roll_frames": 8,
+      "restore_source_copy_payload_bytes": 5750784000,
+      "retry_roll_source_copy_payload_bytes": 4600627200,
+      "combined_elidable_source_copy_payload_bytes": 10351411200
+    }
+  ],
+  "important_inference": "Fourframe snapshots are4x larger, but less local history survives each roll; combined avoided inverse/duplicate-roll sourcepayload is smaller than oneframe. Do not infer4xFPSorbandwidth reduction.",
+  "limits": [
+    "Payload is source-level clone/copy geometry, not measured DRAM/PCIe traffic",
+    "No new trainedmodel recovery, timing or human quality results",
+    "Shared clean/nextfirst merge changes the live read set and must be analyzed separately",
+    "200ms feasibility depends on correct-grouping generation cost; CPU parity cannot establish it"
+  ],
+  "next": "Wait for R50semantics/quality evidence before any GPU recovery/performance launch; reuse old same-latent decoder evidence or current savedlatents for the required runtime decoder check."
+}

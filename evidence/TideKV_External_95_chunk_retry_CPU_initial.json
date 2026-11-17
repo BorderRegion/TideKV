@@ -1,0 +1,7 @@
+{
+  "status": "failed_CPU_preflight",
+  "error": "KVRowJournal requires sink_size % chunk_size == 0 and n_cached % chunk_size == 0. Native four-latent grouping has six sink frames and eighteen total frames.",
+  "source_sha256": "55e43b74788020e3bbf0309b96f8c532dbee5bdd9bc6d4add48d5058d8d95133",
+  "source_snapshot": "sources/lingbot_chunk_retry_initial_95.py",
+  "diagnosis": "Mature inverse-rolling only needs fully occupied cache and sufficient local window, not sink/chunk divisibility. Implement a mature-only row journal with same minimal evicted-row storage; preserve ordinary optimized control."
+}
