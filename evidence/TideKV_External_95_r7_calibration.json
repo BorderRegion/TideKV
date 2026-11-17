@@ -1,0 +1,55 @@
+{
+  "red": {
+    "threshold": 1.2472378015518188,
+    "accepted": 18200,
+    "good": 17290,
+    "saved": 54600,
+    "precision": 0.95
+  },
+  "stability": {
+    "threshold": 1.3338602781295776,
+    "accepted": 6093,
+    "good": 5789,
+    "saved": 10255,
+    "precision": 0.9501066797964878
+  },
+  "calibration_tokens": 28080,
+  "oracle_teacher_predicted_mean_steps": 1.6903490028490027,
+  "combined_empirical_precision": 0.9500267566788787,
+  "runtime_quality_guarantee": false,
+  "schema": "specforcing_tf_local_calibration95/v1",
+  "oracle_epsilon": 0.24,
+  "required_empirical_precision": 0.95,
+  "scene": "00",
+  "held_out_scene": "01",
+  "excluded_startup_blocks": 18,
+  "fit_blocks": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "raw_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r7_calibration/calibration/calibration_arrays.pt",
+  "score_representation": "64channel DiTpatch latent tokens, rawL2 before Gaussian",
+  "median_final_norm_range": [
+    6.356301307678223,
+    7.1849470138549805
+  ],
+  "author_implementation": false,
+  "local_adaptation": true,
+  "human_quality_accepted": false
+}

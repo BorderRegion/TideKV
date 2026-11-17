@@ -1,27 +1,12 @@
 {
-  "snapshot_utc": "2026-11-17T12:17:55.294406+00:00",
+  "snapshot_utc": "2026-11-17T14:30:02.046007+00:00",
   "goal_status": "active_external_validation",
-  "phase": "external_baseline95_running_qualification",
-  "active_GPU_job_at_last_check": {
-    "pid": 1996144,
-    "command": [
-      "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
-      "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
-      "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_qualification",
-      "--blocks",
-      "24",
-      "--only",
-      "forced_sparse",
-      "--shadow"
-    ],
-    "launched_utc": "2026-11-17T13:28:45.580401+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_launch/job.log"
-  },
-  "last_job_check": "2026-11-17T13:32:13.476368+00:00",
+  "phase": "external95_live_pilot_prepared",
+  "active_GPU_job_at_last_check": null,
+  "last_job_check": "2026-11-17T14:30:02.046007+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Qualify independent Speculative Forcing TF reproduction on existing Lingbot local interactive configuration; no performance result yet.",
+  "next_action": "Run finite four-arm scene-matched live pilot",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2873,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T13:32:13.476368+00:00",
+  "updated_utc": "2026-11-17T14:30:02.046007+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -5501,21 +5486,28 @@
   },
   "external_baseline95": {
     "protocol": "evidence/TideKV_External_95_protocol.json",
-    "status": "running_qualification",
-    "user_scene_reminder": "local single-GPU real-time interactive video; no future action prediction",
-    "sources": [
+    "status": "qualified_for_diagnostic_live_pilot_quality_pending",
+    "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
+    "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
+    "latest_qualification": "同父原生采样/KV/RNG24块精确；BF16注意力下60次稀疏forward最大相对差0.317%。公开TF阈值在本地短块不触发；scene00标定后scene01实跑36块平均1.126步，早结束token代理符合率83.90%（稳态86.33%），未达标定95%，不等于人评。下一步有限四组交互端到端pilot，无新有效外部FPS或质量结论。",
+    "latest_result": "evidence/TideKV_External_95_r8_heldout.json",
+    "live_protocol": "evidence/TideKV_External_95_live_protocol.json",
+    "performance_comparison_complete": false,
+    "quality_accepted": false,
+    "source_files": [
+      "sources/lingbot_tf_calibration_95.py",
+      "sources/lingbot_tf_version_bank_95.py",
+      "sources/check_lingbot_external_kv_95.py",
+      "sources/probe_external_realtime_95.py",
       "sources/lingbot_speculative_forcing_95.py",
-      "sources/probe_lingbot_external_95.py"
+      "sources/probe_lingbot_external_95.py",
+      "sources/check_lingbot_tf_version_bank_95.py",
+      "sources/check_attention_compaction_95.py"
     ],
-    "launch": "evidence/TideKV_External_95_r4_launch.json",
-    "initial_failure": "evidence/TideKV_External_95_initial_failure.json",
-    "cpu_cache": "evidence/TideKV_External_95_cpu_cache.json",
-    "latest_qualification": "R3all-active24same-parent output/KV/RNGpassed; sparse-vs-dense separate rollouts differ3.26%-55.83%; R4directsameparentforwardqualificationrunning; no external performance result.",
-    "failure_records": [
-      "evidence/TideKV_External_95_initial_failure.json",
-      "evidence/TideKV_External_95_r1_failure.json",
-      "evidence/TideKV_External_95_r2_failure.json"
-    ],
-    "evidence": "evidence/TideKV_External_95_r3_qualification.json"
+    "remaining": [
+      "Run finite four-arm scene-matched live pilot",
+      "Report external work reduction, common maintenance policy, and TideKV scheduling increments separately",
+      "Assess new output quality without reusing historical labels"
+    ]
   }
 }

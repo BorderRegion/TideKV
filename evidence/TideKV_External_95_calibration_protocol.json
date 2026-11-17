@@ -1,0 +1,19 @@
+{
+  "schema": "external95_calibration/v1",
+  "frozen_before_calibration_data": "2026-11-17T13:58:35.894330+00:00",
+  "reason": "PublicTFthresholds produced4steps for everytoken across24localshortchunks. Calibrate same signals for scene-specific numeric scale; do not benchmark a degenerate opponent as strongbaseline.",
+  "label": "Independent locally calibrated SpeculativeForcingTF adaptation; not authorcode or exactpublishedconfiguration.",
+  "model": "ExistingLingbotWorld2.0CausalFast1.3B,1latentframechunk,832x480,6sink+12window,FP8linears+BF16SDPA",
+  "calibration_scene": "00",
+  "evaluation_scene": "01; frozenuntilthresholdsselected; no evaluation-driven retuning",
+  "seed": 20261108,
+  "calibration_blocks": 36,
+  "excluded_startup_blocks": 18,
+  "oracle": "Native four-step clean output from identical chunk/noise/history; relative L2 gap per DiTpatchtoken divided by median final-token norm; epsilon0.24 frompaper worldsetting.",
+  "signals": "Firststep nearestclean token L2; latersteps successive draft L2; published9x9sigma1spatial Gaussian; frame1 temporalidentity.",
+  "threshold_selection": "Maximize saved token-evaluations on calibration data subject to >=95% empirical acceptance precision against raworacle gap<=.24. Select firststep threshold then one shared stabilitythreshold using earliest accepted step amongremainingtokens; accountfor threshold ties. Thresholds frozen before scene01.",
+  "precision_note": "95% is a preregistered reproduction calibration choice, not publishedauthorprocedure or statistical/humanQ guarantee. Spatialtokenscorrelated; no confidenceclaim.",
+  "controls": "No future inputs or full-step oracle in deployed inference. Calibration observes nativefullstep sampling without modifying outputs.",
+  "next_gate": "Nondegenerate actualselectiveexecution and no numeric errors on withheldscene; then matchedbackend warmperformance and newquality evidence.",
+  "transfer": "No models/downloads; raw calibration arrays remain5080; code/protocol/smallsummary onlyGit."
+}

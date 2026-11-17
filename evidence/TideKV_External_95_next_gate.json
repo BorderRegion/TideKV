@@ -1,0 +1,8 @@
+{
+  "updated_utc": "2026-11-17T14:30:02.046007+00:00",
+  "status": "ready_for_finite_live_diagnostic",
+  "last_gpu_processes": [],
+  "qualification": "同父原生采样/KV/RNG24块精确；BF16注意力下60次稀疏forward最大相对差0.317%。公开TF阈值在本地短块不触发；scene00标定后scene01实跑36块平均1.126步，早结束token代理符合率83.90%（稳态86.33%），未达标定95%，不等于人评。下一步有限四组交互端到端pilot，无新有效外部FPS或质量结论。",
+  "protocol": "evidence/TideKV_External_95_live_protocol.json",
+  "stop_rule": "No retuning on held-out scene; no repeated grids for a positive number. Keep compile-contaminated/failed outcomes. Quality is unresolved even if timings improve."
+}

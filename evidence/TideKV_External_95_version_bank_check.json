@@ -1,0 +1,30 @@
+{
+  "result": {
+    "status": "passed",
+    "checks": [
+      {
+        "mode": "immediate",
+        "generations": 102,
+        "peak_retained_latents": 22,
+        "committed_only_search": true,
+        "pending_parent_retained": true
+      },
+      {
+        "mode": "interleaved",
+        "generations": 102,
+        "peak_retained_latents": 22,
+        "committed_only_search": true,
+        "pending_parent_retained": true
+      }
+    ],
+    "scope": "CPU version bookkeeping, not GPU output equivalence"
+  },
+  "source_sha256": {
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "check_lingbot_tf_version_bank_95.py": "9a695a30b3630b23d0d0ce1c05209de16bf74fca51bf7b8ed5a4f9c54d5d517f",
+    "probe_external_realtime_95.py": "5465958e8c527bb98645d6d9884cb565281a3eadb7924469cb3974853b64d71a",
+    "TideKV_External_95_live_protocol.json": "dfa26172825b42db0d3078247045261685ced47d3da0bfd41f2dd25bedc73cc5"
+  },
+  "uploaded_text_bytes": 32241
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "tidekv_external95_heldout/v1",
+  "captured_utc": "2026-11-17T14:28:21.811062+00:00",
+  "status": "completed_qualification_records",
+  "remote_source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r8_heldout/status.json",
+  "source_sha256": "6eb8c94e1f231e2e9acc1b632df2f2daeb42f51d676001b158d0601ef9b0ff29",
+  "run_source": {
+    "probe_lingbot_external_95.py": "fd703e4b956f9fb714e423b9ec090bb6e302183ede58d69ac6c626f984ca2f5d",
+    "lingbot_speculative_forcing_95.py": "835daa591beb4d87245d6574197a2c334e07a524d4ab51a4ce093fe11b2dff97"
+  },
+  "scene": "01",
+  "all": {
+    "chunks": 36,
+    "mean_steps": 1.1260505698005696,
+    "early_tokens": 56141,
+    "pooled_early_precision": 0.8389946935791189,
+    "all_rng_equal": true
+  },
+  "steady": {
+    "chunks": 18,
+    "mean_steps": 1.09241452991453,
+    "early_tokens": 28069,
+    "pooled_early_precision": 0.8633011677046106,
+    "all_rng_equal": true
+  },
+  "quality_accepted": false,
+  "performance_eligible": false,
+  "teacher_audit": true,
+  "thresholds": {
+    "red": {
+      "threshold": 1.2472378015518188,
+      "accepted": 18200,
+      "good": 17290,
+      "saved": 54600,
+      "precision": 0.95
+    },
+    "stability": {
+      "threshold": 1.3338602781295776,
+      "accepted": 6093,
+      "good": 5789,
+      "saved": 10255,
+      "precision": 0.9501066797964878
+    },
+    "calibration_tokens": 28080,
+    "oracle_teacher_predicted_mean_steps": 1.6903490028490027,
+    "combined_empirical_precision": 0.9500267566788787,
+    "runtime_quality_guarantee": false,
+    "schema": "specforcing_tf_local_calibration95/v1",
+    "oracle_epsilon": 0.24,
+    "required_empirical_precision": 0.95,
+    "scene": "00",
+    "held_out_scene": "01",
+    "excluded_startup_blocks": 18,
+    "fit_blocks": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "raw_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r7_calibration/calibration/calibration_arrays.pt",
+    "score_representation": "64channel DiTpatch latent tokens, rawL2 before Gaussian",
+    "median_final_norm_range": [
+      6.356301307678223,
+      7.1849470138549805
+    ],
+    "author_implementation": false,
+    "local_adaptation": true,
+    "human_quality_accepted": false
+  },
+  "decision": "Thresholds trigger adaptive work reduction but the held-out oracle precision is below training95%; no human-quality or speed conclusion. Do not retune against held-out scene01."
+}

@@ -94,6 +94,9 @@ class SpeculativeForcing:
         self.rows = []
         self.last_clean = None
         self.last_cache = None
+        self.threshold_red, self.threshold_stability = 0.375, 0.300
+        self.audit_teacher = False
+        self.collect_score_summary = True
         self.native_predict = transformer._predict_flow
         self.native_sample = scheduler.sample
         self.native_flow = getattr(transformer, 'predict_flow', None)
@@ -132,11 +135,11 @@ class SpeculativeForcing:
         s = self.scheduler
         assert s.config.reference_sampling
         native_clean = expected_rng = expected_tail = None
-        if self.mode == 'all_active':
+        if self.mode == 'all_active' or self.audit_teacher:
             saved_rng = rng.get_state()
             native_clean = self.native_sample(initial_noise, predict_flow, rng)
             expected_rng = rng.get_state()
-            if self.last_cache is not None:
+            if self.last_cache is not None and self.mode == 'all_active':
                 expected_tail = []
                 for b in self.last_cache.network_cache.block_caches:
                     start, end = b.self_attn._current_write_bounds()
@@ -149,6 +152,7 @@ class SpeculativeForcing:
         n = patchify(initial_noise).shape[-2]
         assert initial_noise.shape[0] == 1 and n == self.frames * self.height * self.width, tuple(initial_noise.shape)
         active = torch.arange(n, device=initial_noise.device)
+        commit_steps = torch.full((n,),4,device=initial_noise.device,dtype=torch.int8)
         clean = previous = None
         counts, score_rows = [], []
         try:
@@ -188,16 +192,19 @@ class SpeculativeForcing:
                         bank = ([self.reference] if self.reference is not None else []) + history
                         score = nearest_clean(token_clean, torch.cat(bank, dim=-2)) if bank else torch.full(
                             (n,), float('inf'), device=clean.device)
-                        threshold = 0.375
+                        threshold = self.threshold_red
                     else:
                         score = (token_clean.float() - previous.float()).norm(dim=-1).flatten()
-                        threshold = 0.300
+                        threshold = self.threshold_stability
                     score = smooth_scores(score, self.frames, self.height, self.width)
                     candidate = score.index_select(0, active)
-                    score_rows.append(dict(step=k, minimum=float(candidate.min()),
-                        median=float(candidate.median()), maximum=float(candidate.max()),
-                        threshold=threshold))
-                    active = active[candidate > threshold]
+                    if self.collect_score_summary:
+                        score_rows.append(dict(step=k, minimum=float(candidate.min()),
+                            median=float(candidate.median()), maximum=float(candidate.max()),
+                            threshold=threshold))
+                    accepted = candidate <= threshold
+                    commit_steps[active[accepted]] = k+1
+                    active = active[~accepted]
                 previous = token_clean.clone()
         finally:
             self.active = None  # clean-cache forward is always full and native
@@ -209,7 +216,7 @@ class SpeculativeForcing:
         if len(self.history) > 18:
             self.history = self.history[:6] + self.history[-12:]
         row = dict(active_tokens=counts, mean_steps=sum(counts) / n, score_summary=score_rows)
-        if native_clean is not None:
+        if self.mode == 'all_active':
             row['same_parent_native_output_equal'] = torch.equal(clean, native_clean)
             row['same_parent_native_rng_equal'] = torch.equal(rng.get_state(), expected_rng)
             row['same_parent_native_kv_equal'] = all(
@@ -218,6 +225,16 @@ class SpeculativeForcing:
                 for b, (start, end, k, v) in zip(self.last_cache.network_cache.block_caches, expected_tail)
             ) if expected_tail is not None else True
             assert all(row[k] for k in row if k.startswith('same_parent_')), row
+        elif native_clean is not None:
+            truth = patchify(native_clean).float()
+            gap = (patchify(clean).float()-truth).norm(dim=-1).flatten()/truth.norm(dim=-1).median().clamp_min(1e-8)
+            early = commit_steps < 4
+            row['teacher_oracle'] = dict(epsilon=.24,early_tokens=int(early.sum()),
+                early_precision=float((gap[early]<=.24).float().mean()) if early.any() else None,
+                all_token_precision=float((gap<=.24).float().mean()),max_relative_gap=float(gap.max()),
+                mean_relative_gap=float(gap.mean()),rng_equal=torch.equal(rng.get_state(),expected_rng),
+                excluded_from_performance=True,human_quality=False)
+            assert row['teacher_oracle']['rng_equal']
         self.rows.append(row)
         return clean
 

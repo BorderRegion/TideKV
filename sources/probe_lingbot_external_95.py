@@ -15,6 +15,7 @@ import torch
 import torch._dynamo.config as dynamo_config
 from flashdreams.recipes.taehv import TaehvVAEDecoderConfig
 from lingbot_speculative_forcing_95 import SpeculativeForcing
+from lingbot_tf_calibration_95 import Calibration
 import probe_lingbot_short_chunk_01 as base
 
 
@@ -105,11 +106,16 @@ class Probe(base.ShortChunk):
         cache = pipeline.initialize_cache(text=[conditioning.prompt], image=image)
         folder = base.OUT / arm
         folder.mkdir(exist_ok=False)
-        method_class = ShadowSparse if SHADOW else SpeculativeForcing
+        method_class = Calibration if arm == 'calibration' else (ShadowSparse if SHADOW else SpeculativeForcing)
         control = None if arm == 'native' else method_class(
             model.transformer, model.scheduler,
             mode='forced' if arm.startswith('forced') else arm,
             dense=arm == 'forced_dense')
+        if control is not None and THRESHOLDS is not None:
+            assert arm == 'paper'
+            control.threshold_red = THRESHOLDS['red']['threshold']
+            control.threshold_stability = THRESHOLDS['stability']['threshold']
+            control.audit_teacher = TEACHER_AUDIT
         row = dict(arm=arm, rng_before=base.tensor_sha(model.rng.get_state()), chunks=[],
             status='running', performance_eligible=False)
         base.state['runs'].append(row)
@@ -154,6 +160,8 @@ class Probe(base.ShortChunk):
             cache_sha256=digest_cache(cache.transformer_cache))
         if control:
             row['mean_steps'] = sum(x['mean_steps'] for x in control.rows) / len(control.rows)
+            if arm == 'calibration':
+                row['calibration'] = control.export(folder)
         base.save()
         del cache, control
         gc.collect(); torch.cuda.empty_cache()
@@ -166,18 +174,36 @@ if __name__ == '__main__':
     parser.add_argument('--blocks', type=int, default=24)
     parser.add_argument('--scene', default='00', choices=['00', '01'])
     parser.add_argument('--reference', type=Path)
-    parser.add_argument('--only', choices=['paper','forced_sparse','native','all_active'])
+    parser.add_argument('--only', choices=['paper','forced_sparse','native','all_active','calibration'])
     parser.add_argument('--shadow', action='store_true')
+    parser.add_argument('--attention', choices=['sage','bf16_sdpa'], default='sage')
+    parser.add_argument('--eager', action='store_true')
+    parser.add_argument('--thresholds', type=Path)
+    parser.add_argument('--teacher-audit', action='store_true')
     args = parser.parse_args()
     REFERENCE = args.reference
     ONLY, SHADOW = args.only, args.shadow
+    THRESHOLDS = json.loads(args.thresholds.read_text()) if args.thresholds else None
+    TEACHER_AUDIT = args.teacher_audit
+    assert not TEACHER_AUDIT or (ONLY == 'paper' and THRESHOLDS is not None)
+    assert THRESHOLDS is None or (args.scene == '01' and THRESHOLDS['scene'] == '00')
     assert not SHADOW or ONLY == 'forced_sparse'
+    assert ONLY != 'calibration' or (args.scene == '00' and args.blocks == 36)
+    if args.attention == 'bf16_sdpa':
+        import lingbot.impl.transformer.impl.modules as attention_module
+        def bf16_attention(query, key, value, use_tma=True, key_mean=None):
+            return torch.nn.functional.scaled_dot_product_attention(
+                query.transpose(1,2), key.transpose(1,2), value.transpose(1,2),
+                dropout_p=0., is_causal=False).transpose(1,2)
+        attention_module._call_sage_attention = bf16_attention
     base.ARGS = argparse.Namespace(length=1, decoder='compiled', scene=args.scene,
         blocks=args.blocks, warmup=18, compare_native=False)
     original_config = base.config
     def config(a):
-        return dataclasses.replace(original_config(a), decoder=TaehvVAEDecoderConfig(
-            checkpoint_path=str(base.A/'taehv/lighttaew2_1.pth'), use_compile=True, use_cuda_graph=False))
+        cfg = base.derive_config(original_config(a), diffusion_model=dict(
+            transformer=dict(compile_network=not args.eager)))
+        return dataclasses.replace(cfg, decoder=TaehvVAEDecoderConfig(
+            checkpoint_path=str(base.A/'taehv/lighttaew2_1.pth'), use_compile=not args.eager, use_cuda_graph=False))
     base.config = config
     assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=base.SOURCE, text=True).strip() == base.COMMIT
     assert not subprocess.check_output(['git', 'status', '--porcelain'], cwd=base.SOURCE, text=True).strip()
@@ -192,7 +218,9 @@ if __name__ == '__main__':
             ['probe_lingbot_external_95.py','lingbot_speculative_forcing_95.py']},
         original_commit=base.COMMIT, local_latent_chunk=1, local_history_total=18,
         paper_latent_chunk=4, performance_eligible=False, quality_accepted=False)
-    base.state.update(single_arm=ONLY, same_parent_sparse_shadow=SHADOW)
+    base.state.update(single_arm=ONLY, same_parent_sparse_shadow=SHADOW,
+                      attention=args.attention, eager=args.eager,
+                      thresholds=THRESHOLDS,teacher_audit=TEACHER_AUDIT)
     base.save()
     app = Probe()
     try:
@@ -202,6 +230,9 @@ if __name__ == '__main__':
                       '--no-ui','--seed','20261108'])
         base.state['status'] = 'completed_qualification_records'
         base.state['active_arm'] = None
+        if ONLY is not None:
+            base.state['rollouts'] = base.state['rollouts'][:1]
+            base.state['comparisons'] = []  # No independent repeats in single-arm diagnostic.
     except BaseException:
         base.state.update(status='failed', error=traceback.format_exc())
         raise
