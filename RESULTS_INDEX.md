@@ -224,3 +224,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [共享配置接口失败](evidence/TideKV_External_95_r38_failure.json)、[修复后结果](evidence/TideKV_External_95_r39_shared_reductions.json)、[反思与停止条件](evidence/TideKV_External_95_r39_reflection.json)、[辅助状态CPU恢复](evidence/TideKV_External_95_fresh_state_CPU.json)、[鲜维护恢复协议](evidence/TideKV_External_95_fresh_retry_protocol.json)、[真实模型资格启动](evidence/TideKV_External_95_r40_launch.json)。
 
 - [优化单帧undo CPU对照](evidence/TideKV_External_95_fresh_controls_CPU.json)、[真实模型首次重试失败](evidence/TideKV_External_95_r40_failure.json)、[反思](evidence/TideKV_External_95_r40_reflection.json)、[原生位置重试CPU](evidence/TideKV_External_95_retry_position_CPU.json)、[三臂GPU启动](evidence/TideKV_External_95_r41_launch.json)、[有限性能设计，未启动](evidence/TideKV_External_95_fresh_performance_design.json)。
+
+- [鲜维护完整模型资格](evidence/TideKV_External_95_r41_qualification.json)、[反思与保护存储重算](evidence/TideKV_External_95_r41_reflection.json)、[有限真实输入启动](evidence/TideKV_External_95_r42_launch.json)、[冻结协议](evidence/TideKV_External_95_fresh_performance_design.json)、[计量手算检查](evidence/TideKV_External_95_fresh_metrics_checks.json)。

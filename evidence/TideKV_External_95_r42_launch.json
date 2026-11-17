@@ -1,0 +1,36 @@
+{
+  "pid": 2023205,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_fresh_live_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r42_fresh_live",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r42_fresh_live_launch/protocol.json",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T20:43:13.596182+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r42_fresh_live_launch/job.log",
+  "source_sha256": {
+    "probe_fresh_live_95.py": "25e3a6506d9358ff7f4ebfe275298653bdd883a410476ed8c09ad80ad70d06ed",
+    "analyze_fresh_live_95.py": "e3449a1ab1ca9d9d3d7e1718e9ffa5dfde5077b8178718fd2cf3e7b5ec720e18",
+    "lingbot_retry_position_95.py": "f20160b85948ff5a87ee2ae1ae28e3705d35e601853f09f40f170f12d6a5d365",
+    "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "lingbot_fresh_row_control_95.py": "58cb41665779f06399f251b5d67787c7368c98de2b79bca6f7861bad6d064ef7",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+    "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "check_fresh_metrics_95.py": "549022ee624a1de408972bd9b9be6e53f7c033334816797f82487ff09b948478",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "protocol_sha256": "764c1310587e9958eab5c382e197bdbba9660538e9f13edfadc13f7beabd77be",
+  "scope": "Finite sixarm, warmround+3measuredrounds;8sactualinputwindows. Default/TF/rowprotection/readsetprotection/rowcancel/readsetcancel. Sharedlateinputadmission. R41passed; no freshquality claim.",
+  "models_or_media_bytes": 0
+}

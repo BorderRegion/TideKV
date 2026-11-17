@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T20:30:26.422413+00:00",
+  "updated_utc": "2026-11-17T20:49:29.308508+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -423,6 +423,19 @@
         "TideKV_Browser_82_summary.json",
         "TideKV_Supplement_83_summary.json"
       ]
+    },
+    {
+      "id": "lingbot_external95_fresh_retry_storage",
+      "topic": "外部TF上同功能恢复保护",
+      "model": "Lingbot1.3B",
+      "baseline": "内部优化单帧undo；两组均使用独立适配的外部TF/P1",
+      "result": "私有GPU快照338.203→63.984MiB，−81.081%；32块/6次拒绝后输出、策略、完整终态与RNG精确",
+      "quality": "固定输入执行等价；本外部TF工作点绝对人评未做，不继承旧标签",
+      "scope": "仅单未发布成熟候选、同位置先全写后读重试；非整卡显存、非FPS、非外部作者恢复系统比较",
+      "sources": [
+        "TideKV_External_95_r41_qualification.json",
+        "TideKV_External_95_r41_reflection.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -516,6 +529,6 @@
     "quality_accepted": false,
     "author_implementation": false,
     "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
-    "current_followup": "R40首次重试后RGB/latent相对RMS0.806%/1.586%，无NaN但TF mask有差异，失败保留。原生缓存的同位置分支触发额外编译；R41把重试映射到原生新块元数据、只在图外跳过重复滚动，并加优化单帧undo对照。两类CPU恢复均通过；尚无新完整模型/端到端结论。"
+    "current_followup": "鲜维护TF上的完整模型恢复验证通过：原生、优化单帧undo和Tide各32块；两保护组各6次带NaN死槽的拒绝恢复，输出、TF决策、完整终态与RNG精确一致。私有GPU保护快照338.203→63.984MiB（−81.081%），不是整卡显存或FPS。R42六组有限真实到达性能验证已启动，尚无新性能/人评结论。"
   }
 }

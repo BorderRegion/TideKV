@@ -1,0 +1,72 @@
+{
+  "schema": "external95_fresh_controls_reflection/v1",
+  "updated_utc": "2026-11-17T20:49:29.308508+00:00",
+  "result": "passed_trained_model_recovery_and_owned_storage_measurement",
+  "qualification": "evidence/TideKV_External_95_r41_qualification.json",
+  "qualification_sha256": "76f4b14dc3a2c4c193cd77a695e4656e1275cdb484b682364a0f34a3673ef3a5",
+  "counts": {
+    "arms": 3,
+    "accepted_chunks_per_arm": 32,
+    "poisoned_retries_per_protected_arm": 6
+  },
+  "checks": {
+    "row_retry_tf": {
+      "all_outputs_and_policies_exact": true,
+      "final_KV_auxiliary_and_TF_exact": true,
+      "RNG_before_exact": true,
+      "RNG_after_exact": true,
+      "accepted_rows_exact": true,
+      "six_poisoned_retries": true,
+      "passed": true
+    },
+    "fresh_retry_tf": {
+      "all_outputs_and_policies_exact": true,
+      "final_KV_auxiliary_and_TF_exact": true,
+      "RNG_before_exact": true,
+      "RNG_after_exact": true,
+      "accepted_rows_exact": true,
+      "six_poisoned_retries": true,
+      "passed": true
+    }
+  },
+  "private_snapshot": {
+    "row_control_GPU_bytes": 354631744,
+    "tide_GPU_bytes": 67092544,
+    "row_control_MiB": 338.20318603515625,
+    "tide_MiB": 63.98443603515625,
+    "reduction_percent": 81.08106644846774,
+    "row_KV_bytes": 287539200,
+    "tide_KV_bytes": 0,
+    "common_auxiliary_GPU_bytes": 67092544,
+    "common_RNG_CPU_bytes": 16,
+    "scope": "Actual privately owned protection snapshots, not total GPU allocation, reserved memory, or model KV size."
+  },
+  "recovery_payload": {
+    "row_undo_counted_copy_payload_bytes": 6613401600,
+    "tide_undo_counted_copy_payload_bytes": 0,
+    "additional_native_reroll_derived_bytes": 6325862400,
+    "total_undo_and_reroll_elidable_derived_bytes": 12939264000,
+    "scope": "Source-level copy payload accounting and geometry; not measured DRAM traffic or time."
+  },
+  "mechanism": "Keep already rolled committed history; leave unpublished dead tail until dense-first same-position retry overwrites it. Restore auxiliary/RNG/TF state. Normalize cache bookkeeping to native new-position branch while skipping only the redundant roll outside compiled forward.",
+  "intervention": "R40 same-position metadata mismatched in trained model. R41 native-position normalization passed native/optimized-row/readset output, policy, complete final state and RNG checks. This intervention suffices at this workpoint; no claim of fully identified compiler-kernel causality.",
+  "baseline_origin": "Optimized evicted-row undo is an internal same-function control. TF is an independent locally calibrated Speculative Forcing adaptation, not author runtime.",
+  "information_equivalent_control": "An ordinary implementation given the same live read set can use the same omission; do not claim exclusive capability over all ordinary recovery.",
+  "quality": "Correctness at fixed inputs is established here; absolute human quality of the external TF workpoint is not assessed. Prior accepted batches remain separate.",
+  "performance": "No FPS or deadline conclusion from this untimed qualification.",
+  "next": "R42 finite six-arm actual-arrival experiment, three alternating measured rounds after one qualification/warmup round. No future input access; same shared late input admission; rejected work and final clean drain counted.",
+  "active_launch": "evidence/TideKV_External_95_r42_launch.json",
+  "last_remote_check": {
+    "checked_utc": "2026-11-17T20:49:29.219894+00:00",
+    "pid": 2023205,
+    "process_exists": true,
+    "status": "running",
+    "active_arm": "external_tf",
+    "active_round": 0,
+    "warmup_index": 16,
+    "completed_arm_runs": 0,
+    "status_updated_utc": "2026-11-17T20:48:23.724082+00:00",
+    "error": null
+  },
+  "stop": "No threshold/backend/scene grid. Preserve invalid runs; diagnose a concrete failure before any replacement run."
+}

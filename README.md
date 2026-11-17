@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：R40首次重试后RGB/latent相对RMS0.806%/1.586%，无NaN但TF mask有差异，失败保留。原生缓存的同位置分支触发额外编译；R41把重试映射到原生新块元数据、只在图外跳过重复滚动，并加优化单帧undo对照。两类CPU恢复均通过；尚无新完整模型/端到端结论。
+当前：鲜维护TF上的完整模型恢复验证通过：原生、优化单帧undo和Tide各32块；两保护组各6次带NaN死槽的拒绝恢复，输出、TF决策、完整终态与RNG精确一致。私有GPU保护快照338.203→63.984MiB（−81.081%），不是整卡显存或FPS。R42六组有限真实到达性能验证已启动，尚无新性能/人评结论。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 
