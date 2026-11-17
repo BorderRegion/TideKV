@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
   "status": "active_finite_external_validation",
-  "updated_utc": "2026-11-17T16:56:24.832292+00:00",
+  "updated_utc": "2026-11-17T17:25:28.906615+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Finish R20 finite six-arm run, analyze actual model calls and stream intervals, reflect; next X-Cache semantic qualification.",
+  "next_action": "R22 X-Cache all-compute GPU qualification; then forced-skip and adaptive semantic checks if passed.",
   "next_required_work": [
-    "Verify actual R20 process and complete fixed timing analysis",
-    "Separate external TF, shared maintenance policy, and TideKV contribution; preserve negative cases",
-    "X-Cache all-compute/protected-parent qualification before timing"
+    "Finish X-Cache implementation qualification with actual committed KV contents and protected latent hashes",
+    "Measure gate portability using fixed paper settings before deciding whether timing is informative",
+    "Reflect on measured generation/maintenance coupling and choose a bounded improvement only if cost evidence supports it"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -40,11 +40,11 @@
   "new_quality_status": "Current external branches unassessed; prepare only useful matched review, no old label transfer",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "finish native Speculative Forcing controlled pilot",
-    "X-Cache implementation/causal-conditioning qualification",
-    "WorldCache heterogeneous-token version if few-step compatible",
-    "ReelCache only for matched state-recovery question"
+    "qualify X-Cache then compare if useful",
+    "retain completed TF six-arm negative and conditional-tail evidence",
+    "conditional other baselines only with matching task"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
-  "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json"
+  "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
+  "closed_current_branch": "TF+P4 afterR20; no more threshold/backend retuning"
 }

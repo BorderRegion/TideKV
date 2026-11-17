@@ -1,0 +1,16 @@
+{
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r21_xcache_all_compute/status.json",
+  "source_sha256": "f42c7805bf11edc7474a768c28fd104d309b50cb882350daa7ce5973f86d1383",
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_xcache_95.py\", line 148, in <module>\n    app.init(['--total-blocks',str(args.blocks),'--warmup-blocks','18','--no-ui','--seed','20261108'])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_xcache_95.py\", line 67, in rollout\n    digests = [base.tensor_sha(t) for block in cache.network_cache.block_caches\n                                               ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'WanInferencePipelineCache' object has no attribute 'network_cache'\n",
+  "sources": {
+    "probe_xcache_95.py": "135060a092ff98a05c206cc1aa5aa48be481b12186974ca1e1e599c998302c25",
+    "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2"
+  },
+  "completed_chunks": 18,
+  "updated_utc": "2026-11-17T17:24:16.374875+00:00",
+  "classification": "Qualification harness addressed pipeline cache instead of its nested diffusion cache; not an X-Cache numerical or algorithm failure.",
+  "repair": "Use ordinary.prefix.cache.network_cache, whose diffusion-cache type is established by SharedPrefix."
+}

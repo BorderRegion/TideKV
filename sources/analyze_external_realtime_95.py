@@ -38,6 +38,26 @@ def summarize(state, source):
         window_jit_load_ms=x.get('window_jit_load_ms'),
         attention=x.get('attention_dispatch_delta'),eligible=x['timing_eligible'])
         for x in state['runs']]
+    # Reuse the existing static prefix to separate a changed input trajectory
+    # from policy-dependent work. Warmup durations are never speed evidence.
+    warmup=state['protocol'].get('warmup_chunks',0)
+    if warmup>=30:
+        result['controlled_static_prefix']=dict(indices=[warmup-12,warmup-1],
+            scope='Last12pre-window chunks with identical held yaw0. Work decisions only, not timed performance or quality.',
+            rng_rule='Same reset seed and full native RNG draw consumption even for accepted tokens; source and all-active qualification establish this rule.',arms={})
+        for arm in arms:
+            records=[]
+            for row in state['runs']:
+                if row['round']==0 or row['arm']!=arm:continue
+                chunks=[c for c in row['chunks'] if warmup-12<=c['index']<warmup]
+                assert len(chunks)==12 and all(c['input'] is None for c in chunks)
+                records.append(dict(round=row['round'],rng_before=row['rng_before'],
+                    mean_steps=statistics.mean(c['policy']['mean_steps'] for c in chunks),
+                    calls=statistics.mean(sum(n>0 for n in c['policy']['active_tokens']) for c in chunks),
+                    accepted_after_first_fraction=statistics.mean(1-c['policy']['active_tokens'][1]/c['policy']['active_tokens'][0] for c in chunks),
+                    output_sequence_sha256=hashlib.sha256(''.join(c['sha256'] for c in chunks).encode()).hexdigest()))
+            result['controlled_static_prefix']['arms'][arm]=dict(records=records,
+                identical_output_sequences_across_repeats=len({r['output_sequence_sha256'] for r in records})==1)
     for arm in arms:
         rows=[x for x in eligible if x['arm']==arm]
         out=dict(description=state['protocol']['arms'][arm],eligible_rounds=[x['round'] for x in rows])
@@ -47,6 +67,7 @@ def summarize(state, source):
                 measured=[c for c in row['chunks'] if c['input'] is not None and c['released_ns']<=end]
                 return statistics.mean(sum(n>0 for n in c['policy']['active_tokens']) for c in measured)
             metrics=dict(service_fps=[x['service_fps'] for x in rows],
+                complete_cycle_fps_including_drain=[sum(c['frames'] for c in x['chunks'] if c['input'] is not None)/((x['drained_ns']-x['input_origin_ns'])/1e9) for x in rows],
                 release_p95_ms=[x['release_gap_ms']['p95'] for x in rows],
                 release_max_ms=[x['release_gap_ms']['max'] for x in rows],
                 mean_steps=[x['mean_steps'] for x in rows],
@@ -60,11 +81,13 @@ def summarize(state, source):
                 metrics['mean_executed_steps_including_padding']=[x['mean_executed_steps'] for x in rows]
                 for key in ('input_preparation','generation','host_copy_interval','maintenance'):
                     metrics['stream_'+key+'_ms']=[x['component_mean_ms'][key] for x in rows]
+                    metrics['complete_cycle_stream_'+key+'_ms']=[statistics.mean(c['stream_interval_ms'][key]
+                        for c in x['chunks'] if c['input'] is not None) for x in rows]
                 out['component_scope']='Stream elapsed intervals include host gaps; not pure kernel times.'
+                out['cycle_scope']='Secondary complete-cycle service and component means include final drain; fixed8s throughput remains primary. Equal phase counts avoid attributing endpoint truncation to maintenance savings.'
                 out['phase_breakdown']=[]
                 for row in rows:
-                    end=row['input_origin_ns']+int(state['protocol']['window_seconds']*1e9)
-                    chunks=[c for c in row['chunks'] if c['input'] is not None and c['released_ns']<=end]
+                    chunks=[c for c in row['chunks'] if c['input'] is not None]
                     for phase in range(4):
                         selected=[c for c in chunks if (c['index']-18)%4==phase]
                         if selected:

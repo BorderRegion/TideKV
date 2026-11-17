@@ -1,43 +1,40 @@
 {
-  "snapshot_utc": "2026-11-17T16:56:24.832292+00:00",
+  "snapshot_utc": "2026-11-17T17:25:28.906615+00:00",
   "goal_status": "active_external_validation",
-  "phase": "external95_bucketed_native_live_running",
+  "phase": "external95_xcache_qualification",
   "active_GPU_job_at_last_check": {
-    "pid": 2011280,
+    "pid": 2012924,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
-      "/home/ws/work/kv_video_exp/research/probe_external_bucketed_95.py",
+      "/home/ws/work/kv_video_exp/research/probe_xcache_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live",
-      "--protocol",
-      "/home/ws/work/kv_video_exp/research/TideKV_External_95_bucketed_live_protocol.json",
-      "--thresholds",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
-      "--attention-profiles",
-      "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r22_xcache_all_compute",
+      "--mode",
+      "all_compute",
+      "--blocks",
+      "26",
+      "--scene",
+      "00"
     ],
-    "launched_utc": "2026-11-17T16:54:51.358268+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live_launch/job.log",
+    "launched_utc": "2026-11-17T17:26:10.338394+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r22_xcache_all_compute_launch/job.log",
     "source_sha256": {
-      "probe_external_bucketed_95.py": "2ee9e8060b0aa94bad456a85bc328d4183d3691825fa609f67ce84befc5b6d75",
-      "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
-      "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
-      "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
-      "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
+      "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+      "probe_xcache_95.py": "a3bd9d4c6d7c6e47b63d683bb19d9ef564b50eeb29daa356e3e813c29af960f7",
+      "analyze_xcache_95.py": "e2b218b30b1672f9a67b2e33ceb2275323093cfa1fb767ad7cdd1759aff3e2b6",
+      "TideKV_External_95_xcache_protocol.json": "f07c0dd0a79db9b91db2ac26bbbf1bbe87c8c1c240fdda8cc124c6e3ded60d13",
       "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
       "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
-      "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
       "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
-      "complete_lingbot_baseline_probes_01.py": "717193c4abeee68d615f562432e654dcd9fc1585db359779599662c902992c60",
-      "TideKV_External_95_bucketed_live_protocol.json": "c987f1c308ac8f18d094e9c9a9800307b02e0438a4df0880149d92d4a3eb027b",
-      "TideKV_External_95_frozen_attention.json": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c"
+      "complete_lingbot_baseline_probes_01.py": "717193c4abeee68d615f562432e654dcd9fc1585db359779599662c902992c60"
     },
-    "gpu_processes_before": []
+    "gpu_processes_before": [],
+    "performance_eligible": false
   },
-  "last_job_check": "2026-11-17T16:54:51.358268+00:00",
+  "last_job_check": "2026-11-17T17:26:10.338394+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Check actual R20 PID/status; finish fixed six-arm timing with window-scoped compilation counters and component attribution, then X-Cache all-compute/protected-parent qualification.",
+  "next_action": "Verify actual R22; if all-compute checks pass, qualify protected/forced-skip/adaptive X-Cache before any timing.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2889,7 +2886,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T16:56:24.832292+00:00",
+  "updated_utc": "2026-11-17T17:25:28.906615+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -5517,11 +5514,11 @@
   },
   "external_baseline95": {
     "protocol": "evidence/TideKV_External_95_protocol.json",
-    "status": "bounded_shapes_live_running",
+    "status": "TF_native_complete_negative_composition_XCache_qualifying",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
     "latest_qualification": "evidence/TideKV_External_95_r19_qualification.json",
-    "latest_result": "evidence/TideKV_External_95_r17_live.json",
+    "latest_result": "evidence/TideKV_External_95_r20_live.json",
     "live_protocol": "evidence/TideKV_External_95_bucketed_live_protocol.json",
     "performance_comparison_complete": false,
     "quality_accepted": false,
@@ -5544,14 +5541,17 @@
     "latest_backend": "ScopedcuDNNBF16fused + native contiguousV; no padding, no repeatedVhistorycopy; VAEpolicy unchanged.",
     "latest_numeric": "evidence/TideKV_External_95_r12_numeric.json",
     "latest_numeric_repair": "R9 stopped in first warmup due math fallback; R10 scope failure before generation; R11 max2.392%query-shape numericgatefail; R12 max0.319%passed. No valid liveFPS in those diagnostics.",
-    "latest_result_summary": "R17六组完成；运行时计数覆盖预热加测量，不能把所有被排除行说成实时窗口内有编译。R19有限查询尺寸同父检查78次最大相对差0.2361%，通过原1%诊断门槛；R18失败保留。R20六组已启动，直接记录输入窗口至排空的编译事件、实际padding计算量及生成/拷贝/维护分项。共同优化不归TideKV，新质量未评。",
+    "latest_result_summary": "R20六组18个计时窗口全部有效：原生11、外部TF23、普通P4+TF12.5、TideKV+TF12FPS。P4维护省约49ms/块，却多约185–187ms生成；最近已完成输出参考库未解决。Tide相对同P4普通P95间隔改善约4–5%，完整周期吞吐约低5.3%，仍落后外部TF。该TF+P4分支关闭，不再调参；X-Cache进入GPU语义资格。新质量未评，旧接受结果保留。",
     "reflection": "evidence/TideKV_External_95_reflection.txt",
     "native_quantization_gate": "Known failure retained; deployed approximation must be quality-evaluated, not relabeled numerical equality.",
     "latest_runtime_diagnostic": "evidence/TideKV_External_95_r15_runtime_diagnostic.json",
-    "active_launch": "evidence/TideKV_External_95_r20_launch.json",
+    "active_launch": "evidence/TideKV_External_95_r22_xcache_all_compute_launch.json",
     "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "GPU_xcache_qualified": false,
-    "runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json"
+    "runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
+    "latest_reflection": "evidence/TideKV_External_95_r20_reflection.json",
+    "TF_finite_timing_complete": true,
+    "latest_harness_failure": "evidence/TideKV_External_95_r21_harness_failure.json"
   }
 }

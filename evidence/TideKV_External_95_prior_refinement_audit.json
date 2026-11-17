@@ -1,0 +1,24 @@
+{
+  "reviewed_utc": "2026-11-17T17:25:28.906615+00:00",
+  "sources": [
+    {
+      "path": "/home/jiu/vedio_kv_exp/Self_Refinement_Signal_Conclusion_01.txt",
+      "sha256": "d0c5210f7eed5093017848c0c5d152387357f576df489d1b775d91c4f6ac2d1b"
+    },
+    {
+      "path": "/home/jiu/vedio_kv_exp/Self_Refinement_Quality_Current_Batch_20261113.md",
+      "sha256": "6ceb464bbb9b6f6c9f08fa63566e044819b2d16ceaa5caae78a3efce7264d445"
+    },
+    {
+      "path": "/home/jiu/vedio_kv_exp/Self_Refinement_Backend_Selection_01.txt",
+      "sha256": "975d4e8b24254f7aeff792d9b7cc9207c33c36bbeed608f07ffd6e68c98ffa49"
+    }
+  ],
+  "findings": [
+    "Earlier Matrix self-draft/refine backend and fixedaccept schedules already implemented; not a new unexplored idea.",
+    "24labels:full2step5yes3borderline0no;alternating3yes5borderline0no;all1step3yes3borderline2no. Keep this batch separate.",
+    "Internal signal predictors did not improve held-out quality proxy; no retuning on old labels.",
+    "Proposed early publication with later protected-parent refinement differs from choosing one final route, but needs a specific causal/storage/quality test; not automatically worthwhile or novel."
+  ],
+  "new_GPU_runs": 0
+}

@@ -1,0 +1,211 @@
+{
+  "schema": "external95_R20_reflection/v1",
+  "updated_utc": "2026-11-17T17:25:28.906615+00:00",
+  "source": "evidence/TideKV_External_95_r20_live.json",
+  "source_sha256": "4ec6b90d1dd6d265d021cc62db060080a654422f37fac88b7c73b79bccdf2acf",
+  "validated_timing_windows": 18,
+  "values": {
+    "ordinary_maintenance_saved_ms": 48.684598976834906,
+    "ordinary_generation_added_ms": 184.7667795589992,
+    "tide_additional_generation_ms": 16.438301631382558,
+    "tide_additional_maintenance_ms": 0.8364181832543434,
+    "tide_allocated_extra_GiB": 0.4434237480163574,
+    "external_vs_native_cycle_fps_change_percent": 108.5962714935492,
+    "tide_vs_ordinary_completed_cycle_fps_change_percent": -5.287011890934512,
+    "tide_vs_external_cycle_fps_change_percent": -47.177887969428475
+  },
+  "conclusion": "P4 loses more generation time than it saves in maintenance. TideKV reduces P4 host-gap P95 by4.1% or5.1-5.3% depending on verifier bank, with4%lower fixed-window FPS and about5.3%lower full-cycle service. Both P4 paths lose strongly to the standalone external TF adaptation.",
+  "contribution_separation": "23vs11FPS is the external TF adaptation contribution. Common frozen attention/padding/runtime fixes shared by all arms. P4 maintenance-frequency savings are ordinary policy, not ROB. Tide increment compared within same bank and P4 policy.",
+  "fixed_input_evidence": {
+    "indices": [
+      54,
+      65
+    ],
+    "scope": "Last12pre-window chunks with identical held yaw0. Work decisions only, not timed performance or quality.",
+    "rng_rule": "Same reset seed and full native RNG draw consumption even for accepted tokens; source and all-active qualification establish this rule.",
+    "arms": {
+      "native_four": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 4.0,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.0,
+            "output_sequence_sha256": "cfdb8003bb39b1318a5b56e0279e06d53d1a22e9f693a1880664a94ca805803d"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 4.0,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.0,
+            "output_sequence_sha256": "cfdb8003bb39b1318a5b56e0279e06d53d1a22e9f693a1880664a94ca805803d"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 4.0,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.0,
+            "output_sequence_sha256": "cfdb8003bb39b1318a5b56e0279e06d53d1a22e9f693a1880664a94ca805803d"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      },
+      "external_tf": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.019604700854701,
+            "calls": 2.3333333333333335,
+            "accepted_after_first_fraction": 0.9816773504273504,
+            "output_sequence_sha256": "9a3fe0f69fbd6c9b2058f34568d8c36347d6c19aadc3f8b38b723c78fd565fe1"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.019604700854701,
+            "calls": 2.3333333333333335,
+            "accepted_after_first_fraction": 0.9816773504273504,
+            "output_sequence_sha256": "9a3fe0f69fbd6c9b2058f34568d8c36347d6c19aadc3f8b38b723c78fd565fe1"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.019604700854701,
+            "calls": 2.3333333333333335,
+            "accepted_after_first_fraction": 0.9816773504273504,
+            "output_sequence_sha256": "9a3fe0f69fbd6c9b2058f34568d8c36347d6c19aadc3f8b38b723c78fd565fe1"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      },
+      "external_tf_p4_ordinary": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.100854700854701,
+            "calls": 3.9166666666666665,
+            "accepted_after_first_fraction": 0.5334401709401709,
+            "output_sequence_sha256": "8f3dd65bcc9dafd12925f228a48355b7f897a62dcb20c3f742a9c9fd8f763402"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.100854700854701,
+            "calls": 3.9166666666666665,
+            "accepted_after_first_fraction": 0.5334401709401709,
+            "output_sequence_sha256": "8f3dd65bcc9dafd12925f228a48355b7f897a62dcb20c3f742a9c9fd8f763402"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.100854700854701,
+            "calls": 3.9166666666666665,
+            "accepted_after_first_fraction": 0.5334401709401709,
+            "output_sequence_sha256": "8f3dd65bcc9dafd12925f228a48355b7f897a62dcb20c3f742a9c9fd8f763402"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      },
+      "external_tf_p4_tide": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.4096688034188034,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5274038461538462,
+            "output_sequence_sha256": "1f449a4342775619c73fdb48e64f56aee31294d5617d949b917bab63a6fc87fb"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.4096688034188034,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5274038461538462,
+            "output_sequence_sha256": "1f449a4342775619c73fdb48e64f56aee31294d5617d949b917bab63a6fc87fb"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.4096688034188034,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5274038461538462,
+            "output_sequence_sha256": "1f449a4342775619c73fdb48e64f56aee31294d5617d949b917bab63a6fc87fb"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      },
+      "external_tf_p4_ordinary_completed": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.9666666666666668,
+            "calls": 3.8333333333333335,
+            "accepted_after_first_fraction": 0.5848824786324787,
+            "output_sequence_sha256": "9d2d00aeed53f4d5e13bc5653a3a6443032d7847e972e40da716bf17f72649a7"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.9666666666666668,
+            "calls": 3.8333333333333335,
+            "accepted_after_first_fraction": 0.5848824786324787,
+            "output_sequence_sha256": "9d2d00aeed53f4d5e13bc5653a3a6443032d7847e972e40da716bf17f72649a7"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 1.9666666666666668,
+            "calls": 3.8333333333333335,
+            "accepted_after_first_fraction": 0.5848824786324787,
+            "output_sequence_sha256": "9d2d00aeed53f4d5e13bc5653a3a6443032d7847e972e40da716bf17f72649a7"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      },
+      "external_tf_p4_tide_completed": {
+        "records": [
+          {
+            "round": 1,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.3606837606837607,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5416132478632478,
+            "output_sequence_sha256": "824fb6c33dc4d4b7c23d19989cb7238abf63b47d8565fa42acd5cb1fb79a6677"
+          },
+          {
+            "round": 2,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.3606837606837607,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5416132478632478,
+            "output_sequence_sha256": "824fb6c33dc4d4b7c23d19989cb7238abf63b47d8565fa42acd5cb1fb79a6677"
+          },
+          {
+            "round": 3,
+            "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+            "mean_steps": 2.3606837606837607,
+            "calls": 4,
+            "accepted_after_first_fraction": 0.5416132478632478,
+            "output_sequence_sha256": "824fb6c33dc4d4b7c23d19989cb7238abf63b47d8565fa42acd5cb1fb79a6677"
+          }
+        ],
+        "identical_output_sequences_across_repeats": true
+      }
+    }
+  },
+  "mechanism": "Extra work persists under the same static input and RNG-consumption rule; all three static-prefix output sequences repeat exactly within each arm. Making verifier evidence recent improves slightly but does not restore original early acceptance. Maintenance policy changes the generated trajectory and downstream validation difficulty; evidence-bank age alone is insufficient.",
+  "measured_vs_inferred": "Observed: forward counts, token counts, stream intervals, response times, storage. Inferred: lost history freshness changes draft/verifier behavior; no claim that a single layer or quality error source has been isolated.",
+  "stop": "Close current TF+P4 combination and backend/threshold search. Preserve complete BF16 and native negative results. No new Q burden for a dominated combination.",
+  "next": "X-Cache full-compute/protected-parent/forced-skip qualification; preserve native noise and current conditions, same parent choice for ordinary and Tide. Only proceed to timing if actual reuse and compatibility are established.",
+  "possible_improvement": "Preserve useful clean-history freshness while reducing its execution cost, rather than simply lengthening update intervals. Fresh parent-child layer pairing and reuse of unchanged KV representations are hypotheses only, not implemented or novel claims; require measured cost opportunity before another port.",
+  "old_results": "Historical Matrix exact+1.531%vsinternalordinary and accepted Waypoint lifecycle/tail results remain unchanged. New quality is unassessed.",
+  "author_code": false,
+  "human_quality_accepted": false
+}

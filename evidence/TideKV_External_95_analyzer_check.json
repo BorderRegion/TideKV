@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "analyzer_sha256": "85a04d3e3786570a0edf3de13d7a72e1ff097bfaf989e037aa68028d1545f186",
+  "CPU_only": true,
+  "checks": [
+    "Startup loads separate from live runtime gate",
+    "Live loads cannot enter eligible summaries",
+    "Fixed-window throughput unchanged",
+    "Complete-cycle endpoint excludes phase-count bias",
+    "All final maintenance and drain time included"
+  ]
+}

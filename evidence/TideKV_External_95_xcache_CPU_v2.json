@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "grid_samples": 32,
+  "checks": [
+    "full grid coverage and no duplicate samples",
+    "small grids keep all tokens",
+    "identical state can pass",
+    "current condition change prevents reuse",
+    "sampled outlier fails deviation gate",
+    "zero condition defined",
+    "P1 protects every generation",
+    "P4 protects actual maintenance parents"
+  ],
+  "gpu_runs": 0,
+  "author_implementation": false,
+  "source_sha256": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+  "updated_utc": "2026-11-17T17:19:13.079367+00:00",
+  "GPU_hidden_for_CPU_check": true
+}

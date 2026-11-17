@@ -35,7 +35,7 @@ class Probe(base.ShortChunk):
         ordinary = SharedPrefixControl(sliced, 'immediate')
         method = XCache(model.transformer, model.scheduler, period=4,
                        mode=args.mode, compiled=args.compiled,
-                       shadow=args.mode == 'all_compute')
+                       shadow=args.mode == 'all_compute', diagnostics=True)
         row = dict(mode=args.mode, chunks=[], status='running',
                    performance_eligible=False, quality_accepted=False,
                    rng_before=base.tensor_sha(model.rng.get_state()))
@@ -43,6 +43,8 @@ class Probe(base.ShortChunk):
         torch.cuda.synchronize()
         torch.cuda.reset_peak_memory_stats()
         started = time.monotonic()
+        last_committed_digests = None
+        history_checks = []
         with ordinary.install(), method.install():
             for index in range(args.blocks):
                 count = pipe.get_num_output_frames(index)
@@ -59,12 +61,23 @@ class Probe(base.ShortChunk):
                 assert torch.isfinite(output).all()
                 policy = method.rows[-1]
                 if index >= 18:
+                    # Reconstruct the logical committed view on the remote CPU.
+                    # Physical tail writes and one-time rolling are disposable;
+                    # unchanged position IDs alone would not prove data integrity.
+                    digests = [base.tensor_sha(t) for block in ordinary.prefix.cache.network_cache.block_caches
+                               for t in ordinary.prefix.canonical_cpu(block.self_attn)]
                     if policy['protected']:
                         assert ordinary.positions[-1] == index
                     else:
                         assert ordinary.positions == before_positions
+                        assert last_committed_digests is not None
+                        unchanged = digests == last_committed_digests
+                        history_checks.append(dict(index=index,unchanged=unchanged,tensors=len(digests)))
+                        assert unchanged, 'Unprotected generation changed committed KV contents'
+                    last_committed_digests = digests
                 row['chunks'].append(dict(index=index, frames=count, yaw=yaw,
                     sha256=base.tensor_sha(output), policy=policy,
+                    clean_latent_sha256=base.tensor_sha(method.last_clean),
                     committed_positions=list(ordinary.positions)))
                 base.state['active_chunk'] = index
                 base.save()
@@ -76,6 +89,8 @@ class Probe(base.ShortChunk):
             external_residual_and_fingerprint_owned_bytes=method.owned_bytes(),
             ordinary_rescue_bytes=ordinary.prefix.saved_bytes,
             same_parent_all_compute_checks=method.direct_errors,
+            logical_committed_history_checks=history_checks,
+            logical_committed_history_unchanged=all(x['unchanged'] for x in history_checks),
             protected_chunks_never_skipped=all(not x['protected'] or
                 all(p['skipped']==0 for p in x['passes']) for x in method.rows),
             rng_after=base.tensor_sha(model.rng.get_state()))

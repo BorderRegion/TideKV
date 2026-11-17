@@ -1,0 +1,50 @@
+{
+  "schema": "external95_xcache_qualification/v1",
+  "frozen_utc": "2026-11-17T17:03:32.527964+00:00",
+  "status": "prepared_not_GPU_started",
+  "source_paper": "https://arxiv.org/html/2604.20289v1",
+  "source_project": "https://www.rabin.ai/en/blog/x-cache/",
+  "implementation": "Independent adaptation; author algorithm code not publicly available at source review.",
+  "model": "Existing pinned Lingbot1.3B, local RTX5080,832x480,one-latent chunk,4denoisingsteps; no new weights",
+  "semantics": {
+    "residual": "Full block output minus input cached per(step,block)",
+    "fingerprint": "32grid spatial tokens,global mean,current patchified camera condition; per-channel mincos plus max spatial deviation",
+    "settings": "Table1:floor.97 margin.02 alpha.30 deviation2 front1 back0 step0protectionoff maxstalenessoff",
+    "protected": "All18bootstrap generations and18+4k thereafter fully computed; clean KV pass always full. Parent generation protected regardless of delayed maintenance publication.",
+    "reference_update": "Fingerprint stored with the actually computed residual, unchanged on skip; explicit choice because author code unavailable.",
+    "noise": "Keep native per-generation RNG/noise unchanged. Paper mentions KV-cycle noise resampling but does not specify enough to replace local RNG semantics."
+  },
+  "phases": [
+    {
+      "mode": "all_compute",
+      "chunks": 26,
+      "same_parent_forward_checks": 104,
+      "logical_committed_history_checks": 6,
+      "scope": "Eager semantic qualification only; no FPS or Q"
+    },
+    {
+      "mode": "forced_skip",
+      "chunks": 26,
+      "scope": "Exercise every permitted skip while protecting parents; assert logical committed contents unchanged on all6 unprotected chunks; no claim of acceptable quality"
+    },
+    {
+      "mode": "adaptive",
+      "chunks": 26,
+      "scope": "Fixed-paper gate behavior with per-step pass/skip diagnostics; stop if no useful reuse, no threshold grid"
+    }
+  ],
+  "correctness": "Materialize one layer at a time on remote CPU, hash exact logical committed KV tensors; position IDs alone insufficient. No full tensor files or local transfer.",
+  "performance_preparation": "Compile fingerprint and gate alongside native block modules. Data-dependent gate host synchronization remains counted; shared block-path all-compute control and original fastest native path both required.",
+  "timing_if_qualified": [
+    "native P1 foursteps",
+    "native ordinary P4 foursteps",
+    "all-compute block-path P4 overhead control",
+    "X-Cache ordinary P4",
+    "same X-Cache with TideKV P4"
+  ],
+  "entry_rule": "No overlapping GPU job; finish and reflect on R20 first. No runtime FPS from eager or shadow qualification.",
+  "stop_rule": "No threshold/grid search. Failed structural check requires a concrete bug fix, approximate quality judged separately. No skip or negative combination preserved and explained.",
+  "scene": "Current independently arriving camera controls; no future input prediction",
+  "quality": "Unassessed; external adaptive outputs cannot inherit older user labels.",
+  "protected_latent_comparison": "Compare protected clean latent hashes and final RNG across all-compute/forced-skip/adaptive rollouts. VAE output may depend on preceding approximate frames, so do not require cross-rollout protected RGB equality."
+}

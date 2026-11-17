@@ -43,7 +43,7 @@ def gate_metrics(spatial, global_mean, condition, old_spatial, old_mean,
     similarity = torch.stack([cosine(spatial, old_spatial),
                               cosine(global_mean, old_mean),
                               cosine(condition, old_condition)]).min()
-    deviation = (spatial - old_spatial).abs().max() / old_spatial.abs().mean().clamp_min(1e-8)
+    deviation = (spatial - old_spatial).abs().max() / (old_spatial.abs().mean() + 1e-8)
     new_ema = .30 * similarity + .70 * ema
     threshold = torch.maximum(new_ema - .02, new_ema.new_tensor(.97))
     return torch.stack([similarity, deviation, new_ema, threshold])
@@ -63,27 +63,42 @@ class Head(nn.Module):
         return self.network.head(x, e)
 
 
+class Fingerprint(nn.Module):
+    def forward(self, x, indices):
+        return x.index_select(-2,indices).flatten().float(), x.float().mean(dim=-2).flatten()
+
+
+class Gate(nn.Module):
+    def forward(self, spatial, mean, condition, old_spatial, old_mean, old_condition, ema):
+        metrics=gate_metrics(spatial,mean,condition,old_spatial,old_mean,old_condition,ema)
+        return metrics, (metrics[0]>=metrics[3]) & (metrics[1]<2.)
+
+
 class XCache:
     def __init__(self, transformer, scheduler, *, period=4, mode='adaptive',
-                 compiled=False, shadow=False, grid=(1, 30, 52)):
+                 compiled=False, shadow=False, diagnostics=False, grid=(1, 30, 52)):
         assert mode in ['all_compute', 'adaptive', 'forced_skip']
         assert not shadow or mode == 'all_compute'
         from lingbot_sliced_clean_01 import First
         from flashdreams.infra.compile import compile_module
         self.transformer, self.scheduler = transformer, scheduler
         self.period, self.mode, self.shadow, self.grid = period, mode, shadow, grid
+        self.diagnostics = diagnostics
         self.network = getattr(transformer.network, '_orig_mod', transformer.network)
         assert len(self.network.blocks) == 30
         compile_one = (lambda m: compile_module(m, dynamic=transformer.config.compile_dynamic)) if compiled else (lambda m: m)
         self.stem = compile_one(First(self.network, 0))
         self.blocks = [compile_one(b) for b in self.network.blocks]
         self.head = compile_one(Head(self.network))
+        self.fingerprint = compile_one(Fingerprint())
+        self.gate = compile_one(Gate())
         self.indices = torch.tensor(grid_indices(grid), device=transformer.device)
         self.cache, self.ema = {}, {}
         self.condition = None
         self.condition_chunk = None
         self.step, self.sampling = None, False
         self.rows, self.direct_errors = [], []
+        self.last_clean = None
         self.pending_row = None
         self.native_predict = transformer._predict_flow
         self.native_flow = transformer.predict_flow
@@ -127,11 +142,11 @@ class XCache:
         x, block_e, head_e = self.stem(network_input, timestep, cache.network_cache, cache.rope_freqs)
         protected = protected_generation(autoregressive_index, self.period)
         evaluated, skipped = 0, 0
+        diagnostics = []
         for ordinal, block in enumerate(self.blocks):
             key = (self.step, ordinal)
             old = self.cache.get(key)
-            spatial = x.index_select(-2, self.indices).flatten().float()
-            global_mean = x.float().mean(dim=-2).flatten()
+            spatial, global_mean = self.fingerprint(x,self.indices)
             forced = protected or ordinal == 0 or old is None or self.mode == 'all_compute'
             reuse = False
             if not forced:
@@ -139,11 +154,13 @@ class XCache:
                     reuse = True
                 else:
                     ema = self.ema.get(key, spatial.new_tensor(1.))
-                    metrics = gate_metrics(spatial, global_mean, self.condition,
-                                           old['spatial'], old['mean'], old['condition'], ema)
+                    metrics, decision = self.gate(spatial, global_mean, self.condition,
+                                                  old['spatial'], old['mean'], old['condition'], ema)
                     self.ema[key] = metrics[2].detach()
                     # This synchronization is an explicit measured algorithm cost.
-                    reuse = bool(((metrics[0] >= metrics[3]) & (metrics[1] < 2.)).item())
+                    reuse = bool(decision.item())
+                    if self.diagnostics:
+                        diagnostics.append(dict(block=ordinal,metrics=metrics.tolist(),reuse=reuse))
                 evaluated += 1
             if reuse:
                 x = x + old['residual']
@@ -161,7 +178,8 @@ class XCache:
         assert self.pending_row['index'] == autoregressive_index
         assert not protected or skipped == 0
         self.pending_row['passes'].append(dict(step=self.step, skipped=skipped,
-            computed=len(self.blocks)-skipped, gates=evaluated, protected=protected))
+            computed=len(self.blocks)-skipped, gates=evaluated, protected=protected,
+            gate_diagnostics=diagnostics))
         if self.shadow:
             a, b = native_output.float(), output.float()
             tail_exact = all(torch.equal(block.self_attn._k[:, start:end], k) and
@@ -181,6 +199,7 @@ class XCache:
         try:
             clean = self.native_sample(initial_noise, step_predict, rng)
             assert self.step == 3 and len(self.pending_row['passes']) == 4
+            self.last_clean = clean.detach()
             self.rows.append(self.pending_row)
             self.pending_row = None
             return clean
