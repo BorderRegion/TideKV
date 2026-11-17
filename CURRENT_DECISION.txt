@@ -1,5 +1,6 @@
-R50原生同父8块全部输出/RNG/当前KV精确；稀疏shadow仍在运行，已有12次比较、最大相对RMS约2.803%，超过既有1%诊断标记，需要结合后续画面审查，不记为已通过稀疏资格。另四帧恢复CPU检查64次NaN拒绝/32接受对照通过。
-R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。
-Poll actual R50 parent/child status on5080; never restart from this snapshot. Collect finite four-generation/two-decode results and inspect fixed frames. Account for same-parent sparse numerical differences, compare published TF thresholds with uniform prefix1. Only after coherent output assess co-resident realtime decode and shared clean/nextfirst optimization; do not resume failed one-latent FPS or old tuning grids.
+四latent原生8块同父输出/RNG/当前KV精确；强制稀疏24次最大flow相对RMS3.019%，超过既有1%诊断标记，待实际画面审查。R50仍正常运行，TF已完成4/8块并开始少量提前接受；无新FPS/人评。四latent恢复CPU64次NaN拒绝、32接受对照已通过。
+Poll actual R50 parent/child status on5080; do not restart from snapshots. Finish finite policy generation/decode, inspect fixed-frame TF/prefix/native comparison. Report sparse numerical differences without inventing a human quality gate. Reuse saved native4 latents for the prepared light-decoder check, then assess co-resident realtime capacity and shared clean/nextfirst optimization. No further failed-quality single-latent FPS or closed tuning grids.
 
-R45的本地短块计时、R41恢复资格、历史Matrix/Waypoint接受性均保留各自范围。R45不是已接受画质下实时结果；TF计时783/783均首步结束、未实现论文共享clean/nextfirst合并。不得称完整作者运行时或官方四latent默认。
+共享clean/下一首步执行仍未实现；基础网络支持逐token时间，但实际相机block需适配并逐层保护历史读取。后处理污染TF历史的疑点已排除：实际Lingbot配置关闭stamp，concat模式输出不被后处理改写。
+
+R45成本保留但其单latent画质失败；历史Matrix/Waypoint已接受结果不变。普通undo仍只备份被淘汰行；本轮CPU恢复不能替代实际模型或端到端性能验证。

@@ -1,0 +1,53 @@
+{
+  "schema": "external95_shared_execution_source_audit/v1",
+  "prepared_utc": "2026-11-17T23:17:11.919325+00:00",
+  "status": "source_review_only_not_implemented",
+  "source_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "paper": "https://arxiv.org/html/2610.22347v1",
+  "paper_scope": "AppendixA states previous clean and next first denoise merged with time conditioning, attention dependencies and KV order preserved; applicable baselines share it. Author implementation not available in reviewed README.",
+  "facts": [
+    {
+      "path": "flashdreams/flashdreams/recipes/wan/transformer/impl/network.py",
+      "lines": "413-541",
+      "fact": "Base network dispatch supports per-token timesteps and constructs tokenwise modulation."
+    },
+    {
+      "path": "integrations_v2/lingbot/impl/transformer/impl/modules.py",
+      "lines": "396-447",
+      "fact": "Actual CamCtrlBlock override uses unsqueezed modulation chunks, unlike updated baseBlock. Direct per-token input is not ready: [N,1,D] with [N,D] broadcasts to [N,N,D]. Must adapt this block or use segment-specific scalar modulation; network support alone is insufficient."
+    },
+    {
+      "path": "integrations_v2/lingbot/impl/transformer/impl/modules.py",
+      "lines": "372-394",
+      "fact": "prepare_camera_cache overwrites scale/shift in place. Preparing all child modulation before parentclean reads would lose parent values."
+    },
+    {
+      "path": "flashdreams/flashdreams/core/attention/kvcache.py",
+      "lines": "638-669,774-793",
+      "fact": "before_update physically rolls local rows before new chunk. Rolling every layer before parentclean would discard parent-readable history."
+    },
+    {
+      "path": "integrations_v2/lingbot/impl/transformer/impl/modules.py",
+      "lines": "266-285",
+      "fact": "Key history sums are refreshed after rolling; parent/child sums cannot be silently interchanged."
+    }
+  ],
+  "candidate_inference": "Layerwise ordering can potentially avoid persistent duplicate KV/camera state: for each layer compute parentclean attention on its original view, then retire that layer read, roll/admit child rows and compute childfirst attention; keep parent and child hidden states distinct across layers. Shared pointwise/linear work may then be batched where dependencies permit. This is a proposed source-informed schedule, not tested code or speed evidence.",
+  "shared_control_rule": "Implement applicable execution optimization for native, TF, fixedprefix and both recovery variants before claiming their runtime comparison. Layerwise wavefront and batching are common optimizations, not Tide-exclusive novelty.",
+  "recovery_implication": "The mature P1 retry constructor assumes all parentclean work finished before candidate admission. A merged driver needs layer-specific capture/retirement hooks, and must requalify rollback and publication. Do not transplant the old0KV snapshot guarantee without checking live reads.",
+  "realtime_inputs": "Next camera input is sampled only when already arrived at admission. No future action is predicted. Holding last known control within a generated chunk must be disclosed and response measured.",
+  "stop_and_priority": "First finish R50semantic/quality and inspect correct-grouping runtime capacity. Reuse existing wavefront/last-reader proofs; do not start a fresh precision/compiler grid. If merged design is needed, begin with one matching-state dependency qualification and a same-function control, not a broad performance sweep.",
+  "no_claims": [
+    "No merged model implementation",
+    "No new throughput or Q",
+    "No claim that arithmetic batching is automatically faster",
+    "No full author runtime reproduction"
+  ],
+  "history_postprocess_audit": {
+    "checked_utc": "2026-11-17T23:24:38.618876+00:00",
+    "potential_issue": "The TF bank is captured inside the sampler, before model postprocessing. Would an image stamp change the clean output afterwards?",
+    "result": "No mismatch for this configuration. Actual config inspected on CPU: stamp_image_latent=false, concat_image_mask_to_latent=true, len_t=4, reference_noise_steps=48; CUDA not initialized. Wan postprocess returns clean input unchanged when stamping is disabled. Do not change the adapter or classify the unconfirmed concern as an experiment failure.",
+    "source": "integrations_v2/lingbot/config.py:84-85; flashdreams/flashdreams/recipes/wan/transformer/wan21.py:686-698; infra/diffusion/model/base.py:199-225",
+    "future_scope": "If adapting to a stamping backbone, store completed postprocessed clean history at the actual output boundary."
+  }
+}

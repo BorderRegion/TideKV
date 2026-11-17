@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v28",
   "status": "fourframe_qualification_running",
-  "updated_utc": "2026-11-17T23:12:42.680647+00:00",
+  "updated_utc": "2026-11-17T23:24:49.093782+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Poll actual R50 parent/child status on5080; never restart from this snapshot. Collect finite four-generation/two-decode results and inspect fixed frames. Account for same-parent sparse numerical differences, compare published TF thresholds with uniform prefix1. Only after coherent output assess co-resident realtime decode and shared clean/nextfirst optimization; do not resume failed one-latent FPS or old tuning grids.",
+  "next_action": "Poll actual R50 parent/child status on5080; do not restart from snapshots. Finish finite policy generation/decode, inspect fixed-frame TF/prefix/native comparison. Report sparse numerical differences without inventing a human quality gate. Reuse saved native4 latents for the prepared light-decoder check, then assess co-resident realtime capacity and shared clean/nextfirst optimization. No further failed-quality single-latent FPS or closed tuning grids.",
   "next_required_work": [
     "Four-latent TF history must reflect actual remaining physical cache rows at rollover, not count chunks as frames",
     "Include simple uniform prefix1 alongside published TF thresholds, no threshold grid",
@@ -64,5 +64,7 @@
   "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
   "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_baselines_v2_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
-  "sparse_numerical_review_required_at_last_check": true
+  "sparse_numerical_review_required_at_last_check": true,
+  "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
+  "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json"
 }

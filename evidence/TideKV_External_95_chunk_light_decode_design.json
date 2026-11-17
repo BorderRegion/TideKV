@@ -1,0 +1,15 @@
+{
+  "schema": "external95_fourframe_light_decoder_screen/v1",
+  "prepared_utc": "2026-11-17T23:24:38.618876+00:00",
+  "status": "prepared_not_launched",
+  "question": "Can the existing light VAE preserve coherent appearance on the saved correct-grouping trajectory, without conflating decoder and generation changes?",
+  "input": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline/generate4/status.json",
+  "reference": "Same R48 native4 latents already decoded with full WAN; all eight latent file/tensor hashes verified before use.125 RGB frames.",
+  "change": "Decode only using existing lighttaew2_1.pth, native compiled TaehvVAEDecoder, original streaming causal state. No new generation/model download/threshold or precision sweep.",
+  "source_sha256": "b662b0bdff127881ac684e99d9f5d0fd499304d0675e56394cf3880312f2b199",
+  "source": "sources/probe_chunk_light_decode_95.py",
+  "preflight": "Syntax/import and actual four-frame generator config checked with CUDA uninitialized. GPU source uploaded5235bytes.",
+  "sequence": "Only after currentR50 finishes and process/GPU exit verified. Prefer native4 first; decode additional policy latents only when their full-WAN appearance warrants it.",
+  "scope": "Offline same-latent appearance diagnostic. Not co-resident VRAM, realtime FPS, decoder equivalence, or human labels.",
+  "transfer": "Media stay5080. If needed, create a small fixed-frame contact sheet, no full video transfer."
+}
