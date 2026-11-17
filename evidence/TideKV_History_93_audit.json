@@ -1,0 +1,211 @@
+{
+  "schema": "tidekv_historical_reread93/v1",
+  "status": "passed",
+  "base_commit": "0d3760a4eb52d936f17a0a99fd0495df0b0bcf50",
+  "git_commits": 78,
+  "tracked_files": 1525,
+  "manifest_files_checked": 1521,
+  "historical_file_checks": [
+    {
+      "commit": "778dae568a0d22ed56e66e5e1f6d156936077844",
+      "path": "evidence/Lingbot_Shared_Prefix_01_summary.json",
+      "sha256": "f1161aff012288ce22e06ea54f8e285d3d9c6e3c0be9fc193da1a7951333ff8b",
+      "unchanged": true
+    },
+    {
+      "commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "path": "evidence/Waypoint_Confirmation_08_summary.json",
+      "sha256": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a",
+      "unchanged": true
+    },
+    {
+      "commit": "909e30ccff8e81560924f17fbb7808b95f79a2d8",
+      "path": "evidence/Waypoint_Continuation_21_summary.json",
+      "sha256": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+      "unchanged": true
+    },
+    {
+      "commit": "283b649ee214b8c26f484cd1372602e471dd9d3d",
+      "path": "evidence/Waypoint_Cost_22_summary.json",
+      "sha256": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+      "unchanged": true
+    },
+    {
+      "commit": "23f1102974e9da0570f4d5dbda40136637ff11bf",
+      "path": "evidence/Waypoint_Review_21_Verbal_01_summary.json",
+      "sha256": "7b8107431b4c6d5b82bcc5517da65348f02e0c464c74db87876820a191e394e7",
+      "unchanged": true
+    },
+    {
+      "commit": "e3858af1ff00656f1d84e48e3fee29369556286d",
+      "path": "evidence/Waypoint_Review_29_Verbal_01_summary.json",
+      "sha256": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+      "unchanged": true
+    },
+    {
+      "commit": "85d0f1026585eb7a5f0ac9a1c9b4b108b31c7c03",
+      "path": "evidence/Waypoint_Last_Reader_55_summary.json",
+      "sha256": "1e5fce8e31ac6f5937b0d56646bc9b4157fb6c05624a716ed0778d028c1448a5",
+      "unchanged": true
+    },
+    {
+      "commit": "85d0f1026585eb7a5f0ac9a1c9b4b108b31c7c03",
+      "path": "evidence/TideKV_Dependency_02_summary.json",
+      "sha256": "c21de840a6b797356d54c71ebc129da41afa041add9c6fb42b2e18987b33c922",
+      "unchanged": true
+    },
+    {
+      "commit": "bcfac622af106732aa718f0b46c09a85c3c04bb0",
+      "path": "evidence/Lingbot_Cancel_Irregular_Analysis_01.json",
+      "sha256": "3c72d9d505b66d5d723f2d3c108f590a8e4e9485f99b7945732a6de719a53c9a",
+      "unchanged": true
+    },
+    {
+      "commit": "3516c0254bfcd95f126ae2327dc1451932df7c8e",
+      "path": "evidence/TideKV_Immediate_Live_77_summary.json",
+      "sha256": "5ad7182af30aa5a87cf0eb685a678fdb35ed7d4af2f143447f640ac39e0ae95a",
+      "unchanged": true
+    },
+    {
+      "commit": "b0ae274f6005c5e53986401ba0b818be7af015b7",
+      "path": "evidence/TideKV_Transfer_81_summary.json",
+      "sha256": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+      "unchanged": true
+    },
+    {
+      "commit": "208f1d50751e0a4e6aba2b2f3ef682f06d4d5849",
+      "path": "evidence/TideKV_Browser_82_summary.json",
+      "sha256": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+      "unchanged": true
+    },
+    {
+      "commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "path": "evidence/Lingbot_Shared_Prefix_01_conclusion.txt",
+      "sha256": "1d20cd92b6736830ed5e1257f461365bb851ee1866d5e720e5187f9c5970974f",
+      "unchanged": true
+    },
+    {
+      "commit": "ab387075752a44ee8d3c665443518b88c212b4d6",
+      "path": "evidence/Waypoint_Confirmation_08_conclusion.txt",
+      "sha256": "69f3deb2580000e6f4a96fb43099d200aed9b292f5a1c43114877e13377ff71a",
+      "unchanged": true
+    }
+  ],
+  "curated_result_rows": 33,
+  "lingbot_irregular_recomputed": [
+    {
+      "policy": "one_retain_p4",
+      "mode": "ordinary",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 34,
+      "frames_in_3s_values": [
+        96
+      ],
+      "max_host_chunk_gap_ms": 171.106859,
+      "cancellations": 0
+    },
+    {
+      "policy": "one_retain_p4",
+      "mode": "snapshot_only",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 16,
+      "frames_in_3s_values": [
+        96
+      ],
+      "max_host_chunk_gap_ms": 178.100238,
+      "cancellations": 0
+    },
+    {
+      "policy": "one_retain_p4",
+      "mode": "cancel_stale",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 0,
+      "frames_in_3s_values": [
+        76,
+        80
+      ],
+      "max_host_chunk_gap_ms": 267.824697,
+      "cancellations": 72
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "ordinary",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 37,
+      "frames_in_3s_values": [
+        100
+      ],
+      "max_host_chunk_gap_ms": 171.03897,
+      "cancellations": 0
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "snapshot_only",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 20,
+      "frames_in_3s_values": [
+        100
+      ],
+      "max_host_chunk_gap_ms": 173.52131,
+      "cancellations": 0
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "cancel_stale",
+      "runs": 16,
+      "events": 80,
+      "misses_200ms": 15,
+      "frames_in_3s_values": [
+        80,
+        84
+      ],
+      "max_host_chunk_gap_ms": 268.013268,
+      "cancellations": 76
+    }
+  ],
+  "lingbot_shared_recomputed": {
+    "log_extra_reduction_percent": 91.1933973046024,
+    "implementation_fps_gain_percent": 22.04833823362522,
+    "strong_ordinary_fps_gain_percent": -0.4660304333097387,
+    "host_gap_reduction_percent": 28.87675561765827,
+    "net_cycle_tax_before_ms": 21.57170015384611,
+    "net_cycle_tax_after_ms": 1.9713164770832918,
+    "net_cycle_tax_reduction_percent": 90.86156184712304
+  },
+  "waypoint_same_visibility_recomputed": [
+    {
+      "trajectory": "466",
+      "repeat": "0",
+      "p95_reduction_percent": 14.445446338904377,
+      "fps_change_percent": -0.1313615434464288
+    },
+    {
+      "trajectory": "466",
+      "repeat": "1",
+      "p95_reduction_percent": 14.390242761326844,
+      "fps_change_percent": -0.13462877608551027
+    },
+    {
+      "trajectory": "467",
+      "repeat": "0",
+      "p95_reduction_percent": 14.395842478924015,
+      "fps_change_percent": -0.3986133125006064
+    },
+    {
+      "trajectory": "467",
+      "repeat": "1",
+      "p95_reduction_percent": 14.456123509889828,
+      "fps_change_percent": -0.028661890330183848
+    }
+  ],
+  "new_GPU_runs": 0,
+  "new_human_labels": 0,
+  "model_video_tensor_transfer_bytes": 0,
+  "scope": "Repository metadata/source hashes, selected original historical summaries and concrete implementation read; not a rerun of GPU inference or a claim of manual line-by-line reading of every file.",
+  "remote_main_verified_at_start": "0d3760a4eb52d936f17a0a99fd0495df0b0bcf50"
+}

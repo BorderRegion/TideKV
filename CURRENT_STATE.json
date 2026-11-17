@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-17T11:28:17.847777+00:00",
+  "snapshot_utc": "2026-11-17T12:00:44.391139+00:00",
   "goal_status": "complete",
-  "phase": "advisor_report92_complete",
+  "phase": "historical_reread93_complete",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "根据用户和导师的阅读反馈修订汇报或论文；不因报告交付自动启动GPU实验。现有科学判断仍以贡献复核91为准。",
+  "next_action": "先按历史证据调整贡献论证与报告重点；只有明确扩大在线Q或容量主张时再冻结新实验，不重做既有取消、最小集合和最终版本桥接。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2365,7 +2365,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "Chinese_advisor_report_existing_evidence_no_new_inference",
+  "last_turn_classification": "historical_repository_reread_and_contribution_emphasis_correction",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2858,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T11:28:17.847777+00:00",
+  "updated_utc": "2026-11-17T12:00:44.391139+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4612,7 +4612,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "advisor_report92_complete",
+  "current_phase": "historical_reread93_complete",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -5373,5 +5373,32 @@
     "new_human_labels": 0,
     "protected_assets": "All previous paper/submission, paper/chinese88, sources, evidence and materials files preserved byte-for-byte.",
     "next_action": "根据用户和导师的阅读反馈修订汇报或论文；不因报告交付自动启动GPU实验。现有科学判断仍以贡献复核91为准。"
+  },
+  "historical_reread93": {
+    "schema": "tidekv_historical_review93/v1",
+    "status": "completed",
+    "updated_utc": "2026-11-17T12:00:44.391139+00:00",
+    "base_commit": "0d3760a4eb52d936f17a0a99fd0495df0b0bcf50",
+    "git_commits_reviewed": 78,
+    "curated_results_reviewed": 33,
+    "manifest_files_verified": 1521,
+    "historical_files_unchanged": 14,
+    "review": "evidence/TideKV_History_93_review.txt",
+    "audit": "evidence/TideKV_History_93_audit.json",
+    "correction": "Existing version-mechanism evidence already includes necessity, same-visibility controls, accepted cohorts, actual cancellation and final implementation bridges. Natural onlineQ goodput and capacity crossing remain optional expanded claims, not blanket prerequisites.",
+    "finite_oracle_scope": "Ordinary minimal-backup matches in finite CPU read/retry semantics; not an end-to-end reproduction of an external competing runtime.",
+    "numerical_verdict_unchanged": "No newly recovered large strong-baseline FPS gain. Matrix+1.531% and same-protection+0.468% remain; Waypoint same-visibility P95 reduction14.390–14.456% and Lingbot low protection cost deserve stronger emphasis.",
+    "report_revision_candidates": [
+      "Promote same-output host-gap result",
+      "Include Lingbot extra state4.992→0.440GiB and net cycle tax21.572→1.971ms",
+      "Mention96 real-arrival cancellation runs with continuity costs",
+      "Label finite CPU minimum backup correctly"
+    ],
+    "scientific_results_changed": false,
+    "existing_report_changed": false,
+    "new_GPU_runs": 0,
+    "new_human_labels": 0,
+    "model_media_transfer_bytes": 0,
+    "next_action": "先按历史证据调整贡献论证与报告重点；只有明确扩大在线Q或容量主张时再冻结新实验，不重做既有取消、最小集合和最终版本桥接。"
   }
 }
