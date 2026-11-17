@@ -202,3 +202,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [外部TF六组完整计时](evidence/TideKV_External_95_r20_live.json)、[分项归因与停止决定](evidence/TideKV_External_95_r20_reflection.json)、[X-Cache资格协议](evidence/TideKV_External_95_xcache_protocol.json)、[旧自细化审查](evidence/TideKV_External_95_prior_refinement_audit.json)。
 
 - [X-Cache完整资格](evidence/TideKV_External_95_r24_xcache_qualification.json)、[门槛/空间偏差分解](evidence/TideKV_External_95_xcache_gate_breakdown.json)、[停止决定与反思](evidence/TideKV_External_95_xcache_reflection.json)、[新鲜历史算子剖析协议](evidence/TideKV_External_95_profile_protocol.json)。
+
+- [剖析脚本勘误](evidence/TideKV_External_95_r25_harness_audit.json)、[R26修正启动](evidence/TideKV_External_95_r26_launch.json)、[搬运候选与边界](evidence/TideKV_External_95_copy_opportunity.json)。

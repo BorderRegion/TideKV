@@ -1,0 +1,30 @@
+{
+  "pid": 2014403,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_external_profile_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json",
+    "--reference",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live/status.json"
+  ],
+  "launched_utc": "2026-11-17T17:58:39.899328+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile_launch/job.log",
+  "source_sha256": {
+    "probe_external_profile_95.py": "f88982257f641885e4a8d61a2dbae5f498e5736248780a9d37d0ae2f56944d10",
+    "analyze_external_profile_95.py": "02a71c2579098908313b711b0ca3af50fa71bfe40464d847781a3afd236cd6ba",
+    "TideKV_External_95_profile_protocol.json": "a38a54453bff367657648514ca80db320623518b4ead613ffd3aec7aead30a55",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "TideKV_External_95_frozen_attention.json": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c"
+  },
+  "gpu_processes_before": [],
+  "performance_eligible": false
+}

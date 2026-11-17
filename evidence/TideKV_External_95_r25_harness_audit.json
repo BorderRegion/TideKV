@@ -1,0 +1,16 @@
+{
+  "schema": "external95_profile_harness_audit/v1",
+  "recorded_utc": "2026-11-17T17:52:53.175910+00:00",
+  "finding": "Base ShortChunk.init expects rng_before/rng_after after all rollouts. R25launch driver omitted these metadata keys, so its parent postprocessing can fail after a valid profile has already been saved.",
+  "action": "Fix future driver locally; do not overwrite/restart the running13-minute warmup. If profile completes, audit the row and trace independently, preserve any terminal bookkeeping error, and avoid rerunning solely to populate unused base comparisons.",
+  "running_source_sha256": "435c4dc7768c1b6a3c93af5b0ca86d16f10b9eee43c24e0429d512690a1e45db",
+  "corrected_source_sha256": "f88982257f641885e4a8d61a2dbae5f498e5736248780a9d37d0ae2f56944d10",
+  "fix_changes_profiled_operations": false,
+  "terminal_status": "failed",
+  "profile_eligible": false,
+  "additional_findings": [
+    "Reference noise bank68 versusR20bank192 changes channel offsets in [C,T*bank,H,W]; output hashes54..67 do not match.",
+    "CUDA user annotation spans overlapped kernels in initial aggregate; use trace category kernel only and report copies separately."
+  ],
+  "decision": "Preserve R25rawtrace/failure; correct bank192, RNGmetadata and kernel accounting. Repeat only the same two-chunk profile asR26."
+}

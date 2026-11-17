@@ -34,7 +34,8 @@ class Probe(base.ShortChunk):
         method.threshold_red=THRESHOLDS['red']['threshold']
         method.threshold_stability=THRESHOLDS['stability']['threshold']
         method.collect_score_summary=False
-        row=dict(status='running',chunks=[],performance_eligible=False,human_quality_accepted=False)
+        row=dict(status='running',chunks=[],performance_eligible=False,human_quality_accepted=False,
+            rng_before=base.tensor_sha(model.rng.get_state()))
         base.state['runs'].append(row)
 
         def chunk(index,annotate=False):
@@ -66,14 +67,13 @@ class Probe(base.ShortChunk):
             row['profile_new_torch_graphs']=counters['stats']['unique_graphs']-graphs_before
             row['profile_new_triton_kernels']=JIT_STATS['count']-jit_before
 
-        kernels={}
-        for event in prof.events():
-            if str(event.device_type).lower().endswith('cuda'):
-                duration=float(event.device_time_total)
-                record=kernels.setdefault(event.name,dict(name=event.name,calls=0,total_device_ms=0.))
-                record['calls']+=1;record['total_device_ms']+=duration/1000
+        trace=base.OUT/'operator_trace.json'
+        prof.export_chrome_trace(str(trace))
+        from analyze_external_profile_95 import summarize_trace
+        cost=summarize_trace(json.loads(trace.read_text())['traceEvents'])
+        kernels=cost['kernels']
         assert kernels, 'CUDA profiler returned no device events'
-        averages=list(prof.key_averages())
+        averages=[e for e in prof.key_averages() if str(e.device_type).lower().endswith('cpu')]
         operators=[dict(name=e.key,calls=e.count,self_device_ms=float(e.self_device_time_total)/1000,
                         inclusive_device_ms=float(e.device_time_total)/1000,
                         self_cpu_ms=float(e.self_cpu_time_total)/1000) for e in averages]
@@ -81,17 +81,17 @@ class Probe(base.ShortChunk):
         original=next(r for r in reference['runs'] if r['round']==1 and r['arm']=='external_tf')
         indices=list(range(54,68))
         exact=all(row['chunks'][i]['sha256']==original['chunks'][i]['sha256'] for i in indices)
-        row.update(status='completed',reference_indices=indices,reference_output_sequence_exact=exact,
+        row.update(status='completed',rng_after=base.tensor_sha(model.rng.get_state()),
+            reference_indices=indices,reference_output_sequence_exact=exact,
             reference_source=str(args.reference),reference_source_sha256=base.file_sha(args.reference),
-            kernels=sorted(kernels.values(),key=lambda r:r['total_device_ms'],reverse=True),
+            kernels=kernels,
             operators=sorted(operators,key=lambda r:r['self_device_ms'],reverse=True),
             stage_ranges=[r for r in operators if r['name'].startswith('TideKV.')],
-            total_device_kernel_ms=sum(r['total_device_ms'] for r in kernels.values()),
+            total_device_kernel_ms=cost['total_device_kernel_ms'],
+            trace_cost=cost,
             profile_scope='Two completed chunks66,67, current yaw0 and fresh P1 clean history. Profiler is intrusive; not production FPS or walltime.',
             profile_eligible=exact and row['profile_new_torch_graphs']==0 and row['profile_new_triton_kernels']==0,
             owned_version_pool_bytes=0)
-        trace=base.OUT/'operator_trace.json'
-        prof.export_chrome_trace(str(trace))
         compressed=trace.with_suffix('.json.gz')
         with trace.open('rb') as src,gzip.open(compressed,'wb') as dst:shutil.copyfileobj(src,dst)
         trace.unlink()
@@ -117,7 +117,9 @@ if __name__=='__main__':
         JIT_STATS['count']+=1
         if old_hook:return old_hook(*a,**kw)
     knobs.runtime.jit_post_compile_hook=hook
-    base.ARGS=argparse.Namespace(length=1,decoder='compiled',scene='01',blocks=68,warmup=66,compare_native=False)
+    # Noise is [C, T*reference_noise_steps, H, W], so shortening the bank changes
+    # every channel's RNG offset. Keep R20's192-bank shape while executing68.
+    base.ARGS=argparse.Namespace(length=1,decoder='compiled',scene='01',blocks=192,warmup=66,compare_native=False)
     original_config=base.config
     def config(a):
         return dataclasses.replace(original_config(a),decoder=TaehvVAEDecoderConfig(
@@ -127,7 +129,7 @@ if __name__=='__main__':
     base.state=dict(status='running_operator_profile',pid=os.getpid(),runs=[],rollouts=[],comparisons=[],
         performance_eligible=False,human_quality_accepted=False,original_commit=base.COMMIT,
         source_sha256={n:base.file_sha(Path(__file__).with_name(n)) for n in
-            ['probe_external_profile_95.py','lingbot_bucketed_forcing_95.py','lingbot_speculative_forcing_95.py',
+            ['probe_external_profile_95.py','analyze_external_profile_95.py','lingbot_bucketed_forcing_95.py','lingbot_speculative_forcing_95.py',
              'lingbot_tf_version_bank_95.py','lingbot_frozen_attention_95.py','probe_lingbot_short_chunk_01.py']},
         thresholds_sha256=base.file_sha(args.thresholds),attention_profile_sha256=base.file_sha(args.attention_profiles))
     base.save();app=Probe()

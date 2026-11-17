@@ -1,14 +1,14 @@
 {
-  "snapshot_utc": "2026-11-17T17:40:09.297969+00:00",
+  "snapshot_utc": "2026-11-17T17:59:04.042357+00:00",
   "goal_status": "active_external_validation",
   "phase": "external95_fresh_history_operator_profile",
   "active_GPU_job_at_last_check": {
-    "pid": 2013506,
+    "pid": 2014403,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
       "/home/ws/work/kv_video_exp/research/probe_external_profile_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r25_fresh_profile",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile",
       "--thresholds",
       "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
       "--attention-profiles",
@@ -16,11 +16,12 @@
       "--reference",
       "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live/status.json"
     ],
-    "launched_utc": "2026-11-17T17:37:59.183252+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r25_fresh_profile_launch/job.log",
+    "launched_utc": "2026-11-17T17:58:39.899328+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile_launch/job.log",
     "source_sha256": {
-      "probe_external_profile_95.py": "435c4dc7768c1b6a3c93af5b0ca86d16f10b9eee43c24e0429d512690a1e45db",
-      "TideKV_External_95_profile_protocol.json": "72ea581b014e713249f71fadac0b9ff076f99e8cb99f2f3863bda83601987d47",
+      "probe_external_profile_95.py": "f88982257f641885e4a8d61a2dbae5f498e5736248780a9d37d0ae2f56944d10",
+      "analyze_external_profile_95.py": "02a71c2579098908313b711b0ca3af50fa71bfe40464d847781a3afd236cd6ba",
+      "TideKV_External_95_profile_protocol.json": "a38a54453bff367657648514ca80db320623518b4ead613ffd3aec7aead30a55",
       "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
       "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
       "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
@@ -31,10 +32,10 @@
     "gpu_processes_before": [],
     "performance_eligible": false
   },
-  "last_job_check": "2026-11-17T17:37:59.183252+00:00",
+  "last_job_check": "2026-11-17T17:58:39.899328+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Verify actual R25; inspect operator cost and matched-output qualification before deciding on a bounded freshness-preserving optimization.",
+  "next_action": "Verify actual R26corrected profile; bank192matchesR20, actual trace kernel accounting. R25failed preserved.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -5545,7 +5546,7 @@
     "reflection": "evidence/TideKV_External_95_reflection.txt",
     "native_quantization_gate": "Known failure retained; deployed approximation must be quality-evaluated, not relabeled numerical equality.",
     "latest_runtime_diagnostic": "evidence/TideKV_External_95_r15_runtime_diagnostic.json",
-    "active_launch": "evidence/TideKV_External_95_r25_launch.json",
+    "active_launch": "evidence/TideKV_External_95_r26_launch.json",
     "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "GPU_xcache_qualified": true,
@@ -5556,6 +5557,7 @@
     "xcache_result": "evidence/TideKV_External_95_r24_xcache_qualification.json",
     "xcache_reflection": "evidence/TideKV_External_95_xcache_reflection.json",
     "xcache_reuse_opportunities_observed": 0,
-    "xcache_timing_started": false
+    "xcache_timing_started": false,
+    "profile_harness_audit": "evidence/TideKV_External_95_r25_harness_audit.json"
   }
 }

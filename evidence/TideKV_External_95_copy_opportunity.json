@@ -1,0 +1,26 @@
+{
+  "schema": "external95_copy_opportunity/v1",
+  "updated_utc": "2026-11-17T18:03:49.992936+00:00",
+  "status": "source_verified_candidate_pending_matched_profile",
+  "question": "Can unchanged value-history rows stay in physical slots and be read in logical order directly by the existing mandatory Vquantization?",
+  "source": "Pinned flashdreams57917ebc1910e5388a63a79fbabed423341dd6df",
+  "facts": [
+    "BlockKVCache._roll_local_window_left clones and then assigns every surviving K/Vrow when the window slides.",
+    "Here30layers,11surviving rolling frames,1560tokens/frame,12heads,128features,bfloat16.",
+    "Per chunk clone+assignment payload for K+V is30*11*1560*12*128*2*4=6325862400bytes; memory traffic counts reads and writes separately.",
+    "Native Sage already reads Vinto a quantized ordered representation. Its per-channel scale depends on maximum absolute values, invariant to permutation.",
+    "Kcentering/order can remain unchanged if the first candidate changes onlyVstorage."
+  ],
+  "candidate": "V-only circular storage, logical-to-physical index translation fused into mandatory Vquantization. Keep Krolling and key-history mean unchanged initially, avoiding changed reduction/quantization grouping.",
+  "requirements": [
+    "Exact Vscale and logically ordered quantizedV against native, including all12wrap offsets and filling.",
+    "No future input, no reduced fresh-history maintenance, no changed stopping threshold.",
+    "Same-parent output/KV/RNG qualification before end-to-end performance.",
+    "Sparse current-tail writes must map physical Vpositions independently of Kpositions.",
+    "No validity inference from GPUuser annotation spans; corrected R26profile must first confirm cost."
+  ],
+  "fair_control": "Basic circular indexing is not new. Give common layout optimization to native/TF and any compatible Tidevariant; report layout/movement improvement separately from ROBincrement. Do not relabel it as ROBexclusive.",
+  "finite_gate": "Only if R26matched trace shows substantial relevant copycost: one Vroll+quantization operator comparison, then proceed only on exactness and measured net cost reduction.",
+  "previous_R25": "Mismatched noisebank and failed metadata; rawtrace retained but cannot be used for R20cost claims.",
+  "new_GPU_experiments_launched_for_candidate": 0
+}

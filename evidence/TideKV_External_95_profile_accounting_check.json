@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "nested_GPU_annotations_excluded": true,
+  "CPU_launch_attribution": true,
+  "checks": {
+    "kernels": [
+      {
+        "stage": "TideKV.generation",
+        "name": "mm",
+        "calls": 1,
+        "total_device_ms": 0.04
+      }
+    ],
+    "stages": {
+      "TideKV.generation": {
+        "kernel_ms": 0.04,
+        "memcpy_ms": 0.0,
+        "memset_ms": 0.0,
+        "memcpy_bytes": 0,
+        "calls": 1
+      }
+    },
+    "device_categories_ms": {
+      "kernel": 0.04
+    },
+    "total_device_kernel_ms": 0.04,
+    "interpretation": "Sum of actual kernel durations, not elapsed wall time; excludes overlapping GPU user-annotation spans. CPU launch External id associates work with stages."
+  }
+}
