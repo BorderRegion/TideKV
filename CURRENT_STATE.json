@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-11-17T17:59:04.042357+00:00",
+  "snapshot_utc": "2026-11-17T18:09:43.988745+00:00",
   "goal_status": "active_external_validation",
   "phase": "external95_fresh_history_operator_profile",
   "active_GPU_job_at_last_check": {
@@ -32,10 +32,10 @@
     "gpu_processes_before": [],
     "performance_eligible": false
   },
-  "last_job_check": "2026-11-17T17:58:39.899328+00:00",
+  "last_job_check": "2026-11-17T18:09:43.988745+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Verify actual R26corrected profile; bank192matchesR20, actual trace kernel accounting. R25failed preserved.",
+  "next_action": "R26actualPID2014403alive, active_chunk16 and new AUTOTUNE logs at18:09UTC. Let it finish; fetch with /tmp/tidekv95_fetch_profile.py. Prepared sources/probe_ring_value_95.py is NOT launched; requires qualified R26and copycost evidence first.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -5558,6 +5558,7 @@
     "xcache_reflection": "evidence/TideKV_External_95_xcache_reflection.json",
     "xcache_reuse_opportunities_observed": 0,
     "xcache_timing_started": false,
-    "profile_harness_audit": "evidence/TideKV_External_95_r25_harness_audit.json"
+    "profile_harness_audit": "evidence/TideKV_External_95_r25_harness_audit.json",
+    "prepared_not_launched": "sources/probe_ring_value_95.py"
   }
 }
