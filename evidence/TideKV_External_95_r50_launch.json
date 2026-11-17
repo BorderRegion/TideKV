@@ -1,0 +1,31 @@
+{
+  "pid": 2029938,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/run_chunk_baselines_v2_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines_launch/protocol.json"
+  ],
+  "launched_utc": "2026-11-17T23:00:30.290471+00:00",
+  "source_sha256": {
+    "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+    "check_chunk_forcing_v2_95.py": "2636d27f13640570d477130d49f3055ea3aab7e5b9796f5f673ef9766d6412fe",
+    "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+    "run_chunk_baselines_v2_95.py": "89c36caa43976bb0a4a6dc0d2b7d50fbf13f7f7f01c47a91564c7461a21bb585"
+  },
+  "protocol_sha256": "8db5c6aa89b18cee4ac45b3d839e4953f69481a09fd73a68fa1a2c8fc457d413",
+  "preflight": [
+    {
+      "length": 4,
+      "initial_noise_latents": 192,
+      "generated_latents": 32,
+      "generated_frames": 125,
+      "decoder_co_resident": false,
+      "GPU_used": false
+    }
+  ],
+  "performance_eligible": false,
+  "models_or_media_transfer_bytes": 0
+}

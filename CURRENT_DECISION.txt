@@ -1,3 +1,4 @@
-分块诊断完成：同一初始噪声库/图像、125帧、原生四步及同一完整WAN解码器，四latent分块的五个固定抽帧保持结构；单latent从约第64帧明显变色，96/124帧严重失真。恢复四latent是下一步；这是静态单场景配置诊断，无新FPS/人评。R45成本数值保留但不代表可接受画质下实时收益。
-Qualify a four-latent TF adaptation and uniform-prefix control on the coherent grouping. Handle history by actual cache rows, retain paper thresholds and existing native precision; no parameter grid. Then measure applicable shared clean/next-first optimization before claiming a complete strong external runtime. No more single-latent FPS on the failed-quality workpoint.
-旧Matrix/Waypoint已接受证据及R41精确恢复不受此新配置诊断覆盖。当前无GPU任务；新运行必须核实状态。
+R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。
+Poll actual R50 parent/child status on5080; never restart from this snapshot. Collect finite four-generation/two-decode results and inspect fixed frames. Account for same-parent sparse numerical differences, compare published TF thresholds with uniform prefix1. Only after coherent output assess co-resident realtime decode and shared clean/nextfirst optimization; do not resume failed one-latent FPS or old tuning grids.
+
+R45的本地短块计时、R41恢复资格、历史Matrix/Waypoint接受性均保留各自范围。R45不是已接受画质下实时结果；TF计时783/783均首步结束、未实现论文共享clean/nextfirst合并。不得称完整作者运行时或官方四latent默认。

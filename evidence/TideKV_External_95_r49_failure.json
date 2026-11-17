@@ -1,0 +1,133 @@
+{
+  "status.json": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r49_chunk_baselines/status.json",
+    "sha256": "89011dcbf76cdefe5bdd6404e93582397bcece2639b04b741462eaccfae55520",
+    "data": {
+      "status": "failed",
+      "pid": 2029573,
+      "jobs": [
+        {
+          "kind": "generate",
+          "arm": "all_active",
+          "pid": 2029576,
+          "command": [
+            "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+            "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_95.py",
+            "--kind",
+            "generate",
+            "--length",
+            "4",
+            "--arm",
+            "all_active",
+            "--output",
+            "/home/ws/work/kv_video_exp/runs/external_baseline95_r49_chunk_baselines/generate_all_active"
+          ],
+          "returncode": 1,
+          "result_status": "failed"
+        }
+      ],
+      "protocol": {
+        "schema": "external95_fourframe_baseline_qualification/v1",
+        "prepared_utc": "2026-11-17T22:57:28.060268+00:00",
+        "question": "Does the four-latent TF adapter preserve native full-step semantics and accepted-token KV semantics, and how do published TF thresholds compare visually with a fixed one-step prefix?",
+        "reason": "MatchedR48 keeps four-latent static images coherent while one-latent drifts severely. Stop further single-latent FPS; qualify correct grouping and a simple competing policy first.",
+        "arms": [
+          "all_active",
+          "forced_shadow",
+          "paper",
+          "prefix1"
+        ],
+        "generate_latents": 32,
+        "RGB_frames": 125,
+        "matched_input": {
+          "initial_noise_shape": [
+            192,
+            16,
+            60,
+            104
+          ],
+          "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+          "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+          "frames": 125
+        },
+        "configuration": "scene01, seed20261108,832x480, sixsink+12local, fourlatent/chunk, fourtraineddenoisingsteps, P1clean, nativeSage/rowwiseFP8, samepreparedI2V. Capturelatent then separate fullWANdecode; no model/parameter change.",
+        "paper_thresholds": {
+          "red": 0.375,
+          "stability": 0.3
+        },
+        "history": "Use actual native current write start, frame-level history with sink6+rolling12. Partial initial rollover tested against real BlockKVCache on CPU.",
+        "uniform": "prefix1 executes first traineddenoisingstep, skips remaining forwards, consumes their RNG draws for matched noise sequence, performs full P1clean. No adaptive verifier overhead.",
+        "qualification": "all_active checks each8 same-parent native output/RNG/currentKV exactly; forced_shadow24same-parent sparse/dense flow comparisons with numerical magnitudes reported. Existing1% relative-RMS diagnostic flag preserved, not a human quality gate. Both policy videos remain remote. No timing or human acceptance claim.",
+        "limitations": [
+          "Static single scene/seed125frames only, not dynamic real-time acceptance",
+          "No merged previousclean/nextfirst implementation yet; not author complete runtime",
+          "Native local history differs from paper-described6sink+18local; independent adaptation explicitly labeled",
+          "No full co-resident WAN decoder feasibility claim"
+        ],
+        "stop": "Finite four-generation/two-decode jobs. Preserve failure; no threshold/precision/seed grid. Review numerical evidence and fixed video samples before any performance work.",
+        "source_sha256": {
+          "lingbot_chunk_forcing_95.py": "2838e58f8e268b39a275220f1f6bcefd1971cafad128e672c7934693ab036a77",
+          "check_chunk_forcing_95.py": "d797603fb2885d676545a87af0955ddcac7135eec16628e1bafd460be2c98b5b",
+          "probe_chunk_baselines_95.py": "14a596c8085677e565cc463da2c2172438cafba65b31fe39194f6021d8cf24ff",
+          "run_chunk_baselines_95.py": "c20e14455ca422d0dba3b6f2c61ad668f24b7e06b94e4b226325300e8ae991b4"
+        }
+      },
+      "protocol_sha256": "cfc999ce07ecf7f10cf51c4a3618d760287e5ebf95642e20579da4dc0b2bebcf",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "updated_utc": "2026-11-17T22:58:33.769284+00:00",
+      "active": "generate_all_active",
+      "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/run_chunk_baselines_95.py\", line 55, in main\n    assert job['returncode'] == 0 and job['result_status'] == expected, job\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'kind': 'generate', 'arm': 'all_active', 'pid': 2029576, 'command': ['/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python', '/home/ws/work/kv_video_exp/research/probe_chunk_baselines_95.py', '--kind', 'generate', '--length', '4', '--arm', 'all_active', '--output', '/home/ws/work/kv_video_exp/runs/external_baseline95_r49_chunk_baselines/generate_all_active'], 'returncode': 1, 'result_status': 'failed'}\n"
+    }
+  },
+  "generate_all_active/status.json": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r49_chunk_baselines/generate_all_active/status.json",
+    "sha256": "fe3fb2b319fdea8ecb5b679aeebab767b9c6584c2f13329a753032d10d6239a3",
+    "data": {
+      "status": "failed",
+      "pid": 2029576,
+      "runs": [
+        {
+          "arm": "all_active",
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [],
+          "performance_eligible": false,
+          "quality_accepted": false,
+          "threshold_red": 0.375,
+          "threshold_stability": 0.3,
+          "prefix_steps": null
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [],
+      "length": 4,
+      "kind": "generate",
+      "arm": "all_active",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T22:57:46.155278+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_95.py": "14a596c8085677e565cc463da2c2172438cafba65b31fe39194f6021d8cf24ff",
+        "lingbot_chunk_forcing_95.py": "2838e58f8e268b39a275220f1f6bcefd1971cafad128e672c7934693ab036a77",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T22:58:31.626353+00:00",
+      "pipeline_construction_seconds": 7.683490378316492,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.4370353552512825
+      },
+      "active_trial": 0,
+      "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_chunk_baselines_95.py\", line 240, in main\n    app.init(['--total-blocks', str(192 // LENGTH), '--warmup-blocks', '0', '--no-ui', '--seed', '20261108'])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_chunk_baselines_95.py\", line 106, in rollout\n    latent = pipe.generate(index, cache, input=camera)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/integrations_v2/lingbot/impl/pipeline.py\", line 89, in generate\n    return super(WanInferencePipeline, self).generate(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 212, in generate\n    return self._generate(\n           ^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 258, in _generate\n    clean_latent, final_state = self.diffusion_model.generate(\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/diffusion/model/base.py\", line 199, in generate\n    clean_latent = self.scheduler.sample(\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/lingbot_chunk_forcing_95.py\", line 166, in sample\n    assert initial_noise.shape[0] == 1 and n == self.frames * self.height * self.width, tuple(initial_noise.shape)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (4, 16, 60, 104)\n"
+    }
+  },
+  "GPU_processes": "",
+  "checked_utc": "2026-11-17T22:59:06.426932+00:00"
+}

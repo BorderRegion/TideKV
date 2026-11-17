@@ -2,16 +2,34 @@
   "schema": "tidekv_current_state/v3",
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
-  "snapshot_utc": "2026-11-17T22:53:25.527699+00:00",
-  "updated_utc": "2026-11-17T22:53:25.527699+00:00",
+  "snapshot_utc": "2026-11-17T23:03:36.578289+00:00",
+  "updated_utc": "2026-11-17T23:03:36.578289+00:00",
   "goal_status": "active",
   "full_goal_complete": false,
-  "phase": "external95_grouping_diagnosis_complete",
-  "current_phase": "external95_grouping_diagnosis_complete",
-  "active_GPU_job_at_last_check": null,
-  "active_gpu_job": null,
+  "phase": "external95_fourframe_qualification_running",
+  "current_phase": "external95_fourframe_qualification_running",
+  "active_GPU_job_at_last_check": {
+    "pid": 2029938,
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines",
+    "launch": "evidence/TideKV_External_95_r50_launch.json",
+    "status_at_last_check": "running_fourframe_baselines",
+    "active": "generate_all_active",
+    "child_pid": 2029941,
+    "last_completed_chunk": 2,
+    "performance_eligible": false
+  },
+  "active_gpu_job": {
+    "pid": 2029938,
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines",
+    "launch": "evidence/TideKV_External_95_r50_launch.json",
+    "status_at_last_check": "running_fourframe_baselines",
+    "active": "generate_all_active",
+    "child_pid": 2029941,
+    "last_completed_chunk": 2,
+    "performance_eligible": false
+  },
   "last_job_check": "2026-11-17T22:50:21.840514+00:00",
-  "next_action": "Qualify a four-latent TF adaptation and uniform-prefix control on the coherent grouping. Handle history by actual cache rows, retain paper thresholds and existing native precision; no parameter grid. Then measure applicable shared clean/next-first optimization before claiming a complete strong external runtime. No more single-latent FPS on the failed-quality workpoint.",
+  "next_action": "Poll actual R50 parent/child status on5080; never restart from this snapshot. Collect finite four-generation/two-decode results and inspect fixed frames. Account for same-parent sparse numerical differences, compare published TF thresholds with uniform prefix1. Only after coherent output assess co-resident realtime decode and shared clean/nextfirst optimization; do not resume failed one-latent FPS or old tuning grids.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -24,16 +42,16 @@
     "warning": "Historicalrunningstates are notcurrent; preserve for provenance only."
   },
   "external_baseline95": {
-    "status": "grouping_diagnosis_complete",
+    "status": "fourframe_qualification_running",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent TF adaptation with missing shared clean/next-first merge; native_four is local one-latent/four-step control, not released default.",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "protocol": "evidence/TideKV_External_95_protocol.json",
     "latest_result": "evidence/TideKV_External_95_r45_live.json",
     "latest_qualification": "evidence/TideKV_External_95_r41_qualification.json",
-    "latest_failure": "evidence/TideKV_External_95_r47_failure.json",
+    "latest_failure": "evidence/TideKV_External_95_r49_failure.json",
     "latest_result_summary": "外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。",
-    "active_launch": null,
+    "active_launch": "evidence/TideKV_External_95_r50_launch.json",
     "performance_comparison_complete": false,
     "TF_finite_timing_complete": true,
     "quality_accepted": false,
@@ -51,10 +69,10 @@
       "sources/probe_reduction_cause_95.py"
     ],
     "remaining": [
-      "Four-latent TF history must reflect actual remaining physical cache rows at rollover, not count chunks as frames",
-      "Include simple uniform prefix1 alongside published TF thresholds, no threshold grid",
-      "Shared clean/next-first merge remains an explicit external runtime optimization gap",
-      "Do not claim200ms feasibility until correct-grouping generation cost is measured"
+      "Complete fourframe semantic/quality check against simple uniform prefix",
+      "Confirm usable realtime decoder on correct grouping using existing latent diagnostics first",
+      "Account for shared clean/nextfirst merge",
+      "Reevaluate realtime deadline/recovery costs on usable grouping"
     ],
     "latest_diagnostic": "evidence/TideKV_External_95_r48_chunk_offline.json",
     "quality_status": "four_latent_static_samples_coherent_no_human_acceptance;one_latent_severe_drift",
@@ -81,7 +99,9 @@
     "current_comparison": "evidence/TideKV_External_95_current_comparison.txt",
     "scope_quality_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
     "policy_saturation": "evidence/TideKV_External_95_r45_policy_saturation.json",
-    "diagnostic_progress": "分块诊断完成：同一初始噪声库/图像、125帧、原生四步及同一完整WAN解码器，四latent分块的五个固定抽帧保持结构；单latent从约第64帧明显变色，96/124帧严重失真。恢复四latent是下一步；这是静态单场景配置诊断，无新FPS/人评。R45成本数值保留但不代表可接受画质下实时收益。"
+    "diagnostic_progress": "R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。",
+    "fourframe_design": "evidence/TideKV_External_95_chunk_baselines_v2_design.json",
+    "fourframe_CPU": "evidence/TideKV_External_95_chunk_forcing_v2_CPU.json"
   },
   "advisor_report_current": {
     "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
@@ -121,12 +141,13 @@
   "storage": "Largecompute/rawdata/models/videos remain5080; meteredtraffic minimized, necessarylarge transfersIPv6first; small sanitizedGit only.",
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
-  "last_turn_classification": "progress: matched grouping diagnosis identifies one-latent quality failure; four-latent samples coherent, proceed with scoped external controls",
+  "last_turn_classification": "progress:matched grouping diagnosis complete; four-frame external/uniform controls implemented and CPU qualified, finite GPU audit running",
   "last_remote_job_check": {
-    "pid": 2028377,
-    "process_exists": false,
-    "status": "completed_chunk_offline_pair",
-    "GPU_processes": "",
-    "checked_utc": "2026-11-17T22:50:21.840514+00:00"
+    "pid": 2029938,
+    "process_exists": true,
+    "status": "running_fourframe_baselines",
+    "child_pid": 2029941,
+    "last_completed_chunk": 2,
+    "checked_utc": "2026-11-17T23:02:49.553548+00:00"
   }
 }

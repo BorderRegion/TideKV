@@ -1,8 +1,8 @@
 # TideKV（朝汐）
 
-当前：分块诊断完成：同一初始噪声库/图像、125帧、原生四步及同一完整WAN解码器，四latent分块的五个固定抽帧保持结构；单latent从约第64帧明显变色，96/124帧严重失真。恢复四latent是下一步；这是静态单场景配置诊断，无新FPS/人评。R45成本数值保留但不代表可接受画质下实时收益。
+当前：R48统一对照确认：四latent固定抽帧结构正常，单latent后段严重失真。R50现对四latent做原生同父一致性、稀疏KV语义及TF/固定一步画质检查；父PID2029938，原生一致性已完成前三块，未完成整批。新工作点尚无FPS或人类接受结果。
 
-当前范围：外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。
+范围：R45计时/恢复成本有效，但其单latent工作点画质失败，且TF全为首步退出、缺论文共享维护合并；不是完整作者强运行时或已接受质量案例。历史Matrix/Waypoint已接受结果保持。详见[适配与画质审计](evidence/TideKV_External_95_scope_quality_audit.json)、[统一分块诊断](evidence/TideKV_External_95_r48_reflection.json)。
 
 最新六组对照与机制说明：[外部比较总表](evidence/TideKV_External_95_current_comparison.txt)。
 
