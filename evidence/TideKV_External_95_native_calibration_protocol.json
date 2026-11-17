@@ -1,0 +1,20 @@
+{
+  "schema": "external95_native_backend_calibration/v1",
+  "frozen_before_calibration_data": "2026-11-17T15:17:57.299610+00:00",
+  "reason": "Primary local deployment must retain existing fast Sage backend; BF16 fused pilot is complete and all groupsmiss200ms. Use same fixed threshold calibration procedure on scene00 for native backend, without tuning on scene01.",
+  "label": "Independent locally calibrated SpeculativeForcingTF adaptation; not authorcode or exactpublishedconfiguration.",
+  "model": "ExistingLingbotWorld2.0CausalFast1.3B,1latentframe,832x480,6sink+12window,originalSageFP8attention androwwiseFP8linears",
+  "calibration_scene": "00",
+  "evaluation_scene": "01 is held out from thresholdfit only; it has informed mechanism development via R13, so no unseen-development/generalization claim.",
+  "seed": 20261108,
+  "calibration_blocks": 36,
+  "excluded_startup_blocks": 18,
+  "oracle": "Native four-step clean output from identical chunk/noise/history; relative L2 gap per DiTpatchtoken divided by median final-token norm; epsilon0.24 frompaper worldsetting.",
+  "signals": "Firststep nearestclean token L2; latersteps successive draft L2; published9x9sigma1spatial Gaussian; frame1 temporalidentity.",
+  "threshold_selection": "Maximize saved token-evaluations on calibration data subject to >=95% empirical acceptance precision against raworacle gap<=.24. Select firststep threshold then one shared stabilitythreshold using earliest accepted step amongremainingtokens; accountfor threshold ties. Thresholds frozen before scene01.",
+  "precision_note": "Same prior95%empirical fit rule, not humanQ/coverage guarantee; no evaluation-driven threshold sweep.",
+  "controls": "No future inputs or full-step oracle in deployed inference. Calibration observes nativefullstep sampling without modifying outputs.",
+  "next_gate": "Nondegenerate actualselectiveexecution and no numeric errors on withheldscene; then matchedbackend warmperformance and newquality evidence.",
+  "transfer": "No models/downloads; raw calibration arrays remain5080; code/protocol/smallsummary onlyGit.",
+  "numerical_scope": "Preserve failed1%Sagecompaction diagnostic. Root cause is shape-dependent quantization, not an all-active or KV indexing failure. Native deployment variant will be assessed for actual quality/performance; do not claim sparse-vs-dense numerical equivalence."
+}

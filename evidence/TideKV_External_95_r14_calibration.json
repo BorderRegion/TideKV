@@ -1,0 +1,67 @@
+{
+  "status": "completed_native_backend_calibration",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+  "source_sha256": "7d98c125b81b327a9087bb0856a29a8c27fd088968a8811985045154a65b3fab",
+  "values": {
+    "red": {
+      "threshold": 0.9937748312950134,
+      "accepted": 7221,
+      "good": 6860,
+      "saved": 21663,
+      "precision": 0.950006924248719
+    },
+    "stability": {
+      "threshold": 1.2954211235046387,
+      "accepted": 10985,
+      "good": 10436,
+      "saved": 19400,
+      "precision": 0.950022758306782
+    },
+    "calibration_tokens": 28080,
+    "oracle_teacher_predicted_mean_steps": 2.5376424501424504,
+    "combined_empirical_precision": 0.9500164780841481,
+    "runtime_quality_guarantee": false,
+    "schema": "specforcing_tf_local_calibration95/v1",
+    "oracle_epsilon": 0.24,
+    "required_empirical_precision": 0.95,
+    "scene": "00",
+    "held_out_scene": "01",
+    "excluded_startup_blocks": 18,
+    "fit_blocks": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "raw_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration_arrays.pt",
+    "score_representation": "64channel DiTpatch latent tokens, rawL2 before Gaussian",
+    "median_final_norm_range": [
+      5.898497104644775,
+      6.53479528427124
+    ],
+    "author_implementation": false,
+    "local_adaptation": true,
+    "human_quality_accepted": false
+  },
+  "run_sources": {
+    "probe_lingbot_external_95.py": "812a5691a7269833f3e253651faa149c83cfd9063d776f5eea5f49c7f03c12a1",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_bf16_attention_95.py": "ed2a296810e2a6dffb4d8608a6efdbfb0075c6255a58f3d5900dcab94610d1a9"
+  },
+  "backend": "NativeSageFP8",
+  "quality_accepted": false
+}

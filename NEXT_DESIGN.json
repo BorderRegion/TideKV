@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "external95_live_pilot_running",
-  "updated_utc": "2026-11-17T14:50:11.067160+00:00",
+  "status": "external95_native_history_test_running",
+  "updated_utc": "2026-11-17T15:28:52.262317+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Check R13 actual remote state, analyze eligible rounds and quality; no automatic restart of old jobs.",
+  "next_action": "Verify R15 on5080; finish and reflect on fixed6arm native test. No further grid.",
   "next_required_work": [
-    "Run finite four-arm scene-matched live pilot",
-    "Report external work reduction, common maintenance policy, and TideKV scheduling increments separately",
-    "Assess new output quality without reusing historical labels"
+    "Complete native6arm timing and attribution",
+    "Prepare only useful new-quality review",
+    "Correct external-baseline claims with provenance"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [

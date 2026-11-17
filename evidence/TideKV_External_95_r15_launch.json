@@ -1,0 +1,26 @@
+{
+  "pid": 2002581,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_external_native_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r15_native_live",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_native_protocol.json",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json"
+  ],
+  "launched_utc": "2026-11-17T15:24:07.024481+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r15_native_live_launch/job.log",
+  "source_sha256": {
+    "TideKV_External_95_native_protocol.json": "a689cf6e4a879fcf31885069efda610cde5bc4d24fb2758f89ce25276d5ef4b1",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "probe_external_native_95.py": "0ae1a161eed8c07568c63330b05414fd5fd5b38e40b3b264d6fe19a2287ece39",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb"
+  },
+  "gpu_processes_before": []
+}

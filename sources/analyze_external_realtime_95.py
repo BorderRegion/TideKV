@@ -10,6 +10,7 @@ def summarize(state, source):
     arms=list(state['protocol']['arms'])
     result=dict(schema='tidekv_external95_live_summary/v1',source=str(source),
         source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),status=state['status'],
+        analyzer_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         source_sha256_by_file=state['source_sha256'],quality_accepted=False,
         external_author_implementation=False,performance_scope='CPU RGB readiness in fixed8s interactive windows',
         physical_display_measured=False,arms={},comparisons={})
@@ -21,27 +22,46 @@ def summarize(state, source):
         rows=[x for x in eligible if x['arm']==arm]
         out=dict(description=state['protocol']['arms'][arm],eligible_rounds=[x['round'] for x in rows])
         if rows:
+            def calls_per_chunk(row):
+                end=row['input_origin_ns']+int(state['protocol']['window_seconds']*1e9)
+                measured=[c for c in row['chunks'] if c['input'] is not None and c['released_ns']<=end]
+                return statistics.mean(sum(n>0 for n in c['policy']['active_tokens']) for c in measured)
             metrics=dict(service_fps=[x['service_fps'] for x in rows],
                 release_p95_ms=[x['release_gap_ms']['p95'] for x in rows],
                 release_max_ms=[x['release_gap_ms']['max'] for x in rows],
                 mean_steps=[x['mean_steps'] for x in rows],
+                actual_denoising_forward_calls_per_chunk=[calls_per_chunk(x) for x in rows],
                 allocated_GiB=[x['peak_allocated_bytes']/2**30 for x in rows],
                 reserved_GiB=[x['peak_reserved_bytes']/2**30 for x in rows],
                 private_version_MiB=[x.get('version_bank_bytes',0)/2**20 for x in rows],
-                history_rescue_MiB=[x.get('history_rescue_bytes',0)/2**20 for x in rows])
+                history_rescue_MiB=[x.get('history_rescue_bytes',0)/2**20 for x in rows],
+                private_snapshot_MiB=[x.get('version_snapshot_bytes',0)/2**20 for x in rows])
             out['metrics']={k:dict(median=statistics.median(v),minimum=min(v),maximum=max(v),per_round=v)
                             for k,v in metrics.items()}
             responses=[r for x in rows for r in x['responses']]
             out['input_responses']=dict(events=len(responses),missing=sum(r['missing_conditioned_output'] for r in responses),
                 late=sum(r['arrival_budget_exceeded'] for r in responses),
                 dispatch_lag_max_ms=max(r['input_dispatch_lag_ms'] for r in responses),budget_ms=200)
+            latency=[r['arrival_to_conditioned_host_frame_ms'] for r in responses if not r['missing_conditioned_output']]
+            if latency:
+                out['input_responses']['observed_latency_ms']=dict(median=statistics.median(latency),
+                    p95=statistics.quantiles(latency,n=100,method='inclusive')[94] if len(latency)>1 else latency[0],
+                    maximum=max(latency))
         result['arms'][arm]=out
     for name,left,right,credit in [
         ('external_vs_native','native_four','external_tf','external tokenwise early commitment, not TideKV'),
         ('ordinary_p4_vs_external','external_tf','external_tf_p4_ordinary','shared maintenance frequency/history policy'),
         ('tide_vs_ordinary_p4','external_tf_p4_ordinary','external_tf_p4_tide','versioned maintenance scheduling with different publication age; quality unresolved'),
         ('combined_vs_external','external_tf','external_tf_p4_tide','combined ordinary policy and TideKV; not all ROB'),
-        ('combined_vs_native','native_four','external_tf_p4_tide','external method plus shared policy plus TideKV')]:
+        ('combined_vs_native','native_four','external_tf_p4_tide','external method plus shared policy plus TideKV'),
+        ('completed_evidence_ordinary','external_tf_p4_ordinary','external_tf_p4_ordinary_completed','verifier evidence freshness under ordinary maintenance'),
+        ('completed_evidence_tide','external_tf_p4_tide','external_tf_p4_tide_completed','verifier evidence freshness under TideKV maintenance'),
+        ('tide_vs_ordinary_completed','external_tf_p4_ordinary_completed','external_tf_p4_tide_completed','TideKV increment with both arms sharing recent completed-output evidence'),
+        ('ordinary_completed_vs_external','external_tf','external_tf_p4_ordinary_completed','ordinary maintenance plus completed-output evidence, not a ROB-only contribution'),
+        ('tide_completed_vs_external','external_tf','external_tf_p4_tide_completed','full combination vs independent external TF adaptation'),
+        ('tide_completed_vs_native','native_four','external_tf_p4_tide_completed','all components vs native same-scene runtime')]:
+        if left not in arms or right not in arms:
+            continue
         pairs=[]
         for i in range(1,4):
             a=next((x for x in eligible if x['round']==i and x['arm']==left),None)

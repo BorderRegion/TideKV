@@ -509,5 +509,12 @@
     "old_rob": "Internal previous implementation.",
     "external_paper_comparison": "Speculative Forcing TF independent adaptation under qualification; no result yet.",
     "historical_numbers_changed": false
+  },
+  "external95_diagnostic": {
+    "evidence": "evidence/TideKV_External_95_r13_live.json",
+    "summary": "BF16共同后端四组已完成12个有效计时窗口：原生6.5、外部TF15.5、普通P4+TF14.0、TideKV+TF12.5FPS中位数；各组45/45输入响应超过200ms。当前接法没有ROB收益。实际模型调用约1.03→3.43→3.76次/块，token加权步数掩盖了额外小规模调用。",
+    "quality_accepted": false,
+    "author_implementation": false,
+    "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json"
   }
 }

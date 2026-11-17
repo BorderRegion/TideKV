@@ -190,3 +190,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 External95 latest: evidence/TideKV_External_95_r8_heldout.json; attention_numeric/r5_numeric; calibration_protocol/r7_calibration; live_protocol; version_bank_check. Performance pending.
 
 External95 active: evidence/TideKV_External_95_r13_launch.json; protocol live_protocol_v3; fused backend gate r12_numeric; prior layout/compaction failures preserved.
+
+External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; reflection: TideKV_External_95_reflection.txt; active native6arm: r15_launch/native_protocol; thresholdfit: r14_calibration.

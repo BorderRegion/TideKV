@@ -1,0 +1,648 @@
+{
+  "schema": "tidekv_external95_live_summary/v1",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r13_live/status.json",
+  "source_sha256": "06ff2bce11b4f60c583f6c293da5a5093f3a74a966cb525928f12148708d2e58",
+  "status": "completed_live_pilot",
+  "source_sha256_by_file": {
+    "probe_external_realtime_95.py": "d021904046d40c4175760b0d7ec34e31d32079f5f231f2f459f2de369e4c2383",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "lingbot_bf16_attention_95.py": "ed2a296810e2a6dffb4d8608a6efdbfb0075c6255a58f3d5900dcab94610d1a9"
+  },
+  "quality_accepted": false,
+  "external_author_implementation": false,
+  "performance_scope": "CPU RGB readiness in fixed8s interactive windows",
+  "physical_display_measured": false,
+  "arms": {
+    "native_four": {
+      "description": "Nativefour-step,fullclean everychunk, commonFP8linears/BF16attention/TAEHV/compilation",
+      "eligible_rounds": [
+        1,
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 6.5,
+          "minimum": 6.5,
+          "maximum": 6.5,
+          "per_round": [
+            6.5,
+            6.5,
+            6.5
+          ]
+        },
+        "release_p95_ms": {
+          "median": 577.6005774,
+          "minimum": 576.69316135,
+          "maximum": 577.70039235,
+          "per_round": [
+            577.6005774,
+            577.70039235,
+            576.69316135
+          ]
+        },
+        "release_max_ms": {
+          "median": 577.626885,
+          "minimum": 576.910028,
+          "maximum": 577.72158,
+          "per_round": [
+            577.626885,
+            577.72158,
+            576.910028
+          ]
+        },
+        "mean_steps": {
+          "median": 4.0,
+          "minimum": 4.0,
+          "maximum": 4.0,
+          "per_round": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 4,
+          "minimum": 4,
+          "maximum": 4,
+          "per_round": [
+            4,
+            4,
+            4
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.359154224395752,
+          "minimum": 8.359154224395752,
+          "maximum": 8.359154224395752,
+          "per_round": [
+            8.359154224395752,
+            8.359154224395752,
+            8.359154224395752
+          ]
+        },
+        "reserved_GiB": {
+          "median": 8.8671875,
+          "minimum": 8.8671875,
+          "maximum": 8.8671875,
+          "per_round": [
+            8.8671875,
+            8.8671875,
+            8.8671875
+          ]
+        },
+        "private_version_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 45,
+        "missing": 3,
+        "late": 45,
+        "dispatch_lag_max_ms": 2.655678,
+        "budget_ms": 200
+      }
+    },
+    "external_tf": {
+      "description": "Locally calibrated SpeculativeForcingTF,fullclean everychunk; independentadaptation,notauthorimplementation",
+      "eligible_rounds": [
+        1,
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 15.5,
+          "minimum": 15.5,
+          "maximum": 15.5,
+          "per_round": [
+            15.5,
+            15.5,
+            15.5
+          ]
+        },
+        "release_p95_ms": {
+          "median": 256.38348155,
+          "minimum": 255.83861285,
+          "maximum": 256.990793,
+          "per_round": [
+            256.990793,
+            255.83861285,
+            256.38348155
+          ]
+        },
+        "release_max_ms": {
+          "median": 313.735222,
+          "minimum": 313.03039,
+          "maximum": 313.883541,
+          "per_round": [
+            313.735222,
+            313.03039,
+            313.883541
+          ]
+        },
+        "mean_steps": {
+          "median": 1.0092224979321753,
+          "minimum": 1.0092224979321753,
+          "maximum": 1.0092224979321753,
+          "per_round": [
+            1.0092224979321753,
+            1.0092224979321753,
+            1.0092224979321753
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 1.032258064516129,
+          "minimum": 1.032258064516129,
+          "maximum": 1.032258064516129,
+          "per_round": [
+            1.032258064516129,
+            1.032258064516129,
+            1.032258064516129
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.35952615737915,
+          "minimum": 8.35952615737915,
+          "maximum": 8.35952615737915,
+          "per_round": [
+            8.35952615737915,
+            8.35952615737915,
+            8.35952615737915
+          ]
+        },
+        "reserved_GiB": {
+          "median": 8.884765625,
+          "minimum": 8.884765625,
+          "maximum": 8.884765625,
+          "per_round": [
+            8.884765625,
+            8.884765625,
+            8.884765625
+          ]
+        },
+        "private_version_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 45,
+        "missing": 0,
+        "late": 45,
+        "dispatch_lag_max_ms": 0.097163,
+        "budget_ms": 200
+      }
+    },
+    "external_tf_p4_ordinary": {
+      "description": "Sameverifier plusordinaryP4immediate maintenance with sharedprefix; internalstrongsimplepolicycontrol",
+      "eligible_rounds": [
+        1,
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 14.0,
+          "minimum": 13.5,
+          "maximum": 14.0,
+          "per_round": [
+            13.5,
+            14.0,
+            14.0
+          ]
+        },
+        "release_p95_ms": {
+          "median": 339.66548339999997,
+          "minimum": 313.4413382,
+          "maximum": 351.38692375,
+          "per_round": [
+            351.38692375,
+            339.66548339999997,
+            313.4413382
+          ]
+        },
+        "release_max_ms": {
+          "median": 342.321388,
+          "minimum": 314.154709,
+          "maximum": 374.662751,
+          "per_round": [
+            374.662751,
+            342.321388,
+            314.154709
+          ]
+        },
+        "mean_steps": {
+          "median": 1.1098443223443224,
+          "minimum": 1.1094017094017095,
+          "maximum": 1.1099130036630038,
+          "per_round": [
+            1.1094017094017095,
+            1.1099130036630038,
+            1.1098443223443224
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 3.4285714285714284,
+          "minimum": 3.4074074074074074,
+          "maximum": 3.4285714285714284,
+          "per_round": [
+            3.4074074074074074,
+            3.4285714285714284,
+            3.4285714285714284
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.35971212387085,
+          "minimum": 8.35971212387085,
+          "maximum": 8.35971212387085,
+          "per_round": [
+            8.35971212387085,
+            8.35971212387085,
+            8.35971212387085
+          ]
+        },
+        "reserved_GiB": {
+          "median": 8.931640625,
+          "minimum": 8.931640625,
+          "maximum": 8.931640625,
+          "per_round": [
+            8.931640625,
+            8.931640625,
+            8.931640625
+          ]
+        },
+        "private_version_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 274.21875,
+          "minimum": 274.21875,
+          "maximum": 274.21875,
+          "per_round": [
+            274.21875,
+            274.21875,
+            274.21875
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 45,
+        "missing": 0,
+        "late": 45,
+        "dispatch_lag_max_ms": 1.365138,
+        "budget_ms": 200
+      }
+    },
+    "external_tf_p4_tide": {
+      "description": "Sameverifier plusTideKVsharedprefixversionpool and four-part delayedmaintenance; externalplusours",
+      "eligible_rounds": [
+        1,
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 12.5,
+          "minimum": 11.5,
+          "maximum": 12.5,
+          "per_round": [
+            11.5,
+            12.5,
+            12.5
+          ]
+        },
+        "release_p95_ms": {
+          "median": 385.58916324999996,
+          "minimum": 384.91439915,
+          "maximum": 419.5374286,
+          "per_round": [
+            419.5374286,
+            385.58916324999996,
+            384.91439915
+          ]
+        },
+        "release_max_ms": {
+          "median": 410.689455,
+          "minimum": 408.593438,
+          "maximum": 422.420761,
+          "per_round": [
+            422.420761,
+            410.689455,
+            408.593438
+          ]
+        },
+        "mean_steps": {
+          "median": 1.1707692307692308,
+          "minimum": 1.169648829431438,
+          "maximum": 1.1714358974358974,
+          "per_round": [
+            1.169648829431438,
+            1.1707692307692308,
+            1.1714358974358974
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 3.76,
+          "minimum": 3.76,
+          "maximum": 3.782608695652174,
+          "per_round": [
+            3.782608695652174,
+            3.76,
+            3.76
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.805336952209473,
+          "minimum": 8.805336952209473,
+          "maximum": 8.805336952209473,
+          "per_round": [
+            8.805336952209473,
+            8.805336952209473,
+            8.805336952209473
+          ]
+        },
+        "reserved_GiB": {
+          "median": 9.31640625,
+          "minimum": 9.31640625,
+          "maximum": 9.31640625,
+          "per_round": [
+            9.31640625,
+            9.31640625,
+            9.31640625
+          ]
+        },
+        "private_version_MiB": {
+          "median": 274.21875,
+          "minimum": 274.21875,
+          "maximum": 274.21875,
+          "per_round": [
+            274.21875,
+            274.21875,
+            274.21875
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 274.21875,
+          "minimum": 274.21875,
+          "maximum": 274.21875,
+          "per_round": [
+            274.21875,
+            274.21875,
+            274.21875
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 274.39453125,
+          "minimum": 274.39453125,
+          "maximum": 274.39453125,
+          "per_round": [
+            274.39453125,
+            274.39453125,
+            274.39453125
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 45,
+        "missing": 0,
+        "late": 45,
+        "dispatch_lag_max_ms": 0.343946,
+        "budget_ms": 200
+      }
+    }
+  },
+  "comparisons": {
+    "external_vs_native": {
+      "baseline": "native_four",
+      "method": "external_tf",
+      "attribution": "external tokenwise early commitment, not TideKV",
+      "pairs": [
+        {
+          "round": 1,
+          "fps_change_percent": 138.46153846153845,
+          "p95_change_percent": -55.50717865331553,
+          "late_count_change": 0
+        },
+        {
+          "round": 2,
+          "fps_change_percent": 138.46153846153845,
+          "p95_change_percent": -55.71430862124115,
+          "late_count_change": 0
+        },
+        {
+          "round": 3,
+          "fps_change_percent": 138.46153846153845,
+          "p95_change_percent": -55.54247930566343,
+          "late_count_change": 0
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "ordinary_p4_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_ordinary",
+      "attribution": "shared maintenance frequency/history policy",
+      "pairs": [
+        {
+          "round": 1,
+          "fps_change_percent": -12.903225806451612,
+          "p95_change_percent": 36.73132786122808,
+          "late_count_change": 0
+        },
+        {
+          "round": 2,
+          "fps_change_percent": -9.677419354838712,
+          "p95_change_percent": 32.7655273049609,
+          "late_count_change": 0
+        },
+        {
+          "round": 3,
+          "fps_change_percent": -9.677419354838712,
+          "p95_change_percent": 22.254887992412485,
+          "late_count_change": 0
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "tide_vs_ordinary_p4": {
+      "baseline": "external_tf_p4_ordinary",
+      "method": "external_tf_p4_tide",
+      "attribution": "versioned maintenance scheduling with different publication age; quality unresolved",
+      "pairs": [
+        {
+          "round": 1,
+          "fps_change_percent": -14.814814814814813,
+          "p95_change_percent": 19.394718540661128,
+          "late_count_change": 0
+        },
+        {
+          "round": 2,
+          "fps_change_percent": -10.71428571428571,
+          "p95_change_percent": 13.520266878550903,
+          "late_count_change": 0
+        },
+        {
+          "round": 3,
+          "fps_change_percent": -10.71428571428571,
+          "p95_change_percent": 22.802691361786675,
+          "late_count_change": 0
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "combined_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_tide",
+      "attribution": "combined ordinary policy and TideKV; not all ROB",
+      "pairs": [
+        {
+          "round": 1,
+          "fps_change_percent": -25.806451612903224,
+          "p95_change_percent": 63.24998405682183,
+          "late_count_change": 0
+        },
+        {
+          "round": 2,
+          "fps_change_percent": -19.354838709677423,
+          "p95_change_percent": 50.71578091930697,
+          "late_count_change": 0
+        },
+        {
+          "round": 3,
+          "fps_change_percent": -19.354838709677423,
+          "p95_change_percent": 50.132292776020314,
+          "late_count_change": 0
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "combined_vs_native": {
+      "baseline": "native_four",
+      "method": "external_tf_p4_tide",
+      "attribution": "external method plus shared policy plus TideKV",
+      "pairs": [
+        {
+          "round": 1,
+          "fps_change_percent": 76.92307692307692,
+          "p95_change_percent": -27.365476245107367,
+          "late_count_change": 0
+        },
+        {
+          "round": 2,
+          "fps_change_percent": 92.3076923076923,
+          "p95_change_percent": -33.254474402989395,
+          "late_count_change": 0
+        },
+        {
+          "round": 3,
+          "fps_change_percent": 92.3076923076923,
+          "p95_change_percent": -33.254904870218816,
+          "late_count_change": 0
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    }
+  },
+  "excluded_runs": [
+    {
+      "round": 0,
+      "arm": "native_four",
+      "newly_compiled_graphs": 11,
+      "reason": "warmup or new compilation"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf",
+      "newly_compiled_graphs": 3,
+      "reason": "warmup or new compilation"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_ordinary",
+      "newly_compiled_graphs": 4,
+      "reason": "warmup or new compilation"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_tide",
+      "newly_compiled_graphs": 4,
+      "reason": "warmup or new compilation"
+    }
+  ],
+  "all_timing_rounds_complete": true
+}

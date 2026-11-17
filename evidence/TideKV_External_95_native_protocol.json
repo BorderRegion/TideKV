@@ -1,0 +1,114 @@
+{
+  "schema": "tidekv_external95_native_development_pilot/v1",
+  "frozen_utc": "2026-11-17T15:23:32.386732+00:00",
+  "status": "prepared_after_R13_reflection",
+  "scene": "01, held out from thresholdfit; localRTX5080,832x480,one-latent-framechunk; nofutureactionprediction",
+  "arms": {
+    "native_four": "Existing FlashDreams native4step fullclean in the established shortchunk scene, originalSageFP8/FP8linears/TAEHV/compilation; not BF16control or original4latentframechunk settings.",
+    "external_tf": "Locally calibrated SpeculativeForcingTF,fullclean everychunk; independentadaptation,notauthorimplementation",
+    "external_tf_p4_ordinary": "Sameverifier plusordinaryP4immediate maintenance with sharedprefix; internalstrongsimplepolicycontrol",
+    "external_tf_p4_tide": "Sameverifier plusTideKVsharedprefixversionpool and four-part delayedmaintenance; externalplusours",
+    "external_tf_p4_ordinary_completed": "ExternalTF + ordinaryP4 + recentcompleted-output verifier evidence; shared simple correction",
+    "external_tf_p4_tide_completed": "ExternalTF + TideKV P4 + same recentcompleted-output verifier evidence"
+  },
+  "attribution": [
+    "ExternalTFvsnative shows externaladaptive-denoising contribution, notours.",
+    "P4ordinaryvsexternalTF shows maintenancefrequency/historypolicy contribution, shareablebyordinarybaseline.",
+    "TidevsP4ordinary isolates proposedversioned execution increment subjectto measuredpolicy/quality differences; do not assign the wholecombinedgain toROB.",
+    "Compare completed vs committed verifier history within each maintenance mode; then compare Tide vs ordinary with same completed-output evidence. Report actual model call counts as well as token-weighted steps.",
+    "No combination gain is assigned entirely to ROB. Native backend restoration is a common configuration choice, not a TideKV innovation."
+  ],
+  "quality": "All newoutputs need independentacceptability; oracle0.24 andcalibration95% are proxies only. Oldlabels not reused.",
+  "input_events": "Independentthread delivers currentposeevery500ms over8s; yaw=.02*sin(t/.5333333333), smoothgentlenavigation. This pilot doesnotestablish rapid-motionquality.",
+  "warmup_chunks": 66,
+  "window_seconds": 8,
+  "max_blocks": 192,
+  "response_budget_ms": 200,
+  "round_orders": [
+    [
+      "native_four",
+      "external_tf",
+      "external_tf_p4_ordinary",
+      "external_tf_p4_tide",
+      "external_tf_p4_ordinary_completed",
+      "external_tf_p4_tide_completed"
+    ],
+    [
+      "external_tf_p4_tide_completed",
+      "external_tf",
+      "external_tf_p4_ordinary",
+      "native_four",
+      "external_tf_p4_ordinary_completed",
+      "external_tf_p4_tide"
+    ],
+    [
+      "external_tf_p4_ordinary",
+      "external_tf_p4_ordinary_completed",
+      "native_four",
+      "external_tf_p4_tide",
+      "external_tf",
+      "external_tf_p4_tide_completed"
+    ],
+    [
+      "external_tf",
+      "external_tf_p4_tide",
+      "external_tf_p4_tide_completed",
+      "external_tf_p4_ordinary_completed",
+      "external_tf_p4_ordinary",
+      "native_four"
+    ]
+  ],
+  "timing": "Round0warmup excluded. Timedrounds1-3 share allapplicableoptimizations; countcompilergraphs andflag anynewcompilation. Includeverifier,decoder,hostcopy,maintenance in walltime. NoFPSfromoracleshadow/eagerqualification.",
+  "endpoints": [
+    "ServiceFPSwithin fixed8s window",
+    "HostreleasegapP50/P95/max",
+    "Actualinputarrival-to-firstconditionedhostoutput; absentinputIDsseparate",
+    "Meanlogicaldenoisingdepth",
+    "GPUallocated/reservedpeaks andextraKVversionbytes"
+  ],
+  "finish_rule": "Drain toP4cycleboundary; do notcount releasesafter8s inthroughput. Preserve failed/compile-contaminatedruns.",
+  "not_claimed": [
+    "Physicaldisplaylatency",
+    "AuthorH100FPSreplication",
+    "Fullpublishedlearnedhead",
+    "Qualityacceptancewithoutreview",
+    "Generalfastnavigationcoverage"
+  ],
+  "source": "evidence/TideKV_External_95_calibration_protocol.json; pinnedLingbotFlashDreams commit57917e; samefrozenlocalthresholds for allTFarms",
+  "backend": "native_Sage_FP8",
+  "purpose": "Test the actual local fast backend and isolate coupling between verifier evidence freshness and KV maintenance. No quality acceptance or final independent-generalization claim.",
+  "development_scene": "01, disjoint from threshold fitting but used to diagnose R13 and develop this intervention. Do not call it an unseen final test.",
+  "prior_complete_result": "evidence/TideKV_External_95_r13_live.json: all12 timedrows valid; TF15.5FPS, ordinaryP4 median14, TideP4 median12.5; all45responseevents/arm miss200ms. Preserve this negative composition result.",
+  "question": "Does keeping completed-output evidence available to the verifier avoid additional partial denoising calls caused by tying its bank to delayed KV commits? Give the same evidence-bank change to ordinaryP4 and TideKV.",
+  "warmup_reason": "66=18bootstrap+12P4cycles, replacing all12nonsinkKVhistoryrows before input arrival. The earlier34chunkpilot had only4cycles. This is a maturity condition, not positive-result selection.",
+  "numerical_scope": "Native FP8 quantization changes with query compaction; earlier1%diagnostic remains failed. CPU selected-write and24chunkall-active exact checks plus BF16reference qualify structure. Native deployment is approximate and needs actualquality; no sparse-dense equality claim.",
+  "threshold_rule": "Same fixed95%empirical oracle-fit procedure on scene00 under native backend. No threshold selection on scene01.",
+  "completed_history_rule": "Only outputs from prior completed generate/CPUrelease calls; sixsinks plus latestrolling completed latents. This tiny verifier bank need not own committed attentionKV. No future inputs or unpublished future drafts.",
+  "stop_rule": "One finite6arm test; no repeated parameter grids. If completed-output evidence does not reduce extra calls or quality is rejected, report negative. Inspect trace counters before any further experiment.",
+  "arm_config": {
+    "native_four": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs"
+    },
+    "external_tf": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs"
+    },
+    "external_tf_p4_ordinary": {
+      "maintenance": "immediate",
+      "verifier_history": "committed_KV"
+    },
+    "external_tf_p4_tide": {
+      "maintenance": "interleaved",
+      "verifier_history": "committed_KV"
+    },
+    "external_tf_p4_ordinary_completed": {
+      "maintenance": "immediate",
+      "verifier_history": "prior_completed_outputs"
+    },
+    "external_tf_p4_tide_completed": {
+      "maintenance": "interleaved",
+      "verifier_history": "prior_completed_outputs"
+    }
+  }
+}

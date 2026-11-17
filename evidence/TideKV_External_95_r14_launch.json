@@ -1,0 +1,27 @@
+{
+  "pid": 2002270,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration",
+    "--blocks",
+    "36",
+    "--only",
+    "calibration",
+    "--eager",
+    "--attention",
+    "sage",
+    "--scene",
+    "00"
+  ],
+  "launched_utc": "2026-11-17T15:17:56.752442+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration_launch/job.log",
+  "source_sha256": {
+    "protocol.json": "acc6091d223b9ca513ca5dc3124d5e339b043271b9db9ca88902ed8debb368af",
+    "lingbot_tf_calibration_95.py": "0d7f32e2f8d48ff86f984e1100e48b19d612b625d9ac9468d5c5f2754b41770e",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "probe_lingbot_external_95.py": "812a5691a7269833f3e253651faa149c83cfd9063d776f5eea5f49c7f03c12a1"
+  },
+  "backend": "NativeSageFP8"
+}
