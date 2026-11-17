@@ -1,7 +1,7 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "finite_chunk_diagnosis_repair_pending",
-  "updated_utc": "2026-11-17T22:39:05.985638+00:00",
+  "status": "chunk_offline_diagnosis_running",
+  "updated_utc": "2026-11-17T22:44:07.085953+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
@@ -51,7 +51,7 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": null,
+  "active_launch": "evidence/TideKV_External_95_r48_launch.json",
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
@@ -60,5 +60,6 @@
   ],
   "latest_external_result": "evidence/TideKV_External_95_r45_live.json",
   "latest_external_reflection": "evidence/TideKV_External_95_r45_reflection.json",
-  "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json"
+  "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
+  "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_offline_v2_design.json"
 }

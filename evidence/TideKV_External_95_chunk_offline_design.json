@@ -1,0 +1,28 @@
+{
+  "schema": "external95_chunk_offline_diagnosis/v1",
+  "prepared_utc": "2026-11-17T22:41:08.423026+00:00",
+  "question": "Does restoring the released four-latent grouping recover a usable ordinary video configuration, under the same125-frame horizon and192latent initial-noise bank?",
+  "reason": "R45 late native4step andTF frames have severe structural artifacts; an older four-latent native video is coherent while an older one-latent fullWAN video is distorted. Reuse previous precision/decoder diagnostics; do not repeat those grids.",
+  "arm_order": [
+    4,
+    1
+  ],
+  "scene": "01",
+  "seed": 20261108,
+  "denoising_steps": 4,
+  "clean_every_chunk": true,
+  "generated_latents": 32,
+  "generated_RGB_frames": 125,
+  "initial_noise_latents": 192,
+  "controls": "832x480, sixsink+12window, fullWANdecoder with complete causal tail andsingle-latentevaluation, preparedI2V same verified continuousencoder bank, nativeSage/FP8. NoTF, noROB, noforecast. Stationary already-known input only; this is not a motion responsiveness orFPS test.",
+  "grouping_scope": "Grouping changes autoregressive conditioning and later RNG layout naturally. Verify identical initial-noise-bank hashes; do not claim a pixel-paired stochastic trajectory or isolate every numerical shape effect.",
+  "gate": "Finite two-arm visual diagnosis; compiler events irrelevant because no timing claims. Store source/rawlatents/125framevideos andfixed0,32,64,96,124frames remotely. Preserve any failure; no automatic rerun grid.",
+  "stop": "If restorednative4 is also seriously distorted, investigate a single concrete conditioning/horizon cause from evidence. If restorednative4 is coherent andshort1 fails, prefer releasedgrouping and reevaluate real-time feasibility before moreperformancework. No automatic newhumanlabels ormedia archive.",
+  "source_sha256": {
+    "probe_chunk_offline_95.py": "b664807a157c0635ac83beb0678892c1b2d3b82e470de071024e2bb3ceca1b35",
+    "run_chunk_offline_95.py": "30b25093de606d41617d680b2d8b36711916d8a7f565acef46a0b7a969a24e67"
+  },
+  "replaces_failed_run": "R46 first full-WAN decode OOM; original evidence preserved",
+  "execution": "Separate subprocesses generate4,generate1,decode4,decode1. Generate with decoder=None, retain unpatchified latents locally on5080; decode with same full-WAN compiled single-latent causal path. No denoiser, precision, window, timestep, threshold, horizon or input change. No timing claim.",
+  "memory_scope": "Offline separation avoids decoder/DiT co-residence; it does not establish an executable realtime full-WAN configuration."
+}

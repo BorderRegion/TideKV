@@ -2,14 +2,24 @@
   "schema": "tidekv_current_state/v3",
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
-  "snapshot_utc": "2026-11-17T22:39:05.985638+00:00",
-  "updated_utc": "2026-11-17T22:39:05.985638+00:00",
+  "snapshot_utc": "2026-11-17T22:44:07.085953+00:00",
+  "updated_utc": "2026-11-17T22:44:07.085953+00:00",
   "goal_status": "active",
   "full_goal_complete": false,
-  "phase": "external95_quality_scope_repair",
-  "current_phase": "external95_quality_scope_repair",
-  "active_GPU_job_at_last_check": null,
-  "active_gpu_job": null,
+  "phase": "external95_chunk_offline_diagnosis_running",
+  "current_phase": "external95_chunk_offline_diagnosis_running",
+  "active_GPU_job_at_last_check": {
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline",
+    "pid": 2028377,
+    "launch": "evidence/TideKV_External_95_r48_launch.json",
+    "scope": "Finite grouping quality diagnosis, separate generation/decode; not FPS"
+  },
+  "active_gpu_job": {
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline",
+    "pid": 2028377,
+    "launch": "evidence/TideKV_External_95_r48_launch.json",
+    "scope": "Finite grouping quality diagnosis, separate generation/decode; not FPS"
+  },
   "last_job_check": "2026-11-17T22:39:05.985638+00:00",
   "next_action": "Preserve R46 OOM and all R45 measured costs; run only the finite matched chunk grouping diagnosis with generation and full-WAN decoding in separate processes. Then reassess usable application configuration before any FPS sweep or human review. Include a fixed-one-step alternative and shared clean/next-first merge when making an adaptive/strongest-runtime claim.",
   "current_decision": "CURRENT_DECISION.txt",
@@ -24,16 +34,16 @@
     "warning": "Historicalrunningstates are notcurrent; preserve for provenance only."
   },
   "external_baseline95": {
-    "status": "quality_scope_repair",
+    "status": "chunk_offline_diagnosis_running",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent TF adaptation with missing shared clean/next-first merge; native_four is local one-latent/four-step control, not released default.",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "protocol": "evidence/TideKV_External_95_protocol.json",
     "latest_result": "evidence/TideKV_External_95_r45_live.json",
     "latest_qualification": "evidence/TideKV_External_95_r41_qualification.json",
-    "latest_failure": "evidence/TideKV_External_95_r46_failure.json",
+    "latest_failure": "evidence/TideKV_External_95_r47_failure.json",
     "latest_result_summary": "外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。",
-    "active_launch": null,
+    "active_launch": "evidence/TideKV_External_95_r48_launch.json",
     "performance_comparison_complete": false,
     "TF_finite_timing_complete": true,
     "quality_accepted": false,
@@ -55,7 +65,7 @@
       "Add simplest static step-count alternative if claiming adaptive benefit",
       "Account for paper shared clean/next-first execution optimization"
     ],
-    "latest_diagnostic": "evidence/TideKV_External_95_scope_quality_audit.json",
+    "latest_diagnostic": "evidence/TideKV_External_95_chunk_offline_v2_design.json",
     "quality_status": "assistant_observed_severe_distortion_in_current_late_frames_no_human_acceptance",
     "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
     "fresh_retry_CPU": "evidence/TideKV_External_95_fresh_retry_CPU.json",
@@ -79,7 +89,8 @@
     "deadline_outcome_audit": "evidence/TideKV_External_95_r45_deadline_outcomes.json",
     "current_comparison": "evidence/TideKV_External_95_current_comparison.txt",
     "scope_quality_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
-    "policy_saturation": "evidence/TideKV_External_95_r45_policy_saturation.json"
+    "policy_saturation": "evidence/TideKV_External_95_r45_policy_saturation.json",
+    "diagnostic_progress": "R47在生成前因I2V需要解码器几何接口而停止；原源代码和失败保留。R48使用无参数latent捕获器保留原时空比例，CPU接口检查通过；四个独立子进程顺序生成/完整解码，父PID2028377，当前四latent生成中。无新FPS或质量结论。"
   },
   "advisor_report_current": {
     "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
@@ -121,10 +132,10 @@
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
   "last_turn_classification": "progress: corrected baseline fidelity/quality scope; finite chunk diagnosis failed on decoder OOM and is being repaired, no blind restart",
   "last_remote_job_check": {
-    "pid": 2027695,
-    "process_exists": false,
-    "status": "failed",
-    "GPU_processes": "",
-    "checked_utc": "2026-11-17T22:39:05.985638+00:00"
+    "pid": 2028377,
+    "process_exists": true,
+    "status": "running_chunk_offline_pair",
+    "child_pid": 2028380,
+    "checked_utc": "2026-11-17T22:44:07.085953+00:00"
   }
 }

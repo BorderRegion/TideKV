@@ -1,0 +1,37 @@
+{
+  "pid": 2028377,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/run_chunk_offline_v2_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline_launch/protocol.json"
+  ],
+  "launched_utc": "2026-11-17T22:42:56.795905+00:00",
+  "source_sha256": {
+    "probe_chunk_offline_v2_95.py": "86d54c7985728854200ba5eee6f438999acee5d2d7fefd5318d461a733c00d72",
+    "run_chunk_offline_v2_95.py": "58d401e1f1308d7bf463138725947ec3f58e9d2b62521c86cc3ce36e0f92cc00"
+  },
+  "protocol_sha256": "989ca8422b96aaf372f89bc1d7937ec78270d5409a58ef60c7e41bd215e91c62",
+  "preflight": [
+    {
+      "length": 4,
+      "initial_noise_latents": 192,
+      "generated_latents": 32,
+      "generated_frames": 125,
+      "decoder_co_resident": false,
+      "GPU_used": false
+    },
+    {
+      "length": 1,
+      "initial_noise_latents": 192,
+      "generated_latents": 32,
+      "generated_frames": 125,
+      "decoder_co_resident": false,
+      "GPU_used": false
+    }
+  ],
+  "performance_eligible": false,
+  "models_or_media_transfer_bytes": 0
+}
