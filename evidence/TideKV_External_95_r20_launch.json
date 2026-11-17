@@ -1,0 +1,32 @@
+{
+  "pid": 2011280,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_external_bucketed_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_bucketed_live_protocol.json",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T16:54:51.358268+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r20_bucketed_live_launch/job.log",
+  "source_sha256": {
+    "probe_external_bucketed_95.py": "2ee9e8060b0aa94bad456a85bc328d4183d3691825fa609f67ce84befc5b6d75",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "complete_lingbot_baseline_probes_01.py": "717193c4abeee68d615f562432e654dcd9fc1585db359779599662c902992c60",
+    "TideKV_External_95_bucketed_live_protocol.json": "c987f1c308ac8f18d094e9c9a9800307b02e0438a4df0880149d92d4a3eb027b",
+    "TideKV_External_95_frozen_attention.json": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c"
+  },
+  "gpu_processes_before": []
+}

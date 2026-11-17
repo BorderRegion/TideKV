@@ -60,12 +60,13 @@ def freeze_profiles(root):
 
 
 class FrozenDispatch:
-    def __init__(self, tuner, rows):
+    def __init__(self, tuner, rows, query_bucket=0):
         self.tuner = tuner
         self.original_run = tuner.run
         self.original_bench = tuner._bench
         self.calls = self.exact_profile_calls = self.nearest_profile_calls = 0
         self.forbidden_bench_calls = 0
+        self.query_bucket = query_bucket
         self.groups = {}
         import triton
         for row in rows:
@@ -82,7 +83,8 @@ class FrozenDispatch:
         if not candidates:
             raise RuntimeError('Frozen attention has no profile for geometry '+str(key))
         query = key[1]
-        selected = min(candidates,key=lambda q:(abs(q-query),q<query,q))
+        target = min(1560,((query+self.query_bucket-1)//self.query_bucket)*self.query_bucket) if self.query_bucket else query
+        selected = min(candidates,key=lambda q:(abs(q-target),q<target,q))
         self.tuner.cache[tuple(key)] = candidates[selected]
         self.calls += 1
         self.exact_profile_calls += int(selected==query)
@@ -107,12 +109,13 @@ class FrozenDispatch:
                     forbidden_bench_calls=self.forbidden_bench_calls)
 
 
-def install(path):
+def install(path,query_bucket=0):
+    assert query_bucket in (0,128)
     data = json.loads(Path(path).read_text())
     dispatches = []
     for name,module in KERNELS.items():
         tuner = getattr(importlib.import_module(module),name)
-        dispatch = FrozenDispatch(tuner,data['kernels'][name])
+        dispatch = FrozenDispatch(tuner,data['kernels'][name],query_bucket=query_bucket)
         dispatch.install()
         dispatches.append(dispatch)
     return dispatches

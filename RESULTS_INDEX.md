@@ -196,3 +196,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [外部基线选择与实施来源](evidence/TideKV_External_95_baseline_plan.txt)：官方原生、Speculative Forcing、X-Cache 优先；WorldCache 与 ReelCache 按场景条件选择，内部消融单列。
 
 - [运行时在线调优诊断](evidence/TideKV_External_95_r15_runtime_diagnostic.json)、[固定硬件配置资格](evidence/TideKV_External_95_r16_attention_check.json)、[X-Cache适配预审](evidence/TideKV_External_95_xcache_preflight.txt)。
+
+- [计时作用域勘误](evidence/TideKV_External_95_runtime_scope_erratum.json)、[有限尺寸资格](evidence/TideKV_External_95_r19_qualification.json)、[六组固定计时协议](evidence/TideKV_External_95_bucketed_live_protocol.json)。

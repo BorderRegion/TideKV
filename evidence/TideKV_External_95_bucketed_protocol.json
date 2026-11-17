@@ -1,0 +1,19 @@
+{
+  "schema": "external95_bucket_qualification/v1",
+  "frozen_utc": "2026-11-17T16:42:38.902157+00:00",
+  "purpose": "Bound sparse physical query shapes to13sizes while preserving real active tokens and KV rows; exclude persistent live JIT preparation from steady comparison.",
+  "query_bucket_width": 128,
+  "source": "Existing Sage Q-scale block128, not tuned to scene or Q",
+  "padding": "duplicate last active token, camera and rope; discard dummy K/V/flow before every public state write",
+  "same_parent_reference": "unpadded sparse forwards with identical active sets and common frozen hardware tiles",
+  "synthetic_masks": [
+    1170,
+    780,
+    390
+  ],
+  "blocks": 26,
+  "scene": "00",
+  "diagnostic_relative_RMS_limit": 0.01,
+  "quality_or_performance_claim": false,
+  "CPU_check": "TideKV_External_95_bucketed_CPU.json"
+}

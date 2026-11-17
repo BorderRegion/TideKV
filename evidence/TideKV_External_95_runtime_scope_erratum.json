@@ -1,0 +1,9 @@
+{
+  "schema": "external95_runtime_scope_erratum/v1",
+  "recorded_utc": "2026-11-17T16:56:24.832292+00:00",
+  "source": "sources/probe_external_frozen_95.py",
+  "finding": "R17 newly_compiled_graphs and newly_compiled_triton_kernels count the whole arm, including66 warmup chunks. A nonzero count excludes under the frozen conservative rule, but cannot prove contamination of the8-second measurement window.",
+  "correction": "Do not describe all excluded R17 rows as measured cold-kernel overhead. Their load timing cannot be reconstructed from retained count alone. R20 records exact measurement/drain counter snapshots and hook timestamps.",
+  "unchanged": "R15 online attention autotuning during live execution independently confirmed by timestamped profiles and multi-second stalls. R17 eligible zero-whole-arm rows remain eligible. Old numeric data preserved.",
+  "qualification": "R18 unpadded versus padded sparse shape max2.4864%RMS failed1%gate. R19 matches tile choice and achieves max0.2361% over78checks; not a human-quality certificate, not sparse/dense equivalence."
+}

@@ -1,0 +1,32 @@
+{
+  "pid": 2010758,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_bucketed_forcing_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r18_bucket_qual",
+    "--blocks",
+    "26",
+    "--only",
+    "forced_sparse",
+    "--shadow",
+    "--eager",
+    "--attention",
+    "sage",
+    "--scene",
+    "00",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T16:42:38.686224+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r18_bucket_qual_launch/job.log",
+  "source_sha256": {
+    "probe_bucketed_forcing_95.py": "6a2fa3403b4f5b4106676aa60e75d68dc2a53b6cdcb36d794da8c24bc5a55018",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_frozen_attention_95.py": "7592c3d414bf9e85fe8eaacab5aa4d12915ca36c2bacdedde8cbb50bf936319e",
+    "TideKV_External_95_bucketed_protocol.json": "9393fee1a13a2626467e527431bcc4b3cd96ba7763af784616c427136e4efc42",
+    "TideKV_External_95_frozen_attention.json": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c"
+  },
+  "gpu_processes_before": []
+}

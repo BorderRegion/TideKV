@@ -1,0 +1,1008 @@
+{
+  "schema": "tidekv_external95_live_summary/v1",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r17_frozen_live/status.json",
+  "source_sha256": "9f02c76f5fd885e922244b021a3cc418b7097772cff9dd7be795bef8f82085d5",
+  "status": "completed_live_pilot",
+  "analyzer_sha256": "871a655c4498fb0897225a77f31b5a8974a9d711cedfd9fbc4cdcb30316119d5",
+  "source_sha256_by_file": {
+    "probe_external_frozen_95.py": "02050b37d37b7a0e58dee518bee7cacd15644e4eeb706b4302a28e7eae06e45b",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+    "lingbot_frozen_attention_95.py": "7592c3d414bf9e85fe8eaacab5aa4d12915ca36c2bacdedde8cbb50bf936319e"
+  },
+  "quality_accepted": false,
+  "external_author_implementation": false,
+  "performance_scope": "CPU RGB readiness in fixed8s interactive windows",
+  "physical_display_measured": false,
+  "arms": {
+    "native_four": {
+      "description": "Existing FlashDreams native4step fullclean in the established shortchunk scene, originalSageFP8/FP8linears/TAEHV/compilation; not BF16control or original4latentframechunk settings.",
+      "eligible_rounds": [
+        1,
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 11.0,
+          "minimum": 11.0,
+          "maximum": 11.0,
+          "per_round": [
+            11.0,
+            11.0,
+            11.0
+          ]
+        },
+        "release_p95_ms": {
+          "median": 358.87921,
+          "minimum": 358.500648,
+          "maximum": 359.100092,
+          "per_round": [
+            358.87921,
+            359.100092,
+            358.500648
+          ]
+        },
+        "release_max_ms": {
+          "median": 358.997777,
+          "minimum": 358.711201,
+          "maximum": 359.189744,
+          "per_round": [
+            358.997777,
+            359.189744,
+            358.711201
+          ]
+        },
+        "mean_steps": {
+          "median": 4.0,
+          "minimum": 4.0,
+          "maximum": 4.0,
+          "per_round": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 4,
+          "minimum": 4,
+          "maximum": 4,
+          "per_round": [
+            4,
+            4,
+            4
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.371056079864502,
+          "minimum": 8.371056079864502,
+          "maximum": 8.371056079864502,
+          "per_round": [
+            8.371056079864502,
+            8.371056079864502,
+            8.371056079864502
+          ]
+        },
+        "reserved_GiB": {
+          "median": 8.869140625,
+          "minimum": 8.869140625,
+          "maximum": 8.869140625,
+          "per_round": [
+            8.869140625,
+            8.869140625,
+            8.869140625
+          ]
+        },
+        "private_version_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 45,
+        "missing": 0,
+        "late": 45,
+        "dispatch_lag_max_ms": 3.006759,
+        "budget_ms": 200,
+        "observed_latency_ms": {
+          "median": 501.050854,
+          "p95": 652.0497174,
+          "maximum": 703.761955
+        }
+      }
+    },
+    "external_tf": {
+      "description": "Locally calibrated SpeculativeForcingTF,fullclean everychunk; independentadaptation,notauthorimplementation",
+      "eligible_rounds": [
+        2,
+        3
+      ],
+      "metrics": {
+        "service_fps": {
+          "median": 23.0,
+          "minimum": 23.0,
+          "maximum": 23.0,
+          "per_round": [
+            23.0,
+            23.0
+          ]
+        },
+        "release_p95_ms": {
+          "median": 169.3922806,
+          "minimum": 169.3916706,
+          "maximum": 169.3928906,
+          "per_round": [
+            169.3928906,
+            169.3916706
+          ]
+        },
+        "release_max_ms": {
+          "median": 239.013612,
+          "minimum": 238.284097,
+          "maximum": 239.743127,
+          "per_round": [
+            239.743127,
+            238.284097
+          ]
+        },
+        "mean_steps": {
+          "median": 1.000278706800446,
+          "minimum": 1.000278706800446,
+          "maximum": 1.000278706800446,
+          "per_round": [
+            1.000278706800446,
+            1.000278706800446
+          ]
+        },
+        "actual_denoising_forward_calls_per_chunk": {
+          "median": 1.0217391304347827,
+          "minimum": 1.0217391304347827,
+          "maximum": 1.0217391304347827,
+          "per_round": [
+            1.0217391304347827,
+            1.0217391304347827
+          ]
+        },
+        "allocated_GiB": {
+          "median": 8.3714280128479,
+          "minimum": 8.3714280128479,
+          "maximum": 8.3714280128479,
+          "per_round": [
+            8.3714280128479,
+            8.3714280128479
+          ]
+        },
+        "reserved_GiB": {
+          "median": 8.93359375,
+          "minimum": 8.93359375,
+          "maximum": 8.93359375,
+          "per_round": [
+            8.93359375,
+            8.93359375
+          ]
+        },
+        "private_version_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0
+          ]
+        },
+        "history_rescue_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0
+          ]
+        },
+        "private_snapshot_MiB": {
+          "median": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "per_round": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "input_responses": {
+        "events": 30,
+        "missing": 0,
+        "late": 27,
+        "dispatch_lag_max_ms": 0.719048,
+        "budget_ms": 200,
+        "observed_latency_ms": {
+          "median": 273.81013099999996,
+          "p95": 320.88919255,
+          "maximum": 327.319172
+        }
+      }
+    },
+    "external_tf_p4_ordinary": {
+      "description": "Sameverifier plusordinaryP4immediate maintenance with sharedprefix; internalstrongsimplepolicycontrol",
+      "eligible_rounds": []
+    },
+    "external_tf_p4_tide": {
+      "description": "Sameverifier plusTideKVsharedprefixversionpool and four-part delayedmaintenance; externalplusours",
+      "eligible_rounds": []
+    },
+    "external_tf_p4_ordinary_completed": {
+      "description": "ExternalTF + ordinaryP4 + recentcompleted-output verifier evidence; shared simple correction",
+      "eligible_rounds": []
+    },
+    "external_tf_p4_tide_completed": {
+      "description": "ExternalTF + TideKV P4 + same recentcompleted-output verifier evidence",
+      "eligible_rounds": []
+    }
+  },
+  "comparisons": {
+    "external_vs_native": {
+      "baseline": "native_four",
+      "method": "external_tf",
+      "attribution": "external tokenwise early commitment, not TideKV",
+      "pairs": [
+        {
+          "round": 2,
+          "fps_change_percent": 109.09090909090908,
+          "p95_change_percent": -52.828502589188986,
+          "late_count_change": -2
+        },
+        {
+          "round": 3,
+          "fps_change_percent": 109.09090909090908,
+          "p95_change_percent": -52.74996808373971,
+          "late_count_change": -1
+        }
+      ],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "ordinary_p4_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_ordinary",
+      "attribution": "shared maintenance frequency/history policy",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "tide_vs_ordinary_p4": {
+      "baseline": "external_tf_p4_ordinary",
+      "method": "external_tf_p4_tide",
+      "attribution": "versioned maintenance scheduling with different publication age; quality unresolved",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "combined_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_tide",
+      "attribution": "combined ordinary policy and TideKV; not all ROB",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "combined_vs_native": {
+      "baseline": "native_four",
+      "method": "external_tf_p4_tide",
+      "attribution": "external method plus shared policy plus TideKV",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "completed_evidence_ordinary": {
+      "baseline": "external_tf_p4_ordinary",
+      "method": "external_tf_p4_ordinary_completed",
+      "attribution": "verifier evidence freshness under ordinary maintenance",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "completed_evidence_tide": {
+      "baseline": "external_tf_p4_tide",
+      "method": "external_tf_p4_tide_completed",
+      "attribution": "verifier evidence freshness under TideKV maintenance",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "tide_vs_ordinary_completed": {
+      "baseline": "external_tf_p4_ordinary_completed",
+      "method": "external_tf_p4_tide_completed",
+      "attribution": "TideKV increment with both arms sharing recent completed-output evidence",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "ordinary_completed_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_ordinary_completed",
+      "attribution": "ordinary maintenance plus completed-output evidence, not a ROB-only contribution",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "tide_completed_vs_external": {
+      "baseline": "external_tf",
+      "method": "external_tf_p4_tide_completed",
+      "attribution": "full combination vs independent external TF adaptation",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    },
+    "tide_completed_vs_native": {
+      "baseline": "native_four",
+      "method": "external_tf_p4_tide_completed",
+      "attribution": "all components vs native same-scene runtime",
+      "pairs": [],
+      "interpretation": "Descriptive pilot only; no paired equal-quality claim or statistical significance from3rounds."
+    }
+  },
+  "excluded_runs": [
+    {
+      "round": 0,
+      "arm": "native_four",
+      "newly_compiled_graphs": 11,
+      "newly_compiled_triton_kernels": 39,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf",
+      "newly_compiled_graphs": 4,
+      "newly_compiled_triton_kernels": 95,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_ordinary",
+      "newly_compiled_graphs": 6,
+      "newly_compiled_triton_kernels": 170,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_tide",
+      "newly_compiled_graphs": 4,
+      "newly_compiled_triton_kernels": 120,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_ordinary_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 77,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_tide_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 50,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_tide_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 11,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 1,
+      "arm": "external_tf",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 20,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_ordinary",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 45,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_ordinary_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 15,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_tide",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 14,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_ordinary",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 10,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_ordinary_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 11,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_tide",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 8,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_tide_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 4,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_tide",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 3,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_tide_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 7,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_ordinary_completed",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 5,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_ordinary",
+      "newly_compiled_graphs": 0,
+      "newly_compiled_triton_kernels": 3,
+      "reason": "warmup, new compilation/kernel load, or runtime qualification failure"
+    }
+  ],
+  "attention_profile_sha256": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c",
+  "runtime_checks": [
+    {
+      "round": 0,
+      "arm": "native_four",
+      "torch_graphs": 11,
+      "triton_kernel_loads": 39,
+      "attention": [
+        {
+          "calls": 13500,
+          "exact_profile_calls": 13500,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 0,
+      "arm": "external_tf",
+      "torch_graphs": 4,
+      "triton_kernel_loads": 95,
+      "attention": [
+        {
+          "calls": 9420,
+          "exact_profile_calls": 6960,
+          "nearest_profile_calls": 2460,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_ordinary",
+      "torch_graphs": 6,
+      "triton_kernel_loads": 170,
+      "attention": [
+        {
+          "calls": 9930,
+          "exact_profile_calls": 3660,
+          "nearest_profile_calls": 6270,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_tide",
+      "torch_graphs": 4,
+      "triton_kernel_loads": 120,
+      "attention": [
+        {
+          "calls": 8970,
+          "exact_profile_calls": 3120,
+          "nearest_profile_calls": 5850,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_ordinary_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 77,
+      "attention": [
+        {
+          "calls": 10710,
+          "exact_profile_calls": 3840,
+          "nearest_profile_calls": 6870,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 0,
+      "arm": "external_tf_p4_tide_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 50,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3900,
+          "nearest_profile_calls": 7620,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_tide_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 11,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3990,
+          "nearest_profile_calls": 7530,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 1,
+      "arm": "external_tf",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 20,
+      "attention": [
+        {
+          "calls": 9840,
+          "exact_profile_calls": 7200,
+          "nearest_profile_calls": 2640,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_ordinary",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 45,
+      "attention": [
+        {
+          "calls": 11190,
+          "exact_profile_calls": 3990,
+          "nearest_profile_calls": 7200,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 1,
+      "arm": "native_four",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 0,
+      "attention": [
+        {
+          "calls": 13500,
+          "exact_profile_calls": 13500,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": true
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_ordinary_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 15,
+      "attention": [
+        {
+          "calls": 11220,
+          "exact_profile_calls": 3990,
+          "nearest_profile_calls": 7230,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 1,
+      "arm": "external_tf_p4_tide",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 14,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3870,
+          "nearest_profile_calls": 7650,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_ordinary",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 10,
+      "attention": [
+        {
+          "calls": 11190,
+          "exact_profile_calls": 3990,
+          "nearest_profile_calls": 7200,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_ordinary_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 11,
+      "attention": [
+        {
+          "calls": 11190,
+          "exact_profile_calls": 4050,
+          "nearest_profile_calls": 7140,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 2,
+      "arm": "native_four",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 0,
+      "attention": [
+        {
+          "calls": 13500,
+          "exact_profile_calls": 13500,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": true
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_tide",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 8,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3870,
+          "nearest_profile_calls": 7650,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 2,
+      "arm": "external_tf",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 0,
+      "attention": [
+        {
+          "calls": 9840,
+          "exact_profile_calls": 7200,
+          "nearest_profile_calls": 2640,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": true
+    },
+    {
+      "round": 2,
+      "arm": "external_tf_p4_tide_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 4,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 4050,
+          "nearest_profile_calls": 7470,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 3,
+      "arm": "external_tf",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 0,
+      "attention": [
+        {
+          "calls": 9840,
+          "exact_profile_calls": 7200,
+          "nearest_profile_calls": 2640,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": true
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_tide",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 3,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3870,
+          "nearest_profile_calls": 7650,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_tide_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 7,
+      "attention": [
+        {
+          "calls": 11520,
+          "exact_profile_calls": 3870,
+          "nearest_profile_calls": 7650,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_ordinary_completed",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 5,
+      "attention": [
+        {
+          "calls": 11190,
+          "exact_profile_calls": 3960,
+          "nearest_profile_calls": 7230,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 3,
+      "arm": "external_tf_p4_ordinary",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 3,
+      "attention": [
+        {
+          "calls": 11190,
+          "exact_profile_calls": 3990,
+          "nearest_profile_calls": 7200,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": false
+    },
+    {
+      "round": 3,
+      "arm": "native_four",
+      "torch_graphs": 0,
+      "triton_kernel_loads": 0,
+      "attention": [
+        {
+          "calls": 13500,
+          "exact_profile_calls": 13500,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        },
+        {
+          "calls": 0,
+          "exact_profile_calls": 0,
+          "nearest_profile_calls": 0,
+          "forbidden_bench_calls": 0
+        }
+      ],
+      "eligible": true
+    }
+  ],
+  "all_timing_rounds_complete": false,
+  "runtime_counter_scope_correction": "R17 newly_compiled_graphs and newly_compiled_triton_kernels count the whole arm, including66 warmup chunks. A nonzero count excludes under the frozen conservative rule, but cannot prove contamination of the8-second measurement window.",
+  "scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json"
+}

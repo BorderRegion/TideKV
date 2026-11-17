@@ -1,0 +1,36 @@
+{
+  "status": "completed_qualification_records",
+  "updated_utc": "2026-11-17T16:47:14.029541+00:00",
+  "sources": {
+    "probe_bucketed_forcing_95.py": "41535d1e835b7af5c20d2553f41cef690d39158da0bfaac006fe6a721e682556",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "original_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "bucketed_qualification": {
+    "max_relative_rms": 0.002361014951020479,
+    "checks": 78,
+    "passed": true,
+    "attention": [
+      {
+        "calls": 6240,
+        "exact_profile_calls": 3030,
+        "nearest_profile_calls": 3210,
+        "forbidden_bench_calls": 0
+      },
+      {
+        "calls": 0,
+        "exact_profile_calls": 0,
+        "nearest_profile_calls": 0,
+        "forbidden_bench_calls": 0
+      }
+    ]
+  },
+  "purpose": "Same-parent unpadded vs bucketed sparse forwards under common frozen Sage tiles; synthetic masks, no performance/quality claim.",
+  "attention_profile_sha256": "77836a0923e80500c10b2648a1fafefdea2e223d45d3bb63eb68fbf50496191c",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r19_bucket_matched_tiles/status.json",
+  "source_sha256": "738f57c58aee628dc4afd9e7ffa21590bc335ed75704a8f7117785e89a74ca7e",
+  "quality_accepted": false,
+  "performance_eligible": false
+}

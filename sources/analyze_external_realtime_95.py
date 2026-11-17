@@ -16,15 +16,26 @@ def summarize(state, source):
         external_author_implementation=False,performance_scope='CPU RGB readiness in fixed8s interactive windows',
         physical_display_measured=False,arms={},comparisons={})
     eligible=[x for x in state['runs'] if x['timing_eligible']]
+    for row in eligible:
+        if 'window_new_torch_graphs' in row:
+            assert row['window_new_torch_graphs']==0 and row['window_new_triton_kernels']==0
+    result['runtime_counter_scope']=('Live input window through drain, with startup reported separately'
+        if all('window_new_torch_graphs' in x for x in state['runs']) else
+        'Whole arm, including warmup. Exclusion alone does not locate a kernel load inside the measurement window.')
     result['excluded_runs']=[dict(round=x['round'],arm=x['arm'],
         newly_compiled_graphs=x['newly_compiled_graphs'],
         newly_compiled_triton_kernels=x.get('newly_compiled_triton_kernels'),
-        reason='warmup, new compilation/kernel load, or runtime qualification failure')
+        window_new_torch_graphs=x.get('window_new_torch_graphs'),
+        window_new_triton_kernels=x.get('window_new_triton_kernels'),
+        reason='warmup round or failed runtime gate; interpret counters using their stated scope')
         for x in state['runs'] if not x['timing_eligible']]
     result['attention_profile_sha256']=state.get('attention_profiles_sha256')
     result['runtime_checks']=[dict(round=x['round'],arm=x['arm'],
         torch_graphs=x['newly_compiled_graphs'],
         triton_kernel_loads=x.get('newly_compiled_triton_kernels'),
+        window_torch_graphs=x.get('window_new_torch_graphs'),
+        window_triton_kernel_loads=x.get('window_new_triton_kernels'),
+        window_jit_load_ms=x.get('window_jit_load_ms'),
         attention=x.get('attention_dispatch_delta'),eligible=x['timing_eligible'])
         for x in state['runs']]
     for arm in arms:
@@ -45,6 +56,23 @@ def summarize(state, source):
                 private_version_MiB=[x.get('version_bank_bytes',0)/2**20 for x in rows],
                 history_rescue_MiB=[x.get('history_rescue_bytes',0)/2**20 for x in rows],
                 private_snapshot_MiB=[x.get('version_snapshot_bytes',0)/2**20 for x in rows])
+            if all('mean_executed_steps' in x for x in rows):
+                metrics['mean_executed_steps_including_padding']=[x['mean_executed_steps'] for x in rows]
+                for key in ('input_preparation','generation','host_copy_interval','maintenance'):
+                    metrics['stream_'+key+'_ms']=[x['component_mean_ms'][key] for x in rows]
+                out['component_scope']='Stream elapsed intervals include host gaps; not pure kernel times.'
+                out['phase_breakdown']=[]
+                for row in rows:
+                    end=row['input_origin_ns']+int(state['protocol']['window_seconds']*1e9)
+                    chunks=[c for c in row['chunks'] if c['input'] is not None and c['released_ns']<=end]
+                    for phase in range(4):
+                        selected=[c for c in chunks if (c['index']-18)%4==phase]
+                        if selected:
+                            out['phase_breakdown'].append(dict(round=row['round'],phase=phase,chunks=len(selected),
+                                mean_steps=statistics.mean(c['policy']['mean_steps'] for c in selected),
+                                calls=statistics.mean(sum(n>0 for n in c['policy']['active_tokens']) for c in selected),
+                                stream_interval_ms={key:statistics.mean(c['stream_interval_ms'][key] for c in selected)
+                                    for key in ('input_preparation','generation','host_copy_interval','maintenance')}))
             out['metrics']={k:dict(median=statistics.median(v),minimum=min(v),maximum=max(v),per_round=v)
                             for k,v in metrics.items()}
             responses=[r for x in rows for r in x['responses']]
