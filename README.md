@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：R39共享原生归约配置仍有约2.09% latent数值差异，停止连续编译诊断；V搬运-59.1%仅算子。鲜维护重试已通过48次CPU辅助状态恢复与5类遗漏反例；R40在原生TF+P1上验证32块、6次带NaN死槽的真实模型重试，不做FPS或新Q声明。
+当前：R40首次重试后RGB/latent相对RMS0.806%/1.586%，无NaN但TF mask有差异，失败保留。原生缓存的同位置分支触发额外编译；R41把重试映射到原生新块元数据、只在图外跳过重复滚动，并加优化单帧undo对照。两类CPU恢复均通过；尚无新完整模型/端到端结论。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 

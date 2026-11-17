@@ -1,0 +1,110 @@
+{
+  "schema": "external95_fresh_performance_design/v1",
+  "status": "prepared_not_launched",
+  "prepared_utc": "2026-11-17T20:25:12.854377+00:00",
+  "question": "Can same-position read-set protection preserve TF fresh-P1 throughput while lowering protection storage, undo traffic and actual-arrival cancellation delay versus optimized row undo?",
+  "entry": "R41 same-process nativeTF/optimizedrowundo/normalizedreadset trained-model qualification. R40failed andisnot a performancegatepass. Round0of finitebatch checks warmup outputs/policies includingforcedrejections again before timedrounds.",
+  "arm_config": {
+    "native_four": {
+      "protection": "none",
+      "sampler": "native4",
+      "cancel": false
+    },
+    "external_tf": {
+      "protection": "none",
+      "sampler": "TF",
+      "cancel": false
+    },
+    "row_protected": {
+      "protection": "evicted_row_undo",
+      "sampler": "TF",
+      "cancel": false
+    },
+    "tide_protected": {
+      "protection": "retry_readset",
+      "sampler": "TF",
+      "cancel": false
+    },
+    "row_cancel": {
+      "protection": "evicted_row_undo",
+      "sampler": "TF",
+      "cancel": true
+    },
+    "tide_cancel": {
+      "protection": "retry_readset",
+      "sampler": "TF",
+      "cancel": true
+    }
+  },
+  "warmup_chunks": 66,
+  "window_seconds": 8,
+  "max_blocks": 192,
+  "response_budget_ms": 200,
+  "round_orders": [
+    [
+      "external_tf",
+      "native_four",
+      "row_protected",
+      "tide_protected",
+      "row_cancel",
+      "tide_cancel"
+    ],
+    [
+      "tide_cancel",
+      "row_protected",
+      "native_four",
+      "tide_protected",
+      "external_tf",
+      "row_cancel"
+    ],
+    [
+      "row_cancel",
+      "external_tf",
+      "tide_protected",
+      "native_four",
+      "row_protected",
+      "tide_cancel"
+    ],
+    [
+      "tide_protected",
+      "tide_cancel",
+      "row_cancel",
+      "row_protected",
+      "native_four",
+      "external_tf"
+    ]
+  ],
+  "workload": "Same scene01,832x480,singleRTX5080,actualnoisebank192. Independent delivered pose every500ms over8s, yaw=.02*sin(t/.5333333333). FixedR14scene00calibration. No future input access.",
+  "common_input_sampling": "Wait for previous accepted P1 clean event BEFORE sampling input, in every arm. This removes the already identified premature-admission age from R20; it is a shared baseline improvement, not TideKV credit. Report new batch directly, never splice its speed ratios with R20.",
+  "cancellation": "After decoded candidate reaches CPU but before publication/clean finalize, check only currently delivered input. If superseded, discard at most one candidate and retry sameposition using latest already delivered input. Accept second attempt to bound starvation. Both protected policies identical; no quality threshold inference.",
+  "publication": "One accepted output per logicalindex; rejected drafts never publish. Same CPU-ready accepted output boundary and final P1 clean drain in all arms. Report finalized-enqueue timestamp separately where needed.",
+  "attribution": [
+    "nativefour→TF external step reduction",
+    "TF→protected no-cancel incremental protection cost",
+    "row→Tide same policy storage/undo elimination",
+    "protected cancel vsno-cancel usefulness and acceptedFPS/response tradeoff"
+  ],
+  "strong_control_limit": "Evicted-row journal is an optimized internal conventional implementation, not an external paper system. An information-equivalent ordinary minimal-readset controller is the same algorithm as Tide protection and is not duplicated as a fake independent baseline. No unique-selector claim.",
+  "static_qualification": "Round0 warmup checks fixed input RGB/latent/policies against same-processTF. Protected arms force two rejections at18/19/23 with dead-tail NaNs. These synthetic rejects are only correctness checks, not measured cancellation rates.",
+  "measurement": "Round0 excluded; three fixed alternating-order timed rounds. Include checkpoint creation, all rejected work, recovery, resampling, accepted generation, decoding, hostcopy and full P1clean drain. Record zero graph/JIT/autobench events in counted windows; invalid runs retained, no automatic repeat grid.",
+  "metrics": [
+    "AcceptedFPS fixed8s and completecycle",
+    "Input→conditionedCPUoutput P95 and200msmiss/missing",
+    "Accepted inter-output P95/max",
+    "Observed cancels and per-attempt actualmodel calls",
+    "GPU allocated/reserved peak and private snapshotbytes",
+    "Backup and undo copy payload and GPU/host interval cost"
+  ],
+  "copy_algebra": {
+    "one_evicted_KV_frame_bytes": 287539200,
+    "row_abort_copy_payload_bytes": 6613401600,
+    "additional_retry_roll_copy_payload_bytes": 6325862400,
+    "elidable_total_per_rejection_payload_bytes": 12939264000,
+    "scope": "Derived from actual mature18frame,6sink geometry; payload per clone/copy call, not measured DRAM bandwidth or elapsedtime. Check against instrumentation before claiming."
+  },
+  "quality": "New TF workpoint unassessed; matched execution correctness is not human absoluteQ. Gentle navigation only. Save useful round1 samples remotely, no inherited labels or automatic large transfer.",
+  "stop": "One finite batch only after qualification. No TFthreshold/P4/cache/backend/scene grid. If implementation fails, preserve first specific mismatch; do not time a known invalid path.",
+  "compiler_followup_candidate": "Native BlockKVCache has distinct _curr==_prev and _curr==_prev+1 compiled branches. Current retry legitimately uses the first; R40 is compiling it. If that causes a concrete discrepancy, normalize retry bookkeeping while skipping only the redundant roll outside compiled forward, then prove read-set equivalence. Do not preemptively rerun.",
+  "artifacts": "Raw outputs and logs remain5080; small results/code in privateGit. Necessary large transfersIPv6 first.",
+  "implementation_status": "Design prepared; performance driver not yet implemented or launched."
+}

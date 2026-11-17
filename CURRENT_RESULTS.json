@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
+  "updated_utc": "2026-11-17T20:30:26.422413+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -516,6 +516,6 @@
     "quality_accepted": false,
     "author_implementation": false,
     "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
-    "current_followup": "R39共享原生归约配置仍有约2.09% latent数值差异，停止连续编译诊断；V搬运-59.1%仅算子。鲜维护重试已通过48次CPU辅助状态恢复与5类遗漏反例；R40在原生TF+P1上验证32块、6次带NaN死槽的真实模型重试，不做FPS或新Q声明。"
+    "current_followup": "R40首次重试后RGB/latent相对RMS0.806%/1.586%，无NaN但TF mask有差异，失败保留。原生缓存的同位置分支触发额外编译；R41把重试映射到原生新块元数据、只在图外跳过重复滚动，并加优化单帧undo对照。两类CPU恢复均通过；尚无新完整模型/端到端结论。"
   }
 }

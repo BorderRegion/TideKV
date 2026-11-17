@@ -1,0 +1,39 @@
+{
+  "schema": "external95_r40_reflection/v1",
+  "recorded_utc": "2026-11-17T20:29:24.518772+00:00",
+  "status": "failed_at_first_retry_index18",
+  "native_chunks": 32,
+  "retry_prefix_exact_chunks": 18,
+  "rejected_attempts_completed": 2,
+  "RGB_relative_RMS": 0.0080590033903718,
+  "latent_relative_RMS": 0.015859046950936317,
+  "all_tensors_finite": true,
+  "native_active_tokens": [
+    1560,
+    194,
+    51,
+    1
+  ],
+  "retry_active_tokens": [
+    1560,
+    198,
+    51,
+    1
+  ],
+  "executed_bucket_tokens_same": [
+    1560,
+    256,
+    128,
+    128
+  ],
+  "measured_auxiliary_snapshot_bytes": 67092544,
+  "rng_state_CPU_bytes": 16,
+  "private_KV_snapshot_bytes": 0,
+  "scope": "Auxiliary allocation from two actual first-retry snapshots, not wholeVRAM or a performance result.",
+  "native_code_fact": "BlockKVCache._current_write_bounds and _visible_end branch on curr==prev+1 vs curr==prev. Failed retry uses the latter after metadata-only finalize; mature physical ranges are equal but compiled expressions differ.",
+  "causal_status": "Numeric mismatch and changed TF masks established. Alternate compiled-branch cause is a specific hypothesis, not yet proved; no NaN contamination observed.",
+  "next": "R41 presents native new-chunk metadata and skips only duplicate rolling outside compiled forward. Include optimized row-undo as a same-process reference. CPU32rejections across two controls passed. No quantization/tuning/threshold changes.",
+  "raw_artifact": "/home/ws/work/kv_video_exp/runs/external_baseline95_r40_fresh_retry/first_mismatch_remote_only.pt",
+  "human_quality": "not assessed; numeric difference is not a human rejection",
+  "no_performance_claim": true
+}

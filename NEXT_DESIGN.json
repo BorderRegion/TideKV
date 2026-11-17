@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
   "status": "active_finite_external_validation",
-  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
+  "updated_utc": "2026-11-17T20:30:26.422413+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Verify actual R40 PID2021891/status/log; finite32chunk TF uninterrupted vsP1fresh protected retry. No ring/FXconfig changes. Onpass inspect state/bytes, then concrete samecontract performancecontrols; onfailure preserve firstmismatch and localize. R39compiler grid closed.",
+  "next_action": "Verify actualR41PID2022715/status/log. NativeTF→optimizedrowundo→normalizedreadset,32chunkseach and6poisonedrejects perprotectedarm. R40first18acceptedchunks exact, firstretryfails; finite3arm diagnosis. Onpass implement finite sixarm performance perprepared design; no threshold/backendgrid.",
   "next_required_work": [
-    "R40fullmodel qualification with six synthetic rejects",
-    "Inspect true private protection bytes including decoder and retained references",
-    "Samecontract optimizedrow/knownlive controls; no automaticFPSgrid onfailedqualification"
+    "R41sameprocess nativeTF/rowundo/normalizedreadset qualification",
+    "Only onmeaningfulpass implement preparedfinite sixarm performance protocol",
+    "Measure actual rejected work, recovery, stored bytes andinputdeadline alongsideFPS"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -40,13 +40,14 @@
   "new_quality_status": "Current external branches unassessed; prepare only useful matched review, no old label transfer",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "freshP1protectionfullmodel",
-    "conditionalfiniteprotectioncostanddeadlinecomparison"
+    "R41nativepositionqualification",
+    "conditionalfinite protection/actualarrival comparison"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
   "closed_current_branch": "TF+P4afterR20; native-RNG X-Cache after0/696reuse. No threshold/backend/noise grid.",
   "prepared_operator_probe": "sources/probe_ring_value_95.py",
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
-  "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json"
+  "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
+  "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json"
 }

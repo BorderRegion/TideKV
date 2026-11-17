@@ -1,7 +1,7 @@
 {
   "schema": "external95_fresh_retry_design/v1",
-  "updated_utc": "2026-11-17T20:11:13.726684+00:00",
-  "status": "CPU_auxiliary_passed_trained_model_qualification_running",
+  "updated_utc": "2026-11-17T20:30:26.422413+00:00",
+  "status": "R40failed_R41native_position_and_row_control_running",
   "motivation": "R20P4staleness savesmaintenance butcreatesmoredenoisingcalls. Isolateversionprotection without loweringfreshness: externalTF+P1clean and same currentinput.",
   "contract": "One unpublished candidate, whole-chunk retry atsameposition beginningwithfullquery step; never rewind publishedoutput or predictfutureinput. Keep canonical committedhistory. Two retirement slots are nottwo speculativecandidates.",
   "proof": "evidence/TideKV_External_95_fresh_retry_CPU.json",
@@ -25,5 +25,7 @@
   "entry_condition": "Read currentlifecyclecode andcompleteCPUfullstatepreflight before a smallsameparentGPUretry qualification; no newmodel/large download, no deepROBgrid, no inheritedqualitylabels.",
   "attribution": "Samecontractread-set elision extends existing77mechanism; not newselector/decoderalgorithm. GenericVlayout and TFstepreductions remaincommon optimizations.",
   "current_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
-  "CPU_auxiliary": "evidence/TideKV_External_95_fresh_state_CPU.json"
+  "CPU_auxiliary": "evidence/TideKV_External_95_fresh_state_CPU.json",
+  "latest_failure": "evidence/TideKV_External_95_r40_reflection.json",
+  "latest_launch": "evidence/TideKV_External_95_r41_launch.json"
 }
