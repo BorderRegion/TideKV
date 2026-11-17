@@ -7,6 +7,7 @@ from pathlib import Path
 
 
 def summarize(state, source):
+    assert state['status']=='completed_live_pilot', 'Incomplete/stopped runtime diagnostics are not final timing comparisons'
     arms=list(state['protocol']['arms'])
     result=dict(schema='tidekv_external95_live_summary/v1',source=str(source),
         source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),status=state['status'],
@@ -16,8 +17,16 @@ def summarize(state, source):
         physical_display_measured=False,arms={},comparisons={})
     eligible=[x for x in state['runs'] if x['timing_eligible']]
     result['excluded_runs']=[dict(round=x['round'],arm=x['arm'],
-        newly_compiled_graphs=x['newly_compiled_graphs'],reason='warmup or new compilation')
+        newly_compiled_graphs=x['newly_compiled_graphs'],
+        newly_compiled_triton_kernels=x.get('newly_compiled_triton_kernels'),
+        reason='warmup, new compilation/kernel load, or runtime qualification failure')
         for x in state['runs'] if not x['timing_eligible']]
+    result['attention_profile_sha256']=state.get('attention_profiles_sha256')
+    result['runtime_checks']=[dict(round=x['round'],arm=x['arm'],
+        torch_graphs=x['newly_compiled_graphs'],
+        triton_kernel_loads=x.get('newly_compiled_triton_kernels'),
+        attention=x.get('attention_dispatch_delta'),eligible=x['timing_eligible'])
+        for x in state['runs']]
     for arm in arms:
         rows=[x for x in eligible if x['arm']==arm]
         out=dict(description=state['protocol']['arms'][arm],eligible_rounds=[x['round'] for x in rows])
