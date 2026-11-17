@@ -1,0 +1,40 @@
+{
+  "schema": "external95_resource_packing_audit/v1",
+  "updated_utc": "2026-11-17T18:49:21.986455+00:00",
+  "source_trace": "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile/operator_trace.json.gz",
+  "trace_scope": "R26own trajectory, not pairedR20attribution. Read existing trace; no new GPUcomputeexperiment.",
+  "GPU_properties": {
+    "name": "NVIDIA GeForce RTX5080",
+    "SMs": 84,
+    "registers_per_SM": 65536,
+    "shared_memory_per_SM": 102400,
+    "shared_memory_optin_per_block": 101376
+  },
+  "heavy_CTA": {
+    "attention": {
+      "registers_per_thread": 255,
+      "threads": 128,
+      "allocated_registers": 32768,
+      "allocated_shared_memory": 50304,
+      "grid_blocks": 156
+    },
+    "FP8_GEMM": {
+      "registers_per_thread": 168,
+      "threads": 384,
+      "allocated_registers": 64512,
+      "allocated_shared_memory": 76800,
+      "grid_blocks": 156
+    }
+  },
+  "same_SM_two_CTA_register_requirement": 97280,
+  "same_SM_two_CTA_shared_memory_requirement": 127104,
+  "these_two_CTAs_can_coreside": false,
+  "interpretation": "These particular heavy attention/GEMM blocks cannot co-reside on oneSM: both register and sharedmemory sums exceed actual hardware limits. Low displayed warpoccupancy is not evidence that another heavy block can fit.",
+  "caveats": [
+    "Profiler occupancy metadata showed0for valid optinsharedmemorykernels; do not treat it as measured GPUidleness. Hardwareproperties and perblockallocations are used instead.",
+    "This is not a proof that multi-stream/wavefront haszero benefit. DifferentSMs, smallerkernels, launchgaps and dependencytails can still overlap.",
+    "No numerical globalupperbound on ROBspeedup is derived. Basicparent-clean/child-wavefront has existing precedent and would need matchingordinarycontrol."
+  ],
+  "decision": "Finish the measured exact movement opportunity first. Do not launch a broad ROBpool/grid solely because nominal GPU/VRAMutilization appears below100%.",
+  "new_GPU_model_runs": 0
+}

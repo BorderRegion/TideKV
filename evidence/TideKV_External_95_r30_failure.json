@@ -1,0 +1,86 @@
+{
+  "status": "stopped_after_failed_pair_qualification",
+  "status_origin": "controller_verified_process_absent_after_SIGTERM",
+  "raw_before_control_sha256": "e682cbc69fbb0a1b6792ae2fdb5b7b1f33ae44828bd571f2a59fb2c26148cc68",
+  "termination_verified_utc": "2026-11-17T19:03:01.551463+00:00",
+  "qualification": {
+    "passed": false,
+    "reason": "First paired RGB and latent differ; not a completed32chunk qualification."
+  },
+  "source_sha256": {
+    "probe_ring_model_95.py": "7f5b051bfaf97c74ee0e855aea8869e160738d590f355602778d836630edef20",
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "actual_reference_noise_steps": 192,
+  "first_mismatch_remote_only": "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model/first_mismatch.pt",
+  "status_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r30_ring_model/status.json",
+  "status_sha256": "ca625348f40b2a69098f9b919d8b3c9ba0560c2cd09aad8d40fa0962ccfe9ea6",
+  "arms": [
+    {
+      "arm": "native_tf",
+      "completed_chunks": 32,
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "first_chunk": {
+        "index": 0,
+        "frames": 1,
+        "sha256": "f42be346b1d9601c86d3dd71f779892721eb130cf106265b5f64891688af6607",
+        "latent_sha256": "eb07b04801ab6790e9f3ae0a9bcccd5c662781c07382179c9d512b73aabe7324",
+        "policy": {
+          "active_tokens": [
+            1560,
+            0,
+            0,
+            0
+          ],
+          "mean_steps": 1.0,
+          "score_summary": [],
+          "executed_tokens": [
+            1560,
+            0,
+            0,
+            0
+          ],
+          "mean_executed_steps": 1.0
+        }
+      }
+    },
+    {
+      "arm": "ring_tf",
+      "completed_chunks": 5,
+      "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+      "first_chunk": {
+        "index": 0,
+        "frames": 1,
+        "sha256": "c284759a50e972730214a49c61d9a8910b715b157c5d914b6c043674051c8e2a",
+        "latent_sha256": "904051f4bca58394af1e98eda05e22b555c99d45867320284bbc5ff6b47aeea5",
+        "policy": {
+          "active_tokens": [
+            1560,
+            0,
+            0,
+            0
+          ],
+          "mean_steps": 1.0,
+          "score_summary": [],
+          "executed_tokens": [
+            1560,
+            0,
+            0,
+            0
+          ],
+          "mean_executed_steps": 1.0
+        },
+        "paired_RGB_exact": false,
+        "paired_latent_exact": false,
+        "RGB_relative_RMS": 0.027199076488614082,
+        "latent_relative_RMS": 0.03282064571976662
+      }
+    }
+  ],
+  "recorded_utc": "2026-11-17T19:07:50.953481+00:00",
+  "scope": "Failed fullmodel exact-layout qualification; not timed, no new FPS or human-quality conclusion.",
+  "next": "Four first-chunk native-repeat/ring/native-after diagnostic; observe same-input attention boundaries. Do not continue the32chunk performance qualification until cause isolated."
+}

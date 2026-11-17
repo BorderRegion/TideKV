@@ -1,6 +1,6 @@
 {
   "schema": "external95_ring_reflection/v1",
-  "updated_utc": "2026-11-17T18:39:00.057960+00:00",
+  "updated_utc": "2026-11-17T19:09:13.396591+00:00",
   "profile": "R26finished, no newTorchgraphs/Tritonkernels inside measurement; original paired-R20 profile gate failed. Its actual kernel/copy trace only describes its own trajectory.",
   "profile_harness": "Application _apply_parsed_arguments overrides reference_noise_steps from --total-blocks. R26config-only fix was insufficient because CLIstill68. Future source fixes both and asserts actual runtime192; no third profile rerun. Cross-process differences are not fully isolated; do not claim this is their sole cause.",
   "source_facts": "R26trace has120contiguous17160token copy events (10.12587ms,6.3258624GBpayload) and120stridedcopykernels (15.316608ms) overtwochunks. V-only candidate keeps K/centering unchanged.",
@@ -14,10 +14,16 @@
   },
   "candidate_scope": "Generic movement/layout optimization. Not59%end-to-end speedup; no ROBexclusive attribution, newQ or native60capacity claim.",
   "CPU_cache": "102transitions passed:34chunks*3updates, filling/allwraps/retries/sparsewrites/dummydiscard.",
-  "current": "V搬运算子12环绕位置精确，五组重复0.416→0.170ms/-59.1%仅算子收益。R28在首个ring块因编译临时V布局断言失败，保留。修正后R29九项编译缓存+真实注意力及12fallback位置全部精确；R30重新做32块完整模型双路径资格，实际noisebank192。四组端到端R31已准备但未启动。",
+  "current": "V搬运算子五组重复0.416→0.170ms（-59.1%），只算子；R29编译缓存/真实注意力局部资格全部精确。R30完整模型首块RGB/latent不一致，已停止并保留，尚无端到端收益。R32仅做四次首块诊断，区分原生重复性、输入与注意力边界；R31性能批次未启动。",
   "implementation": "OnlyVrows remaininphysicalslots; GPUoffsetmapping inside mandatoryVquantization emits native logicalorder and native scales. Krolling/keymean untouched. Sharedmetadata24964bytes (two1560int64vectors+oneint32scalar), excluding transient arange+start.",
-  "next": "R30fullmodelqualification thenconditionalR31performance. Genericlayout/ROBincrementseparate.",
+  "next": [
+    "Identify firstchunk difference using native-repeat controls and sameinput attention comparison",
+    "Only if justified fix then qualify fullmodel before finite endpoint comparisons",
+    "Separate externalTF, genericlayout savings, and ROB increments; preserve all prior quality evidence"
+  ],
   "models_or_media_transferred_bytes": 0,
   "compatibility_fix": "evidence/TideKV_External_95_r28_failure.json",
-  "compiled_qualification": "evidence/TideKV_External_95_r29_compiled_qualification.json"
+  "compiled_qualification": "evidence/TideKV_External_95_r29_compiled_qualification.json",
+  "latest_fullmodel_failure": "evidence/TideKV_External_95_r30_failure.json",
+  "first_principles": "Eliminating Vhistorymoves has measured operatoropportunity. Arithmetic-equivalent storage adaptation must first isolate fullmodel input/compilation differences. Do not infer end-to-end gain or ROBgain from a microbenchmark."
 }

@@ -112,7 +112,7 @@ class Live(base.ShortChunk):
                     if index==PROTOCOL['warmup_chunks'] and controller:
                         assert len(controller.positions)==18 and min(controller.positions[6:])>=18
                     if index == PROTOCOL['warmup_chunks']:
-                        torch.cuda.synchronize()  # Drain the complete warm P4 cycle.
+                        torch.cuda.synchronize()  # Drain the complete per-chunk clean work.
                         window_graph_before = counters['stats']['unique_graphs']
                         window_jit_before = JIT_STATS['count']
                         window_jit_event_before = len(JIT_STATS['events_ns'])
@@ -154,7 +154,7 @@ class Live(base.ShortChunk):
                 row['window_new_triton_kernels'] = JIT_STATS['count']-window_jit_before
                 row['window_jit_load_ms'] = [(ns-source.started_ns)/1e6
                     for ns in JIT_STATS['events_ns'][window_jit_event_before:]]
-                row['runtime_counter_scope'] = 'Input source start through final P4 drain; whole-arm startup counts separate.'
+                row['runtime_counter_scope'] = 'Input source start through final P1 clean drain; whole-arm startup counts separate.'
                 for index,events in component_events:
                     row['chunks'][index]['stream_interval_ms'] = {name:events[k].elapsed_time(events[k+1])
                         for k,name in enumerate(('input_preparation','generation','host_copy_interval','maintenance'))}
