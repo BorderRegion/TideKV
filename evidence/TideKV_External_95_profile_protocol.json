@@ -1,0 +1,11 @@
+{
+  "schema": "external95_fresh_history_profile/v1",
+  "frozen_utc": "2026-11-17T17:37:59.162596+00:00",
+  "question": "Where does the fresh-history TF baseline spend GPU work, and is there a concrete opportunity to remove repeated computation or movement without reducing KV update frequency?",
+  "reason": "R20 P4saved48.7ms maintenance but added184.8ms generation; X-Cache R24zero of696 gates reused, so no further performance grid at that setting.",
+  "method": "Same native frozen-tile bucketed TF, scene01,seed20261108,66static chunks then profile66and67. Current yaw0 throughout; no future condition prediction.",
+  "qualification": "Compare output hashes54..67 to R20externalTF round1; zero new Torch graphs and Triton loads inside profiler required for operator opportunity interpretation.",
+  "report": "GPU kernel totals and CPU operator self times/stage ranges; no profiler FPS, no physical display, no newQ.",
+  "outputs": "Compressed raw trace only on5080; only small aggregated cost table and source hashes to privateGit.",
+  "stop_rule": "One two-chunk profile. Implement a further optimization only when actual operator cost and legal dependency/retention rules identify a bounded opportunity. Common changes belong to all baselines."
+}

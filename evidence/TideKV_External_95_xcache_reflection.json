@@ -1,0 +1,20 @@
+{
+  "schema": "external95_xcache_reflection/v1",
+  "updated_utc": "2026-11-17T17:40:09.297969+00:00",
+  "qualification": "evidence/TideKV_External_95_r24_xcache_qualification.json",
+  "gate_details": "evidence/TideKV_External_95_xcache_gate_breakdown.json",
+  "completed": [
+    "104same-parent dense forward/tail checks exact",
+    "6logical committed-history checks per rollout,60K/Vtensors each",
+    "forcedskip696blocks; protected clean latents remain equal to fullcompute,including parent22after3skippedgenerations",
+    "adaptive696gates0reuse; all26RGB and cleanlatents exact to fullcompute"
+  ],
+  "protection_scope": "20protected latents include18bootstrap and2P4parents; the post-skip parent22 is the substantive error-isolation check. Not20independent late-horizon tests.",
+  "algorithm_result": "Zero reuse at this specific one-latent-frame Lingbot setting; residual/fingerprint storage about571.84MiB. No X-Cache FPS claim and no authorimplementation reproduction claim.",
+  "mechanism": "Observed spatial fingerprints differ substantially, every deviation gate fails. This defeats reuse even with a perfect condition channel and either published cosine floor. Native independent noise and architecture are plausible contributors, not separately isolated causes.",
+  "decision": "No end-to-end speed grid for this zero-reuse setting, no threshold/noise retuning to manufacture cachehits. This is a transfer boundary, not a general refutation of X-Cache.",
+  "next": "Qualified TFfresh-history operator profile: identify actual large costs before one bounded optimization. Do not re-open P4frequency or stale-bank variants.",
+  "prior_results": "Historical accepted Waypoint storage/tail and exact Matrix improvements unchanged. New TF/P4performance18windows complete; newquality unassessed.",
+  "human_review_needed_for_these_qualifications": false,
+  "new_models_or_media_transferred_bytes": 0
+}

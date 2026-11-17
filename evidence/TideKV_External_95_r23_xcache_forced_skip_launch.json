@@ -1,0 +1,29 @@
+{
+  "pid": 2013093,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_xcache_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r23_xcache_forced_skip",
+    "--mode",
+    "forced_skip",
+    "--blocks",
+    "26",
+    "--scene",
+    "00"
+  ],
+  "launched_utc": "2026-11-17T17:28:25.064687+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r23_xcache_forced_skip_launch/job.log",
+  "source_sha256": {
+    "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+    "probe_xcache_95.py": "a3bd9d4c6d7c6e47b63d683bb19d9ef564b50eeb29daa356e3e813c29af960f7",
+    "analyze_xcache_95.py": "e2b218b30b1672f9a67b2e33ceb2275323093cfa1fb767ad7cdd1759aff3e2b6",
+    "TideKV_External_95_xcache_protocol.json": "f07c0dd0a79db9b91db2ac26bbbf1bbe87c8c1c240fdda8cc124c6e3ded60d13",
+    "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+    "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "complete_lingbot_baseline_probes_01.py": "717193c4abeee68d615f562432e654dcd9fc1585db359779599662c902992c60"
+  },
+  "gpu_processes_before": [],
+  "performance_eligible": false
+}

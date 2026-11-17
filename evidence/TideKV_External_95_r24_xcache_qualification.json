@@ -1,0 +1,271 @@
+{
+  "schema": "external95_xcache_qualification_summary/v1",
+  "runs": {
+    "all_compute": {
+      "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r22_xcache_all_compute/status.json",
+      "source_sha256": "ce22528eb7f14c27633106205f82af5e59d44371394f8492bc18f7bf146eb020",
+      "sources": {
+        "probe_xcache_95.py": "a3bd9d4c6d7c6e47b63d683bb19d9ef564b50eeb29daa356e3e813c29af960f7",
+        "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+        "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+        "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2"
+      },
+      "mode": "all_compute",
+      "compiled": false,
+      "qualification_passed": true,
+      "protected_chunks_never_skipped": true,
+      "logical_history_checks": [
+        {
+          "index": 19,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 20,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 21,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 23,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 24,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 25,
+          "unchanged": true,
+          "tensors": 60
+        }
+      ],
+      "steady_chunks": 8,
+      "unprotected_chunks": 6,
+      "skipped_blocks": 0,
+      "total_blocks": 960,
+      "unprotected_skip_fraction": 0.0,
+      "residual_and_fingerprint_MiB": 571.833984375,
+      "peak_allocated_GiB": 9.147367477416992,
+      "shadow_checks": 104,
+      "max_direct_relative_rms": 0.0,
+      "runtime_scope": "Includes eager/shadow/full committed-state audits; not a timing result.",
+      "steps": {
+        "0": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "1": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "2": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "3": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        }
+      }
+    },
+    "forced_skip": {
+      "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r23_xcache_forced_skip/status.json",
+      "source_sha256": "067e410f711e4d26a559e68def9e10d873886592871c28a6c4831856cb61e6d8",
+      "sources": {
+        "probe_xcache_95.py": "a3bd9d4c6d7c6e47b63d683bb19d9ef564b50eeb29daa356e3e813c29af960f7",
+        "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+        "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+        "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2"
+      },
+      "mode": "forced_skip",
+      "compiled": false,
+      "qualification_passed": true,
+      "protected_chunks_never_skipped": true,
+      "logical_history_checks": [
+        {
+          "index": 19,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 20,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 21,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 23,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 24,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 25,
+          "unchanged": true,
+          "tensors": 60
+        }
+      ],
+      "steady_chunks": 8,
+      "unprotected_chunks": 6,
+      "skipped_blocks": 696,
+      "total_blocks": 960,
+      "unprotected_skip_fraction": 0.9666666666666667,
+      "residual_and_fingerprint_MiB": 572.02734375,
+      "peak_allocated_GiB": 9.148025512695312,
+      "shadow_checks": 0,
+      "max_direct_relative_rms": null,
+      "runtime_scope": "Includes eager/shadow/full committed-state audits; not a timing result.",
+      "steps": {
+        "0": {
+          "skipped": 174,
+          "computed": 66,
+          "eligible_skipped": 174
+        },
+        "1": {
+          "skipped": 174,
+          "computed": 66,
+          "eligible_skipped": 174
+        },
+        "2": {
+          "skipped": 174,
+          "computed": 66,
+          "eligible_skipped": 174
+        },
+        "3": {
+          "skipped": 174,
+          "computed": 66,
+          "eligible_skipped": 174
+        }
+      }
+    },
+    "adaptive": {
+      "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r24_xcache_adaptive/status.json",
+      "source_sha256": "cf7db7522ead6562d05561504dcd8d4aacccc6812b1c3904cd61796dbe78db0d",
+      "sources": {
+        "probe_xcache_95.py": "a3bd9d4c6d7c6e47b63d683bb19d9ef564b50eeb29daa356e3e813c29af960f7",
+        "lingbot_xcache_95.py": "6271f0f016b4813b1a5033b62251ee415d21d72a2fcc664365286cd279339d4f",
+        "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
+        "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2"
+      },
+      "mode": "adaptive",
+      "compiled": false,
+      "qualification_passed": true,
+      "protected_chunks_never_skipped": true,
+      "logical_history_checks": [
+        {
+          "index": 19,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 20,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 21,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 23,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 24,
+          "unchanged": true,
+          "tensors": 60
+        },
+        {
+          "index": 25,
+          "unchanged": true,
+          "tensors": 60
+        }
+      ],
+      "steady_chunks": 8,
+      "unprotected_chunks": 6,
+      "skipped_blocks": 0,
+      "total_blocks": 960,
+      "unprotected_skip_fraction": 0.0,
+      "residual_and_fingerprint_MiB": 571.8357543945312,
+      "peak_allocated_GiB": 9.147891998291016,
+      "shadow_checks": 0,
+      "max_direct_relative_rms": null,
+      "runtime_scope": "Includes eager/shadow/full committed-state audits; not a timing result.",
+      "gate_diagnostics": {
+        "evaluated": 696,
+        "cosine_rejections": 696,
+        "deviation_rejections": 696,
+        "minimum_cosine": 0.289823979139328,
+        "median_cosine": 0.5507566928863525,
+        "maximum_cosine": 0.8475900888442993,
+        "maximum_deviation": 60.117408752441406
+      },
+      "steps": {
+        "0": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "1": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "2": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        },
+        "3": {
+          "skipped": 0,
+          "computed": 240,
+          "eligible_skipped": 0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "forced_skip": {
+      "initial_rng_equal": true,
+      "final_rng_equal": true,
+      "protected_latent_checks": 20,
+      "protected_clean_latents_exact": true,
+      "protected_latent_mismatches": [],
+      "output_note": "VAE decoder state carries previous approximate frames; protected RGB is not required to equal another rollout."
+    },
+    "adaptive": {
+      "initial_rng_equal": true,
+      "final_rng_equal": true,
+      "protected_latent_checks": 20,
+      "protected_clean_latents_exact": true,
+      "protected_latent_mismatches": [],
+      "output_note": "VAE decoder state carries previous approximate frames; protected RGB is not required to equal another rollout."
+    }
+  },
+  "human_quality_accepted": false,
+  "performance_eligible": false,
+  "author_implementation": false,
+  "analyzer_sha256": "e2b218b30b1672f9a67b2e33ceb2275323093cfa1fb767ad7cdd1759aff3e2b6",
+  "analyzed_utc": "2026-11-17T17:33:12.668786+00:00"
+}

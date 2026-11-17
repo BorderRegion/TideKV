@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-11-17T17:38:58.792376+00:00",
+  "sources": {
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r22_xcache_all_compute/status.json": "ce22528eb7f14c27633106205f82af5e59d44371394f8492bc18f7bf146eb020",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r24_xcache_adaptive/status.json": "cf7db7522ead6562d05561504dcd8d4aacccc6812b1c3904cd61796dbe78db0d"
+  },
+  "all26_RGB_exact": true,
+  "all26_clean_latents_exact": true,
+  "steps": {
+    "0": {
+      "gates": 174,
+      "cosine_min": 0.352450966835022,
+      "cosine_median": 0.527194619178772,
+      "cosine_max": 0.7844335436820984,
+      "deviation_min": 13.805188179016113,
+      "deviation_median": 27.696084022521973,
+      "deviation_max": 60.117408752441406
+    },
+    "1": {
+      "gates": 174,
+      "cosine_min": 0.289823979139328,
+      "cosine_median": 0.5108323097229004,
+      "cosine_max": 0.7787046432495117,
+      "deviation_min": 13.90019416809082,
+      "deviation_median": 26.574243545532227,
+      "deviation_max": 50.459102630615234
+    },
+    "2": {
+      "gates": 174,
+      "cosine_min": 0.3196111023426056,
+      "cosine_median": 0.5349089503288269,
+      "cosine_max": 0.7912722826004028,
+      "deviation_min": 13.892287254333496,
+      "deviation_median": 26.697307586669922,
+      "deviation_max": 42.8951416015625
+    },
+    "3": {
+      "gates": 174,
+      "cosine_min": 0.39157816767692566,
+      "cosine_median": 0.6409837901592255,
+      "cosine_max": 0.8475900888442993,
+      "deviation_min": 11.134936332702637,
+      "deviation_median": 20.52040195465088,
+      "deviation_max": 35.37554931640625
+    }
+  },
+  "would_reuse_at_floor_095_on_same_observations": 0,
+  "interpretation": "Both published cosine-floor choices and step0 protection ambiguity are irrelevant to observed zero reuse: every spatial deviation gate also fails. No modified-RNG or author-hardware conclusion."
+}
