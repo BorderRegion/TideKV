@@ -1,0 +1,144 @@
+{
+  "status": "CPU_oracle_assertion_failed_and_diagnosed",
+  "at_utc": "2026-11-17T05:40:15.474366+00:00",
+  "failed_assertion": "Wrong borrow/restore order must fail when BOTH entries are rolled back.",
+  "single_and_joint_minimum_assertions_passed": true,
+  "diagnostic": [
+    {
+      "slot": 0,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 1,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 2,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 3,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 4,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 5,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 6,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 7,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 8,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 9,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 10,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 11,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 12,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 13,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 14,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 15,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 16,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 17,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    },
+    {
+      "slot": 18,
+      "youngest_zero": true,
+      "both_zero": false,
+      "wrong_order_both_exact": true,
+      "wrong_order_youngest_exact": false
+    }
+  ],
+  "cause": "A subsequent older rollback overwrites the corrupted youngest tail before any consumer. The wrong-order fault is masked by the full rollback but exposed by youngest-only retry.",
+  "action": "Keep initial source/protocol; revision1 adds both facts as controls. No model, mask space, input, or expected minimum is changed.",
+  "new_GPU_jobs": 0
+}

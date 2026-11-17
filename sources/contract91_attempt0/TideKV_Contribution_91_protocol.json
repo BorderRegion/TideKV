@@ -1,0 +1,76 @@
+{
+  "schema": "tidekv_contribution91_protocol/v1",
+  "created_utc": "2026-11-17T05:38:11.179169+00:00",
+  "status": "frozen_before_CPU_audit",
+  "source_commit": "b921df9b70eb127a1a00e29aed6cdfc975170fa1",
+  "question": "Which saved rows are necessary under each permitted rollback suffix, and can ordinary minimal backup given identical facts attain them?",
+  "auditor_sha256": "aa73a6d2c7da562a53af0fa33f82293d10b6f733798929c8d996b3b6b4857fcf",
+  "upstream_root": "/home/ws/work/kv_video_exp/src/Matrix-Game-4",
+  "native_source_commit": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "ring_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "single_masks": 8,
+  "two_entry_masks": 64,
+  "contracts": [
+    "single same-position retry",
+    "youngest-only retry",
+    "any of youngest or two-entry rollback"
+  ],
+  "expected_minima": {
+    "single": 0,
+    "any_two_entry_suffix": 2
+  },
+  "comparators": [
+    "full write-set snapshot",
+    "existing borrowed-tail3row snapshot",
+    "ordinary minimal set with identical semantic annotations",
+    "TideKV0/2row formulas"
+  ],
+  "application_reanalysis": {
+    "source_batches": [
+      8,
+      21,
+      22,
+      29,
+      31,
+      81,
+      82
+    ],
+    "deadline_thresholds_ms": [
+      100,
+      150,
+      200,
+      250
+    ],
+    "posthoc_threshold_selection": false,
+    "quality_cohorts_separate": true
+  },
+  "stop": [
+    "any source hash mismatch",
+    "any failed sufficiency/minimum or negative control",
+    "do not expand model/depth/seed grid"
+  ],
+  "new_GPU_jobs": 0,
+  "downloads": 0,
+  "raw_media_transfers": 0,
+  "scope": "Finite CPU read-view audit and recomputation of existing measurements, no manuscript/figure generation."
+}

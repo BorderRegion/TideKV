@@ -41,3 +41,5 @@
 - 最新复核入口89：evidence/TideKV_Repository_Review_89.txt、TideKV_Related_Work_89.json。补入ReplaySSM/KVTether/PLDI2012等近邻，承认基础原理与波前先例，未证实具体规则完整重复；不可把多个论文能力拼成一篇。当前77 accept-all与强制恢复不等于在线Q选择器收益，29/Lingbot用途证据仍保留。81协议require遗留19次/scene，实际81为4次、77为38次，89有勘误，冻结协议不得改写。本轮用户要求暂不改文章；无新实验。
 
 - 最新材料入口90：materials/writing90/00_START_HERE.txt及evidence/TideKV_Materials_90_summary.json。先审查1375文件，再完成写作包（ac6 FTP）。旧CURRENT_RESULTS消费者未实现措辞已更正：59/63资格、61/64选择筛查均完成；无数值改变。原始全部小型档案在ZIP及固定Git418ba67，新增材料在当前Git；不要把Git子目录误当完整解压包。用户本轮要求材料，不是新图/稿件/实验。
+
+- 最新贡献入口91：evidence/TideKV_Contribution_91_review.txt及questions.json。全树完整性+19位置/2584子集CPU验证：必要保存量依赖合法回退范围；同信息普通最小备份可匹配。初版错误负对照预期与修订已保留。08的预置200ms主机迟到率改善是已存在应用证据，不要说用途空白；当前77自然Q/容量跨越仍未建立。相同81工作点剩余保护全消除条件空间约0.07815%，勿再无依据重开FPS网格。本轮没有新GPU/标签/论文正文。

@@ -1,0 +1,377 @@
+{
+  "schema": "tidekv_contribution91_analysis/v1",
+  "status": "passed",
+  "sources_sha256": {
+    "Waypoint_Confirmation_08_summary.json": "ec239f160fb6b09d1d882aad1c3420054ea2b5fb2539e24c5e8e76c6d7b7fa5a",
+    "Waypoint_Continuation_21_summary.json": "98f0c4f2bcd1b5fc8bf1d2931ee365e0c60d706223c7f70959713dd668e5b834",
+    "Waypoint_Cost_22_summary.json": "f2aee994425234b77673b3f14a68a4cb8552bff21c6fb1948ad57370e47c318c",
+    "Waypoint_Review_29_Verbal_01_summary.json": "5410e34c76696fb493733eac45d7bca922b9b5d618c119080a6f33cda9e5db4d",
+    "TideKV_Transfer_81_summary.json": "ae0e2f5ebdbde6af88537abd2fcff247543c18a09daa6f4fb6aac6537aba57e2",
+    "TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
+    "TideKV_Contribution_91_backup_search.json": "257c9ad8837d6fd809fdd3d8333bb02bd8f3416f18970ed2f5b4fb31850ae1f9"
+  },
+  "host_deadlines08": [
+    {
+      "episode": 466,
+      "deadline_ms": 100,
+      "eligible_inputs": 2172,
+      "baseline_misses": 2133,
+      "candidate_misses": 2115,
+      "baseline_miss_percent": 98.20441988950276,
+      "candidate_miss_percent": 97.37569060773481,
+      "miss_reduction_percentage_points": 0.8287292817679558,
+      "relative_miss_reduction_percent": 0.8438818565400844,
+      "baseline_host_p95_ms": 200.4468455,
+      "candidate_host_p95_ms": 196.81421275,
+      "service_fps_change_percent": -0.33741777710676324
+    },
+    {
+      "episode": 466,
+      "deadline_ms": 150,
+      "eligible_inputs": 2172,
+      "baseline_misses": 1103,
+      "candidate_misses": 1070,
+      "baseline_miss_percent": 50.782688766114184,
+      "candidate_miss_percent": 49.263351749539595,
+      "miss_reduction_percentage_points": 1.5193370165745856,
+      "relative_miss_reduction_percent": 2.9918404351767904,
+      "baseline_host_p95_ms": 200.4468455,
+      "candidate_host_p95_ms": 196.81421275,
+      "service_fps_change_percent": -0.33741777710676324
+    },
+    {
+      "episode": 466,
+      "deadline_ms": 200,
+      "eligible_inputs": 2172,
+      "baseline_misses": 115,
+      "candidate_misses": 40,
+      "baseline_miss_percent": 5.294659300184162,
+      "candidate_miss_percent": 1.8416206261510129,
+      "miss_reduction_percentage_points": 3.453038674033149,
+      "relative_miss_reduction_percent": 65.21739130434783,
+      "baseline_host_p95_ms": 200.4468455,
+      "candidate_host_p95_ms": 196.81421275,
+      "service_fps_change_percent": -0.33741777710676324
+    },
+    {
+      "episode": 466,
+      "deadline_ms": 250,
+      "eligible_inputs": 2172,
+      "baseline_misses": 0,
+      "candidate_misses": 0,
+      "baseline_miss_percent": 0.0,
+      "candidate_miss_percent": 0.0,
+      "miss_reduction_percentage_points": 0.0,
+      "relative_miss_reduction_percent": null,
+      "baseline_host_p95_ms": 200.4468455,
+      "candidate_host_p95_ms": 196.81421275,
+      "service_fps_change_percent": -0.33741777710676324
+    },
+    {
+      "episode": 467,
+      "deadline_ms": 100,
+      "eligible_inputs": 2172,
+      "baseline_misses": 2132,
+      "candidate_misses": 2131,
+      "baseline_miss_percent": 98.15837937384899,
+      "candidate_miss_percent": 98.11233885819522,
+      "miss_reduction_percentage_points": 0.04604051565377532,
+      "relative_miss_reduction_percent": 0.04690431519699812,
+      "baseline_host_p95_ms": 197.2071015999999,
+      "candidate_host_p95_ms": 197.45441045,
+      "service_fps_change_percent": -1.0353458200645038
+    },
+    {
+      "episode": 467,
+      "deadline_ms": 150,
+      "eligible_inputs": 2172,
+      "baseline_misses": 1087,
+      "candidate_misses": 1094,
+      "baseline_miss_percent": 50.04604051565378,
+      "candidate_miss_percent": 50.3683241252302,
+      "miss_reduction_percentage_points": -0.32228360957642727,
+      "relative_miss_reduction_percent": -0.6439742410303588,
+      "baseline_host_p95_ms": 197.2071015999999,
+      "candidate_host_p95_ms": 197.45441045,
+      "service_fps_change_percent": -1.0353458200645038
+    },
+    {
+      "episode": 467,
+      "deadline_ms": 200,
+      "eligible_inputs": 2172,
+      "baseline_misses": 95,
+      "candidate_misses": 60,
+      "baseline_miss_percent": 4.373848987108656,
+      "candidate_miss_percent": 2.7624309392265194,
+      "miss_reduction_percentage_points": 1.6114180478821363,
+      "relative_miss_reduction_percent": 36.8421052631579,
+      "baseline_host_p95_ms": 197.2071015999999,
+      "candidate_host_p95_ms": 197.45441045,
+      "service_fps_change_percent": -1.0353458200645038
+    },
+    {
+      "episode": 467,
+      "deadline_ms": 250,
+      "eligible_inputs": 2172,
+      "baseline_misses": 0,
+      "candidate_misses": 0,
+      "baseline_miss_percent": 0.0,
+      "candidate_miss_percent": 0.0,
+      "miss_reduction_percentage_points": 0.0,
+      "relative_miss_reduction_percent": null,
+      "baseline_host_p95_ms": 197.2071015999999,
+      "candidate_host_p95_ms": 197.45441045,
+      "service_fps_change_percent": -1.0353458200645038
+    }
+  ],
+  "waypoint21_memory": [
+    {
+      "episode": 466,
+      "baseline": "private_progressive_P4",
+      "owned_before_bytes": 50332182,
+      "owned_after_bytes": 41310742,
+      "owned_reduction_percent": 17.92380072058072,
+      "scratch_before_bytes": 12916736,
+      "scratch_after_bytes": 38082560,
+      "joint_peak_known": false,
+      "diagnostic_allocator_excluded": "Includes capture/audits, not a controlled production-capacity comparison."
+    },
+    {
+      "episode": 466,
+      "baseline": "atomic_P4",
+      "owned_before_bytes": 66476566,
+      "owned_after_bytes": 41310742,
+      "owned_reduction_percent": 37.85668471503176,
+      "scratch_before_bytes": 38082560,
+      "scratch_after_bytes": 38082560,
+      "joint_peak_known": false,
+      "diagnostic_allocator_excluded": "Includes capture/audits, not a controlled production-capacity comparison."
+    },
+    {
+      "episode": 467,
+      "baseline": "private_progressive_P4",
+      "owned_before_bytes": 50332182,
+      "owned_after_bytes": 41310742,
+      "owned_reduction_percent": 17.92380072058072,
+      "scratch_before_bytes": 12916736,
+      "scratch_after_bytes": 38082560,
+      "joint_peak_known": false,
+      "diagnostic_allocator_excluded": "Includes capture/audits, not a controlled production-capacity comparison."
+    },
+    {
+      "episode": 467,
+      "baseline": "atomic_P4",
+      "owned_before_bytes": 66476566,
+      "owned_after_bytes": 41310742,
+      "owned_reduction_percent": 37.85668471503176,
+      "scratch_before_bytes": 38082560,
+      "scratch_after_bytes": 38082560,
+      "joint_peak_known": false,
+      "diagnostic_allocator_excluded": "Includes capture/audits, not a controlled production-capacity comparison."
+    }
+  ],
+  "waypoint22_timing": [
+    {
+      "episode": 466,
+      "repeat": 0,
+      "baseline": "native_P4",
+      "fps_change_percent": -0.24716584739802316,
+      "p95_gap_reduction_percent": 13.357488029657583,
+      "baseline_p95_ms": 120.9623708,
+      "candidate_p95_ms": 104.80483659999999
+    },
+    {
+      "episode": 466,
+      "repeat": 0,
+      "baseline": "atomic_P4",
+      "fps_change_percent": 0.27315242818166663,
+      "p95_gap_reduction_percent": 0.00857463229279043,
+      "baseline_p95_ms": 104.813824,
+      "candidate_p95_ms": 104.80483659999999
+    },
+    {
+      "episode": 466,
+      "repeat": 0,
+      "baseline": "private_progressive_P4",
+      "fps_change_percent": -0.1313615434464288,
+      "p95_gap_reduction_percent": 14.445446338904377,
+      "baseline_p95_ms": 122.5005942,
+      "candidate_p95_ms": 104.80483659999999
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "baseline": "native_P4",
+      "fps_change_percent": -0.5109984066047124,
+      "p95_gap_reduction_percent": 13.254509939083192,
+      "baseline_p95_ms": 120.82788479999999,
+      "candidate_p95_ms": 104.8127408
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "baseline": "atomic_P4",
+      "fps_change_percent": -0.07765161430408618,
+      "p95_gap_reduction_percent": -0.08183932803849103,
+      "baseline_p95_ms": 104.7270329,
+      "candidate_p95_ms": 104.8127408
+    },
+    {
+      "episode": 466,
+      "repeat": 1,
+      "baseline": "private_progressive_P4",
+      "fps_change_percent": -0.13462877608552137,
+      "p95_gap_reduction_percent": 14.390242761326844,
+      "baseline_p95_ms": 122.43083519999999,
+      "candidate_p95_ms": 104.8127408
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "baseline": "native_P4",
+      "fps_change_percent": -0.7911964434609509,
+      "p95_gap_reduction_percent": 13.262321475343574,
+      "baseline_p95_ms": 120.8926637,
+      "candidate_p95_ms": 104.85949000000001
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "baseline": "atomic_P4",
+      "fps_change_percent": -0.36962188950505626,
+      "p95_gap_reduction_percent": -0.0812749613193331,
+      "baseline_p95_ms": 104.7743347,
+      "candidate_p95_ms": 104.85949000000001
+    },
+    {
+      "episode": 467,
+      "repeat": 0,
+      "baseline": "private_progressive_P4",
+      "fps_change_percent": -0.3986133125006064,
+      "p95_gap_reduction_percent": 14.395842478924015,
+      "baseline_p95_ms": 122.4934548,
+      "candidate_p95_ms": 104.85949000000001
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "baseline": "native_P4",
+      "fps_change_percent": -0.4286212631660624,
+      "p95_gap_reduction_percent": 13.322744312893898,
+      "baseline_p95_ms": 120.8823807,
+      "candidate_p95_ms": 104.7775302
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "baseline": "atomic_P4",
+      "fps_change_percent": 0.011499475663878655,
+      "p95_gap_reduction_percent": -0.005301799435186716,
+      "baseline_p95_ms": 104.7719754,
+      "candidate_p95_ms": 104.7775302
+    },
+    {
+      "episode": 467,
+      "repeat": 1,
+      "baseline": "private_progressive_P4",
+      "fps_change_percent": -0.028661890330172746,
+      "p95_gap_reduction_percent": 14.456123509889828,
+      "baseline_p95_ms": 122.4839632,
+      "candidate_p95_ms": 104.7775302
+    }
+  ],
+  "matrix81": {
+    "aggregates": {
+      "ordinary": {
+        "fps": 49.388271711970035,
+        "mean_ms_per_4frame_block": 80.9909175365497,
+        "journal_bytes": 0,
+        "peak_allocated_bytes_range": [
+          12453343744,
+          12654670336
+        ]
+      },
+      "wavefront": {
+        "fps": 50.18350973669096,
+        "mean_ms_per_4frame_block": 79.70753721198831,
+        "journal_bytes": 0,
+        "peak_allocated_bytes_range": [
+          12620136960,
+          12855286272
+        ]
+      },
+      "borrowed_eager": {
+        "fps": 49.91062203819163,
+        "mean_ms_per_4frame_block": 80.14331892397661,
+        "journal_bytes": 254430720,
+        "peak_allocated_bytes_range": [
+          12875444224,
+          13143879680
+        ]
+      },
+      "live_eager": {
+        "fps": 50.14434573090638,
+        "mean_ms_per_4frame_block": 79.76982670906433,
+        "journal_bytes": 30481920,
+        "peak_allocated_bytes_range": [
+          12651495424,
+          12887083008
+        ]
+      }
+    },
+    "contrasts": [
+      {
+        "baseline": "ordinary",
+        "geomean_fps_change_percent": 1.5308776612912078,
+        "positive_pairs": 12,
+        "pairs": 12,
+        "paired_allocated_bytes_saved_range": [
+          -265698816,
+          -131042816
+        ]
+      },
+      {
+        "baseline": "wavefront",
+        "geomean_fps_change_percent": -0.07804158375942505,
+        "positive_pairs": 0,
+        "pairs": 12,
+        "paired_allocated_bytes_saved_range": [
+          -98905600,
+          169968128
+        ]
+      },
+      {
+        "baseline": "borrowed_eager",
+        "geomean_fps_change_percent": 0.46828447166196163,
+        "positive_pairs": 12,
+        "pairs": 12,
+        "paired_allocated_bytes_saved_range": [
+          190394368,
+          358166528
+        ]
+      }
+    ],
+    "old_protection_difference_ms": 0.43578171198829807,
+    "new_protection_difference_ms": 0.062289497076022826,
+    "protection_difference_reduction_percent": 85.70626179060596,
+    "remaining_protection_only_speedup_bound_percent": 0.07814756201833806,
+    "bound_scope": "Conditional on unchanged work/schedule and measured pure-wavefront mean; not a bound on other models or new work elimination.",
+    "journal_reduction_percent": 88.0195599022005,
+    "logical_KV_checkpoint_bytes_removed_per57blocks": 12765081600,
+    "arbitrary_physical_checkpoint": false,
+    "natural_quality_rejection_benefit_established": false
+  },
+  "cancellation29": {
+    "accepted_clips": 8,
+    "groups_before": 128,
+    "groups_after": 120,
+    "reduction_percent": 6.25,
+    "increment_over_best_simple": 0,
+    "scope": "Within these four single-decision windows, always-stop is acceptable and matches finite hindsight. This establishes a local quality-feasible work reduction; internal-information selection adds zero work savings over the strongest simple rule here. It does not establish repeated-stop quality, FPS, whole-board VRAM reduction or native realtime."
+  },
+  "full_deadline_table_interpretation": "200ms was the original08 target.100/150/250 also retained;150ms is not improved in both episodes. Host eligible-event counts are not independent statistical samples.",
+  "same_input_retry_quality": "For exact deterministic retries with the same state/input/noise, outputs and their deterministic quality scores are unchanged. Recovery capability alone cannot improve an already rejected image.",
+  "application_status": "Real host-deadline and finite cancellation evidence exists; original60FPS plus onlineQ closure and capacity-expanded deployment remain unestablished.",
+  "new_GPU_jobs": 0,
+  "new_human_labels": 0
+}
