@@ -1,0 +1,81 @@
+{
+  "schema": "tidekv_external95/v1",
+  "created_utc": "2026-11-17T12:52:52.699562+00:00",
+  "status": "implementation_qualification",
+  "scene": "Local single RTX5080 continuous interactive world-model generation, current inputs only, deadline and composite acceptance constrained. No future action prediction.",
+  "purpose": "Repair missing external-method comparison; distinguish official runtime, external research method, and internal ablation.",
+  "historical_baseline_audit": {
+    "Matrix_default": "Official Matrix-Game-4 pinned runtime: external implementation, +1.548% reported, not a separate external optimization paper.",
+    "Matrix_ordinary": "Locally optimized ordinary runtime: +1.531% existing result. Internal control.",
+    "Matrix_protected": "Same-function internal recovery control: +0.468%.",
+    "Lingbot_22pct": "Own older ROB implementation, not external method.",
+    "Waypoint_14pct": "Same-output internal maintenance scheduling control, not external method.",
+    "DSpark": "Prior native llama.cpp/draft qualification exists; supplementary LLM evidence, not a video baseline."
+  },
+  "selected_candidate": {
+    "name": "Speculative Forcing, training-free verifier",
+    "paper": "https://arxiv.org/html/2610.22347v1",
+    "author_repo": "https://github.com/naver-ai/speculative-forcing",
+    "implementation_availability": "README only; author code not yet released as checked this turn",
+    "implementation_label": "Independent paper reproduction; not official implementation",
+    "why": "Same Lingbot-World2.0 Causal-Fast1.3B weights already on5080; intermediate draft verification and token KV lifetimes; directly relevant streaming video mechanism.",
+    "scope": "All tokens first step, commit accepted tokens, only active tokens later forwards, retained per-layer KV, complete clean pass after chunk; published training-free thresholds, no verifier training.",
+    "published_parameters": {
+      "threshold_red": 0.375,
+      "threshold_stab": 0.3,
+      "spatial_gaussian": [
+        9,
+        1.0
+      ],
+      "temporal_gaussian": "current and later frames in chunk, sigma1",
+      "schedule": [
+        1000,
+        937.5,
+        833.3,
+        625
+      ],
+      "paper_chunk_latent_frames": 4
+    },
+    "local_scene_adaptation": "Use existing low-latency1latent-frame chunk as initial qualification; all arms identical configuration. This is explicitly an adaptation, not replication of published H100 FPS."
+  },
+  "gates": [
+    "All-active adapter vs untouched native output/RNG/cache; published policy implements real token skipping, not a masked full compute simulation.",
+    "Sparse execution vs independent dense semantic reference on same active masks; quantify shape-dependent numerical differences.",
+    "No comparison to TideKV until baseline qualification passes; no performance claim from policy dry run or compilation.",
+    "Paired order, same image/model/noise/precision/compiler/cache budgets/decoder/inputs; record full time including verification/clean/decoding, throughput, gap tails, input deadlines, allocations.",
+    "External standalone vs external plus TideKV must use the same denoising decisions for mechanism isolation. If outputs differ, require new quality evidence; never copy old labels.",
+    "Stop or repair on OOM/semantic failure; preserve failure; no broad hyperparameter search to manufacture gain."
+  ],
+  "screened_out": [
+    {
+      "name": "RealtimeWAM How Fast Can I Run",
+      "reason": "Released OpenWAM checkpoint/runtime needs >=48GiB; mismatched current16GiB and model. No model downloaded."
+    },
+    {
+      "name": "ReelCache",
+      "reason": "Committed-history archive/fork/restore and different14B model integration; useful related system, not primary current interactive generation opponent. Only2.5MBcode fetched."
+    },
+    {
+      "name": "vLLM/PagedAttention, DSpark LLM",
+      "reason": "Do not substitute LLM throughput for primary video scene or rename internal buffer-copy code an official vLLM comparison."
+    }
+  ],
+  "network": {
+    "new_models_downloaded": 0,
+    "ReelCache_code_bytes_approx": 2500000,
+    "ReelCache_sha256": "c259210a98162943f7cfdd1589a69353f3c6a3b69e7f3d564edb95d443a0174a",
+    "ipv6_first": "codeload no usableAAAA; rawIPv6 connection timeout; small code-onlyIPv4 fallback",
+    "large_transfers": 0
+  },
+  "remote": {
+    "host_alias": "kvlt-5080",
+    "root": "/home/ws/work/kv_video_exp",
+    "last_verified": "GPU idle,15MiBused,328GBdiskfree before launch"
+  },
+  "not_yet_established": [
+    "Actual speed/quality against external paper",
+    "Incremental TideKV benefit over external policy",
+    "New compositeQ acceptance"
+  ],
+  "recovery": "Check live5080processes/status before launching; never restart based on saved running flags."
+}

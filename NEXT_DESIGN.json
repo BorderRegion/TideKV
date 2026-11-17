@@ -1,12 +1,16 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "advisor_report94_complete",
-  "updated_utc": "2026-11-17T12:17:55.294406+00:00",
+  "status": "external_baseline95_qualification",
+  "updated_utc": "2026-11-17T12:52:52.699562+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "修订报告已交付，按用户审读意见继续；当前具体机制范围无新增必做实验，扩大在线Q或容量主张时才冻结相应验证。",
-  "next_required_work": [],
+  "next_action": "Follow external95 protocol: correctness first, external same-scene performance then TideKV increment; latest user authorization supersedes prior no-new-experiment default.",
+  "next_required_work": [
+    "External baseline qualification",
+    "Scene-matched external comparison",
+    "Reflect and correct baseline-origin reporting"
+  ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
     "learned selectors61/64",

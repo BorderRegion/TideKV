@@ -1,12 +1,12 @@
 {
   "snapshot_utc": "2026-11-17T12:17:55.294406+00:00",
   "goal_status": "complete",
-  "phase": "advisor_report94_complete",
+  "phase": "external_baseline95_qualification",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "修订报告已交付，按用户审读意见继续；当前具体机制范围无新增必做实验，扩大在线Q或容量主张时才冻结相应验证。",
+  "next_action": "Qualify independent Speculative Forcing TF reproduction on existing Lingbot local interactive configuration; no performance result yet.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2858,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T12:17:55.294406+00:00",
+  "updated_utc": "2026-11-17T12:52:52.699562+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4612,7 +4612,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "advisor_report94_complete",
+  "current_phase": "external_baseline95_qualification",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -5468,5 +5468,10 @@
     "model_or_video_transfer_bytes": 0,
     "artifact_transfer_bytes": 2203445,
     "prior_version_retained_in_git": "94469e24ca6b2e622385408c0cd5d54b7432daeb"
+  },
+  "external_baseline95": {
+    "protocol": "evidence/TideKV_External_95_protocol.json",
+    "status": "implementation_qualification",
+    "user_scene_reminder": "local single-GPU real-time interactive video; no future action prediction"
   }
 }
