@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-SOURCE_COMMIT = 'ddcaa019491c4556f41d2171d53030656347e041'
+SOURCE_COMMIT = '94469e24ca6b2e622385408c0cd5d54b7432daeb'
 def source_bytes(name):
     return subprocess.check_output(['git', 'show', SOURCE_COMMIT+':'+name], cwd=ROOT)
 OUT = Path(__file__).resolve().parents[1] / 'data'
@@ -26,6 +26,10 @@ sources = [
     'evidence/Waypoint_Review_29_Verbal_01_summary.json',
     'evidence/Waypoint_Review_21_Verbal_01_summary.json',
     'evidence/TideKV_Dependency_02_summary.json',
+    'evidence/Lingbot_Cancel_Irregular_Analysis_01.json',
+    'sources/Lingbot_Cancel_Irregular_Protocol_01.json',
+    'evidence/TideKV_History_93_audit.json',
+    'evidence/Waypoint_Last_Reader_55_summary.json',
     'BEST_EVIDENCE_LEDGER.txt',
 ]
 manifest = {}
@@ -37,6 +41,9 @@ for name in sources:
 d = json.loads(source_bytes(sources[0]))
 a = json.loads(source_bytes('evidence/TideKV_Contribution_91_analysis.json'))
 payload = dict(derived=d, contribution=a,
+              lingbot_shared=json.loads(source_bytes('evidence/Lingbot_Shared_Prefix_01_summary.json')),
+              lingbot_cancel=json.loads(source_bytes('evidence/Lingbot_Cancel_Irregular_Analysis_01.json')),
+              history_audit=json.loads(source_bytes('evidence/TideKV_History_93_audit.json')),
               audit=json.loads(source_bytes('evidence/TideKV_Contribution_91_backup_search.json')),
               references=json.loads(source_bytes('evidence/TideKV_Related_Work_89.json')))
 (OUT / 'report_data.json').write_text(json.dumps(payload, ensure_ascii=False, indent=2)+'\n')

@@ -1,12 +1,12 @@
 {
-  "snapshot_utc": "2026-11-17T12:00:44.391139+00:00",
+  "snapshot_utc": "2026-11-17T12:17:55.294406+00:00",
   "goal_status": "complete",
-  "phase": "historical_reread93_complete",
+  "phase": "advisor_report94_complete",
   "active_GPU_job_at_last_check": null,
   "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "先按历史证据调整贡献论证与报告重点；只有明确扩大在线Q或容量主张时再冻结新实验，不重做既有取消、最小集合和最终版本桥接。",
+  "next_action": "修订报告已交付，按用户审读意见继续；当前具体机制范围无新增必做实验，扩大在线Q或容量主张时才冻结相应验证。",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2365,7 +2365,7 @@
     "design": "Research_Next_18_design.json",
     "new_GPU_runs": 0
   },
-  "last_turn_classification": "historical_repository_reread_and_contribution_emphasis_correction",
+  "last_turn_classification": "authorized_advisor_report_revision_using_frozen_evidence",
   "previous_goal_turn_classification": "progress_review31_resolved_completeP8_routing_prepared",
   "consumer_deferral19": {
     "status": "completed_consumer_deferral19_analysis",
@@ -2858,7 +2858,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T12:00:44.391139+00:00",
+  "updated_utc": "2026-11-17T12:17:55.294406+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4612,7 +4612,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "historical_reread93_complete",
+  "current_phase": "advisor_report94_complete",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -5400,5 +5400,73 @@
     "new_human_labels": 0,
     "model_media_transfer_bytes": 0,
     "next_action": "先按历史证据调整贡献论证与报告重点；只有明确扩大在线Q或容量主张时再冻结新实验，不重做既有取消、最小集合和最终版本桥接。"
+  },
+  "advisor_report94": {
+    "schema": "tidekv_advisor_report94/v1",
+    "status": "completed",
+    "updated_utc": "2026-11-17T12:17:55.294406+00:00",
+    "base_commit": "94469e24ca6b2e622385408c0cd5d54b7432daeb",
+    "task": "Revise Chinese advisor report using recovered historical evidence; no new experiments",
+    "delivery": {
+      "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
+      "sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
+      "bytes": 446060,
+      "previous_pdf_sha256": "cf2ea50c73d2577774e6ddb42be56f48b3c62a2dc9fcb6c831fac091298420e5",
+      "free_bytes_before": 2224128,
+      "free_bytes_after": 1777664,
+      "atomic_replace": true,
+      "cleanup_deleted_files": [],
+      "schema": "tidekv_advisor_report_revision94_delivery/v1",
+      "delivered_utc": "2026-11-17T12:16:23.859510+00:00",
+      "pages": 10,
+      "vector_figures": 5,
+      "remote_host": "ac6.chaoxi.online",
+      "repository_path": "paper/advisor92/TideKV_Research_Report_zh.pdf",
+      "local_path": "/home/jiu/vedio_kv_exp/deliverables/TideKV_Research_Report_zh.pdf",
+      "ipv6": true,
+      "build_directory": "/dev/shm/tidekv_report94",
+      "model_or_video_transfer_bytes": 0,
+      "artifact_transfer_bytes": 2203445,
+      "prior_version_retained_in_git": "94469e24ca6b2e622385408c0cd5d54b7432daeb"
+    },
+    "validation": "paper/advisor92/validation.json",
+    "visual_review": "paper/advisor92/visual_review.json",
+    "changes": [
+      "Lead with same-output P95 host-gap improvement14.39–14.46% and cross-backend protection costs",
+      "Lingbot extra allocated peak4.992→0.440GiB and net cycle time21.572→1.971ms, separately from ordinary baseline",
+      "Add96 actual-arrival cancellation runs with same-snapshot control and continuity costs",
+      "Clarify finite CPU minimum-backup scope; two mechanism contributions plus validation evidence",
+      "Treat online quality goodput and capacity crossing as optional expanded claims, not missing proof of current use"
+    ],
+    "pages": 10,
+    "vector_figures": 5,
+    "scientific_results_changed": false,
+    "new_GPU_runs": 0,
+    "new_human_labels": 0,
+    "model_media_transfer_bytes": 0,
+    "ftp_cleanup_files": [],
+    "next_action": "修订报告已交付，按用户审读意见继续；当前具体机制范围无新增必做实验，扩大在线Q或容量主张时才冻结相应验证。"
+  },
+  "advisor_report_current": {
+    "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
+    "sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
+    "bytes": 446060,
+    "previous_pdf_sha256": "cf2ea50c73d2577774e6ddb42be56f48b3c62a2dc9fcb6c831fac091298420e5",
+    "free_bytes_before": 2224128,
+    "free_bytes_after": 1777664,
+    "atomic_replace": true,
+    "cleanup_deleted_files": [],
+    "schema": "tidekv_advisor_report_revision94_delivery/v1",
+    "delivered_utc": "2026-11-17T12:16:23.859510+00:00",
+    "pages": 10,
+    "vector_figures": 5,
+    "remote_host": "ac6.chaoxi.online",
+    "repository_path": "paper/advisor92/TideKV_Research_Report_zh.pdf",
+    "local_path": "/home/jiu/vedio_kv_exp/deliverables/TideKV_Research_Report_zh.pdf",
+    "ipv6": true,
+    "build_directory": "/dev/shm/tidekv_report94",
+    "model_or_video_transfer_bytes": 0,
+    "artifact_transfer_bytes": 2203445,
+    "prior_version_retained_in_git": "94469e24ca6b2e622385408c0cd5d54b7432daeb"
   }
 }

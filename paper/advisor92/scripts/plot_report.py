@@ -72,17 +72,15 @@ for y,val in enumerate([3*B+C,C]):axs[0].text(val+4,y,f'{val:.2f}',va='center',f
 axs[0].set_yticks([0,1],['同功能保护参考','TideKV']);axs[0].invert_yaxis();axs[0].set_xlim(0,290)
 axs[0].set_xlabel('GPU 恢复日志（MiB）');axs[0].set_title('Matrix：恢复日志减少 88.02%',loc='left',pad=13)
 axs[0].legend(loc='upper left',bbox_to_anchor=(-.03,-.34),frameon=False,fontsize=10)
-groups=['原子提交 ROB','同可见性参考','TideKV']
-owned=[66476566/2**20,50332182/2**20,41310742/2**20];scratch=[38082560/2**20,12916736/2**20,38082560/2**20]
-x=np.arange(3)
-axs[1].bar(x-.17,owned,.3,color=TEAL,label='私有持有量')
-axs[1].bar(x+.17,scratch,.3,color='#E3D3B9',label='临时工作区')
-for shift,vals in [(-.17,owned),(.17,scratch)]:
-    for xx,v in zip(x+shift,vals):axs[1].text(xx,v+1,f'{v:.1f}',ha='center',fontsize=10)
-axs[1].set_xticks(x,groups);axs[1].set_ylabel('各自高水位（MiB）');axs[1].set_ylim(0,78)
-axs[1].set_title('Waypoint：私有持有量减少 17.92%',loc='left',pad=13)
-axs[1].legend(loc='upper left',bbox_to_anchor=(0,-.34),ncol=2,frameon=False,fontsize=10)
-for ax in axs:ax.grid(axis='x' if ax==axs[0] else 'y',alpha=.13);ax.set_axisbelow(True)
+g=D['lingbot_shared']['gains']
+vals=[g['rob_extra_peak_GiB_before'],g['rob_extra_peak_GiB_after']]
+axs[1].barh([0,1],vals,color=['#A6B9C5',TEAL],height=.44)
+for y,v in enumerate(vals):axs[1].text(v+.08,y,f'{v:.3f}',va='center',fontsize=10)
+axs[1].set_yticks([0,1],['旧 ROB','共享历史 ROB']);axs[1].invert_yaxis()
+axs[1].set_xlim(0,5.9);axs[1].set_xlabel('相对各自普通路径的附加峰值（GiB）')
+axs[1].set_title('Lingbot：附加保护显存减少 91.19%',loc='left',pad=13)
+axs[1].text(0,-.38,'同一套共享优化同时用于普通路径与 ROB',transform=axs[1].transAxes,fontsize=10,color=GREY)
+for ax in axs:ax.grid(axis='x',alpha=.13);ax.set_axisbelow(True)
 fig.subplots_adjust(left=.14,right=.99,top=.82,bottom=.32,wspace=.4)
 save(fig,'memory')
 
@@ -105,4 +103,18 @@ arrow((8.47,2.25),(8.47,1.65));arrow((1.47,2.25),(1.47,1.65))
 ax.text(5,1.96,'保护版本使交错执行可行；发布与存储退休分别推进',ha='center',color=NAVY,fontsize=10)
 fig.subplots_adjust(left=0,right=1,top=1,bottom=0)
 save(fig,'mechanism')
-print('Created four vector scientific figures.')
+# Actual-arrival cancellation: disclose both schedules and the matched-observation control.
+fig,axs=plt.subplots(1,2,figsize=(9.2,2.95),sharey=True)
+for ax,policy,title in zip(axs,['one_retain_p4','one_retain_p8'],['较频维护：期限违约显著减少','较疏维护：取消仍有剩余违约']):
+    groups={g['mode']:g for g in D['lingbot_cancel']['groups'] if g['policy']==policy}
+    modes=['ordinary','snapshot_only','cancel_stale']
+    counts=[groups[m]['misses_200ms'] for m in modes]
+    ax.bar(range(3),counts,color=[GREY,AMBER,TEAL],width=.53)
+    for x,c in enumerate(counts):ax.text(x,c+1.2,f'{c}/80',ha='center',fontsize=11)
+    ax.set_xticks(range(3),['强普通','同快照\n不取消','实际到达\n后取消'])
+    ax.set_ylim(0,45);ax.set_yticks([0,10,20,30,40]);ax.grid(axis='y',alpha=.13);ax.set_axisbelow(True)
+    ax.set_title(title,loc='left',pad=13)
+axs[0].set_ylabel('超过 200 ms 的输入响应数（越低越好）')
+fig.subplots_adjust(left=.08,right=.99,top=.82,bottom=.23,wspace=.25)
+save(fig,'cancellation')
+print('Created five vector scientific figures.')

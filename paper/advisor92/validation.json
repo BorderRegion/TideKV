@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "pages": 9,
-  "pdf_bytes": 407522,
-  "pdf_sha256": "cf2ea50c73d2577774e6ddb42be56f48b3c62a2dc9fcb6c831fac091298420e5",
+  "pages": 10,
+  "pdf_bytes": 446060,
+  "pdf_sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
   "service_rows": 72,
   "timing_windows": 16,
   "browser_visits": 8,
@@ -45,30 +45,78 @@
     }
   ],
   "journal_reduction_percent": 88.0195599022005,
+  "lingbot_extra_memory_reduction_percent": 91.1933973046024,
+  "lingbot_net_cycle_cost_reduction_percent": 90.86156184712304,
+  "cancellation_groups_recomputed": [
+    {
+      "policy": "one_retain_p4",
+      "mode": "ordinary",
+      "runs": 16,
+      "events": 80,
+      "misses": 34
+    },
+    {
+      "policy": "one_retain_p4",
+      "mode": "snapshot_only",
+      "runs": 16,
+      "events": 80,
+      "misses": 16
+    },
+    {
+      "policy": "one_retain_p4",
+      "mode": "cancel_stale",
+      "runs": 16,
+      "events": 80,
+      "misses": 0
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "ordinary",
+      "runs": 16,
+      "events": 80,
+      "misses": 37
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "snapshot_only",
+      "runs": 16,
+      "events": 80,
+      "misses": 20
+    },
+    {
+      "policy": "one_retain_p8",
+      "mode": "cancel_stale",
+      "runs": 16,
+      "events": 80,
+      "misses": 15
+    }
+  ],
   "all_fonts_embedded_with_unicode": true,
   "no_overfull_or_missing_glyphs": true,
   "no_internal_experiment_ids_in_rendered_text": true,
   "per_page_extracted_characters": [
     1441,
-    1702,
-    2067,
-    2419,
+    2155,
+    2015,
+    1732,
     1318,
-    1240,
-    1669,
-    1168,
-    1595
+    1280,
+    1949,
+    1797,
+    1188,
+    1586
   ],
-  "four_vector_figures": true,
+  "vector_figures": 5,
   "new_inference_runs": 0,
   "new_human_labels": 0,
   "warning_lines": [
-    "Underfull \\hbox (badness 10000) in paragraph at lines 119--119",
-    "Underfull \\hbox (badness 2318) in paragraph at lines 144--144",
-    "Underfull \\hbox (badness 2486) in paragraph at lines 144--144",
-    "Underfull \\hbox (badness 10000) in paragraph at lines 178--178",
-    "Underfull \\hbox (badness 1210) in paragraph at lines 178--178",
-    "Underfull \\hbox (badness 10000) in paragraph at lines 178--178"
+    "Underfull \\hbox (badness 10000) in paragraph at lines 127--127",
+    "Underfull \\hbox (badness 2318) in paragraph at lines 177--177",
+    "Underfull \\hbox (badness 2486) in paragraph at lines 177--177",
+    "Underfull \\hbox (badness 1097) in paragraph at lines 190--191",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 213--213",
+    "Underfull \\hbox (badness 1210) in paragraph at lines 213--213",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 213--213"
   ],
   "visual_inspection": "Recorded separately after viewing rendered pages; this script cannot judge layout aesthetics."
 }

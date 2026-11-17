@@ -33,11 +33,33 @@ assert len(list(csv.DictReader((R/'data/browser_runs.csv').open())))==8
 for x in D['contribution']['host_deadlines08']:
     assert abs(100*x['baseline_misses']/x['eligible_inputs']-x['baseline_miss_percent'])<1e-10
     assert abs(100*x['candidate_misses']/x['eligible_inputs']-x['candidate_miss_percent'])<1e-10
+# Reaggregate all actual-arrival runs, retaining the control arm and both schedules.
+lg=D['lingbot_cancel'];assert len(lg['runs'])==96
+cancel_checks=[]
+for g in lg['groups']:
+    runs=[r for r in lg['runs'] if r['policy']==g['policy'] and r['mode']==g['mode']]
+    responses=[e for r in runs for e in r['responses']]
+    assert len(runs)==16 and len(responses)==80
+    misses=sum(e['miss_200ms'] for e in responses)
+    assert misses==g['misses_200ms']
+    assert sorted(set(r['frames_in_3s'] for r in runs))==g['frames_in_3s_values']
+    assert max(r['max_host_chunk_gap_ms'] for r in runs)==g['max_host_chunk_gap_ms']
+    cancel_checks.append(dict(policy=g['policy'],mode=g['mode'],runs=len(runs),events=len(responses),misses=misses))
+ls={g['arm']:g for g in D['lingbot_shared']['groups']}
+def extra(prefix,key):
+    i=ls[prefix+'_interleaved'];o=ls[prefix+'_immediate']
+    return i[key]-o[key]
+extra_before=extra('old','peak_allocated_GiB');extra_after=extra('shared','peak_allocated_GiB')
+assert round((1-extra_after/extra_before)*100,2)==91.19
+net_before=ls['old_interleaved']['cycle_means']['total_ms']-ls['old_immediate']['cycle_means']['total_ms']
+net_after=ls['shared_interleaved']['cycle_means']['total_ms']-ls['shared_immediate']['cycle_means']['total_ms']
+assert round(net_before,3)==21.572 and round(net_after,3)==1.971
+assert round((1-net_after/net_before)*100,2)==90.86
 pdf=R/'TideKV_Research_Report_zh.pdf'
 info=subprocess.check_output(['pdfinfo',str(pdf)],text=True)
-pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1]);assert pages==9
+pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1]);assert pages==10
 text=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True)
-for value in ['88.02','85.71','1.531','0.468','17.92','48.389','2,584','5,044','0.078']:
+for value in ['88.02','85.71','1.531','0.468','17.92','48.389','2,584','5,044','0.078','14.39','91.19','21.572','1.971','34/80','16/80']:
     assert value in text,value
 for pattern in [r'阶段\s*\d',r'\bS[1-9]\d*\b',r'\bM(?:78|81)\b',r'\bW(?:21|22)\b',r'review\d+',r'阶段性汇报']:
     assert not re.search(pattern,text,re.I),pattern
@@ -48,10 +70,13 @@ for bad in ['Overfull','Missing character','Undefined control sequence','undefin
     assert bad not in log,bad
 result=dict(status='passed',pages=pages,pdf_bytes=pdf.stat().st_size,pdf_sha256=sha(pdf),
     service_rows=72,timing_windows=16,browser_visits=8,contrasts_recomputed=computed,
-    journal_reduction_percent=reduction,all_fonts_embedded_with_unicode=True,
+    journal_reduction_percent=reduction,
+    lingbot_extra_memory_reduction_percent=(1-extra_after/extra_before)*100,
+    lingbot_net_cycle_cost_reduction_percent=(1-net_after/net_before)*100,
+    cancellation_groups_recomputed=cancel_checks,all_fonts_embedded_with_unicode=True,
     no_overfull_or_missing_glyphs=True,no_internal_experiment_ids_in_rendered_text=True,
     per_page_extracted_characters=[len(x) for x in text.split('\f') if x.strip()],
-    four_vector_figures=True,new_inference_runs=0,new_human_labels=0,
+    vector_figures=5,new_inference_runs=0,new_human_labels=0,
     warning_lines=[x for x in log.splitlines() if 'Underfull' in x],
     visual_inspection='Recorded separately after viewing rendered pages; this script cannot judge layout aesthetics.')
 (R/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')

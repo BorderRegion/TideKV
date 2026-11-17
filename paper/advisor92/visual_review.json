@@ -1,6 +1,7 @@
 {
-  "status": "passed",
-  "all_pages_viewed": [
+  "reviewed_utc": "2026-11-17T12:16:23.859510+00:00",
+  "pdf_sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
+  "pages_inspected": [
     1,
     2,
     3,
@@ -9,20 +10,17 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
-  "changed_figures_reviewed_again": [
-    2,
-    3,
-    4,
-    5
+  "render_width_pixels": 1100,
+  "method": "Manually inspected all rendered pages in four contact sheets with view_image",
+  "result": "passed",
+  "checks": [
+    "Ten intentional pages, no blank pages or split sections",
+    "All five vector figures legible with no label overlap",
+    "Tables, captions, equations and references fit within margins",
+    "Natural Chinese progression without internal experiment identifiers"
   ],
-  "initial_layout_fixes": [
-    "Separated paired-ratio labels from observations",
-    "Moved memory legends below axis labels",
-    "Increased figure label fonts"
-  ],
-  "final_observation": "No clipped text, overlapping labels, blank pages, or missing glyphs; four vector figures and natural Chinese section flow.",
-  "underfull_warnings": "Limited to narrow table-cell spacing; reviewed visually, no clipped or overflowing content.",
-  "source_integrity": "All 1497 pre-existing tracked files unchanged before report completion metadata update."
+  "new_labels": 0
 }

@@ -182,3 +182,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 导师汇报92：paper/advisor92/包含9页中文PDF、LaTeX、4矢量图、导出/绘图/核验脚本、固定Git来源与验证回执。evidence/TideKV_Report_92_summary.json、delivery.json；ac6文件TideKV_Research_Report_zh.pdf。没有新增科学结果。
 
 历史重读93：evidence/TideKV_History_93_review.txt、audit.json、summary.json；78提交/33结果/1521来源/14历史版本核验，96取消运行六组与同可见性计时重算。报告不改，无新实验。
+
+报告修订94：evidence/TideKV_Report_94_summary.json、revision.txt、delivery.json；paper/advisor92当前10页/5矢量图，数据与渲染验证通过。没有新科学测量。
