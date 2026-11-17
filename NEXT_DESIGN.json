@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
   "status": "active_finite_external_validation",
-  "updated_utc": "2026-11-17T21:41:08.324382+00:00",
+  "updated_utc": "2026-11-17T21:51:29.252208+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "R44 failed and PID exited before protected replay. Stop cross-process exact-replay/compiler diagnosis. R42 same-process qualification and matched live prefix remain valid. Prepare one finite same-process test of a shared immediate accepted-RGB callback and deadline-aware cancellation, using only arrived inputs and measured cost; all controls share common improvements.",
+  "next_action": "Verify actual R45 PID2025444/status/log; six-arm same-process finite actual-arrival batch. Shared accepted-RGB callback before clean enqueue and common deadline gate; source receives only delivered inputs. Qualify all4protected warmups, then18timingwindows. Analyze with analyze_deadline_live_95.py only after completion; recompute policy decisions and publication fences from timestamps. No threshold/schedule/backend grid.",
   "next_required_work": [
-    "Close failed cross-process replay; preserve source/live evidence",
-    "Implement shared immediate accepted-RGB callback with irrevocable publication guard",
-    "One finite deadline-aware cancellation comparison; no grid"
+    "Finish active frozen R45 finite batch",
+    "Independent timestamp/decision/publication-fence analysis",
+    "Reflect on real-time tradeoff and stop or finish without tuning grid"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -40,8 +40,8 @@
   "new_quality_status": "Current external branches unassessed; prepare only useful matched review, no old label transfer",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "Causal protection cost under identical actual recorded work",
-    "Conditional deadline-aware policy; no grid"
+    "Active R45 common early-publication and deadline gate",
+    "Attribution and conclusion, no new model download"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
@@ -50,6 +50,11 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": null,
-  "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json"
+  "active_launch": "evidence/TideKV_External_95_r45_launch.json",
+  "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
+  "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
+  "closed_cross_process_replay": [
+    "R43",
+    "R44"
+  ]
 }

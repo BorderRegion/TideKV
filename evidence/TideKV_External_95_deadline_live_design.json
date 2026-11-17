@@ -1,0 +1,210 @@
+{
+  "schema": "external95_deadline_live_design/v1",
+  "status": "frozen_pending_CPU_import",
+  "prepared_utc": "2026-11-17T21:45:29.523775+00:00",
+  "question": "Do measured recovery savings improve deadline-constrained fresh output when unnecessary cancellations are suppressed and every control gets immediate accepted-RGB publication?",
+  "arm_config": {
+    "native_four": {
+      "protection": "none",
+      "sampler": "native4",
+      "policy": "none"
+    },
+    "external_tf": {
+      "protection": "none",
+      "sampler": "TF",
+      "policy": "none"
+    },
+    "row_greedy": {
+      "protection": "evicted_row_undo",
+      "sampler": "TF",
+      "policy": "greedy"
+    },
+    "tide_greedy": {
+      "protection": "retry_readset",
+      "sampler": "TF",
+      "policy": "greedy"
+    },
+    "row_deadline": {
+      "protection": "evicted_row_undo",
+      "sampler": "TF",
+      "policy": "deadline"
+    },
+    "tide_deadline": {
+      "protection": "retry_readset",
+      "sampler": "TF",
+      "policy": "deadline"
+    }
+  },
+  "warmup_chunks": 66,
+  "window_seconds": 8,
+  "max_blocks": 192,
+  "response_budget_ms": 200,
+  "timeline": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.37,
+      0.012788497447724036
+    ],
+    [
+      0.91,
+      0.019816803384022513
+    ],
+    [
+      1.46,
+      0.007863693077476669
+    ],
+    [
+      2.08,
+      -0.0137553231872184
+    ],
+    [
+      2.39,
+      -0.01946812203282227
+    ],
+    [
+      2.95,
+      -0.01366107050197632
+    ],
+    [
+      3.61,
+      0.009334157101132865
+    ],
+    [
+      4.12,
+      0.019833867892029528
+    ],
+    [
+      4.49,
+      0.016894251959523716
+    ],
+    [
+      5.17,
+      -0.005314811556945352
+    ],
+    [
+      5.73,
+      -0.019369189477601814
+    ],
+    [
+      6.08,
+      -0.018386570507686266
+    ],
+    [
+      6.64,
+      -0.0023221628113919046
+    ],
+    [
+      7.19,
+      0.01584978064248788
+    ],
+    [
+      7.66,
+      0.019494394905123735
+    ]
+  ],
+  "workload": "One new predeclared aperiodic current-input schedule with16delivered poses over8s; no arrival-time sweep, no future inputs exposed to model. Same scene01,832x480,seed andactualnoisebank192.",
+  "round_orders": [
+    [
+      "external_tf",
+      "native_four",
+      "row_greedy",
+      "tide_greedy",
+      "row_deadline",
+      "tide_deadline"
+    ],
+    [
+      "tide_deadline",
+      "row_greedy",
+      "native_four",
+      "tide_greedy",
+      "external_tf",
+      "row_deadline"
+    ],
+    [
+      "row_deadline",
+      "external_tf",
+      "tide_greedy",
+      "native_four",
+      "row_greedy",
+      "tide_deadline"
+    ],
+    [
+      "tide_greedy",
+      "tide_deadline",
+      "row_deadline",
+      "row_greedy",
+      "native_four",
+      "external_tf"
+    ]
+  ],
+  "comparisons": [
+    [
+      "native_four",
+      "external_tf",
+      "External adaptive generation, not Tide credit"
+    ],
+    [
+      "external_tf",
+      "tide_deadline",
+      "Whole-system real-time tradeoff including added bounded recovery"
+    ],
+    [
+      "row_greedy",
+      "tide_greedy",
+      "Same blind cancellation rule"
+    ],
+    [
+      "row_deadline",
+      "tide_deadline",
+      "Same deadline rule with each implementation measured cost"
+    ],
+    [
+      "row_greedy",
+      "row_deadline",
+      "Common deadline policy under row undo"
+    ],
+    [
+      "tide_greedy",
+      "tide_deadline",
+      "Common deadline policy under read-set protection"
+    ]
+  ],
+  "cost_calibration": {
+    "none": {
+      "initial_clean_ms": 63.08162064247943,
+      "recovery_ms": 0.0,
+      "retained_roll_saving_ms": 0.0
+    },
+    "evicted_row_undo": {
+      "initial_clean_ms": 63.08162064247943,
+      "recovery_ms": 16.272682825724285,
+      "retained_roll_saving_ms": 0.0
+    },
+    "retry_readset": {
+      "initial_clean_ms": 63.08162064247943,
+      "recovery_ms": 0.19960319995880127,
+      "retained_roll_saving_ms": 14.310409545898438
+    }
+  },
+  "cost_calibration_sources": {
+    "TideKV_External_95_r42_live.json": "cfcf8d1081d3bb86ce7205b8508fc05d94d21875a69b6569917dca21a7a9de28",
+    "TideKV_External_95_r42_components.json": "47c87ca4cf40e9dea5c004c49594dd3af5e866073b3fc9f64f91441f73385524",
+    "TideKV_External_95_r42_prefix_audit.json": "1e4ad03ffa6b53ce26ea1c803975461ac4c9b35b112de4291bbea8e3292dedb2"
+  },
+  "calibration_scope": "Recovery from R42 median CUDA stream intervals; retained-roll estimate is median total-generation difference in the structurally matched two-attempt cancellation chunk, a cost heuristic rather than isolated-kernel or confidence guarantee. Clean time updates from last16 observed host clean-completion intervals after mature warmup; current attempt cost is already observed walltime.",
+  "policy": "Cancel superseded first attempt only if current input age + estimated clean + observed attempt cost >200ms and age + recovery + max(observed attempt cost - retained-roll saving,0) <=200ms. Otherwise publish completed output. Accept any second attempt. Same rule/info opportunity for both protections.",
+  "publication": "Synchronous accepted-CPU-RGB sink callback before P1clean enqueue, all arms. PublicationFence forbids rollback afterward; retirement releases protection after clean enqueue. Final clean fully drained for cycleFPS. This is common runtime work, not Tide-exclusive; no physical-display claim.",
+  "qualification": "Same-process TF reference for66fixed warmup chunks; all4protected arms each six poisoned rejects, RGB/latent/policy exact. R43/R44 cross-process historical-hash replay is closed; do not use cross-process hashes as humanQ or implementation gates.",
+  "measurement": "One excluded warm/qualification round, then three fixed alternating-order measured rounds. Zero in-window graph/JIT/autotune events; count all rejected work and final maintenance. Store predictions and exact timestamps; no automatic rerun grid.",
+  "quality": "External TF absolute quality unassessed; no borrowed historical labels. New acceptance needed only for claims beyond measured execution/QoS. Round1clips stay remote.",
+  "stop": "One finite policy intervention only. Preserve regression, prediction misses, invalid timing and all arms. Do not tune deadline, schedule, seed or TF thresholds after results.",
+  "source_sha256": {
+    "probe_deadline_live_95.py": "d98b14c2cb8545cbf58b74be20a491afeca30c74652abe153bcc1d5e719c290d",
+    "lingbot_deadline_policy_95.py": "b33d67e3c732bc9debe9b023a87ee3d4bf4892647110d67f95426c5dcc391cb9",
+    "analyze_deadline_live_95.py": "d78e6da7cc6a59e1b76ae9964e482c9ca5c5508c0cb416a800e287f1bee35559"
+  },
+  "frozen_utc": "2026-11-17T21:49:29.728310+00:00"
+}

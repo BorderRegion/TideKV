@@ -232,3 +232,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [全部实际取消逻辑轨迹](evidence/TideKV_External_95_r42_cancel_traces.json)、[固定工作量协议](evidence/TideKV_External_95_fresh_replay_design.json)、[启动回执](evidence/TideKV_External_95_r43_launch.json)、[回放计量手算及破坏检查](evidence/TideKV_External_95_replay_metrics_checks.json)。R43是离线成本归因，不是新在线响应结果。
 
 - [在线结构匹配前缀审计](evidence/TideKV_External_95_r42_prefix_audit.json)、[回放源轨迹差异](evidence/TideKV_External_95_r43_failure.json)、[反思与一次对齐修复](evidence/TideKV_External_95_r43_reflection.json)、[对齐协议](evidence/TideKV_External_95_fresh_replay_aligned_design.json)、[R44启动](evidence/TideKV_External_95_r44_launch.json)、[原始未保护前缀也不一致](evidence/TideKV_External_95_r44_failure.json)。支线已关闭。
+
+- [共同提前发布与期限取消协议](evidence/TideKV_External_95_deadline_live_design.json)、[CPU期限/发布边界检查](evidence/TideKV_External_95_deadline_policy_CPU.json)、[六组在线启动回执](evidence/TideKV_External_95_r45_launch.json)。新非周期输入与新共同端点，不能跨R42拼接速度比。
