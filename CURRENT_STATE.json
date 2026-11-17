@@ -1,35 +1,38 @@
 {
   "snapshot_utc": "2026-11-17T14:30:02.046007+00:00",
   "goal_status": "active_external_validation",
-  "phase": "external95_flash_numeric_running",
+  "phase": "external95_live_pilot_running",
   "active_GPU_job_at_last_check": {
-    "pid": 1999374,
+    "pid": 2000054,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
-      "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
+      "/home/ws/work/kv_video_exp/research/probe_external_realtime_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r10_flash_numeric",
-      "--blocks",
-      "20",
-      "--only",
-      "forced_sparse",
-      "--shadow",
-      "--eager",
-      "--attention",
-      "bf16_flash"
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r13_live",
+      "--protocol",
+      "/home/ws/work/kv_video_exp/research/TideKV_External_95_live_protocol_v3.json",
+      "--thresholds",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r7_calibration/calibration/calibration.json"
     ],
-    "launched_utc": "2026-11-17T14:38:51.055437+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r10_flash_numeric_launch/job.log",
+    "launched_utc": "2026-11-17T14:48:27.205001+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r13_live_launch/job.log",
     "source_sha256": {
+      "lingbot_tf_version_bank_95.py": "a2967a6ee9d1726c9b70d509989f2bb81d27703254fe184954d4d1f926f0d763",
+      "lingbot_shared_prefix_01.py": "c0c17135f1f39bdec1cd3bf8a268a838e587ebb60c8510b8da240eb19e438caf",
       "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
-      "probe_lingbot_external_95.py": "812a5691a7269833f3e253651faa149c83cfd9063d776f5eea5f49c7f03c12a1",
-      "lingbot_bf16_attention_95.py": "e13639496f2bad24df631fbf2c77c2ead84472453e0975796beb17f70e5cdcbd"
-    }
+      "TideKV_External_95_live_protocol_v3.json": "71fd9254a7d7ff2346579b656cdc11be3c71be25dc2ae50fd673f3844eff2fe6",
+      "lingbot_sliced_clean_01.py": "c30318430b0e88c36958d798b67048ab25862be536b171c625709f95c83725d2",
+      "lingbot_bf16_attention_95.py": "ed2a296810e2a6dffb4d8608a6efdbfb0075c6255a58f3d5900dcab94610d1a9",
+      "probe_external_realtime_95.py": "d021904046d40c4175760b0d7ec34e31d32079f5f231f2f459f2de369e4c2383",
+      "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd",
+      "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb"
+    },
+    "gpu_processes_before": []
   },
-  "last_job_check": "2026-11-17T14:39:45.493924+00:00",
+  "last_job_check": "2026-11-17T14:50:11.067160+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
-  "next_action": "Finish20chunk flash-backend numeric check, then run finite live pilot with corrected common V layout.",
+  "next_action": "Observe R13 finite four-arm live pilot; preserve compilation exclusions and independently evaluate new quality.",
   "method_evidence": {
     "ROB": "cost33 samebudgetP8:P95hostgap13.123to13.280percent lower vsordinary;FPS0.095to0.402percent lower. Samepublication outputexact reference:P9514.285to14.496percent lower.",
     "KV_storage": "Current samepublication reference48.0005MiB vsprogressive39.3970MiB task-owned,17.924percent reduction; correctionpayload48to12MiB. Prioratomic63.397MiB is a differentbaseline. OrdinarynoROBallocation.",
@@ -2881,7 +2884,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T14:39:45.493924+00:00",
+  "updated_utc": "2026-11-17T14:50:11.067160+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -5509,12 +5512,12 @@
   },
   "external_baseline95": {
     "protocol": "evidence/TideKV_External_95_protocol.json",
-    "status": "running_flash_numeric_after_layout_repair",
+    "status": "running_live_pilot",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
-    "latest_qualification": "同父原生采样/KV/RNG24块精确；BF16注意力下60次稀疏forward最大相对差0.317%。公开TF阈值在本地短块不触发；scene00标定后scene01实跑36块平均1.126步，早结束token代理符合率83.90%（稳态86.33%），未达标定95%，不等于人评。下一步有限四组交互端到端pilot，无新有效外部FPS或质量结论。",
+    "latest_qualification": "原生采样/KV/RNG等价已验证；稀疏化对量化/融合注意力的数值影响已定位。cuDNN BF16融合后端保持连续V布局，20块60次同父forward最大相对差0.319%，通过原1%诊断门槛。R13四组实时pilot运行中，尚无有效新FPS/质量结论。",
     "latest_result": "evidence/TideKV_External_95_r8_heldout.json",
-    "live_protocol": "evidence/TideKV_External_95_live_protocol_v2.json",
+    "live_protocol": "evidence/TideKV_External_95_live_protocol_v3.json",
     "performance_comparison_complete": false,
     "quality_accepted": false,
     "source_files": [
@@ -5532,7 +5535,9 @@
       "Report external work reduction, common maintenance policy, and TideKV scheduling increments separately",
       "Assess new output quality without reusing historical labels"
     ],
-    "launch": "evidence/TideKV_External_95_r10_launch.json",
-    "latest_backend": "Sage V layout forced slow math SDPA. Native contiguous V enables flash-only, no repeated history copy. Fixed-QKV check passed, model check running. R9 had zero completed arms and no valid FPS."
+    "launch": "evidence/TideKV_External_95_r13_launch.json",
+    "latest_backend": "ScopedcuDNNBF16fused + native contiguousV; no padding, no repeatedVhistorycopy; VAEpolicy unchanged.",
+    "latest_numeric": "evidence/TideKV_External_95_r12_numeric.json",
+    "latest_numeric_repair": "R9 stopped in first warmup due math fallback; R10 scope failure before generation; R11 max2.392%query-shape numericgatefail; R12 max0.319%passed. No valid liveFPS in those diagnostics."
   }
 }

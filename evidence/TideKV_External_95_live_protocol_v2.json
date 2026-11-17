@@ -63,7 +63,7 @@
     "Generalfastnavigationcoverage"
   ],
   "source": "evidence/TideKV_External_95_calibration_protocol.json; pinnedLingbotFlashDreams commit57917e; samefrozenlocalthresholds for allTFarms",
-  "backend": "BF16 Flash SDPA only; contiguous native V cache, no per-forward history copy, math fallback disabled. Shared by all arms.",
+  "backend": "DiT BF16 Flash SDPA only in a scoped custom operation; contiguous native V cache, no per-forward history copy, no DiT math fallback. VAE keeps native policy. Shared by all arms.",
   "amendment": "R9 stopped before any completed arm because Sage transposed V layout forced math attention. Four arms, thresholds, orders, inputs, endpoints, windows unchanged. This repairs a common adapter inefficiency, not a TideKV-specific optimization.",
   "threshold_note": "Thresholds frozen from scene00 under equivalent BF16 math attention; flash vs math fixed-QKV RMS0.253%; new human quality still unresolved.",
   "mechanism_interpretation": "evidence/TideKV_External_95_live_interpretation.json"

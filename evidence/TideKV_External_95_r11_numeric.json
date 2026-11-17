@@ -1,0 +1,14 @@
+{
+  "status": "numeric_gate_not_met",
+  "completed_chunks": 20,
+  "comparisons": 60,
+  "max_relative_rms": 0.023917559534311295,
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r11_flash_numeric/status.json",
+  "sha256": "ef1b3340714daa0442f8873e2f5f32ddde5908f069bd1abb06018d3e7c5c91f7",
+  "run_sources": {
+    "probe_lingbot_external_95.py": "812a5691a7269833f3e253651faa149c83cfd9063d776f5eea5f49c7f03c12a1",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_bf16_attention_95.py": "cd2b11372c931489fe75470ab1217a5aa1b2c64241cf9317e95ed6579743b4c3"
+  },
+  "reason": "Flash query-shape changes caused up to2.392% full-model difference; fixed-QKV check found cuDNN/efficient invariant. Choose cuDNN without padding and preserve1%gate. No valid live timings."
+}

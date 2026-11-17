@@ -1,0 +1,23 @@
+{
+  "status": "passed_cudnn_only_backend",
+  "cudnn_vs_math_relative_rms": 0.0025364512111991644,
+  "sparse_vs_dense": [
+    {
+      "active_tokens": 1170,
+      "relative_rms": 0.0
+    },
+    {
+      "active_tokens": 780,
+      "relative_rms": 0.0
+    },
+    {
+      "active_tokens": 390,
+      "relative_rms": 0.0
+    }
+  ],
+  "V_last_stride": 1,
+  "DiT_math_fallback_enabled": false,
+  "VAE_native_backend_policy_preserved": true,
+  "no_repeated_V_copy": true,
+  "scope": "fixed QKV numerical/backend check, not model quality or FPS"
+}

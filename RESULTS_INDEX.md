@@ -188,3 +188,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 - 外部对照来源核查与验证95（进行中）：`evidence/TideKV_External_95_protocol.json`、初版检查脚本失败记录及r1启动回执；没有可合并进主结果表的新性能数据。
 
 External95 latest: evidence/TideKV_External_95_r8_heldout.json; attention_numeric/r5_numeric; calibration_protocol/r7_calibration; live_protocol; version_bank_check. Performance pending.
+
+External95 active: evidence/TideKV_External_95_r13_launch.json; protocol live_protocol_v3; fused backend gate r12_numeric; prior layout/compaction failures preserved.

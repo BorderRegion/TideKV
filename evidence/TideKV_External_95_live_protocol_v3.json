@@ -1,0 +1,70 @@
+{
+  "schema": "tidekv_external95_live_pilot/v3",
+  "frozen_utc": "2026-11-17T14:48:27.333912+00:00",
+  "status": "cudnn_model_numeric_gate_passed",
+  "scene": "01, held out from thresholdfit; localRTX5080,832x480,one-latent-framechunk; nofutureactionprediction",
+  "arms": {
+    "native_four": "Nativefour-step,fullclean everychunk, commonFP8linears/BF16attention/TAEHV/compilation",
+    "external_tf": "Locally calibrated SpeculativeForcingTF,fullclean everychunk; independentadaptation,notauthorimplementation",
+    "external_tf_p4_ordinary": "Sameverifier plusordinaryP4immediate maintenance with sharedprefix; internalstrongsimplepolicycontrol",
+    "external_tf_p4_tide": "Sameverifier plusTideKVsharedprefixversionpool and four-part delayedmaintenance; externalplusours"
+  },
+  "attribution": [
+    "ExternalTFvsnative shows externaladaptive-denoising contribution, notours.",
+    "P4ordinaryvsexternalTF shows maintenancefrequency/historypolicy contribution, shareablebyordinarybaseline.",
+    "TidevsP4ordinary isolates proposedversioned execution increment subjectto measuredpolicy/quality differences; do not assign the wholecombinedgain toROB."
+  ],
+  "quality": "All newoutputs need independentacceptability; oracle0.24 andcalibration95% are proxies only. Oldlabels not reused.",
+  "input_events": "Independentthread delivers currentposeevery500ms over8s; yaw=.02*sin(t/.5333333333), smoothgentlenavigation. This pilot doesnotestablish rapid-motionquality.",
+  "warmup_chunks": 34,
+  "window_seconds": 8,
+  "max_blocks": 160,
+  "response_budget_ms": 200,
+  "round_orders": [
+    [
+      "native_four",
+      "external_tf",
+      "external_tf_p4_ordinary",
+      "external_tf_p4_tide"
+    ],
+    [
+      "external_tf_p4_tide",
+      "external_tf",
+      "native_four",
+      "external_tf_p4_ordinary"
+    ],
+    [
+      "native_four",
+      "external_tf_p4_ordinary",
+      "external_tf",
+      "external_tf_p4_tide"
+    ],
+    [
+      "external_tf_p4_ordinary",
+      "external_tf_p4_tide",
+      "native_four",
+      "external_tf"
+    ]
+  ],
+  "timing": "Round0warmup excluded. Timedrounds1-3 share allapplicableoptimizations; countcompilergraphs andflag anynewcompilation. Includeverifier,decoder,hostcopy,maintenance in walltime. NoFPSfromoracleshadow/eagerqualification.",
+  "endpoints": [
+    "ServiceFPSwithin fixed8s window",
+    "HostreleasegapP50/P95/max",
+    "Actualinputarrival-to-firstconditionedhostoutput; absentinputIDsseparate",
+    "Meanlogicaldenoisingdepth",
+    "GPUallocated/reservedpeaks andextraKVversionbytes"
+  ],
+  "finish_rule": "Drain toP4cycleboundary; do notcount releasesafter8s inthroughput. Preserve failed/compile-contaminatedruns.",
+  "not_claimed": [
+    "Physicaldisplaylatency",
+    "AuthorH100FPSreplication",
+    "Fullpublishedlearnedhead",
+    "Qualityacceptancewithoutreview",
+    "Generalfastnavigationcoverage"
+  ],
+  "source": "evidence/TideKV_External_95_calibration_protocol.json; pinnedLingbotFlashDreams commit57917e; samefrozenlocalthresholds for allTFarms",
+  "backend": "DiT BF16 cuDNN fused SDPA only in a scoped custom operation; contiguous native V cache, no per-forward history copy, no DiT math fallback. VAE keeps native policy. Shared by all arms.",
+  "amendment": "R11 fast Flash kernel changed numerics at390activequeries;20chunks max2.392% failed unchanged1%gate. Fixed-QKV diagnosis found cuDNN query-compaction invariant; R12 whole-model60checks max0.319%passed. SelectcuDNN withoutpadding. Arms/thresholds/input/orders/windows/endpoints unchanged fromv1; no valid live timings observed before this amendment.",
+  "threshold_note": "Thresholds frozen from scene00 under equivalent BF16 math attention; flash vs math fixed-QKV RMS0.253%; new human quality still unresolved.",
+  "mechanism_interpretation": "evidence/TideKV_External_95_live_interpretation.json"
+}

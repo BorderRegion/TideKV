@@ -182,7 +182,7 @@ if __name__ == '__main__':
             ['probe_external_realtime_95.py','lingbot_speculative_forcing_95.py','lingbot_tf_version_bank_95.py',
              'lingbot_shared_prefix_01.py','lingbot_sliced_clean_01.py','lingbot_timed_input_01.py','lingbot_bf16_attention_95.py']},
         protocol_sha256=base.file_sha(args.protocol),original_commit=base.COMMIT,
-        common_attention='BF16 flash only, native contiguous V cache',common_linears='rowwiseFP8',quality_accepted=False,
+        common_attention='BF16 cuDNN fused only, native contiguous V cache',common_linears='rowwiseFP8',quality_accepted=False,
         author_external_implementation=False)
     base.save();app=Live()
     try:

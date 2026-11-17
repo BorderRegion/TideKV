@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "{\"status\": \"completed_query_shape_diagnostic\", \"rows\": [{\"backend\": \"flash\", \"query_size\": 390, \"active_queries\": 390, \"relative_rms\": 0.0022167477291077375, \"exact_equal\": false}, {\"backend\": \"flash\", \"query_size\": 512, \"active_queries\": 390, \"relative_rms\": 0.002515672706067562, \"exact_equal\": false}, {\"backend\": \"flash\", \"query_size\": 1024, \"active_queries\": 390, \"relative_rms\": 0.0, \"exact_equal\": true}, {\"backend\": \"flash\", \"query_size\": 1560, \"active_queries\": 390, \"relative_rms\": 0.0, \"exact_equal\": true}, {\"backend\": \"cudnn\", \"query_size\": 390, \"active_queries\": 390, \"relative_rms\": 0.0, \"exact_equal\": true}, {\"backend\": \"efficient\", \"query_size\": 390, \"active_queries\": 390, \"relative_rms\": 0.0, \"exact_equal\": true}], \"not_model_performance\": true}\n",
+  "stderr": ""
+}
