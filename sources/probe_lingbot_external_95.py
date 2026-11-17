@@ -21,7 +21,10 @@ import probe_lingbot_short_chunk_01 as base
 def digest_cache(cache):
     h = hashlib.sha256()
     for b in cache.network_cache.block_caches:
-        for t in (b.self_attn.cached_k(), b.self_attn.cached_v()):
+        assert b.self_attn._curr_chunk_idx is None
+        count = b.self_attn._n_cached
+        h.update(str((count, b.self_attn._prev_chunk_idx)).encode())
+        for t in (b.self_attn._k[:, :count], b.self_attn._v[:, :count]):
             h.update(t.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes())
     return h.hexdigest()
 

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-17T13:01:46.186590+00:00",
+  "original_run": "/home/ws/work/kv_video_exp/runs/external_baseline95_qualification",
+  "status": "audit_harness_accessor_failed_after24native_chunks",
+  "cause": "cached_k/cached_v require active cache lifecycle; terminal digest called after finalize. Inference completed24nativechunks; no external method result produced.",
+  "fix": "Terminal hash reads persisted valid extent plus metadata; independent26chunk CPU actual-cache lifecycle test passed.",
+  "original_source_commit": "4c1e185648fe5fcba373271546752bb6ef05c96d",
+  "new_launch": "TideKV_External_95_r1_launch.json"
+}

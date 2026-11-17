@@ -184,3 +184,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 历史重读93：evidence/TideKV_History_93_review.txt、audit.json、summary.json；78提交/33结果/1521来源/14历史版本核验，96取消运行六组与同可见性计时重算。报告不改，无新实验。
 
 报告修订94：evidence/TideKV_Report_94_summary.json、revision.txt、delivery.json；paper/advisor92当前10页/5矢量图，数据与渲染验证通过。没有新科学测量。
+
+- 外部对照来源核查与验证95（进行中）：`evidence/TideKV_External_95_protocol.json`、初版检查脚本失败记录及r1启动回执；没有可合并进主结果表的新性能数据。
