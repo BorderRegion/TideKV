@@ -1,0 +1,21 @@
+{
+  "schema": "external95_ring_reflection/v1",
+  "updated_utc": "2026-11-17T18:26:12.958782+00:00",
+  "profile": "R26finished, no newTorchgraphs/Tritonkernels inside measurement; original paired-R20 profile gate failed. Its actual kernel/copy trace only describes its own trajectory.",
+  "profile_harness": "Application _apply_parsed_arguments overrides reference_noise_steps from --total-blocks. R26config-only fix was insufficient because CLIstill68. Future source fixes both and asserts actual runtime192; no third profile rerun. Cross-process differences are not fully isolated; do not claim this is their sole cause.",
+  "source_facts": "R26trace has120contiguous17160token copy events (10.12587ms,6.3258624GBpayload) and120stridedcopykernels (15.316608ms) overtwochunks. V-only candidate keeps K/centering unchanged.",
+  "operator": {
+    "all12offsets_exact": true,
+    "all5warm_pairs_faster": true,
+    "native_median_ms": 0.4160626729329427,
+    "ring_median_ms": 0.1702959934870402,
+    "duration_reduction_percent": 59.06962951360768,
+    "median_saved_ms_per_layer_update": 0.2456700007120768
+  },
+  "candidate_scope": "Generic movement/layout optimization. Not59%end-to-end speedup; no ROBexclusive attribution, newQ or native60capacity claim.",
+  "CPU_cache": "102transitions passed:34chunks*3updates, filling/allwraps/retries/sparsewrites/dummydiscard.",
+  "current": "R28paired32chunk fullmodel qualification running; runtime noisebank192 asserted. PreparedR29four-arm performance protocol not launched.",
+  "implementation": "OnlyVrows remaininphysicalslots; GPUoffsetmapping inside mandatoryVquantization emits native logicalorder and native scales. Krolling/keymean untouched. Sharedmetadata24964bytes (two1560int64vectors+oneint32scalar), excluding transient arange+start.",
+  "next": "If R28pairedexact passes, one finite native/TF x layout2x2 livebatch. If fails, inspect concrete mismatch before further runs.",
+  "models_or_media_transferred_bytes": 0
+}

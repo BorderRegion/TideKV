@@ -27,6 +27,7 @@ class Probe(base.ShortChunk):
     def rollout(self,trial,kind,text,conditioning,image):
         if trial:return base.state['runs'][0]
         pipe=self._pipeline;model=pipe.diffusion_model
+        assert model.transformer.config.reference_noise_steps==192
         torch.manual_seed(20261108);model._rng=None
         pipe.text_encoder=base.PreparedPromptEncoder(text['prompt'],text['embedding']).to('cuda')
         cache=pipe.initialize_cache(text=[conditioning.prompt],image=image)
@@ -135,7 +136,9 @@ if __name__=='__main__':
     base.save();app=Probe()
     try:
         with dynamo_config.patch(recompile_limit=64,fail_on_recompile_limit_hit=True,suppress_errors=False),base.continued_image_encoding():
-            app.init(['--total-blocks','68','--warmup-blocks','66','--no-ui','--seed','20261108'])
+            # LingbotCam2VApplication._apply_parsed_arguments overrides the bank
+            # from total-blocks, even when config already provides a value.
+            app.init(['--total-blocks','192','--warmup-blocks','66','--no-ui','--seed','20261108'])
         base.state.update(status='completed_operator_profile',rollouts=[],comparisons=[])
     except BaseException:
         base.state.update(status='failed',error=traceback.format_exc());raise

@@ -1,0 +1,77 @@
+{
+  "schema": "external95_ring_live/v1",
+  "status": "prepared_not_launched",
+  "frozen_utc": "2026-11-17T18:23:42.889762+00:00",
+  "question": "Does eliminating unchanged Vhistory movement yield a real end-to-end benefit while preserving per-chunk freshclean maintenance?",
+  "prerequisite": "Completed R28paired fullmodel qualification; no launch before passed.",
+  "backend": "native_Sage_FP8_bucket128_frozen_tiles",
+  "scene": "01, held out from thresholdfit; localRTX5080,832x480,one-latent-framechunk; nofutureactionprediction",
+  "warmup_chunks": 66,
+  "window_seconds": 8,
+  "max_blocks": 192,
+  "response_budget_ms": 200,
+  "arm_config": {
+    "native_four": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs",
+      "cache_layout": "native_shift"
+    },
+    "external_tf": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs",
+      "cache_layout": "native_shift"
+    },
+    "native_four_ring": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs",
+      "cache_layout": "circular_V"
+    },
+    "external_tf_ring": {
+      "maintenance": null,
+      "verifier_history": "prior_completed_outputs",
+      "cache_layout": "circular_V"
+    }
+  },
+  "round_orders": [
+    [
+      "native_four",
+      "external_tf",
+      "native_four_ring",
+      "external_tf_ring"
+    ],
+    [
+      "external_tf_ring",
+      "native_four",
+      "external_tf",
+      "native_four_ring"
+    ],
+    [
+      "native_four_ring",
+      "external_tf",
+      "native_four",
+      "external_tf_ring"
+    ],
+    [
+      "external_tf",
+      "external_tf_ring",
+      "native_four_ring",
+      "native_four"
+    ]
+  ],
+  "input_events": "Independentthread delivers currentposeevery500ms over8s; yaw=.02*sin(t/.5333333333), smoothgentlenavigation. This pilot doesnotestablish rapid-motionquality.",
+  "threshold_rule": "Same fixed95%empirical oracle-fit procedure on scene00 under native backend. No threshold selection on scene01.",
+  "timing_gate": "round>0; zero new Torch graphs and Triton kernel hooks from actual input-source start through final drain. Whole-arm warmup counts retained separately. No online attention benchmarking.",
+  "timing": "Round0excluded; three alternating-order measured rounds. Fixed8s hostwindow; complete finalP1clean before completecycle metric. Allmodelcompilation/copies/offsetupdates counted.",
+  "endpoint": "SameR20input-arrival-toCPUreadiness; no physical display claim. Report completecycleFPS,P95releasegap,200msresponse,allocator,actualcalls.",
+  "attribution": "Ringvsnative_shift within nativefour orTF isolates generic Vmovement optimization; TFvsfour isolates external adaptive-denoising. No newROBincrement is claimed.",
+  "quality": "R28requires exact pairedRGB/latent/logicalKV under identical inputs. ExternalTFabsolutequality remainsunassessed; no historicallabels transferred.",
+  "stop": "One four-arm batch only after semanticqualification; no threshold/backend/scene grid. No redundant further profile to force cross-process output hashes.",
+  "baseline_origin": "NativepinnedFlashDreams; independentTFadaptation with authorcodeunreleased; circularV is our runtime implementation of common indexing principle, not an externalpaper runtime.",
+  "media": "Onlyround1 clips remain5080; no automatic transfer. Necessarylarge transfers IPv6first.",
+  "arms": {
+    "native_four": "Pinnednative4step, P1fullclean, ordinary shiftingKV",
+    "external_tf": "IndependentlocallycalibratedTF, P1fullclean, ordinary shiftingKV",
+    "native_four_ring": "Same native4step+Vlogical-address fusedquantization",
+    "external_tf_ring": "Same independentTF+Vlogical-address fusedquantization"
+  }
+}

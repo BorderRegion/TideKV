@@ -122,7 +122,11 @@ def run(output):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--profile',type=Path,required=True);p.add_argument('--output',type=Path,required=True);args=p.parse_args()
     profile=json.loads(args.profile.read_text());r=profile['runs'][0]
-    assert profile['status']=='completed_operator_profile' and r['profile_eligible']
+    # R26 did not reproduce R20's bitwise trajectory. Its own uncompiled trace
+    # still establishes the actual copy operations in this pinned runtime.
+    # This probe compares identical Vinputs directly and makes no R20cost claim.
+    assert profile['status']=='completed_operator_profile'
+    assert r['profile_new_torch_graphs']==0 and r['profile_new_triton_kernels']==0
     assert not subprocess.check_output(['nvidia-smi','--query-compute-apps=pid','--format=csv,noheader'],text=True).strip()
     args.output.mkdir(exist_ok=False)
     state=dict(status='running',profile=str(args.profile),profile_sha256=hashlib.sha256(args.profile.read_bytes()).hexdigest(),

@@ -1,0 +1,200 @@
+{
+  "status": "completed_operator_probe",
+  "profile": "/home/ws/work/kv_video_exp/runs/external_baseline95_r26_fresh_profile/status.json",
+  "profile_sha256": "44bc7f890f65ac1915ae1b0ac3394963b1df31d8cb90efcc00232ef48200e5bf",
+  "source_sha256": "2a7751fd13e3b6d83e6d90c85161193b7b73b014927387aaa324570b70eb5eba",
+  "updated_utc": "2026-11-17T18:13:11.705092+00:00",
+  "checks": [
+    {
+      "phase": 0,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 1,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 2,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 3,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 4,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 5,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 6,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 7,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 8,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 9,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 10,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    },
+    {
+      "phase": 11,
+      "logical_V_exact": true,
+      "quantized_V_and_scale_exact": true
+    }
+  ],
+  "measurements": [
+    {
+      "repetition": 0,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.41587666670481366
+    },
+    {
+      "repetition": 0,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.1702940066655477
+    },
+    {
+      "repetition": 1,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.1702959934870402
+    },
+    {
+      "repetition": 1,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.415718674659729
+    },
+    {
+      "repetition": 2,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.4159719944000244
+    },
+    {
+      "repetition": 2,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.1703019936879476
+    },
+    {
+      "repetition": 3,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.17025667428970337
+    },
+    {
+      "repetition": 3,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.4160626729329427
+    },
+    {
+      "repetition": 4,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.416098674138387
+    },
+    {
+      "repetition": 4,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.170250674088796
+    },
+    {
+      "repetition": 5,
+      "arm": "ring_read",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.170630673567454
+    },
+    {
+      "repetition": 5,
+      "arm": "native_roll",
+      "updates": 48,
+      "mean_cuda_stream_ms": 0.4160979986190796
+    }
+  ],
+  "paired": [
+    {
+      "repetition": 1,
+      "native_ms": 0.415718674659729,
+      "ring_ms": 0.1702959934870402,
+      "saved_ms": 0.2454226811726888,
+      "ratio": 2.441153582931274
+    },
+    {
+      "repetition": 2,
+      "native_ms": 0.4159719944000244,
+      "ring_ms": 0.1703019936879476,
+      "saved_ms": 0.2456700007120768,
+      "ratio": 2.4425550481941483
+    },
+    {
+      "repetition": 3,
+      "native_ms": 0.4160626729329427,
+      "ring_ms": 0.17025667428970337,
+      "saved_ms": 0.24580599864323932,
+      "ratio": 2.4437378133263876
+    },
+    {
+      "repetition": 4,
+      "native_ms": 0.416098674138387,
+      "ring_ms": 0.170250674088796,
+      "saved_ms": 0.24584800004959104,
+      "ratio": 2.444035398775376
+    },
+    {
+      "repetition": 5,
+      "native_ms": 0.4160979986190796,
+      "ring_ms": 0.170630673567454,
+      "saved_ms": 0.24546732505162558,
+      "ratio": 2.438588501818151
+    }
+  ],
+  "median_saved_ms_per_layer_update": 0.2456700007120768,
+  "all_pairs_faster": true,
+  "shape": [
+    1,
+    28080,
+    12,
+    128
+  ],
+  "stride": [
+    43130880,
+    1,
+    3594240,
+    28080
+  ],
+  "dtype": "torch.bfloat16",
+  "model_runs": 0,
+  "human_quality_claim": false,
+  "ROB_increment_claim": false,
+  "scope": "One layer Vroll+current write+mandatory quantization, with ring-offset update cost included. CUDA stream times include host submission gaps. Not end-to-end FPS.",
+  "integration_gate": "Only proceed on exact qualification and all five warm pairs faster. Fullmodelcache/sparsewrites/filling and actual compilation qualification remain required."
+}

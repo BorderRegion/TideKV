@@ -1,0 +1,25 @@
+{
+  "schema": "external95_ring_value_operator/v1",
+  "frozen_utc": "2026-11-17T18:13:09.976230+00:00",
+  "question": "Remove Vhistory sliding clone+copy by logical addressing fused into mandatory quantization, with identical quantized outputs.",
+  "profile_scope": "R26own two-chunk trace, not bitwise-matchedR20. Its original profile_eligible remainsfalse; no pairedR20cost claim. No further modelprofile rerun only for hashes.",
+  "actual_copy_evidence": {
+    "shape": [
+      1,
+      17160,
+      12,
+      128
+    ],
+    "chunks": 2,
+    "contiguous_copy_calls": 120,
+    "contiguous_copy_ms": 10.12587,
+    "contiguous_copy_payload_bytes": 6325862400,
+    "strided_copy_kernel_calls": 120,
+    "strided_copy_ms": 15.316608
+  },
+  "scope": "Independent operator correctness/cost on nativeVlayout, no model or ROBspeed claim.",
+  "qualification": "All12cyclic offsets: logicalV and quantizedV/scales exact to native roll; five alternating-order warm pairs, first pair excluded. Include currentwrite and offsetupdate.",
+  "stop": "If any correctness failure or any warm pair slower, do not integrate without specific bug evidence; no tuning grid.",
+  "baseline_fairness": "Circular storage is ordinary layout optimization; share across native/TF/compatibleours, separate from ROBincrement.",
+  "models_or_media_transferred_bytes": 0
+}
