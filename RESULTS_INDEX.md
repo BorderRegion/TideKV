@@ -230,3 +230,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [六组真实输入完整重算](evidence/TideKV_External_95_r42_live.json)、[分项成本](evidence/TideKV_External_95_r42_components.json)、[完成及资格回执](evidence/TideKV_External_95_r42_receipt.json)、[结果反思](evidence/TideKV_External_95_r42_reflection.json)。原始状态、视频留5080。
 
 - [全部实际取消逻辑轨迹](evidence/TideKV_External_95_r42_cancel_traces.json)、[固定工作量协议](evidence/TideKV_External_95_fresh_replay_design.json)、[启动回执](evidence/TideKV_External_95_r43_launch.json)、[回放计量手算及破坏检查](evidence/TideKV_External_95_replay_metrics_checks.json)。R43是离线成本归因，不是新在线响应结果。
+
+- [在线结构匹配前缀审计](evidence/TideKV_External_95_r42_prefix_audit.json)、[回放源轨迹差异](evidence/TideKV_External_95_r43_failure.json)、[反思与一次对齐修复](evidence/TideKV_External_95_r43_reflection.json)、[对齐协议](evidence/TideKV_External_95_fresh_replay_aligned_design.json)、[R44启动](evidence/TideKV_External_95_r44_launch.json)、[原始未保护前缀也不一致](evidence/TideKV_External_95_r44_failure.json)。支线已关闭。

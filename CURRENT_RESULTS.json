@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-17T21:10:26.859628+00:00",
+  "updated_utc": "2026-11-17T21:41:08.324382+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -450,6 +450,18 @@
         "TideKV_External_95_r42_components.json",
         "TideKV_External_95_r42_reflection.json"
       ]
+    },
+    {
+      "id": "lingbot_external95_structural_prefix",
+      "topic": "真实在线相同记录前缀的取消成本",
+      "model": "Lingbot1.3B",
+      "baseline": "外部TF上的内部优化单帧undo，同输入/去噪计数/接受输出/取消决定",
+      "result": "取消块完整耗时402.908→371.205ms，中位−7.868%；三轮节省31.606–33.030ms",
+      "quality": "接受RGB哈希一致；该TF工作点绝对人评未做",
+      "scope": "三轮同一前缀、每轮一个取消块；非全片FPS、非独立轨迹总体统计，未记录中间全KV或被拒RGB",
+      "sources": [
+        "TideKV_External_95_r42_prefix_audit.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -543,6 +555,6 @@
     "quality_accepted": false,
     "author_implementation": false,
     "primary_native_followup": "evidence/TideKV_External_95_native_protocol.json",
-    "current_followup": "R42六组18个计时窗口全部有效：原生完整周期11.332、外部TF22.910FPS；同功能普通保护23.216、Tide23.433FPS（配对+0.912%）。私有保护−81.081%，实际allocated峰值少274.016MiB；取消恢复16.273→0.200ms。盲取消时Tide多触发重算（14对9次），净FPS相对普通取消−1.971%、响应P95+10.50%。下一步固定相同已观察工作做因果成本对照；新绝对Q未评。"
+    "current_followup": "R42实际在线前缀审计：三轮相同记录匹配至69块，首次取消68块完整耗时约402.9→371.2ms（−7.868%，三轮均正）。私有保护−81.081%、恢复16.273→0.200ms及整批盲取消−1.971%同时保留。R43回放在重试前已不符；R44原始未保护Live路径也未跨进程复现源前缀，均无有效回放成本结论。按停止条件关闭跨进程精确回放支线，保留R42同进程及在线匹配证据。"
   }
 }

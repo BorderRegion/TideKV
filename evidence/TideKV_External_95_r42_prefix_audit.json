@@ -1,0 +1,176 @@
+{
+  "schema": "external95_structural_live_prefix_audit/v1",
+  "status": "completed",
+  "selection": "All rejected chunks in the longest matching recorded prefix of each same-round row_cancel/tide_cancel pair; selected by input/output/policy records, not timing gains.",
+  "scope": "Same initial RNG, accepted RGB hashes, input sequence, active/executed-token counts and rejection decisions. Full intermediate KV and rejected RGB were not recorded in R42; full-state recovery qualification is separately R41. Technical repeats of one input schedule, not independent workloads.",
+  "endpoint": "Chunk start through next start includes final clean completion; recorded release is after clean enqueue. CPU-ready timing is separately measured and is not the recorded publication endpoint.",
+  "source_protocol_sha256": "764c1310587e9958eab5c382e197bdbba9660538e9f13edfadc13f7beabd77be",
+  "prefixes": [
+    {
+      "round": 1,
+      "last_common_index": 69,
+      "accepted_prefix_sha256": "7df88eb81160e01ec06c23e000e9c6417cf896ddfe70377d42e27c796588f2c3"
+    },
+    {
+      "round": 2,
+      "last_common_index": 69,
+      "accepted_prefix_sha256": "7df88eb81160e01ec06c23e000e9c6417cf896ddfe70377d42e27c796588f2c3"
+    },
+    {
+      "round": 3,
+      "last_common_index": 69,
+      "accepted_prefix_sha256": "7df88eb81160e01ec06c23e000e9c6417cf896ddfe70377d42e27c796588f2c3"
+    }
+  ],
+  "pairs": [
+    {
+      "round": 1,
+      "index": 68,
+      "row": {
+        "complete_chunk_cycle_ms": 402.751523,
+        "arrival_to_CPUready_ms": 232.782283,
+        "arrival_to_recorded_release_ms": 242.79646,
+        "post_CPUready_to_release_ms": 10.014177,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.2168000042438507,
+        "snapshot_stream_total_ms": 1.9096960425376892,
+        "generation_stream_total_ms": 319.8197784423828,
+        "copy_wait_stream_total_ms": 2.214463949203491,
+        "recovery_stream_total_ms": 16.2576961517334,
+        "maintenance_stream_total_ms": 62.291744232177734
+      },
+      "tide": {
+        "complete_chunk_cycle_ms": 369.721682,
+        "arrival_to_CPUready_ms": 193.749545,
+        "arrival_to_recorded_release_ms": 203.42319,
+        "post_CPUready_to_release_ms": 9.673645,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.208064004778862,
+        "snapshot_stream_total_ms": 0.42665600776672363,
+        "generation_stream_total_ms": 305.4530944824219,
+        "copy_wait_stream_total_ms": 1.1362560391426086,
+        "recovery_stream_total_ms": 0.19519999623298645,
+        "maintenance_stream_total_ms": 62.27222442626953
+      },
+      "saved_chunk_cycle_ms": 33.02984100000003,
+      "chunk_time_change_pct": -8.201046827574633,
+      "saved_recorded_response_ms": 39.37326999999999
+    },
+    {
+      "round": 2,
+      "index": 68,
+      "row": {
+        "complete_chunk_cycle_ms": 403.152498,
+        "arrival_to_CPUready_ms": 233.352994,
+        "arrival_to_recorded_release_ms": 243.320541,
+        "post_CPUready_to_release_ms": 9.967547,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.21513599902391434,
+        "snapshot_stream_total_ms": 1.8955519795417786,
+        "generation_stream_total_ms": 320.15667724609375,
+        "copy_wait_stream_total_ms": 2.250655949115753,
+        "recovery_stream_total_ms": 16.265727996826172,
+        "maintenance_stream_total_ms": 62.32944107055664
+      },
+      "tide": {
+        "complete_chunk_cycle_ms": 371.546991,
+        "arrival_to_CPUready_ms": 197.659832,
+        "arrival_to_recorded_release_ms": 207.876716,
+        "post_CPUready_to_release_ms": 10.216884,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.2409600019454956,
+        "snapshot_stream_total_ms": 0.4342400133609772,
+        "generation_stream_total_ms": 305.8462677001953,
+        "copy_wait_stream_total_ms": 2.2623040676116943,
+        "recovery_stream_total_ms": 0.21510399878025055,
+        "maintenance_stream_total_ms": 62.51279830932617
+      },
+      "saved_chunk_cycle_ms": 31.60550699999999,
+      "chunk_time_change_pct": -7.839591012530445,
+      "saved_recorded_response_ms": 35.443825000000004
+    },
+    {
+      "round": 3,
+      "index": 68,
+      "row": {
+        "complete_chunk_cycle_ms": 402.907902,
+        "arrival_to_CPUready_ms": 233.151308,
+        "arrival_to_recorded_release_ms": 243.105951,
+        "post_CPUready_to_release_ms": 9.954643,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.2088960036635399,
+        "snapshot_stream_total_ms": 1.8958079814910889,
+        "generation_stream_total_ms": 320.0194549560547,
+        "copy_wait_stream_total_ms": 2.2568320631980896,
+        "recovery_stream_total_ms": 16.263904571533203,
+        "maintenance_stream_total_ms": 62.22371292114258
+      },
+      "tide": {
+        "complete_chunk_cycle_ms": 371.205278,
+        "arrival_to_CPUready_ms": 197.390817,
+        "arrival_to_recorded_release_ms": 207.247553,
+        "post_CPUready_to_release_ms": 9.856736,
+        "attempts": 2,
+        "rejected_attempts": 1,
+        "actual_model_calls": 4,
+        "accepted_RGB_sha256": "2c2946f327e296c85e3991d17d95b3c2dc740116c8a81dc3a816a9c1476c123f",
+        "input": {
+          "input_id": 1,
+          "yaw_radians": 0.01612162216590738
+        },
+        "input_stream_total_ms": 0.2176000028848648,
+        "snapshot_stream_total_ms": 0.4280640035867691,
+        "generation_stream_total_ms": 305.7213439941406,
+        "copy_wait_stream_total_ms": 2.2219200134277344,
+        "recovery_stream_total_ms": 0.19961600005626678,
+        "maintenance_stream_total_ms": 62.38435363769531
+      },
+      "saved_chunk_cycle_ms": 31.702623999999958,
+      "chunk_time_change_pct": -7.868454265262825,
+      "saved_recorded_response_ms": 35.858397999999994
+    }
+  ],
+  "median_saved_chunk_cycle_ms": 31.702623999999958,
+  "median_chunk_time_change_pct": -7.868454265262825,
+  "median_saved_recorded_response_ms": 35.858397999999994,
+  "quality_accepted": false,
+  "new_GPU_experiments": 0,
+  "raw_source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r42_fresh_live/status.json",
+  "raw_source_sha256": "45a04a64fe543b7253afb204fab1597f7bad7f7b5c7c5dd2fa9d06b0237962c4",
+  "analyzer_sha256": "e7364790d53c3dd136eac33fa1fa04deddaa87592f2e6f562837af5cafa488a5"
+}

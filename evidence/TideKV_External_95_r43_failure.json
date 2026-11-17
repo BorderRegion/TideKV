@@ -1,0 +1,466 @@
+{
+  "schema": "external95_fresh_replay_failure/v1",
+  "status": "failed",
+  "pid": 2024344,
+  "process_exited": true,
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_fresh_replay_95.py\", line 281, in <module>\n    app.init(['--total-blocks','192','--warmup-blocks','0','--no-ui','--seed',str(TRACES['seed'])])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_fresh_replay_95.py\", line 53, in rollout\n    row = self.one(rnd, arm, trace, text, conditioning, image)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_fresh_replay_95.py\", line 226, in one\n    raise RuntimeError('Matched recorded-work qualification failed')\nRuntimeError: Matched recorded-work qualification failed\n",
+  "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r43_fresh_replay/status.json",
+  "source_sha256": "e0709850334aa050c5687e66c684cf472efde6013fc0206e1c00d2c90da1fe2b",
+  "updated_utc": "2026-11-17T21:21:33.202206+00:00",
+  "source_files": {
+    "probe_fresh_replay_95.py": "03f43c04375dea453702b3c2cefd15dbd0a5c22767d202f89e9af2447250cf7f",
+    "probe_fresh_controls_model_95.py": "bf74ea972c26390751427de9b4117248c18751017453ebe6f4c78fac9177f247",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_fresh_retry_95.py": "c317912bdeb781db0908eb67d2fef97fbca6292bfa6a7507203a640554ae8a54",
+    "lingbot_fresh_row_control_95.py": "58cb41665779f06399f251b5d67787c7368c98de2b79bca6f7861bad6d064ef7",
+    "lingbot_retry_position_95.py": "f20160b85948ff5a87ee2ae1ae28e3705d35e601853f09f40f170f12d6a5d365",
+    "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002"
+  },
+  "completed_runs": 0,
+  "qualification": {
+    "source_RGB_exact": false,
+    "source_policies_exact": false,
+    "source_RNG_exact": true,
+    "same_trace_reference_exact": true,
+    "qualification_passed": false,
+    "accepted_TF_rows": 110,
+    "window_new_torch_graphs": 0,
+    "window_new_triton_kernels": 0
+  },
+  "RGB_mismatch_indices": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "policy_mismatches": [
+    {
+      "index": 66,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          1,
+          0,
+          0
+        ],
+        "mean_steps": 1.0006410256410256,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 68,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          4,
+          0,
+          0
+        ],
+        "mean_steps": 1.0025641025641026,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 68,
+      "attempt": 1,
+      "expected": {
+        "active_tokens": [
+          1560,
+          4,
+          0,
+          0
+        ],
+        "mean_steps": 1.0025641025641026,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 69,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          10,
+          0,
+          0
+        ],
+        "mean_steps": 1.0064102564102564,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          2,
+          0,
+          0
+        ],
+        "mean_steps": 1.0012820512820513,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      }
+    },
+    {
+      "index": 70,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          12,
+          0,
+          0
+        ],
+        "mean_steps": 1.0076923076923077,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 70,
+      "attempt": 1,
+      "expected": {
+        "active_tokens": [
+          1560,
+          12,
+          0,
+          0
+        ],
+        "mean_steps": 1.0076923076923077,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 71,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          3,
+          0,
+          0
+        ],
+        "mean_steps": 1.001923076923077,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 73,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          2,
+          0,
+          0
+        ],
+        "mean_steps": 1.0012820512820513,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    },
+    {
+      "index": 74,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          4,
+          0,
+          0
+        ],
+        "mean_steps": 1.0025641025641026,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      }
+    },
+    {
+      "index": 86,
+      "attempt": 0,
+      "expected": {
+        "active_tokens": [
+          1560,
+          11,
+          0,
+          0
+        ],
+        "mean_steps": 1.007051282051282,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          128,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.082051282051282
+      },
+      "observed": {
+        "active_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_steps": 1.0,
+        "score_summary": [],
+        "executed_tokens": [
+          1560,
+          0,
+          0,
+          0
+        ],
+        "mean_executed_steps": 1.0
+      }
+    }
+  ],
+  "first_recorded_rejection_index": 68,
+  "mismatch_artifact_remote_only": "/home/ws/work/kv_video_exp/runs/external_baseline95_r43_fresh_replay/trace01_row_r0_mismatch_remote_only.pt",
+  "noise_bank_hash": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+  "performance_eligible": false
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "external95_fresh_replay_design/v2",
+  "frozen_utc": "2026-11-17T21:29:50.314640+00:00",
+  "question": "Isolate complete recovery-protection execution cost from different cancellation counts in R42.",
+  "source_run": "external_baseline95_r42_fresh_live",
+  "trace_file_sha256": "6d62aeb3e95e220c44ed777d9d3b6bbde3e46aa5b0bfca8e8b459902d14da30e",
+  "trace_selection": "All six timing-eligible cancel runs, deduplicated by ordered index/attempt/input_id/yaw/rejected content only; no performance selection.",
+  "round_orders": [
+    [
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace03",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      }
+    ],
+    [
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace03",
+        "arm": "row"
+      }
+    ],
+    [
+      {
+        "trace": "trace03",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      }
+    ]
+  ],
+  "warmup_chunks": 66,
+  "noise_bank": 192,
+  "scene": "01",
+  "seed": 20261108,
+  "qualification": "Round0 and every measured replay must match source accepted RGB, all attempt TF policies and RNG; both implementations must match accepted/rejected RGB and full final state. No absoluteQ inference.",
+  "measurement": "Round0 excluded; two alternating measured rounds per each of three unique observed traces. All snapshot, rejected work, CPUcopy, recovery and final maintenance drain included. Zero in-window graph/JIT/autotune events required.",
+  "endpoint": "Fixed-work execution time and serviceFPS only; not live deadline/response measurements. All actual-arrival conclusions remain R42.",
+  "unchanged": "TF thresholds, P1clean, attention/FP8 backend, scene, seed, dense-first retry semantics; no future-action prediction claim.",
+  "baseline": "Internal optimized evicted-row undo vs same-position live-readset protection, both on independently adapted external TF. Information-equivalent ordinary minimum backup can match.",
+  "stop": "One initialization-aligned retry. If original prefix or paired/source qualification fails, preserve it; do not reopen successive compiler-configuration grids.",
+  "source_sha256": {
+    "probe_fresh_replay_aligned_95.py": "b490261df4203478388a0eaec5177ab5950e456cb95a650ebe4049f87caadf10",
+    "probe_fresh_live_95.py": "25e3a6506d9358ff7f4ebfe275298653bdd883a410476ed8c09ad80ad70d06ed"
+  },
+  "logical_checks": {
+    "three_unique_traces": true,
+    "all_six_cancel_origins": true,
+    "contiguous_positions": true,
+    "max_one_retry": true,
+    "source_hashes_valid": true
+  },
+  "previous_failed_run": "external_baseline95_r43_fresh_replay",
+  "repair": "Prime the exact original R42 unprotected Live.one before protection; verify all66 source prefix outputs/policies. Align warmup camera-before-checkpoint and CPU-output lifetime. Restore rng_before/chunks keys required by ShortChunk.init completion. No gate relaxed, no threshold/precision change."
+}

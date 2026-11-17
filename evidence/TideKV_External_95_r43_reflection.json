@@ -1,0 +1,16 @@
+{
+  "schema": "external95_replay_alignment_reflection/v1",
+  "updated_utc": "2026-11-17T21:41:08.324382+00:00",
+  "observed": "R43 first source RGB/policy mismatch at66, before first rejection68. Model RNG endpoint matches and noisebank hash matches R41. No completed replay arm and no eligible matched-cost result.",
+  "failure": "evidence/TideKV_External_95_r43_failure.json",
+  "diagnosis": "Replay starts with protected row compilation whereas R42 starts with unprotected original Live.one; warmup allocation/retention order also differed. These are alignment hypotheses, not proven compiler causality.",
+  "implementation_audit": "Replay row omitted rng_before/chunks required by the inherited ShortChunk.init completion comparison. This was found by code inspection; it was not the observed R43 failure.",
+  "repair": "R44 first invokes exact original Live.one and checks all66 prefix RGB/policies against R42. Warmup camera-before-checkpoint and CPU-output lifetime aligned; inherited result fields restored. Source/paired exactness requirements retained. Old source/run/raw mismatch preserved.",
+  "stop": "One aligned retry only; do not reopen a compiler configuration grid if it fails.",
+  "existing_live_causal_evidence": "Structural audit enumerates every rejected chunk inside the longest common recorded execution prefix of each R42 row/tide pair. Prefixes match through69; cancellation68 costs402.9→371.2ms median, -7.868%, allthree positive. Input/output/policy records match; full intermediate KV and rejectedRGB were not recorded.",
+  "audit": "evidence/TideKV_External_95_r42_prefix_audit.json",
+  "opportunity": "Measured CPUready→recorded release ~10ms because P1 finalize enqueue precedes publication. A shared immediate accepted-RGB callback can remove this wait from the endpoint; it is common runtime work, not Tide-exclusive. Actual early-publication performance remains untested here.",
+  "next": "After finite causal check, one shared deadline-aware cancellation test can use current arrived input and measured cost. Give all controls the same earliest valid publication. No future-action prediction or empirical quality guarantee.",
+  "new_quality": "Unassessed external TF absolute quality; historical accepted configurations are unchanged.",
+  "R44_outcome": "Original unprotected Live.one also failed source-prefix hashes at all66 indices in a new process; no protected replay ran. Cause not isolated. Stop this cross-process exact-replay branch; do not invalidate qualified same-process R41/R42 comparisons or call this human quality rejection."
+}
