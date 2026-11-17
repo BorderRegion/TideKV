@@ -21,7 +21,7 @@ TideKV 外部基线选择：场景、实施来源与比较问题
 
 3. X-Cache（下一个优先外部算法）。
    原文：https://arxiv.org/html/2604.20289v1
-   原项目：https://x-cache-1.github.io/ （本次请求返回 404；尚未核实可用作者实现）
+   原项目已迁至：https://www.rabin.ai/en/blog/x-cache/ 。作者网站归档：https://github.com/JackZeng0208/x-cache-1.github.io 。尚未找到可用作者算法实现，见 xcache_preflight。
    few-step、action-conditioned、跨 chunk residual reuse、rolling KV 与当前任务相近。使用已经到达的动作条件不等于预测未来动作。
    原方法保护 clean KV 更新相关计算；适配时必须保留其保护规则，并记录当前条件注入方式，不能删掉保护来制造强/弱结果。
    作用：检验已有跨块复用降低生成工作后，TideKV 对剩余维护/版本保存是否仍有实际增量。

@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：BF16共同后端外部组合对照已完成，当前TideKV接法无收益且均未满足200ms；原生Sage快速后端的有限六组机制核验正在进行。外部算法为独立适配，质量尚未评审，旧历史接受结果保持。
+当前：R15已定位动态query长度触发Triton注意力在线调优，原Torch图计数不足以排除计时污染；保留真实停顿，停止冗余重复。共同冻结硬件配置查找已过R16五个QKV检查（最大差0.291%，完整1560精确），R17原生六组正在运行，增加底层kernel加载与禁止在线调优检查。此修复归所有基线，不归TideKV。
 
 恢复时依次读 [当前状态](CURRENT_STATE.json)、[要求](REQUIREMENTS.md)、[当前决策](CURRENT_DECISION.txt)、[下一步](NEXT_DESIGN.json)。总体判断另读 [证据账本](BEST_EVIDENCE_LEDGER.txt) 和 [当前总表](CURRENT_RESULTS.txt)。旧入口全文保存在history，历史文件中的“正在运行”不是当前状态。
 

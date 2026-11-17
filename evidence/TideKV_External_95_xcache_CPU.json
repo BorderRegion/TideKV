@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "grid_samples": 32,
+  "checks": [
+    "Cartesian coverage/no duplicates",
+    "small grid retains every token",
+    "identical-state pass",
+    "current-condition sensitivity",
+    "sampled outlier rejection",
+    "zero-condition handling",
+    "P1 protection",
+    "P4 maintenance-parent protection"
+  ],
+  "GPU_runs": 0,
+  "author_implementation": false,
+  "source_sha256": "725946f3c2c6846ded0305fc699a31960df3293f20325cdcffe5c7b461bd7946"
+}

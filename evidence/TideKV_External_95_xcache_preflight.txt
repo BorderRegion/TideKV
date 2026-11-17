@@ -1,0 +1,45 @@
+X-Cache 兼容性与最小验证设计（预审；尚未实现/计时）
+2026-11-17 UTC
+
+原始资料
+- https://arxiv.org/html/2604.20289v1 ，方法 2.2–2.5、实验 3.1、Table 1。
+- 原 x-cache-1.github.io 仓库已迁至 https://github.com/JackZeng0208/x-cache-1.github.io 。已读作者 README；新项目页为 https://www.rabin.ai/en/blog/x-cache/ 。
+- 新项目页明确 KV-update chunks always run in full；其公开入口只有论文与展示，尚未找到作者算法实现。迁移仓库是 Astro 展示网站，约 277 MB（主要媒体），没有克隆或下载这些媒体。
+- 作者 X-World / Zhenwu 810E / 七摄像头结果是 DiT-only；不能将其 2.6x 直接作为我们的本机端到端结果。
+
+与本地运行时对应
+本机远端固定 NVIDIA/flashdreams 57917ebc1910e5388a63a79fbabed423341dd6df。
+Lingbot 1.3B：30 层，单帧 latent 30x52=1560 个 patch，hidden 1536，4 个去噪步；每块有 Plucker 相机条件，完整 clean pass 写 KV。
+普通 P4 与 TideKV 既有维护控制：前 18 个块建立历史；之后在 18+4k 选择维护父块。普通立即维护，TideKV 在四个生成间隔分段维护并提交。双方相同父块选择与完整维护量。
+
+必须保留的外部方法语义
+1. 在匹配的 (去噪步, transformer层) 上缓存完整 block residual，并做 additive reuse。
+2. 结构均匀采样约 32 token，加全序列均值和当前条件通道；空间、均值、条件各自 cosine 后取最小；空间最大偏差另设门槛。
+3. EMA 与门槛按论文 Table 1 固定：floor=.97、margin=.02、alpha=.30、deviation=2.0、front_anchor=1、back_anchor=0、warmup=1、max_staleness=off。
+4. Table 1 的 step-0 protection=off；正文另写 default on，正文 floor=.95 也与 Table 1 .97 不同。正式适配必须明确采用实验表配置并记录歧义，不能暗改阈值获得结果。
+5. 被选中写入历史 KV 的父块必须完整生成，clean KV pass 也完整计算。不能仅保护最后写 KV 的 pass，而让其来源 clean latent 已由跳块近似产生。
+6. 最新已到达的相机/动作条件用于本次生成；不引入未来用户输入。相机条件注入点与原动作 adaLN 不同，条件通道适配必须单独说明和检查。
+
+关键适用性
+原生每块都写 clean KV 时，严格遵守第 5 条可能使每块都受保护而没有复用机会。不能用这一不适用配置宣布 X-Cache 失败。
+P4 可以提供与原文四块窗口相近的受保护父块/其他块结构。因此首要有限对照应使普通与 TideKV 共用 P4、完整四步采样及 X-Cache 原保护规则；P4 本身节省归共同普通策略。
+若无法明确保证相同条件和保护语义，则先停止性能归因，而不是运行一个只保留名称的弱化对手。
+
+实现与测量风险
+- 每层数据依赖 skip gate 可能引入 CPU/GPU 同步或失去整网编译。需要同时保留原生最快全网路径，以及同一分块执行路径的全计算控制；不能只与人为变慢的适配控制比较。
+- 跳过整层时当前 denoising tail 的 K/V 可能保持旧值。该 tail 不得被当作未来持久 clean history；已保护 clean pass 和 P4 disposable-tail 规则必须实际检查。
+- 缓存 residual 有存储代价：4*30*1560*1536*2=575078400 B，约 548.44 MiB（BF16、不含 fingerprint/调度/临时张量）。这只是按形状计算的上界预算，不是已测 GPU 峰值。
+- cache fingerprint 应与实际被复用的 residual 对应，不能在 skip 时把 fingerprint 更新到新输入而 residual 仍旧，从而掩盖多次累计偏差。作者实现未公开时，此选择需明确标注。
+- 质量可接受与逐位相等分开；全计算适配仍需同父输出/持久 KV/RNG 检查，近似复用需本批质量检查。
+
+为什么它可能帮助回答 TideKV 的问题（假设，不是结果）
+跨块缓存可能降低生成计算，使剩余 clean 维护在时间线中更突出。此时普通完整维护形成的间隔峰值与 TideKV 的分段维护可以直接比较。
+同一预算下 ROB 分段本身不消灭完整维护量；它是否提高 FPS 取决于额外开销、可重叠/可消除工作。首要可检验贡献仍是期限/尾间隔、版本保护成本，不能将 X-Cache 自身跳块收益归 TideKV。
+
+最小执行次序
+A. 当前 Speculative Forcing 原生六组完成并反思；不在其运行时启动第二 GPU 任务。
+B. 依据上述规则实现并核验少量全计算/受保护块/跳过块的状态语义，检查当前条件变化能够进入 gate。
+C. 通过后固定有限对照：原生四步；优化普通 P4 四步；X-Cache+普通 P4；同一 X-Cache+TideKV P4。保留适配全计算开销控制用于归因。
+D. 仅对有信息量的工作点做必要质量审阅与三轮随机顺序端到端重复。若无复用或开销吞噬收益，给出明确原因并停止此配置，不做追正数网格。
+
+本预审未生成新模型视频、未下载权重、未启动 X-Cache GPU 任务；不计入已完成外部基线对比数量。

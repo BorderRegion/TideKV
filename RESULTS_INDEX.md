@@ -194,3 +194,5 @@ External95 active: evidence/TideKV_External_95_r13_launch.json; protocol live_pr
 External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; reflection: TideKV_External_95_reflection.txt; active native6arm: r15_launch/native_protocol; thresholdfit: r14_calibration.
 
 - [外部基线选择与实施来源](evidence/TideKV_External_95_baseline_plan.txt)：官方原生、Speculative Forcing、X-Cache 优先；WorldCache 与 ReelCache 按场景条件选择，内部消融单列。
+
+- [运行时在线调优诊断](evidence/TideKV_External_95_r15_runtime_diagnostic.json)、[固定硬件配置资格](evidence/TideKV_External_95_r16_attention_check.json)、[X-Cache适配预审](evidence/TideKV_External_95_xcache_preflight.txt)。

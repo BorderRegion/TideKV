@@ -1,0 +1,53 @@
+{
+  "status": "completed",
+  "rows": [
+    {
+      "query_length": 37,
+      "relative_rms": 0.002907076384872198,
+      "exact": false,
+      "warm_wall_ms_per_call": 2.245214395225048
+    },
+    {
+      "query_length": 128,
+      "relative_rms": 0.0,
+      "exact": true,
+      "warm_wall_ms_per_call": 0.8169593289494514
+    },
+    {
+      "query_length": 617,
+      "relative_rms": 0.0,
+      "exact": true,
+      "warm_wall_ms_per_call": 0.883316295221448
+    },
+    {
+      "query_length": 1001,
+      "relative_rms": 0.0,
+      "exact": true,
+      "warm_wall_ms_per_call": 1.2598798144608736
+    },
+    {
+      "query_length": 1560,
+      "relative_rms": 0.0,
+      "exact": true,
+      "warm_wall_ms_per_call": 1.2777600903064013
+    }
+  ],
+  "counters": [
+    {
+      "calls": 55,
+      "exact_profile_calls": 22,
+      "nearest_profile_calls": 33,
+      "forbidden_bench_calls": 0
+    },
+    {
+      "calls": 0,
+      "exact_profile_calls": 0,
+      "nearest_profile_calls": 0,
+      "forbidden_bench_calls": 0
+    }
+  ],
+  "no_padding": true,
+  "no_attention_benchmarking": true,
+  "not_model_FPS_or_quality": true,
+  "passed": true
+}
