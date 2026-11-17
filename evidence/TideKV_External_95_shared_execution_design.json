@@ -49,5 +49,12 @@
     "result": "No mismatch for this configuration. Actual config inspected on CPU: stamp_image_latent=false, concat_image_mask_to_latent=true, len_t=4, reference_noise_steps=48; CUDA not initialized. Wan postprocess returns clean input unchanged when stamping is disabled. Do not change the adapter or classify the unconfirmed concern as an experiment failure.",
     "source": "integrations_v2/lingbot/config.py:84-85; flashdreams/flashdreams/recipes/wan/transformer/wan21.py:686-698; infra/diffusion/model/base.py:199-225",
     "future_scope": "If adapting to a stamping backbone, store completed postprocessed clean history at the actual output boundary."
+  },
+  "last_clean_tail_source_observation": {
+    "checked_utc": "2026-11-17T23:53:31.114538+00:00",
+    "source": "flashdreams/flashdreams/infra/diffusion/transformer/base.py:122-143; recipes/wan/transformer/impl/network.py:509-523; integrations_v2/lingbot/impl/transformer/impl/modules.py:415-441",
+    "fact": "Defaultfinalize callsfullpredict_flowanddiscardsflow. LastblockwritesKVinside self-attention; its subsequentcamera/crossattention/FFN and finalhead onlyfeeddiscardedflow in thisevalpath.",
+    "candidate": "A specializedclean tail may omit computationafterlastrequiredKVwrite. Query/attentionelisioninside thatself-attentionneedsadditionaloperator/sourceverification; compileralreadyremovinganyofthishasnotbeenmeasured.",
+    "attribution": "Commondead-outputelimination, notTideexclusivenovelty. Noimplementation/timingclaim; do notdistractfrom sameparentqualificationandrealcapacity."
   }
 }

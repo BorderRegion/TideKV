@@ -1,0 +1,75 @@
+{
+  "schema": "external95_fourframe_recovery_scope_reflection/v1",
+  "updated_utc": "2026-11-17T23:53:31.114538+00:00",
+  "previous_turn_classification": "progress: completedR50/R51staticqualificationandlightdecode, launchedR52; thisturnfounda pre-recoveryrepeatabilityfailure andprepared/ran boundedsharedruntimeCPUchecks",
+  "R52": {
+    "status": "failed_before_any_recovery",
+    "native_completed_chunks": 8,
+    "ordinary_attempted_chunks": 3,
+    "first_different_chunk": 2,
+    "prior_equal_chunks": [
+      0,
+      1
+    ],
+    "checkpoint_constructions_before_failure": 0,
+    "rejections_before_failure": 0,
+    "policy_active_counts": {
+      "reference": [
+        6240,
+        6173,
+        6170,
+        6150
+      ],
+      "ordinary": [
+        6240,
+        6173,
+        6170,
+        6148
+      ]
+    },
+    "measurements": [
+      {
+        "name": "RGB",
+        "relative_rms": 0.016050124540925026,
+        "max_abs": 0.21484375
+      },
+      {
+        "name": "latent",
+        "relative_rms": 0.013161003589630127,
+        "max_abs": 0.2421875
+      }
+    ],
+    "inference": "The differing paths had not used eitherrecoverycontroller. This evidence cannotattribute thedifference to undo/readset protection. Exactcause notisolated; do not reopen precision/compilergrid."
+  },
+  "action": "Use one full parentstate for reference/recovery and require warmedunprotectedrepeatfirst. Extend existingcommon128querybucketing and frozenattention lookup tofourframegeometry, applyingtoeveryarm. Keepcold run/source/result unchanged.",
+  "CPU_results": {
+    "query_bucketing_real_cache_writes": 80,
+    "dummyNaN_never_written": true,
+    "host_parent_restores": 12,
+    "backing_storage_alias_test": true,
+    "GPU_execution_proven": false
+  },
+  "R53": {
+    "launch": "TideKV_External_95_r53_launch.json",
+    "last_progress": {
+      "checked_utc": "2026-11-17T23:52:07.116795+00:00",
+      "pid_alive": true,
+      "status": "running",
+      "active_chunk": 2,
+      "active_phase": "bootstrap",
+      "qualification_passed": null,
+      "error": null,
+      "mismatch": null,
+      "cases": []
+    },
+    "finite_question": "Actualmodel sameparentrecovery, noFPS. Diagnosticfullhostbackup neverreported as applicationoptimization."
+  },
+  "longer_history_candidate": {
+    "reason": "PublishedTFconfiguration uses6sink+18local versuscurrent6+12; naturalfidelity/memorypressurecandidate, notsyntheticpadding",
+    "extra_KV_bytes_geometry": 1725235200,
+    "total_tokens": 37440,
+    "source_guard": "integrations_v2/lingbot/impl/transformer/impl/modules.py:349-361 uses optimizedVlayout only if v_shape[1]<=32768",
+    "meaning": "24frames crosses thislayoutguard. A kernelbackendchange has notbeenestablished. Bothcontrols mustsharetheconfiguration; do notattributeallcross-windowchanges toTide. Notlaunched."
+  },
+  "scope": "No newFPS, nohumanlabels, noexternalperformancewin. R50staticquality and historicalacceptedMatrix/Waypoint evidence preserved."
+}

@@ -1,0 +1,5612 @@
+{
+  "schema": "tidekv_fourframe_attention_tile_lookup/v1",
+  "kernels": {
+    "_flash_attention_2_tma_kernel": [
+      {
+        "key": [
+          12,
+          5,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "1a8a9484b7313ba0ed2ea05796c79a7c49eaf82116e08159052d75fa731377ff",
+        "profile_median_ms": 0.5939199924468994
+      },
+      {
+        "key": [
+          12,
+          102,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b678a6508c0ed03d296532bfa009240e19957286654c259167026f8bf5919e71",
+        "profile_median_ms": 0.3645760118961334
+      },
+      {
+        "key": [
+          12,
+          390,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "447847b888b93bdb1958532e03f9b400b9dd34ec91b5a0ff85ecd3a74523da98",
+        "profile_median_ms": 0.3676159977912903
+      },
+      {
+        "key": [
+          12,
+          780,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "908ffcf524e428d2dd480eea22ba431961e6fa9b1b098b7b387d041b01fe3e37",
+        "profile_median_ms": 0.4341759979724884
+      },
+      {
+        "key": [
+          12,
+          1170,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c7c13062a83aa0d04d5516a780b1912d2642b39d028bbee0915907245a62b488",
+        "profile_median_ms": 0.707584023475647
+      },
+      {
+        "key": [
+          12,
+          1560,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "3f210d48d4116529476f31fe9088777167d15a62e8ae599a62356bc586cae5ed",
+        "profile_median_ms": 0.7188479900360107
+      },
+      {
+        "key": [
+          12,
+          3120,
+          21840,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ed800e1dd1d777af14118e010569fdebf908ba0e4455d59ea3c0bad355902b2c",
+        "profile_median_ms": 1.4213119745254517
+      },
+      {
+        "key": [
+          12,
+          1,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a59dfc9ac86bc58ae42b6d355e8cd29b95e13ee3dd32aa7c94bdec0d3f1fc38d",
+        "profile_median_ms": 0.7587839961051941
+      },
+      {
+        "key": [
+          12,
+          7,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a187fcced544ff0aa5e142cb23e6bb14010574ffff5eaa8aec3f0c0ba53ca3b4",
+        "profile_median_ms": 0.7587839961051941
+      },
+      {
+        "key": [
+          12,
+          16,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "22972fc3a5c42ee37f31a4883426e9ecfb850900a231bd532ab814a3a0d8dc17",
+        "profile_median_ms": 0.7597920000553131
+      },
+      {
+        "key": [
+          12,
+          32,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "060ba0b2f980c2326d46151220811b69930a20fc2c39f9b6bf13ab89ad3896a4",
+        "profile_median_ms": 0.754688024520874
+      },
+      {
+        "key": [
+          12,
+          62,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8a72a78d5aac0861cf9b3fe2cc21e912cedabae4f9d5dfb86525338715179f1c",
+        "profile_median_ms": 0.45875200629234314
+      },
+      {
+        "key": [
+          12,
+          128,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a64250d93693399c6da2162b106ce25948d595928989d6a5f8eb0f442800293d",
+        "profile_median_ms": 0.45875200629234314
+      },
+      {
+        "key": [
+          12,
+          256,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "922275f780869aa6b683630f3cdb2ecc2fc87b726f85d8b25aa2fde16b77442d",
+        "profile_median_ms": 0.45977601408958435
+      },
+      {
+        "key": [
+          12,
+          385,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "813b716e036fb141b116242a23342b6d936385dafe7364a27bc7d27cef9f4084",
+        "profile_median_ms": 0.4628480076789856
+      },
+      {
+        "key": [
+          12,
+          514,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0940ae993112fb6cb7bc7f720fd135c2f679d664ac820d3290966ea5fa85cd59",
+        "profile_median_ms": 0.5191680192947388
+      },
+      {
+        "key": [
+          12,
+          640,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "33043c84084f499a03b638312e287608cff0ca702fd46f1bf0a1ab41da801496",
+        "profile_median_ms": 0.5191680192947388
+      },
+      {
+        "key": [
+          12,
+          768,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "19e331b67131dbe139c9d9ddae139c3964a4a4200c72644e9e995dcc4dfdfdee",
+        "profile_median_ms": 0.52019202709198
+      },
+      {
+        "key": [
+          12,
+          876,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "3d141b48cc4dcad9bce305e1365774e95a4f2624d6d845c750254c4666c9e136",
+        "profile_median_ms": 0.5242879986763
+      },
+      {
+        "key": [
+          12,
+          1001,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ec139b9d25c7099b676cf2795be535ee1b18ce7788b0132b266e7954d34516b6",
+        "profile_median_ms": 0.894976019859314
+      },
+      {
+        "key": [
+          12,
+          1170,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "163ddee970bf6cffa14672196acbb803d2e6390627f4105500a45ea4f2632634",
+        "profile_median_ms": 0.8980479836463928
+      },
+      {
+        "key": [
+          12,
+          1247,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b27987ef78b801e2bd428d2b1f54cbb28fb4d574dbd53f7b37e9306f18859872",
+        "profile_median_ms": 0.899071991443634
+      },
+      {
+        "key": [
+          12,
+          1386,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "7e85c6f6196f38d22ce87b918a156cbfd79689ae96c7829639849d4595cb6468",
+        "profile_median_ms": 0.9031680226325989
+      },
+      {
+        "key": [
+          12,
+          1537,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "5b3cc177f957f38dc58c9af88259a636741cb0d1da8f619eb1ca1f99ce19501b",
+        "profile_median_ms": 0.9144319891929626
+      },
+      {
+        "key": [
+          12,
+          1560,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b9558898d4e4a7944ae13a052759dba736e63299d6febca5013a0c11b3401e7d",
+        "profile_median_ms": 0.9123839735984802
+      },
+      {
+        "key": [
+          12,
+          3120,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a5e002cce7233cb679f76ef164bd0daf002db70ec54a8922e9b6cd75c669a679",
+        "profile_median_ms": 1.8053120374679565
+      },
+      {
+        "key": [
+          12,
+          4680,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "f6364fcdb25198bf9662375b115ae6f139c54e360c55f5bff4776ee5e2fdd3f0",
+        "profile_median_ms": 2.6695680618286133
+      },
+      {
+        "key": [
+          12,
+          5045,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "160a76bc4a5169b410574c58014bb625fbe13fcf018c5db989409a637b917922",
+        "profile_median_ms": 2.6700960397720337
+      },
+      {
+        "key": [
+          12,
+          5075,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "27115b08a778056f516164d3c2cb5966f9ca2ba1938ddf4729a6320e5f45a0d2",
+        "profile_median_ms": 2.6818559169769287
+      },
+      {
+        "key": [
+          12,
+          5242,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c75c997d5e8827af87c2ba6b34e6a2dbd37e3fe65379eea430862809f481d8f1",
+        "profile_median_ms": 2.6849279403686523
+      },
+      {
+        "key": [
+          12,
+          5393,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "f6d847054eb503abf192307ab710e1eaef84a853e9c9f1fe44983b0b4433156c",
+        "profile_median_ms": 3.156991958618164
+      },
+      {
+        "key": [
+          12,
+          5450,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b38392f92041c687db3669e5e72c6ba44aeb3977ab337d444f1867a3e6542037",
+        "profile_median_ms": 3.1590399742126465
+      },
+      {
+        "key": [
+          12,
+          5770,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b7422476e4780acbb6458d8310946d07cb5c1ae9fd5b7a202f30d829e26cdef4",
+        "profile_median_ms": 3.1620800495147705
+      },
+      {
+        "key": [
+          12,
+          5892,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "6555f475a1894fd3a033c70961bfaff5b40b13e9e350aada024d45c1cdebff54",
+        "profile_median_ms": 3.16211199760437
+      },
+      {
+        "key": [
+          12,
+          6029,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "474d232ec8f79c2a079c228febd803d5db2f60418578ebcb1ec872f5d0db8723",
+        "profile_median_ms": 3.1641600131988525
+      },
+      {
+        "key": [
+          12,
+          6069,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "535d6e0dd101db2581ee6d4a04d76d18b2fe021d549628f2e8e0247c35e1b61d",
+        "profile_median_ms": 3.1487998962402344
+      },
+      {
+        "key": [
+          12,
+          6240,
+          28080,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "706c52eb5c729138030e46106ee7ad0b77e6e57eba71d218513eea0a8ef5f98b",
+        "profile_median_ms": 3.150847911834717
+      },
+      {
+        "key": [
+          12,
+          33,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "69133289d09bebd12dff46b9d69b17fa92e6f20d87b247ccdc0f7fb045179a61",
+        "profile_median_ms": 0.25804799795150757
+      },
+      {
+        "key": [
+          12,
+          154,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "2001477ae68893d842dff9d5af4af5269f9c555c570588e8e063bca7d86a7375",
+        "profile_median_ms": 0.26009601354599
+      },
+      {
+        "key": [
+          12,
+          390,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0845d32471ecb17f07f1c3cd8c83efb9bbc80bfa5f513a87ce0b639a41fe2346",
+        "profile_median_ms": 0.26214399933815
+      },
+      {
+        "key": [
+          12,
+          780,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d3b768fb1ecc4edb21c43e0253871030341eb7185719d914db2e5624f8dd4064",
+        "profile_median_ms": 0.3112959861755371
+      },
+      {
+        "key": [
+          12,
+          1170,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a58461983f0c237232cf117b9d9e2b2980e61ed06870f9762980db88791caa54",
+        "profile_median_ms": 0.5048320293426514
+      },
+      {
+        "key": [
+          12,
+          1560,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c087131ab114f63dddade84a87e3fbaaa9122477256aaecef127786d6269d4e9",
+        "profile_median_ms": 0.5109760165214539
+      },
+      {
+        "key": [
+          12,
+          3120,
+          15600,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b5b56e01f152e2e7b03e23bbef67b628c7dd78f997e09ecae7246742ac8825c1",
+        "profile_median_ms": 1.0086400508880615
+      },
+      {
+        "key": [
+          12,
+          3,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e90ac3f5447c238689f9cec123f0c0b7cfe4062e6bd5f9277794245faed4bbbf",
+        "profile_median_ms": 0.3829759955406189
+      },
+      {
+        "key": [
+          12,
+          24,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "4832986b973d135b1539ce716b55478b3d3da8d6946604af2a3bb6b772d1f941",
+        "profile_median_ms": 0.3850240111351013
+      },
+      {
+        "key": [
+          12,
+          109,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e58037e73c822cffa2e4b20bbf5e4c9b7f5c4694b5f769fdc319202a3550cae4",
+        "profile_median_ms": 0.23756800591945648
+      },
+      {
+        "key": [
+          12,
+          390,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "9908ac3bd23a3cbecbd08f9452a21e3ef1c473dfd717b8205ca6299093e17f11",
+        "profile_median_ms": 0.2396160066127777
+      },
+      {
+        "key": [
+          12,
+          780,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "593b24282c996e86f2b037e8a784cd28cdbfd23b6e49d4a783262f4be493213c",
+        "profile_median_ms": 0.27852800488471985
+      },
+      {
+        "key": [
+          12,
+          1170,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "1e271c5b4d693fb77de5594838d0714988a61d6607341aba052ce85c2fbf353b",
+        "profile_median_ms": 0.4607999920845032
+      },
+      {
+        "key": [
+          12,
+          1560,
+          14040,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "2188c519b5132f239d657d6b7c01146cc0cd4b8984c527fcb48188bf683a0185",
+        "profile_median_ms": 0.46489599347114563
+      },
+      {
+        "key": [
+          12,
+          30,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d040edb4961e3c0c076c73503e8c277d97542a802326e7d0d6a72cf883fc95c4",
+        "profile_median_ms": 0.5550079941749573
+      },
+      {
+        "key": [
+          12,
+          246,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b8f4470566029409636e7aa06dc56e38b1780f80d5090565016f387a28fb8d31",
+        "profile_median_ms": 0.33587199449539185
+      },
+      {
+        "key": [
+          12,
+          390,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b7dd8dc97f8927cd9f8fe1b2fa83c8fa91d49a815080fd8a2530f965473a2c67",
+        "profile_median_ms": 0.33792001008987427
+      },
+      {
+        "key": [
+          12,
+          780,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "58e91af6f64d09b3c037229062def31d940d0756d3b9e0a6a7d33500d1166bab",
+        "profile_median_ms": 0.4116480052471161
+      },
+      {
+        "key": [
+          12,
+          1170,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c255457affeede3b514493ffc97865b4dbec29532c3b96f72767cfa15df03dba",
+        "profile_median_ms": 0.647167980670929
+      },
+      {
+        "key": [
+          12,
+          1560,
+          20280,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "49b207104e6f9a6172c2ddb777f33864e45b74e54c186fc7556cf78431d3536d",
+        "profile_median_ms": 0.6584320068359375
+      },
+      {
+        "key": [
+          12,
+          35,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "f0d41e96dff7000938648e52f83f5c019e77f94365a2c6af60824a78d075ab95",
+        "profile_median_ms": 0.3092480003833771
+      },
+      {
+        "key": [
+          12,
+          390,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0b6889e601e529312c46b6870c397acd1ad5cb0f37ff00adaa91f17a4542c0a6",
+        "profile_median_ms": 0.31334400177001953
+      },
+      {
+        "key": [
+          12,
+          780,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "069b44488288b0d29821af7db29fda355efcfd38667e6f65c76c77558aa61861",
+        "profile_median_ms": 0.37068799138069153
+      },
+      {
+        "key": [
+          12,
+          1170,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "04fff9584323a21c50b55a0a549b5035cba036b9f2709631f3572456b87ca65e",
+        "profile_median_ms": 0.5990399718284607
+      },
+      {
+        "key": [
+          12,
+          1560,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "79fa0ea7325f80eb842a3541e786845cf56fcb6c1cf8ccc9399fffe6212dd39c",
+        "profile_median_ms": 0.6103039979934692
+      },
+      {
+        "key": [
+          12,
+          3120,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "6057452e4bb53f6ea20b550ca60f4606e104d78a767b8bca83c6def0b1df04c7",
+        "profile_median_ms": 1.2031999826431274
+      },
+      {
+        "key": [
+          12,
+          4680,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0cf21357ba9ec0a42ed9d97d703508f4b43c5b3e6949ea2f49b2d1220f20c06b",
+        "profile_median_ms": 1.780735969543457
+      },
+      {
+        "key": [
+          12,
+          6141,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8486ced604bcaeedc7719ef72b408c9edcadfd0207d123ad5e6d060667344a33",
+        "profile_median_ms": 2.1145598888397217
+      },
+      {
+        "key": [
+          12,
+          6240,
+          18720,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c2ab520daad0b5f41d8c94d2d302ff48b87045326469c1e00ab0e2406c16bf3c",
+        "profile_median_ms": 2.116607904434204
+      },
+      {
+        "key": [
+          12,
+          85,
+          23400,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "055abc51fcf6ff9dec5819e680efe3f22b7d9d07dca7215ad926e26076609581",
+        "profile_median_ms": 0.3840000033378601
+      },
+      {
+        "key": [
+          12,
+          390,
+          23400,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "72eb9d2b1c6de482473abb463fd9bfd3fcfdde96a7668d60942ad75f4e6ccd6d",
+        "profile_median_ms": 0.38707199692726135
+      },
+      {
+        "key": [
+          12,
+          780,
+          23400,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e3e700694a76a8735238484b784e93d61b6136833b4b26af5686ff9a00dba9ec",
+        "profile_median_ms": 0.4362240135669708
+      },
+      {
+        "key": [
+          12,
+          1170,
+          23400,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ece5db367797d8398b6efe3ab4f78fca738f5fc9e8ad2ff70067e3636f9e424c",
+        "profile_median_ms": 0.7475200295448303
+      },
+      {
+        "key": [
+          12,
+          1560,
+          23400,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "3c256b6dbc14ac7b4d21406de06a81287ca53f5954c530d852ef293d8b0b4d07",
+        "profile_median_ms": 0.7608320116996765
+      },
+      {
+        "key": [
+          12,
+          50,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "457a18867bf4df1c363e2632898602066263b1faf2aed87d6df57eedadda138b",
+        "profile_median_ms": 0.13312000036239624
+      },
+      {
+        "key": [
+          12,
+          174,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "9187e12d53188d9190bf15a6395a4027b7ab6ddf41381ae98d40a4e5455cee3f",
+        "profile_median_ms": 0.13516800105571747
+      },
+      {
+        "key": [
+          12,
+          390,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c08d0aa46874fe162a10a5332033b8315bbda7b4ff0a7643e06b6b8d247e8cd2",
+        "profile_median_ms": 0.13516800105571747
+      },
+      {
+        "key": [
+          12,
+          530,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d412271565ca746671b0f55dfb8f70a48420f2865b5be36936a09be0bb6d3040",
+        "profile_median_ms": 0.159743994474411
+      },
+      {
+        "key": [
+          12,
+          780,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "3a25b2f888fa4c9e6e45202b365dcec6aefc2c62e17c1694dc306ccdf3f2606b",
+        "profile_median_ms": 0.16179199516773224
+      },
+      {
+        "key": [
+          12,
+          1170,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "f353842734dc060ca620d029ac0ea8f0821bb0ea7a967ee053905fefb78f357d",
+        "profile_median_ms": 0.25804799795150757
+      },
+      {
+        "key": [
+          12,
+          1560,
+          7800,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b48871056580ea935eafb5576b5678b7ff043573c5e84563f5bec2ff2b77a39b",
+        "profile_median_ms": 0.26009601354599
+      },
+      {
+        "key": [
+          12,
+          59,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "5777c693ec5bbbcd363acc5e385543b94e35e5aa3fdeccf85cc0a1f30eac0e1b",
+        "profile_median_ms": 0.11059200018644333
+      },
+      {
+        "key": [
+          12,
+          232,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "40e8d8e811ee8402e8318fd4cdcb929179d65fb8c26f13d16adf5a4816830fa4",
+        "profile_median_ms": 0.11059200018644333
+      },
+      {
+        "key": [
+          12,
+          390,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "209e36d1c9467be73e4a83c0d00571624409265d9ece8feb006f81508c30d7ea",
+        "profile_median_ms": 0.11059200018644333
+      },
+      {
+        "key": [
+          12,
+          780,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "dfe2467f60837f8fb8929bd027a9b47d0231e0acb45fe3e332093e703fbfcfc4",
+        "profile_median_ms": 0.13312000036239624
+      },
+      {
+        "key": [
+          12,
+          1170,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c2fd89df77c60095d432adfeba15bbc1488b467d7b484d97659757370c079e2c",
+        "profile_median_ms": 0.2088959962129593
+      },
+      {
+        "key": [
+          12,
+          1558,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "2e4fd49871ae8ac9e7685186d025a89d5913d48721cde140ccd8c110722e4217",
+        "profile_median_ms": 0.21299199759960175
+      },
+      {
+        "key": [
+          12,
+          1560,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b322e0d69967682d8404605de746c331c921d7358a99cc5db8213ab240a542f4",
+        "profile_median_ms": 0.21299199759960175
+      },
+      {
+        "key": [
+          12,
+          3120,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "25a76efeec8f5117f5c2f7d7fd1d2c7d2613378cbce194869ee8af2434372ee5",
+        "profile_median_ms": 0.4116480052471161
+      },
+      {
+        "key": [
+          12,
+          4680,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "160e9db6f39d5d0f43367166261aa64631619932b28ea8ad2d08ff466e0853b3",
+        "profile_median_ms": 0.6062080264091492
+      },
+      {
+        "key": [
+          12,
+          6240,
+          6240,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "be4abdc618885db04e885fbb67091389f0a09ea52a7453c412be309ca8392d78",
+        "profile_median_ms": 0.7270399928092957
+      },
+      {
+        "key": [
+          12,
+          390,
+          1560,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "fab2bfd00684c07b4a78667b2de98e0d2e3f49c6af991f8b1e7df1b76c28a694",
+        "profile_median_ms": 0.03686400130391121
+      },
+      {
+        "key": [
+          12,
+          780,
+          1560,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "93f88a674b09d68610c037b625f3e6c6a1029cc3342a28e68cd483cc1d36d4c9",
+        "profile_median_ms": 0.04505600035190582
+      },
+      {
+        "key": [
+          12,
+          1170,
+          1560,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "7a6e1629552acf5f2922e5cb73d34f6e3872e46ee5da9ab4d606738475ce18f7",
+        "profile_median_ms": 0.06348799914121628
+      },
+      {
+        "key": [
+          12,
+          1560,
+          1560,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "78d330dd6f1514e41c61b91b8ef4830fac0a3a04185c41e738c90c1e39c25dd3",
+        "profile_median_ms": 0.0655359998345375
+      },
+      {
+        "key": [
+          12,
+          50,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "f442c2c3cfa20223e47b4eda2ecbddc6c3c854351b6710c99b2116cbe25fb610",
+        "profile_median_ms": 0.18432000279426575
+      },
+      {
+        "key": [
+          12,
+          197,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "fb336cfcff67be4bf8407947f0c4f05afd5ea3f56ad6380b4fb09f04cf5fc42a",
+        "profile_median_ms": 0.18636800348758698
+      },
+      {
+        "key": [
+          12,
+          390,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "176c0015b73b2ffce17f547a2d337b8cedec8ae59cdad46e34b5e8ae9ff9716d",
+        "profile_median_ms": 0.18636800348758698
+      },
+      {
+        "key": [
+          12,
+          404,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "03fc3931b542ffc1bcad4a050bbc097082de7af9e1bc8af7b9f3447726c08289",
+        "profile_median_ms": 0.18636800348758698
+      },
+      {
+        "key": [
+          12,
+          780,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a6a92a139c253d3ea28382cda01b6090cdb405edeb24dda6a7682ffcb4fdb530",
+        "profile_median_ms": 0.2314240038394928
+      },
+      {
+        "key": [
+          12,
+          1170,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e0960bf4dd0dfc4a3cf812e376c42fbe47bb81f12bcd2d466b1dbf8a99d88fc3",
+        "profile_median_ms": 0.3563520014286041
+      },
+      {
+        "key": [
+          12,
+          1560,
+          10920,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "db50b69a21972ff5b250d2f9caf372f94ca263086b9f76e20fed4c44e7502db3",
+        "profile_median_ms": 0.3604480028152466
+      },
+      {
+        "key": [
+          12,
+          3,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "608deb0f2a050d724517470c941ff3991b1e1192e6d399f5cd45055886c5359a",
+        "profile_median_ms": 0.32972800731658936
+      },
+      {
+        "key": [
+          12,
+          34,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b98fd57948343cbea21f9630e68580846519ae1a80c594cc48235613444bb5c6",
+        "profile_median_ms": 0.21094399690628052
+      },
+      {
+        "key": [
+          12,
+          163,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "216db028b25817930834622ba6c6ecbaa60e5e8f00ab8731e0d728bf00d22006",
+        "profile_median_ms": 0.21094399690628052
+      },
+      {
+        "key": [
+          12,
+          390,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0c7e48ef112607c575eb358def9177d6ab4d5ff301ffb27ee37094c438f6b0c7",
+        "profile_median_ms": 0.21299199759960175
+      },
+      {
+        "key": [
+          12,
+          780,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "10f7282614a481af861b95ae419ef8144bd6154b1262f0f988b89c95716ab66b",
+        "profile_median_ms": 0.2519040107727051
+      },
+      {
+        "key": [
+          12,
+          1170,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "14b0a1d230e7f8fc770a3bbf77cc4b88599322779e637e20404b8dc6c288c532",
+        "profile_median_ms": 0.4034560024738312
+      },
+      {
+        "key": [
+          12,
+          1560,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "33ffb54bd72731d7a3a6039dd1fd216029c4ed888d8d500c51e8daca9c2bb0bd",
+        "profile_median_ms": 0.40857601165771484
+      },
+      {
+        "key": [
+          12,
+          3120,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b5f7b1538c11dee99b1acf72035f8fd63de027dcd7c170c9c397886de0e52fa2",
+        "profile_median_ms": 0.796671986579895
+      },
+      {
+        "key": [
+          12,
+          4680,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "7c6bef5ee6288701e5e548eabe29b194c76b92e066b5f1a17918b2142a6d7f1e",
+        "profile_median_ms": 1.1878399848937988
+      },
+      {
+        "key": [
+          12,
+          6240,
+          12480,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "c0659bb8633375f3264ac17ae61581207943191ea2834d020fd82419c6e727bf",
+        "profile_median_ms": 1.3967360258102417
+      },
+      {
+        "key": [
+          12,
+          11,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e09691bde4377bb10f1b4ded92f2547b68aa9f6cc1ebc7c528758ea374a28a91",
+        "profile_median_ms": 0.7188479900360107
+      },
+      {
+        "key": [
+          12,
+          35,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "decb2c1f95bd0fe2482a3509548bcc4cd32a3eeb524d30486b6f8e5332dd738e",
+        "profile_median_ms": 0.4403199851512909
+      },
+      {
+        "key": [
+          12,
+          145,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "cb1b74cec3eafab792f4243c24d44d74cbddc8376da98f3048bd3661819d25c6",
+        "profile_median_ms": 0.4403199851512909
+      },
+      {
+        "key": [
+          12,
+          390,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8dd2d4f7d43c0cc99ea3e03ba50aaff200d445ce87c223d8880d48d565c84564",
+        "profile_median_ms": 0.4433920085430145
+      },
+      {
+        "key": [
+          12,
+          780,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "4b18294588cb23637e9e2fcb596bc61982ea2ce260c8394c3d2ce36bb06f2e06",
+        "profile_median_ms": 0.5386239886283875
+      },
+      {
+        "key": [
+          12,
+          1170,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e005b40858f5ed94312fa4e6aa4045bd6819329c700dbf59104fccb3380a5df0",
+        "profile_median_ms": 0.857088029384613
+      },
+      {
+        "key": [
+          12,
+          1560,
+          26520,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e584b06a0ac283bbefc2798d0a1a10886db6e9cea8001f8cb15dbcc95e727ee2",
+        "profile_median_ms": 0.8724480271339417
+      },
+      {
+        "key": [
+          12,
+          12,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8ccb3c164786de4a8aed1b4ba0dc84f1781c3d9c981466a4828e9931b5ce97b2",
+        "profile_median_ms": 0.46694400906562805
+      },
+      {
+        "key": [
+          12,
+          166,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "19b920343da42b63cc31ca6de23ebe14d4122a8dee9c840b773374f07b90fd30",
+        "profile_median_ms": 0.2887679934501648
+      },
+      {
+        "key": [
+          12,
+          390,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e83b1d299524ee64f536929de86f3f3b8e5e534e142b64182abaf474bab1a9f2",
+        "profile_median_ms": 0.2908160090446472
+      },
+      {
+        "key": [
+          12,
+          780,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d69b7aa3fb491613bae11f67ddbdbd82ef91bf263f40795ca5acaec5921b5f13",
+        "profile_median_ms": 0.3563520014286041
+      },
+      {
+        "key": [
+          12,
+          1170,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "68da4c58ec83b23ab3898ca7c9ae6b3e0cec5417aff8cb76f0dd9f41f64b999b",
+        "profile_median_ms": 0.5294079780578613
+      },
+      {
+        "key": [
+          12,
+          1560,
+          17160,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "4ee7b65264153d02519a51254c4c45f5f925977370e26e6e974402e119ea155b",
+        "profile_median_ms": 0.5427200198173523
+      },
+      {
+        "key": [
+          12,
+          9,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "399c5269709cf267ee3dd0e00c828c82a6a3694dc4e3efddf61082239af0cc32",
+        "profile_median_ms": 0.09830400347709656
+      },
+      {
+        "key": [
+          12,
+          56,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d316f68d98913d9b3d59058e77727de9b4615d7612a3334c603c2b3e3dacd01b",
+        "profile_median_ms": 0.05939200147986412
+      },
+      {
+        "key": [
+          12,
+          390,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "6f7627b93e80af5c0f9893fd98a0ceb282b0fbcefedb7796f0aa45211a9d7dec",
+        "profile_median_ms": 0.06143999844789505
+      },
+      {
+        "key": [
+          12,
+          780,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "3cf7c44f14b1d03a920dd58ee1244caadf868d8b2c4d08086c304632818a3562",
+        "profile_median_ms": 0.07168000191450119
+      },
+      {
+        "key": [
+          12,
+          1170,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ed22e7b0141494643595e9da5ec4162807b528676a255101e7452ef6ced82d12",
+        "profile_median_ms": 0.11264000087976456
+      },
+      {
+        "key": [
+          12,
+          1560,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ef8528f9c5246a30c4652acb33bba4c75e7596d53af655d418a8fddf3648bc00",
+        "profile_median_ms": 0.11468800157308578
+      },
+      {
+        "key": [
+          12,
+          3120,
+          3120,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "19de24e196a6ded2b7290b55093441ba3d06e440bbea45807b1717da08125ec1",
+        "profile_median_ms": 0.21606400609016418
+      },
+      {
+        "key": [
+          12,
+          24,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "626e9c92502254977d53c2ec5dacf1152a5fd413d490346cec0c80cce144a824",
+        "profile_median_ms": 0.13926400244235992
+      },
+      {
+        "key": [
+          12,
+          129,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "56d33336f5139ee58bb1ccba9a642a54170a7dda645db8394d3deda7be794e9b",
+        "profile_median_ms": 0.08601599931716919
+      },
+      {
+        "key": [
+          12,
+          390,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d63666c3fc2ac92af0cc1dcdfbfeae62ca817526638c1012ac4255f5af30cb21",
+        "profile_median_ms": 0.08806400001049042
+      },
+      {
+        "key": [
+          12,
+          780,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0fd77d4fb4ac62e0a2ca7066c898c8a61551ae77b75a560c2b5ad810b1748f57",
+        "profile_median_ms": 0.09625600278377533
+      },
+      {
+        "key": [
+          12,
+          1170,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ad30f377ed5438df52735d89d15e915a368ce8b49744bfb1c6c77dc06c2079b0",
+        "profile_median_ms": 0.15769599378108978
+      },
+      {
+        "key": [
+          12,
+          1560,
+          4680,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "2fc625492fa8a9cf28a57c14a31a8fc6f86ba599d049a61a6e40eaf70f1255b9",
+        "profile_median_ms": 0.16179199516773224
+      },
+      {
+        "key": [
+          12,
+          10,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b1c7658ba17dbf2ab108c183b8adf3a856747c7c9fd92391adeebca3c9c31368",
+        "profile_median_ms": 0.6574079990386963
+      },
+      {
+        "key": [
+          12,
+          165,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "ee1373ebd6e3a5ebadd663eddff459aee9c1b9215256dcc80d50ee6cf4a1f649",
+        "profile_median_ms": 0.4136959910392761
+      },
+      {
+        "key": [
+          12,
+          390,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "b42dd2cf5f6402d8c1cc358cccdbbd4d627cd7a600f5f31e80db194ac5992253",
+        "profile_median_ms": 0.41574400663375854
+      },
+      {
+        "key": [
+          12,
+          780,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8984e3ca8ad67c5682d6e95d1a7fdc7b3f85f2a539526cdbc2f3f16bf70a68ca",
+        "profile_median_ms": 0.477183997631073
+      },
+      {
+        "key": [
+          12,
+          1170,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a271ae72891569d41eb4adc64f28288f300965e397b06aa4bbed8a46b556d6d2",
+        "profile_median_ms": 0.7956479787826538
+      },
+      {
+        "key": [
+          12,
+          1560,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "4877715c911b736883976ce927c8ae00b02b3f1312e705a1ac9d856f82c1cfa8",
+        "profile_median_ms": 0.809984028339386
+      },
+      {
+        "key": [
+          12,
+          3120,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "003b5111af2bc460c4bad97ca2e0910be75b17231126894db5969bfe8f5f684d",
+        "profile_median_ms": 1.5943679809570312
+      },
+      {
+        "key": [
+          12,
+          4680,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "0f9057cef275f1fbedfd74a680af95fea04decaa4375a805ee934318b76e41c8",
+        "profile_median_ms": 2.3541760444641113
+      },
+      {
+        "key": [
+          12,
+          6216,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a4aaf91d8a8c42d87f6b245d4eb48fdee530cb63fad0d1d6c70bdbbbaf8eaf31",
+        "profile_median_ms": 2.7637760639190674
+      },
+      {
+        "key": [
+          12,
+          6240,
+          24960,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a93dd4d23c80d7062d94db00e414f7fb7c4ecbd2bf395a6904d4c9ce3ab3ac29",
+        "profile_median_ms": 2.766848087310791
+      },
+      {
+        "key": [
+          12,
+          32,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 16,
+            "BLOCK_N": 32
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "a6f85b47b5bf6b363150084f98c3c17dfa59b6fdeb348bee7b9e2ad5b082b93a",
+        "profile_median_ms": 0.25804799795150757
+      },
+      {
+        "key": [
+          12,
+          86,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8777bd4ee8db01fb679453294566aec5fc15a83752147b7c5cd09c74825c126d",
+        "profile_median_ms": 0.16179199516773224
+      },
+      {
+        "key": [
+          12,
+          303,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "e75a6b92c16f7d6571d6cbb524f04661f1ed3c80e53eac021a7b82850403ed17",
+        "profile_median_ms": 0.16383999586105347
+      },
+      {
+        "key": [
+          12,
+          390,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 64,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "796f44555450acc26d1f42a0229e2c672a661d779da91a99c27c3f6b7f982598",
+        "profile_median_ms": 0.16383999586105347
+      },
+      {
+        "key": [
+          12,
+          780,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 128
+          },
+          "num_warps": 8,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "8cd91f0697ca7bde02ca3b8bd7823d14518aa1a4068f0547d0d767aa928463d7",
+        "profile_median_ms": 0.19251200556755066
+      },
+      {
+        "key": [
+          12,
+          1170,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "727d4682aafc3df4b81b0117f7d0e882468ef692520eccc26750bdba5c249106",
+        "profile_median_ms": 0.3112959861755371
+      },
+      {
+        "key": [
+          12,
+          1560,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 2,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "653b957f82147dbaf2df845d8b976c3275efcb651b732f5a88e919bc393e68fe",
+        "profile_median_ms": 0.31334400177001953
+      },
+      {
+        "key": [
+          12,
+          3120,
+          9360,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "2411b70de7c3b9aec886e568b3c05bd7261944609e09555976466c9a1cc08ce5",
+        "profile_median_ms": 0.6144000291824341
+      },
+      {
+        "key": [
+          12,
+          1560,
+          7020,
+          1536,
+          1536,
+          1,
+          128,
+          128,
+          64,
+          true,
+          true,
+          "torch.int8",
+          "torch.int8",
+          "torch.float8_e4m3fn",
+          "torch.bfloat16",
+          "torch.float32",
+          "torch.float32",
+          "torch.float32"
+        ],
+        "config": {
+          "kwargs": {
+            "BLOCK_M": 128,
+            "BLOCK_N": 64
+          },
+          "num_warps": 4,
+          "num_ctas": 1,
+          "num_stages": 3,
+          "maxnreg": null,
+          "pre_hook": null,
+          "ir_override": null
+        },
+        "source_sha256": "d4eccef621ff91b4bbb3facb9b7912610a73f2a2651d47b3fa308e575bf8e7cf",
+        "profile_median_ms": 0.21299199759960175
+      }
+    ],
+    "_flash_attention_2_kernel": []
+  },
+  "query_targets": [
+    1,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    384,
+    512,
+    640,
+    768,
+    896,
+    1024,
+    1152,
+    1280,
+    1408,
+    1536,
+    1664,
+    1792,
+    1920,
+    2048,
+    2176,
+    2304,
+    2432,
+    2560,
+    2688,
+    2816,
+    2944,
+    3072,
+    3200,
+    3328,
+    3456,
+    3584,
+    3712,
+    3840,
+    3968,
+    4096,
+    4224,
+    4352,
+    4480,
+    4608,
+    4736,
+    4864,
+    4992,
+    5120,
+    5248,
+    5376,
+    5504,
+    5632,
+    5760,
+    5888,
+    6016,
+    6144,
+    6240
+  ],
+  "selection": "nearest query length, identical other geometry and dtypes",
+  "no_padding": true,
+  "no_quality_based_selection": true,
+  "tidekv_specific": false
+}

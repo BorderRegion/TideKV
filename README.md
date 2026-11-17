@@ -1,6 +1,6 @@
 # TideKV（朝汐）
 
-当前：四latent有限检查完成：原生同父8块精确；TF平均3.843步，固定一步和TF的静态五个抽帧均保持结构。同一原生latent的lightVAE抽帧也正常。24次稀疏flow比较最大相对RMS3.019%，仍需按数值差异报告；无新FPS/人评。R52实际模型三组恢复资格运行中。
+当前：四latent静态画面/轻量解码初筛保持；R52在首次保护前的第2块重复不一致，不能归为恢复失败。已迁移共同查询分桶/固定注意力配置，CPU80项缓存写入和12次同父恢复通过。R53使用远端内存完整父状态作诊断参照，实际模型有限恢复检查运行中，无新FPS或人评。
 
 范围：R45计时/恢复成本有效，但其单latent工作点画质失败，且TF全为首步退出、缺论文共享维护合并；不是完整作者强运行时或已接受质量案例。历史Matrix/Waypoint已接受结果保持。详见[适配与画质审计](evidence/TideKV_External_95_scope_quality_audit.json)、[统一分块诊断](evidence/TideKV_External_95_r48_reflection.json)。
 

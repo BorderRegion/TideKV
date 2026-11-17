@@ -1,0 +1,35 @@
+{
+  "schema": "external95_fourframe_same_parent_qualification/v1",
+  "prepared_utc": "2026-11-17T23:49:08.328306+00:00",
+  "status": "prepared",
+  "motivation": "R52 stopped at chunk2 before any checkpoint or reject. Native versus nominal row arm firsttwooutputs exact; thirdRGBrelativeRMS1.605%,latent1.316%,lastactivecount6150versus6148. This does not measure recovery failure. Preserveoriginalrun, do not restartit.",
+  "question": "Does actual recovery preserve the same warmed parent trajectory, after first verifying repeated unprotected execution?",
+  "configuration": "Samefourframe832x480scene01seed20261108,noise192latents,6sink+12local,P1clean,existinglightVAE,nativeSageFP8. PublishedTFthresholds.375/.300.",
+  "common_runtime": "Reusepriorquerypadding128andfrozenhardwareattentionlookup, extendedfrom1560to6240queries; no precision/threshold/kernel rewrite. Allreferenceandprotectedpaths sharethis. Countrealpaddingwork.",
+  "reference": "Fulluniqueparentstorages copiedtoCPUon5080, originalGPUaddresses/views/metadata/RNG/TFhistorystoredandrestored. Diagnostic-only6GiBscalehostcopy, never performance/offloadbenefit.",
+  "sequence": "Bootstrap5chunks. For eachindex5/6/7: discardedwarmunprotected, twosame-parentunprotectedrunsmustmatch, thenoptimizedrowundoandTideeachrejecttwocurrentchangedcameraattemptswithNaNdead-tailpoison, acceptoriginalcurrentinput. CompareRGB/latent/policy/RNG/fullfinalstate. Lastacceptedstatebecomesnextparent.",
+  "checks": "CPUhostreference12restores+aliascasepassed; querybucketing80realcachewritesandNaNdummychecks passed. Actualmodelstillrequired.",
+  "stop": "Finite3maturepositions. Any unprotected repeatfailure is not a controllerfailure. Preserve allfailures; no additional precision/compiler grid or repeated-until-passloop.",
+  "no_claims": [
+    "NoFPS",
+    "No humanquality labels",
+    "No physicaldisplayresponse",
+    "No generic CPU-offload speedup",
+    "No completeauthorruntime reproduction"
+  ],
+  "source_sha256": {
+    "probe_chunk_same_parent_95.py": "0d347ff6b192c30f71c4688502eb594b822d068b3062303245fbfdf2561d85d2",
+    "lingbot_host_reference_95.py": "d7563fc85e006bb5541eec48926e9cd9714d405714fb80018355dbd64b2db806",
+    "lingbot_chunk_bucketed_95.py": "880b50c965f71994f6c04d6034baf8841ec747dc638dddaf8604046902da9851",
+    "lingbot_chunk_frozen_attention_95.py": "a91e1f71f3575c2d0bb7367ea1032ffc5a2f671759b1c2846b807bf081019f7e",
+    "lingbot_chunk_retry_95.py": "944c6a5dc088e8d6c9676c2456eb51a999d2527f97eea45c26f91fe325c8935e",
+    "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "lingbot_retry_position_95.py": "f20160b85948ff5a87ee2ae1ae28e3705d35e601853f09f40f170f12d6a5d365",
+    "lingbot_candidate_checkpoint_01.py": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "lingbot_kv_journal_01.py": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "probe_chunk_recovery_model_95.py": "00327f2b20b532ab0df123fb2f28a2b49caee222decc9226a555a42b8be0489f"
+  },
+  "attention_profile_sha256": "d5f73e81199c5c6963e85b9b8a40fca17e33f0075c9f1fa1f124f8ec1a8c198b",
+  "geometry_followup": "Paper6sink+18local is anaturalpossiblememorypressurepoint, but total37440tokensalso crossescurrent32768Vlayout optimizationguard. Do notattributeallchanges to memoryorTide; notlaunched."
+}

@@ -1,0 +1,8 @@
+{
+  "status": "failed_CPU_preflight",
+  "created_utc": "2026-11-17T23:48:14.745573+00:00",
+  "source_sha256": "4f5122a76b0e2992c1edca9d6d06793496f86084ceb706ad05b5ae62fef8adf5",
+  "error": "Unsupported mutable cache object: types.SimpleNamespace in the tiny CPU harness network_cache",
+  "GPU_used": false,
+  "repair": "Support explicit SimpleNamespace metadata containers in the diagnostic host snapshot; preserve original version. No model/recovery algorithm change."
+}
