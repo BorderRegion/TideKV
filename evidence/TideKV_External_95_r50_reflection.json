@@ -1,0 +1,189 @@
+{
+  "schema": "external95_fourframe_qualification_reflection/v1",
+  "completed_utc": "2026-11-17T23:35:01.363185+00:00",
+  "sources": [
+    "TideKV_External_95_r50_chunk_baselines.json",
+    "TideKV_External_95_r51_light_decode.json"
+  ],
+  "status": "finite_qualification_and_static_visual_screen_complete",
+  "configuration": "scene01,staticcurrentcamera,seed20261108,832x480,4latent/chunk,6sink+12local,trainedfoursteps,P1clean,nativeSageFP8,125RGBframes. Independentpaperadaptation; clean/nextfirstmerge remainsmissing.",
+  "native_same_parent": {
+    "chunks": 8,
+    "output_RNG_current_KV_exact": true
+  },
+  "forced_sparse_same_parent": {
+    "comparisons": 24,
+    "max_flow_relative_rms": 0.030187532305717468,
+    "existing_diagnostic_flag": 0.01,
+    "within_existing_diagnostic_flag": false,
+    "interpretation": "Partial-query path has numerical differences; not declarednumericallyequivalent. Not equivalenttohumanqualityfailure. No freshprecision/compilergrid."
+  },
+  "paper_policy": {
+    "thresholds": [
+      0.375,
+      0.3
+    ],
+    "mean_token_steps": 3.8427283653846156,
+    "active_tokens": [
+      [
+        6240,
+        6240,
+        6240,
+        6240
+      ],
+      [
+        6240,
+        6240,
+        6240,
+        6240
+      ],
+      [
+        6240,
+        6167,
+        6162,
+        6141
+      ],
+      [
+        6240,
+        6226,
+        6226,
+        6216
+      ],
+      [
+        6240,
+        6041,
+        6003,
+        5921
+      ],
+      [
+        6240,
+        5256,
+        5183,
+        5045
+      ],
+      [
+        6240,
+        5972,
+        5942,
+        5859
+      ],
+      [
+        6240,
+        5450,
+        5393,
+        5266
+      ]
+    ],
+    "actual_forwards_per_chunk": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "model_only_linear_token_work_reduction_fraction": 0.031454326923076883,
+    "model_only_linear_token_speed_ratio": 1.032475832371592,
+    "cost_model_scope": "Includes one full cleanpass. Illustrativelinear token-work model, excludesverifier/gather/memory/decode/overlap, not amachine-time bound or measuredspeedup."
+  },
+  "prefix1": {
+    "mean_token_steps": 1,
+    "static_assistant_visual_screen": "Allfivefixedsamples retainstones/grass/sky withoutthe earlierone-latentcollapse. Fullresolutionframe124alsoinspected. No longhorizon/dynamic acceptanceclaim."
+  },
+  "visual_assessment": {
+    "source": "Assistant inspection of fixedframes0/32/64/96/124, plusprefix1frame124fullresolution; notuserlabels",
+    "paper": "Allfivefixedframescoherent; noobviousseverestructuraldrift in thisshortstaticcase",
+    "native_reference": "R48native4, matchedinitialnoise/image/configuration butnotbitwiseidenticalgenerationtrajectory toR50allactive. Itisavisualconfigurationcontrol, notanexactpairedoracle",
+    "lightdecoder": "SameR48native4latentfile/tensorhashes; fiveframescoherentwithlightTAE. Appearancecloseatsampledscale; notreconstructionequivalence orhumanacceptance.",
+    "human_quality_accepted": false,
+    "FPS_measured": false
+  },
+  "cross_process_output_audit": {
+    "created_utc": "2026-11-17T23:34:11.323661+00:00",
+    "pairs": [
+      {
+        "left": "r48native",
+        "right": "r50allactive",
+        "rng_before_equal": true,
+        "rng_after_equal": true,
+        "noise_equal": true,
+        "image_equal": true,
+        "latent_equal": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "sampled_differences": [
+          {
+            "chunk": 0,
+            "relative_rms": 0.032349009066820145,
+            "max_abs": 0.18359375
+          },
+          {
+            "chunk": 7,
+            "relative_rms": 0.04727217182517052,
+            "max_abs": 0.6796875
+          }
+        ]
+      },
+      {
+        "left": "r50allactive",
+        "right": "r50paper",
+        "rng_before_equal": true,
+        "rng_after_equal": true,
+        "noise_equal": true,
+        "image_equal": true,
+        "latent_equal": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "sampled_differences": [
+          {
+            "chunk": 0,
+            "relative_rms": 0.032202623784542084,
+            "max_abs": 0.296875
+          },
+          {
+            "chunk": 7,
+            "relative_rms": 0.06453483551740646,
+            "max_abs": 0.6875
+          }
+        ]
+      }
+    ],
+    "GPU_used": false
+  },
+  "decoder": {
+    "name": "existing lighttaew2_1",
+    "offline_peak_allocated_bytes": 3360017920,
+    "decoder_state_bytes": 67092480,
+    "co_resident_generator": false,
+    "note": "Thesearedecoder-onlyallocations, notfullapplicationpeak."
+  },
+  "decision": [
+    "Restorefour-framegrouping andstopthefailedone-frameFPSline.",
+    "Fixedprefix1isacrediblesimplecompetitoronthestaticcase; adaptiveTFsuperiority isnotestablished.",
+    "Proceedwithfinitefull-modelrecoveryqualification onthefour-frameco-residentlightpath; assessactualcostsonlyaftercorrectness.",
+    "Beforearealtimeapplicationclaim, testcurrentinputmotionandactualpublishedresponse; static125framesdonotestablishthis.",
+    "Sharedclean/nextfirstexecutionremainsexplicitexternalruntimegap; applyequallytoallapplicablearms."
+  ],
+  "preserved": "R45costsremainvalidonlyatitsfailedqualityworkpoint; olderacceptedMatrix/Waypointresultsunchanged.",
+  "transfer": {
+    "new_diagnostic_media_bytes": 965229,
+    "model_or_full_video_bytes": 0,
+    "route": "5080existingSSHfallback fornecessarysmallimages; no genuineAAAA known. Fullvideos/latentsstayremote."
+  }
+}

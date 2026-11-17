@@ -1,0 +1,118 @@
+{
+  "status": {
+    "status": "completed_light_decode",
+    "pid": 2032575,
+    "created_utc": "2026-11-17T23:31:29.503212+00:00",
+    "source": "/home/ws/work/kv_video_exp/runs/external_baseline95_r48_chunk_offline/generate4/status.json",
+    "source_status_sha256": "2063617877a84af3f7c432d0fd64f0174e748ad7d690e3fbb8c4fb25cc166211",
+    "script_sha256": "b662b0bdff127881ac684e99d9f5d0fd499304d0675e56394cf3880312f2b199",
+    "source_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+    "frames": 125,
+    "chunks": [
+      {
+        "index": 0,
+        "frames": 13,
+        "latent_sha256": "777b4020c7df7b1bef6fa60ef1d8aa7058f3d50009fdb017f0aa29f8a9d02b54",
+        "RGB_sha256": "14b6d6b493808b5834b5c08bfc6baa683380fbc304d2e787f4627771a2cb9c3c"
+      },
+      {
+        "index": 1,
+        "frames": 16,
+        "latent_sha256": "a378c83dec8b9e7f2745b7b69b1d438bdeb3e6b71f07450ec8927db5bc72afb9",
+        "RGB_sha256": "775397507503fa25e80ea99ff5536b9cc10295c4a6cb401f2fd76c50ea739d7f"
+      },
+      {
+        "index": 2,
+        "frames": 16,
+        "latent_sha256": "d591455063562e3ac9426dff64c804d2b19cf3231debe12ecfb984a71861e8c6",
+        "RGB_sha256": "59b97afb2174a054c3dd0fbde3c54485cc4d81efd15b66d4b9f2dd3ef413524d"
+      },
+      {
+        "index": 3,
+        "frames": 16,
+        "latent_sha256": "52c7ad647f40d2b39341c0d116565a48e68c33a5084d6a97d296fa590ea10278",
+        "RGB_sha256": "e4bb3ed4dafb4458194f1991e1002397c7ac68ca4dbff1206b28227450f132b6"
+      },
+      {
+        "index": 4,
+        "frames": 16,
+        "latent_sha256": "37760c46cf5ba7d40236feddcb64abd3781f8c162a967f727e3496292880ae44",
+        "RGB_sha256": "b3e4322aa589628f6447cbbce5e50d0d757f13e0a8e00c1d6162cf78d09cec79"
+      },
+      {
+        "index": 5,
+        "frames": 16,
+        "latent_sha256": "4de040564c4c6094d696ed84b3f8855599dcdd65f788b6dd3cd3faf70502c258",
+        "RGB_sha256": "4a8596f2816a2249bf4ba8dc9e5e4c9b74d4aacab4667abf6c2b1c0ce36c1609"
+      },
+      {
+        "index": 6,
+        "frames": 16,
+        "latent_sha256": "df9cbd7ad08e9968111f3abe8b91b697bb7f75f4311f31bb4126e07d9a2562a0",
+        "RGB_sha256": "ab432594bf58e1c46c7225dbf215a13cd3c7d8f559e94a919c3ab807bbd2d06c"
+      },
+      {
+        "index": 7,
+        "frames": 16,
+        "latent_sha256": "55a40773086d26dd6e332ba03996af44417b5352a45eaef3287206af6311dd4e",
+        "RGB_sha256": "4add3dc54dac1ea7ea6c7a3a8b6469a92b24da4ede135908d67ab2ec9dff7a2b"
+      }
+    ],
+    "samples": [
+      {
+        "index": 0,
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/frame_000.png",
+        "sha256": "a8f357e49f52596af098eeedbe27ad9b52fc5b263c6f4d78ea4a6d1981f0c434",
+        "bytes": 335944
+      },
+      {
+        "index": 32,
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/frame_032.png",
+        "sha256": "9b810fb36b2df456e012edf20c4aff36351d892510248f0753d92ad30dd7676f",
+        "bytes": 365548
+      },
+      {
+        "index": 64,
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/frame_064.png",
+        "sha256": "fbf2fe7d341c531b4a2f2487e26daa27e799cdbe5cad90f1b1a9775590e00dea",
+        "bytes": 365644
+      },
+      {
+        "index": 96,
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/frame_096.png",
+        "sha256": "cf19a902a218a75e3ac8a0ec6d1c3bae7389ea7d2b97cf87f79ff20d6ec9a0bc",
+        "bytes": 369018
+      },
+      {
+        "index": 124,
+        "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/frame_124.png",
+        "sha256": "53f7e943b4bafde5da994acc33c1534ae45d8dfc28f65290c61cd849faa985f7",
+        "bytes": 368763
+      }
+    ],
+    "performance_eligible": false,
+    "human_quality_accepted": false,
+    "generator_co_resident": false,
+    "scope": "Same saved four-latent trajectory, existing light decoder versus previously completed full WAN decode. Offline appearance screen only.",
+    "updated_utc": "2026-11-17T23:31:33.981440+00:00",
+    "active_chunk": 7,
+    "video": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/generated_order_30fps.mp4",
+    "video_sha256": "b500afb2f23d9c2d0ac43ebd95494e91b2fc3b425a142fd5b067f8cc397ba71c",
+    "peak_allocated_bytes": 3360017920,
+    "pixel_min": -0.953125,
+    "pixel_max": 1.0,
+    "decoder_state_bytes": 67092480
+  },
+  "image": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/fixed_frame_audit.jpg",
+    "bytes": 238908,
+    "sha256": "dee98eb458030fd505f642680a3559882bbd0dc49e88ec4ab1f9429ecc0aa044"
+  },
+  "remote_receipts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r51_light_decode/status.json",
+      "bytes": 4178,
+      "sha256": "c0f2c9e6722149c6223a68025b486f227880f5a656e59973838f5e776656d10a"
+    }
+  ]
+}

@@ -149,3 +149,5 @@ TideKV（朝汐）长期证据账本
 68. External95四latent恢复CPU：真实缓存、帧级TF采样器、相机/已知图编码器、TAEHV记忆块，使用小型替代flow，1/4两种分块共64次NaN拒绝与32接受对照精确。普通mature-only undo修正6sink不整除4chunk的限制，仍只备份被淘汰的一块；不是完整缓存弱基线。4latent私有KV行备份几何1,096.875MiB，Tide仍可省略KV；辅助状态必须保留，尚无新全卡/FPS结论。逆滚动+重滚动源码payload约10.351GB，少于1latent的12.939GB，不能从备份4倍推FPS4倍。R50原生8块通过；稀疏12次已有2.803%最大相对RMS，数值资格待审。来源chunk_retry_CPU、chunk_recovery_design；旧CPU前置断言失败及源版本保留。
 
 69. External95适配源码审查：四latent原生8块精确；强制稀疏24次最大flow相对RMS3.019%，既有数值诊断未过，不等于人类画质拒绝。TF前四块仅少量提前接受，R50继续有限画质检查。基础网络支持逐token时间步，但实际CamCtrlBlock调制、相机原地覆写和历史滚动需逐层适配，尚无共享clean/nextfirst实现或性能。实际stamp=false已排除采样后图像注入污染TF历史的疑点。准备复用原生4latent文件只做lightVAE解码，不重复生成；无新模型/视频传输。来源shared_execution_design、chunk_light_decode_design。
+
+70. External95四latent静态资格完成：R50四生成两解码完成；原生同父8块精确，强制稀疏24次最大flow相对RMS3.019%保留数值标记。TF平均3.842728步、每块仍4forward；TF/固定一步五个抽帧及固定一步末帧全尺寸结构正常。R51复用R48相同latent只做lightVAE解码，五帧也正常，离线decoder峰值3,360,017,920B不是完整应用显存。R48/R50跨进程同输入但latent不逐位相同，首块相对RMS约3.23%；不将视觉参考当精确oracle，不重开编译网格。R52实际模型三组恢复资格已启动，无新FPS或人评；固定一步纳入后续强简单基线。来源r50_chunk_baselines、r51_light_decode、r50_reflection、r52_launch。

@@ -1,0 +1,26 @@
+{
+  "schema": "external95_fourframe_model_recovery/v1",
+  "prepared_utc": "2026-11-17T23:29:50.573918+00:00",
+  "status": "prepared_not_launched",
+  "source_sha256": "00327f2b20b532ab0df123fb2f28a2b49caee222decc9226a555a42b8be0489f",
+  "source": "sources/probe_chunk_recovery_model_95.py",
+  "prerequisite": "CompleteR50quality; verify same-latent light decode before choosing co-resident light runtime. Verify existingGPU job exit, no competingGPU job.",
+  "question": "Does the CPU-qualified mature four-frame recovery preserve actual model output and full live state under rejected, changed-current-camera attempts?",
+  "reference": "Matching unprotected TF on the same native four-frame grouping and light decoder. Published thresholds .375/.300. No trained verifier.",
+  "controls": [
+    "Unprotected TF",
+    "Optimized evicted-four-frame undo + same auxiliary protection",
+    "Tide retained rolled history + same auxiliary protection"
+  ],
+  "run": "Threearms,8acceptedchunks each,125RGBframes; first maturecache index5, twoNaNpoisonedrejections eachat5/6/7 in eachprotectedarm.32generatedlatents,192initialbank,scene01seed20261108,832x480,P1clean,nativeSageFP8.",
+  "checks": [
+    "AcceptedRGB/latent/policy perchunk",
+    "FinalwholeKV/key-historysum/camera/encoder/decoder/TFhistory",
+    "RNGbeforeandafter",
+    "ExplicitprivateKV/auxiliarybytes",
+    "Actualfullbankandimagehash"
+  ],
+  "scope": "Execution recovery qualification only; injectedrejectcounts are not observedqualityfailurefrequency. NoFPS orhumanacceptance. PreviousCPUproof not inflated toGPU result.",
+  "policy_option": "forced available only for deterministicmechanicalfallback, would be separatelylabeled; not anadaptiveTF performanceclaim. Defaultpaper is planned.",
+  "preservation": "Anyfailure kept. Noautomaticretry orcompiler/precisiongrid."
+}

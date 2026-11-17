@@ -1,6 +1,8 @@
-四latent原生8块同父输出/RNG/当前KV精确；强制稀疏24次最大flow相对RMS3.019%，超过既有1%诊断标记，待实际画面审查。R50仍正常运行，TF已完成4/8块并开始少量提前接受；无新FPS/人评。四latent恢复CPU64次NaN拒绝、32接受对照已通过。
-Poll actual R50 parent/child status on5080; do not restart from snapshots. Finish finite policy generation/decode, inspect fixed-frame TF/prefix/native comparison. Report sparse numerical differences without inventing a human quality gate. Reuse saved native4 latents for the prepared light-decoder check, then assess co-resident realtime capacity and shared clean/nextfirst optimization. No further failed-quality single-latent FPS or closed tuning grids.
+四latent有限检查完成：原生同父8块精确；TF平均3.843步，固定一步和TF的静态五个抽帧均保持结构。同一原生latent的lightVAE抽帧也正常。24次稀疏flow比较最大相对RMS3.019%，仍需按数值差异报告；无新FPS/人评。R52实际模型三组恢复资格运行中。
+Verify actualR52 process/status and collect finite native/optimized-row/Tide recovery results. Then assess correct-grouping co-resident runtime capacity against native4, simpleprefix1 and independentTF; fixedprefix1 is a necessary simplecontrol because staticquality is coherent. Accountfor TF dynamicshapecompile and missingcommonclean/nextfirstmerge before any strongruntimeclaim. Motion/currentinput response stillrequiresapplicationevidence. No one-latentFPS, precision/compilergrid or automaticallyrestartedjob.
 
-共享clean/下一首步执行仍未实现；基础网络支持逐token时间，但实际相机block需适配并逐层保护历史读取。后处理污染TF历史的疑点已排除：实际Lingbot配置关闭stamp，concat模式输出不被后处理改写。
+TF在这组125帧静态场景每块仍调用4次；3.843 token步不等于实测加速。固定一步静态样帧正常，必须保留强简单对照。
+R48与R50虽同噪声库/图像/RNG，跨进程latent并非逐位相同；同父原生资格与跨进程视觉比较分开。已有闭合编译诊断不重新打开。
 
-R45成本保留但其单latent画质失败；历史Matrix/Waypoint已接受结果不变。普通undo仍只备份被淘汰行；本轮CPU恢复不能替代实际模型或端到端性能验证。
+共享clean/下一首步仍未实现；相机逐token调制/相机原地覆盖/历史滚动需逐层处理。实际stamp=false，采样后图像注入污染历史的疑点已排除。
+R45成本仅限其单latent失败画质工作点；历史Matrix/Waypoint已接受结果保持。当前无需新用户标注。

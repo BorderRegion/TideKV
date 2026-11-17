@@ -1,16 +1,16 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "fourframe_qualification_running",
-  "updated_utc": "2026-11-17T23:24:49.093782+00:00",
+  "status": "fourframe_recovery_running",
+  "updated_utc": "2026-11-17T23:37:46.080563+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Poll actual R50 parent/child status on5080; do not restart from snapshots. Finish finite policy generation/decode, inspect fixed-frame TF/prefix/native comparison. Report sparse numerical differences without inventing a human quality gate. Reuse saved native4 latents for the prepared light-decoder check, then assess co-resident realtime capacity and shared clean/nextfirst optimization. No further failed-quality single-latent FPS or closed tuning grids.",
+  "next_action": "Verify actualR52 process/status and collect finite native/optimized-row/Tide recovery results. Then assess correct-grouping co-resident runtime capacity against native4, simpleprefix1 and independentTF; fixedprefix1 is a necessary simplecontrol because staticquality is coherent. Accountfor TF dynamicshapecompile and missingcommonclean/nextfirstmerge before any strongruntimeclaim. Motion/currentinput response stillrequiresapplicationevidence. No one-latentFPS, precision/compilergrid or automaticallyrestartedjob.",
   "next_required_work": [
-    "Four-latent TF history must reflect actual remaining physical cache rows at rollover, not count chunks as frames",
-    "Include simple uniform prefix1 alongside published TF thresholds, no threshold grid",
-    "Shared clean/next-first merge remains an explicit external runtime optimization gap",
-    "Do not claim200ms feasibility until correct-grouping generation cost is measured"
+    "Complete actual-model fourframe recovery qualification",
+    "Measure usable correct-grouping runtime capacity with fixedprefix1 included",
+    "Account for common sharedclean/nextfirst runtime gap",
+    "Establish motion and realtime response for any new application claim"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -20,7 +20,10 @@
     "previous failed FP8 quality branches"
   ],
   "new_human_review_required": false,
-  "required_remaining_experiments": [],
+  "required_remaining_experiments": [
+    "Correct-grouping recovery qualification and runtime capacity",
+    "Fair realtime comparison on a usable configuration"
+  ],
   "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
   "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
@@ -38,7 +41,7 @@
   "latest_historical_review": "evidence/TideKV_History_93_review.txt",
   "report_followup": "Correct baseline-origin labels after valid external measurements; historical report94 not yet changed.",
   "advisor_report_delivery": "evidence/TideKV_Report_94_delivery.json",
-  "new_quality_status": "R48fourlatent static samples coherent; R50policiesnotyetreviewed; no human labels inherited",
+  "new_quality_status": "native4/TF/prefix1 staticfixedsamplescoherent; same-latentlightVAEcoherent; nohumanordynamicacceptance",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
     "Usable ordinary configuration",
@@ -52,7 +55,7 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": "evidence/TideKV_External_95_r50_launch.json",
+  "active_launch": "evidence/TideKV_External_95_r52_launch.json",
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
@@ -60,9 +63,9 @@
     "R44"
   ],
   "latest_external_result": "evidence/TideKV_External_95_r45_live.json",
-  "latest_external_reflection": "evidence/TideKV_External_95_r48_reflection.json",
+  "latest_external_reflection": "evidence/TideKV_External_95_r50_reflection.json",
   "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
-  "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_baselines_v2_design.json",
+  "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_recovery_model_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",

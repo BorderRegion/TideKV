@@ -1,0 +1,2118 @@
+{
+  "checked_utc": "2026-11-17T23:30:52.158001+00:00",
+  "parent_alive": false,
+  "parent": {
+    "status": "completed_fourframe_baselines",
+    "pid": 2029938,
+    "jobs": [
+      {
+        "kind": "generate",
+        "arm": "all_active",
+        "pid": 2029941,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "generate",
+          "--length",
+          "4",
+          "--arm",
+          "all_active",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_latents",
+        "initial_noise_shape": [
+          192,
+          16,
+          60,
+          104
+        ],
+        "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "frames": 125,
+        "mean_token_steps": 4.0,
+        "step_patterns": [
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ]
+        ]
+      },
+      {
+        "kind": "generate",
+        "arm": "forced_shadow",
+        "pid": 2030187,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "generate",
+          "--length",
+          "4",
+          "--arm",
+          "forced_shadow",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_latents",
+        "initial_noise_shape": [
+          192,
+          16,
+          60,
+          104
+        ],
+        "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "frames": 125,
+        "mean_token_steps": 2.5,
+        "step_patterns": [
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ],
+          [
+            6240,
+            4680,
+            3120,
+            1560
+          ]
+        ]
+      },
+      {
+        "kind": "generate",
+        "arm": "paper",
+        "pid": 2031183,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "generate",
+          "--length",
+          "4",
+          "--arm",
+          "paper",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_latents",
+        "initial_noise_shape": [
+          192,
+          16,
+          60,
+          104
+        ],
+        "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "frames": 125,
+        "mean_token_steps": 3.8427283653846156,
+        "step_patterns": [
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6240,
+            6240,
+            6240
+          ],
+          [
+            6240,
+            6167,
+            6162,
+            6141
+          ],
+          [
+            6240,
+            6226,
+            6226,
+            6216
+          ],
+          [
+            6240,
+            6041,
+            6003,
+            5921
+          ],
+          [
+            6240,
+            5256,
+            5183,
+            5045
+          ],
+          [
+            6240,
+            5972,
+            5942,
+            5859
+          ],
+          [
+            6240,
+            5450,
+            5393,
+            5266
+          ]
+        ]
+      },
+      {
+        "kind": "generate",
+        "arm": "prefix1",
+        "pid": 2031883,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "generate",
+          "--length",
+          "4",
+          "--arm",
+          "prefix1",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_latents",
+        "initial_noise_shape": [
+          192,
+          16,
+          60,
+          104
+        ],
+        "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "frames": 125,
+        "mean_token_steps": 1.0,
+        "step_patterns": [
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ],
+          [
+            6240,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "kind": "decode",
+        "arm": "paper",
+        "pid": 2032123,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "decode",
+          "--length",
+          "4",
+          "--arm",
+          "paper",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper",
+          "--input",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_decode",
+        "samples": [
+          {
+            "index": 0,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_000.png",
+            "sha256": "80d67b04c55c21d6a622dc8465022f21300b6cc1ca368448667f2c0bdfe6ff0e",
+            "bytes": 359193
+          },
+          {
+            "index": 32,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_032.png",
+            "sha256": "560c1b0dceaa12abef037d78a72373e1e13ee802041dc71349f064fbd7493585",
+            "bytes": 377571
+          },
+          {
+            "index": 64,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_064.png",
+            "sha256": "079c5d50853bd171e395b2d2f9424d779905cb8f14ef72a84ccf85832037f15b",
+            "bytes": 375329
+          },
+          {
+            "index": 96,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_096.png",
+            "sha256": "8f4ef2fe34d6ea175e9ef255935684eab5a373b6a935d5f66c9673735288bfb1",
+            "bytes": 379885
+          },
+          {
+            "index": 124,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_124.png",
+            "sha256": "55297802ab8e01da0dbf880d6a13699110625bb775a9c3b5ab99ea8f53bde839",
+            "bytes": 377285
+          }
+        ],
+        "video": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/generated_order_30fps.mp4",
+        "frames": 125
+      },
+      {
+        "kind": "decode",
+        "arm": "prefix1",
+        "pid": 2032345,
+        "command": [
+          "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+          "/home/ws/work/kv_video_exp/research/probe_chunk_baselines_v2_95.py",
+          "--kind",
+          "decode",
+          "--length",
+          "4",
+          "--arm",
+          "prefix1",
+          "--output",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1",
+          "--input",
+          "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1"
+        ],
+        "returncode": 0,
+        "result_status": "completed_chunk_decode",
+        "samples": [
+          {
+            "index": 0,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_000.png",
+            "sha256": "9f5eb55c0fd31e0f720b2f1d795c44a79d8042734964177340b355e7352d0dd1",
+            "bytes": 359680
+          },
+          {
+            "index": 32,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_032.png",
+            "sha256": "870a00e8386b8874e81a42f1f740c1f00a3643a7c20c8c6cf091d838ce96c8b9",
+            "bytes": 388251
+          },
+          {
+            "index": 64,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_064.png",
+            "sha256": "f3b237a1d23c7c13a94ffe9dcd5b9d5520cb8dc837728794a26217d84946a43e",
+            "bytes": 389573
+          },
+          {
+            "index": 96,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_096.png",
+            "sha256": "c3134eb3a1453e8b987b66e4fb136acb20ed5d3854ea89aa59ab771aff3e3f88",
+            "bytes": 393248
+          },
+          {
+            "index": 124,
+            "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_124.png",
+            "sha256": "dc475e5538eea52c234fe6b853fa598cbacb342cce859c1ae49849ff8b09f06e",
+            "bytes": 390584
+          }
+        ],
+        "video": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/generated_order_30fps.mp4",
+        "frames": 125
+      }
+    ],
+    "protocol": {
+      "schema": "external95_fourframe_baseline_qualification/v2",
+      "prepared_utc": "2026-11-17T23:00:28.571812+00:00",
+      "question": "Does the four-latent TF adapter preserve native full-step semantics and accepted-token KV semantics, and how do published TF thresholds compare visually with a fixed one-step prefix?",
+      "reason": "MatchedR48 keeps four-latent static images coherent while one-latent drifts severely. Stop further single-latent FPS; qualify correct grouping and a simple competing policy first.",
+      "arms": [
+        "all_active",
+        "forced_shadow",
+        "paper",
+        "prefix1"
+      ],
+      "generate_latents": 32,
+      "RGB_frames": 125,
+      "matched_input": {
+        "initial_noise_shape": [
+          192,
+          16,
+          60,
+          104
+        ],
+        "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "frames": 125
+      },
+      "configuration": "scene01, seed20261108,832x480, sixsink+12local, fourlatent/chunk, fourtraineddenoisingsteps, P1clean, nativeSage/rowwiseFP8, samepreparedI2V. Capturelatent then separate fullWANdecode; no model/parameter change.",
+      "paper_thresholds": {
+        "red": 0.375,
+        "stability": 0.3
+      },
+      "history": "Use actual native current write start, frame-level history with sink6+rolling12. Partial initial rollover tested against real BlockKVCache on CPU.",
+      "uniform": "prefix1 executes first traineddenoisingstep, skips remaining forwards, consumes their RNG draws for matched noise sequence, performs full P1clean. No adaptive verifier overhead.",
+      "qualification": "all_active checks each8 same-parent native output/RNG/currentKV exactly; forced_shadow24same-parent sparse/dense flow comparisons with numerical magnitudes reported. Existing1% relative-RMS diagnostic flag preserved, not a human quality gate. Both policy videos remain remote. No timing or human acceptance claim.",
+      "limitations": [
+        "Static single scene/seed125frames only, not dynamic real-time acceptance",
+        "No merged previousclean/nextfirst implementation yet; not author complete runtime",
+        "Native local history differs from paper-described6sink+18local; independent adaptation explicitly labeled",
+        "No full co-resident WAN decoder feasibility claim"
+      ],
+      "stop": "Finite four-generation/two-decode jobs. Preserve failure; no threshold/precision/seed grid. Review numerical evidence and fixed video samples before any performance work.",
+      "source_sha256": {
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "check_chunk_forcing_v2_95.py": "2636d27f13640570d477130d49f3055ea3aab7e5b9796f5f673ef9766d6412fe",
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "run_chunk_baselines_v2_95.py": "89c36caa43976bb0a4a6dc0d2b7d50fbf13f7f7f01c47a91564c7461a21bb585"
+      },
+      "prior_failure": "R49 one-frame initial_noise.shape[0]==1 guard incorrectly interpreted unbatched temporal dimension as batch. Nativefirstpass ran for diagnostic but zero completedchunks. Sources/failure retained.",
+      "repair": "Validate stream count after actual patchification, permit four temporal latents. CPU tests include actual Wan patchify/unpatchify on unbatched temporal tensors as well as packed tensors. No policy/precision/threshold change."
+    },
+    "protocol_sha256": "8db5c6aa89b18cee4ac45b3d839e4953f69481a09fd73a68fa1a2c8fc457d413",
+    "performance_eligible": false,
+    "human_quality_accepted": false,
+    "updated_utc": "2026-11-17T23:30:28.731196+00:00",
+    "active": null,
+    "same_parent_native_proof": true,
+    "sparse_same_parent_comparisons": 24,
+    "max_sparse_relative_rms": 0.030187532305717468,
+    "numerical_review_required": true
+  },
+  "children": {
+    "decode_paper": {
+      "status": "completed_chunk_decode",
+      "pid": 2032123,
+      "runs": [],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [
+        {
+          "index": 0,
+          "frames": 13,
+          "sha256": "21f6376c8acdb5dc0913f4bd94fc8afa07700acbd785f1e1b80817bcc9868799"
+        },
+        {
+          "index": 1,
+          "frames": 16,
+          "sha256": "7cd3b516c9367753d028a9fc57a7101623f6aeefc3289ab3518b33ba8bc8e707"
+        },
+        {
+          "index": 2,
+          "frames": 16,
+          "sha256": "6114e81670295d2b472568e158d8ab0a0e4e091b1a730c9eb7a173b2e679b1b3"
+        },
+        {
+          "index": 3,
+          "frames": 16,
+          "sha256": "287672ce7c5d5d06e0e48f972f7aaf76ef6ca16d4144f70c443b24514cec9914"
+        },
+        {
+          "index": 4,
+          "frames": 16,
+          "sha256": "5b916cf0510a1564dc2e7df124f7598f933142e4bfe536fbc400ba8c807936bf"
+        },
+        {
+          "index": 5,
+          "frames": 16,
+          "sha256": "768826a51eeb35f6a2c7f37c6cc6d001809f970b093358deb77964887b164ebc"
+        },
+        {
+          "index": 6,
+          "frames": 16,
+          "sha256": "00a3b208f0914c6bcdc4c9447fc984c412862321eefa5c1e3d0e027f11f642bd"
+        },
+        {
+          "index": 7,
+          "frames": 16,
+          "sha256": "fbc3c907513e3a5da97c4d7ef6a5c39d31976b439b6c32bb11d554187ae15879"
+        }
+      ],
+      "length": 4,
+      "kind": "decode",
+      "arm": "paper",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:29:54.885948+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:30:09.363531+00:00",
+      "active_chunk": 7,
+      "frames": 125,
+      "samples": [
+        {
+          "index": 0,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_000.png",
+          "sha256": "80d67b04c55c21d6a622dc8465022f21300b6cc1ca368448667f2c0bdfe6ff0e",
+          "bytes": 359193
+        },
+        {
+          "index": 32,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_032.png",
+          "sha256": "560c1b0dceaa12abef037d78a72373e1e13ee802041dc71349f064fbd7493585",
+          "bytes": 377571
+        },
+        {
+          "index": 64,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_064.png",
+          "sha256": "079c5d50853bd171e395b2d2f9424d779905cb8f14ef72a84ccf85832037f15b",
+          "bytes": 375329
+        },
+        {
+          "index": 96,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_096.png",
+          "sha256": "8f4ef2fe34d6ea175e9ef255935684eab5a373b6a935d5f66c9673735288bfb1",
+          "bytes": 379885
+        },
+        {
+          "index": 124,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/frame_124.png",
+          "sha256": "55297802ab8e01da0dbf880d6a13699110625bb775a9c3b5ab99ea8f53bde839",
+          "bytes": 377285
+        }
+      ],
+      "source_status_sha256": "1dd17aebc5f36a7fc477030300923cb5c33255a9dbf2cdc272fa4fd9b63cc02c",
+      "video": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/generated_order_30fps.mp4",
+      "video_sha256": "fa97dde7bf5bde0714870eb809fb62c86f36f6c46b89cb57313ac3cefdef6ba6",
+      "pixel_min": -0.99609375,
+      "pixel_max": 0.94921875,
+      "peak_allocated_bytes": 7126024192
+    },
+    "decode_prefix1": {
+      "status": "completed_chunk_decode",
+      "pid": 2032345,
+      "runs": [],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [
+        {
+          "index": 0,
+          "frames": 13,
+          "sha256": "7caf0700979ceec735f9617b23040b69309aafc6e90ae063b10dba5bcc0805d0"
+        },
+        {
+          "index": 1,
+          "frames": 16,
+          "sha256": "124d575aa68dad54da8bae94f0844c6ce0f7b3d00d9c643982ea8c8adb8cc8e5"
+        },
+        {
+          "index": 2,
+          "frames": 16,
+          "sha256": "96963e605b6fed32f2f1553f4147fb9ad3018c8421403937540490b4ccd30f5c"
+        },
+        {
+          "index": 3,
+          "frames": 16,
+          "sha256": "53ce3422955ea0f00ecd755b463a49d5f51f0855f3349bfd56df5f63766ed759"
+        },
+        {
+          "index": 4,
+          "frames": 16,
+          "sha256": "55401490d8f0c2e919663e957f53ee518c4ac354a244566d9757aa7f854b7a20"
+        },
+        {
+          "index": 5,
+          "frames": 16,
+          "sha256": "a988a505966af1c2b00a161da22050acb1d256c9e6c3a3b4f2ae0b2fc95e97eb"
+        },
+        {
+          "index": 6,
+          "frames": 16,
+          "sha256": "fdd37dc4e11a1c6c1e1781a038ea18d3e92ed1999607db88a4041dfc6b6384de"
+        },
+        {
+          "index": 7,
+          "frames": 16,
+          "sha256": "9e495fc34c38bc3609e54a82583b73b9a45a049a31844247c5011c41925590d0"
+        }
+      ],
+      "length": 4,
+      "kind": "decode",
+      "arm": "prefix1",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:30:11.889598+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:30:27.430133+00:00",
+      "active_chunk": 7,
+      "frames": 125,
+      "samples": [
+        {
+          "index": 0,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_000.png",
+          "sha256": "9f5eb55c0fd31e0f720b2f1d795c44a79d8042734964177340b355e7352d0dd1",
+          "bytes": 359680
+        },
+        {
+          "index": 32,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_032.png",
+          "sha256": "870a00e8386b8874e81a42f1f740c1f00a3643a7c20c8c6cf091d838ce96c8b9",
+          "bytes": 388251
+        },
+        {
+          "index": 64,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_064.png",
+          "sha256": "f3b237a1d23c7c13a94ffe9dcd5b9d5520cb8dc837728794a26217d84946a43e",
+          "bytes": 389573
+        },
+        {
+          "index": 96,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_096.png",
+          "sha256": "c3134eb3a1453e8b987b66e4fb136acb20ed5d3854ea89aa59ab771aff3e3f88",
+          "bytes": 393248
+        },
+        {
+          "index": 124,
+          "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/frame_124.png",
+          "sha256": "dc475e5538eea52c234fe6b853fa598cbacb342cce859c1ae49849ff8b09f06e",
+          "bytes": 390584
+        }
+      ],
+      "source_status_sha256": "a3f48367d069fd853723dba61f479971c29cd2abf2717d9b592b68201272f803",
+      "video": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/generated_order_30fps.mp4",
+      "video_sha256": "c0c8abbfdbf75de7daed2fa836b0c9b679ea937c100cf765f8462d0568ea323c",
+      "pixel_min": -1.0,
+      "pixel_max": 0.98828125,
+      "peak_allocated_bytes": 7126024192
+    },
+    "generate_all_active": {
+      "status": "completed_chunk_latents",
+      "pid": 2029941,
+      "runs": [
+        {
+          "arm": "all_active",
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [
+            {
+              "index": 0,
+              "frames": 13,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "8f742e4cfc5338b3500ccdb4a5dd115ace845ac31af7e21b4356a6df5e8c6dac",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_000.pt",
+              "file_sha256": "ba2bf34b3602980fa0bdae9def541818ca8efca0b54f03932a371a0108417e27",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 1,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "c904187d2514665a3a0c0487855d34463be97095464f04dcea4d053040c458cd",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_001.pt",
+              "file_sha256": "4b9eca730167d4a6fc31accb53a8c9b6df6d1f7e8edb55bb9b5ce9b742d41380",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 2,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "4245f6f6865169fc97b3fd22408e7f2407354bbbb51d536635f89af41aa87fd9",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_002.pt",
+              "file_sha256": "3071664e5014bbde36f1eca3c0620ea49545632a62bb497f262a6308208bd267",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 3,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "28486feb3f12afc76a646e729947eade2bfc2c1d785d5b472df76669c7586334",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_003.pt",
+              "file_sha256": "3712a3199eefd1a9fe4ebab69ae5489d5213acd60287e65efe01641c64821a59",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 4,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "583f3710ef41ee30c139a3ddd520c6280602bf764992b21e65d2315781b49083",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_004.pt",
+              "file_sha256": "b059f2d426e012f391b66f2cf32326c5ceea757d1e8f071106001bd288b28281",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 5,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "fce1a76a370fb29aac1fcb52b2bad8027a73d3a0cc2ec3b896886e172c38c8cf",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_005.pt",
+              "file_sha256": "17ee7140d04ae52c9ad998425db48f91f947734e20a3aeb8971125a254234141",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 6,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "53bfb4fd0de9fffe702837eacbfdfa6c25389c27ad91a3827a0f3589eb599826",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_006.pt",
+              "file_sha256": "fc3a89daad0747e4a1f0a5908c1e353b9665b6a752fd5df2b1e4cd55c636eaaa",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            },
+            {
+              "index": 7,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "2c86eef24251c859cb60e71c195e3687d1bf77587fe92c0fc517558a804c3b02",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/latent_007.pt",
+              "file_sha256": "82b11534efb4b6adf3aeb6753f254c7aa57ca4323d3e821523cccada1b7297b8",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [],
+                "same_parent_native_output_equal": true,
+                "same_parent_native_rng_equal": true,
+                "same_parent_native_kv_equal": true
+              }
+            }
+          ],
+          "performance_eligible": false,
+          "quality_accepted": false,
+          "threshold_red": 0.375,
+          "threshold_stability": 0.3,
+          "prefix_steps": null,
+          "initial_noise_shape": [
+            192,
+            16,
+            60,
+            104
+          ],
+          "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+          "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+          "prompt": "A slow panoramic sweep around Stonehenge on a misty, overcast day, capturing the ancient standing stones in serene stillness, with soft ambient wind and distant bird calls enhancing the timeless atmosphere.",
+          "rng_after": "3a697b4c375db60a912fe0422fa6b74093d73c42ed3fbeeaa690b8b7a83d3c45",
+          "frames": 125,
+          "peak_allocated_bytes": 10333663744
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [],
+      "length": 4,
+      "kind": "generate",
+      "arm": "all_active",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:00:31.534593+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:03:33.037854+00:00",
+      "pipeline_construction_seconds": 7.732225844170898,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.43969841580838
+      },
+      "active_trial": null,
+      "active_chunk": 7
+    },
+    "generate_forced_shadow": {
+      "status": "completed_chunk_latents",
+      "pid": 2030187,
+      "runs": [
+        {
+          "arm": "forced_shadow",
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [
+            {
+              "index": 0,
+              "frames": 13,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "030825299595e2744142e7c867463daa9b9afc370321c4f88e3e5602f722b26a",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_000.pt",
+              "file_sha256": "e461348b4ea71e12237ba2011b3697c6ea6bb8e8927ea16866149f8bf90bda7a",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 0,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.16796875,
+                  "relative_rms": 0.02174210734665394
+                },
+                {
+                  "chunk": 0,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.2890625,
+                  "relative_rms": 0.024108687415719032
+                },
+                {
+                  "chunk": 0,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.2890625,
+                  "relative_rms": 0.02803082950413227
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "08f655e2291524d09eb485a09f41c4d115714787d47e908ef6620bb6cdb24ebe",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_001.pt",
+              "file_sha256": "d58d8e6740049ff331453ca278c4858ce62a37d0f70ad5691f354e84bfac4973",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 1,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.1171875,
+                  "relative_rms": 0.011063769459724426
+                },
+                {
+                  "chunk": 1,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.1875,
+                  "relative_rms": 0.012115539982914925
+                },
+                {
+                  "chunk": 1,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.339324951171875,
+                  "relative_rms": 0.017590763047337532
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "adfc1be2e9ea23a17c764f8427227e31e3977989eb89197c7f8f0bbb809efda1",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_002.pt",
+              "file_sha256": "df1c78427abe19c2c8f2e66633eaa81c795e29d9e95f571e4f3313c6fa50cf54",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 2,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.1640625,
+                  "relative_rms": 0.011107842437922955
+                },
+                {
+                  "chunk": 2,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.171875,
+                  "relative_rms": 0.012644551694393158
+                },
+                {
+                  "chunk": 2,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.337890625,
+                  "relative_rms": 0.019169460982084274
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "b57f976bbe552761dec68a87c01c4d411f44f07572fc6649af9db69436f3a66c",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_003.pt",
+              "file_sha256": "bc56bafbb3b621c514ed773d5e2fdc2dde8491b3344840833b75b5d17374faf6",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 3,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.16796875,
+                  "relative_rms": 0.011349696666002274
+                },
+                {
+                  "chunk": 3,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.25,
+                  "relative_rms": 0.013125615194439888
+                },
+                {
+                  "chunk": 3,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.35888671875,
+                  "relative_rms": 0.022619783878326416
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "0b8fa27f9caa3b8f8461b1c6d057cf924a9da5e6139acc33a3bff3ee5220be36",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_004.pt",
+              "file_sha256": "0934d353e5873958613b62f1253b0a3fe2b75a99389ee24b874fde61680945c6",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 4,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.203125,
+                  "relative_rms": 0.01171500887721777
+                },
+                {
+                  "chunk": 4,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.3203125,
+                  "relative_rms": 0.01407201960682869
+                },
+                {
+                  "chunk": 4,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.5078125,
+                  "relative_rms": 0.024140004068613052
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "0261193e5d11ddf69d49ebcc47b77cb9f5414ed3f72ec2b428a362d4351e568c",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_005.pt",
+              "file_sha256": "b05e164be7e678d18cbf93c8c6910b040687eb965ef3ce1b10da68b606c088cb",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 5,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.2265625,
+                  "relative_rms": 0.01214588712900877
+                },
+                {
+                  "chunk": 5,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.296875,
+                  "relative_rms": 0.015290269628167152
+                },
+                {
+                  "chunk": 5,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.329345703125,
+                  "relative_rms": 0.02731124497950077
+                }
+              ]
+            },
+            {
+              "index": 6,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "e5a1e53f70ea7c180fabcc44b606d2d865461832ba3e060b81ee3830f8c5f509",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_006.pt",
+              "file_sha256": "3127b419486f1dfad936a90dcde5be59b1eecc6c5a3bde4796faf5e3ff9bcb89",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 6,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.2109375,
+                  "relative_rms": 0.012232721783220768
+                },
+                {
+                  "chunk": 6,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.1953125,
+                  "relative_rms": 0.01426776871085167
+                },
+                {
+                  "chunk": 6,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.5546875,
+                  "relative_rms": 0.02974722906947136
+                }
+              ]
+            },
+            {
+              "index": 7,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "3ff7cadca2d3e3bdff2aa93108bbeef236a09c7a241e1b7629d82d2fb05a8b30",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/latent_007.pt",
+              "file_sha256": "d15ebb62d1089d817f66ccb85ffd8ec8760a75d5381f802331ca5807854d1953",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  4680,
+                  3120,
+                  1560
+                ],
+                "mean_steps": 2.5,
+                "score_summary": []
+              },
+              "sparse_dense_same_parent_errors": [
+                {
+                  "chunk": 7,
+                  "timestep": 937.0,
+                  "active_tokens": 4680,
+                  "max_abs": 0.25390625,
+                  "relative_rms": 0.012807066552340984
+                },
+                {
+                  "chunk": 7,
+                  "timestep": 833.0,
+                  "active_tokens": 3120,
+                  "max_abs": 0.416015625,
+                  "relative_rms": 0.0162039864808321
+                },
+                {
+                  "chunk": 7,
+                  "timestep": 624.0,
+                  "active_tokens": 1560,
+                  "max_abs": 0.6640625,
+                  "relative_rms": 0.030187532305717468
+                }
+              ]
+            }
+          ],
+          "performance_eligible": false,
+          "quality_accepted": false,
+          "threshold_red": 0.375,
+          "threshold_stability": 0.3,
+          "prefix_steps": null,
+          "initial_noise_shape": [
+            192,
+            16,
+            60,
+            104
+          ],
+          "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+          "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+          "prompt": "A slow panoramic sweep around Stonehenge on a misty, overcast day, capturing the ancient standing stones in serene stillness, with soft ambient wind and distant bird calls enhancing the timeless atmosphere.",
+          "rng_after": "3a697b4c375db60a912fe0422fa6b74093d73c42ed3fbeeaa690b8b7a83d3c45",
+          "frames": 125,
+          "peak_allocated_bytes": 10396332544
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [],
+      "length": 4,
+      "kind": "generate",
+      "arm": "forced_shadow",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:03:39.502353+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:17:17.036521+00:00",
+      "pipeline_construction_seconds": 7.712546670343727,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.447803501971066
+      },
+      "active_trial": null,
+      "active_chunk": 7
+    },
+    "generate_paper": {
+      "status": "completed_chunk_latents",
+      "pid": 2031183,
+      "runs": [
+        {
+          "arm": "paper",
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [
+            {
+              "index": 0,
+              "frames": 13,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "23d35d9595f54e3708e12b7631b6a56038ff8ea4e600ce483bc24d8a2ac20168",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_000.pt",
+              "file_sha256": "68ba1b6f6b3f592727aaee7b3f03f44d02159a82e3578e77b1df3bc542671d7b",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 1.0438647270202637,
+                    "median": 2.7971293926239014,
+                    "maximum": 7.159854412078857,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.5413768887519836,
+                    "median": 1.0682207345962524,
+                    "maximum": 2.1212849617004395,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.5154523253440857,
+                    "median": 0.9392428398132324,
+                    "maximum": 2.494753837585449,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 1,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "accb158ae96905279bcbc6cfd0e063ba27add810b40433247f1f1f543be6c0b8",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_001.pt",
+              "file_sha256": "b21c777a291de09d112d057195eaa998036a0690acda430fd3bd3085457081f5",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6240,
+                  6240,
+                  6240
+                ],
+                "mean_steps": 4.0,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.5016143321990967,
+                    "median": 0.8014343976974487,
+                    "maximum": 1.3889284133911133,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.41947266459465027,
+                    "median": 0.6526077389717102,
+                    "maximum": 2.0394527912139893,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.37905532121658325,
+                    "median": 0.593782365322113,
+                    "maximum": 2.488612413406372,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 2,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "7a74475888f1f754e0cc7f60b3c4caaed35be8a5df353c566d0c04a897be3433",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_002.pt",
+              "file_sha256": "fe87c17824cbc83b093e5caccd707d2372b26ccee01871659d36477a0d152f60",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6167,
+                  6162,
+                  6141
+                ],
+                "mean_steps": 3.9599358974358974,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.3527261018753052,
+                    "median": 0.4931974709033966,
+                    "maximum": 1.2711076736450195,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.27923351526260376,
+                    "median": 0.5619117021560669,
+                    "maximum": 2.6633403301239014,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.255116730928421,
+                    "median": 0.48739588260650635,
+                    "maximum": 2.6440958976745605,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 3,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "064ebe965555d54fe20bc9e01cf8959fd5d7547966948403183ebcda633614e4",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_003.pt",
+              "file_sha256": "fa98ee67f039bb7819cfc4246e9d782fc1d1c9e6440b5042a99df20d7e19cba3",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6226,
+                  6226,
+                  6216
+                ],
+                "mean_steps": 3.9916666666666667,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.35365182161331177,
+                    "median": 0.6095403432846069,
+                    "maximum": 1.1407636404037476,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.32577499747276306,
+                    "median": 0.5481901168823242,
+                    "maximum": 1.999605417251587,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.27737754583358765,
+                    "median": 0.47202861309051514,
+                    "maximum": 1.6285463571548462,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 4,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "171a0bc0243b426c3956326627933ab88d0828b0d5dbd6ae0808be9b940a10c2",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_004.pt",
+              "file_sha256": "75013a6199223584a7d2b4592abe57511fb53e73de10ac026c61bc7754e2a1c6",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  6041,
+                  6003,
+                  5921
+                ],
+                "mean_steps": 3.87900641025641,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.3347628712654114,
+                    "median": 0.4704539179801941,
+                    "maximum": 1.1601850986480713,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.20869207382202148,
+                    "median": 0.5417349338531494,
+                    "maximum": 1.9853748083114624,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.22723540663719177,
+                    "median": 0.4722350835800171,
+                    "maximum": 1.7978028059005737,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 5,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "1e858aa4cd7904f0f3af1f513fca7977847efd72bdf11ea30ab8d1408bdb27a0",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_005.pt",
+              "file_sha256": "9968621628a1c80e2d13ab59b78095d8b8cbe7b7d8eec4074073615330243793",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  5256,
+                  5183,
+                  5045
+                ],
+                "mean_steps": 3.4814102564102565,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.3175939917564392,
+                    "median": 0.4348885118961334,
+                    "maximum": 1.224787712097168,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.20114034414291382,
+                    "median": 0.5699375867843628,
+                    "maximum": 1.8874329328536987,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.14927206933498383,
+                    "median": 0.5303441882133484,
+                    "maximum": 1.6631035804748535,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 6,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "5a037b68280db75925eff2227ffbf418417f61de2d9b0985956e2f2b508e1e54",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_006.pt",
+              "file_sha256": "d564f4b2b7e40ab80cb6be153e173e1a5c205229c9efe040eb4392bbc6c6241c",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  5972,
+                  5942,
+                  5859
+                ],
+                "mean_steps": 3.8482371794871795,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.33492985367774963,
+                    "median": 0.45376625657081604,
+                    "maximum": 1.1812515258789062,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.19573518633842468,
+                    "median": 0.5411713719367981,
+                    "maximum": 2.064202308654785,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.224465474486351,
+                    "median": 0.4731276035308838,
+                    "maximum": 1.7975311279296875,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            },
+            {
+              "index": 7,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "32eae27af92976b0248b99f838dbc0b40bc7a4e571d8a2877726410434d4c636",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/latent_007.pt",
+              "file_sha256": "b0cede65b7e63051566fed612f0193ebb8f5a70a74d09a94ea41392be0ecf764",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  5450,
+                  5393,
+                  5266
+                ],
+                "mean_steps": 3.581570512820513,
+                "score_summary": [
+                  {
+                    "step": 0,
+                    "minimum": 0.32495278120040894,
+                    "median": 0.4362916648387909,
+                    "maximum": 1.1831541061401367,
+                    "threshold": 0.375
+                  },
+                  {
+                    "step": 1,
+                    "minimum": 0.1644018292427063,
+                    "median": 0.5510189533233643,
+                    "maximum": 2.136018753051758,
+                    "threshold": 0.3
+                  },
+                  {
+                    "step": 2,
+                    "minimum": 0.10934512317180634,
+                    "median": 0.4917134642601013,
+                    "maximum": 2.1952767372131348,
+                    "threshold": 0.3
+                  }
+                ]
+              }
+            }
+          ],
+          "performance_eligible": false,
+          "quality_accepted": false,
+          "threshold_red": 0.375,
+          "threshold_stability": 0.3,
+          "prefix_steps": null,
+          "initial_noise_shape": [
+            192,
+            16,
+            60,
+            104
+          ],
+          "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+          "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+          "prompt": "A slow panoramic sweep around Stonehenge on a misty, overcast day, capturing the ancient standing stones in serene stillness, with soft ambient wind and distant bird calls enhancing the timeless atmosphere.",
+          "rng_after": "3a697b4c375db60a912fe0422fa6b74093d73c42ed3fbeeaa690b8b7a83d3c45",
+          "frames": 125,
+          "peak_allocated_bytes": 10668134912
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [],
+      "length": 4,
+      "kind": "generate",
+      "arm": "paper",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:17:36.584960+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:26:38.317187+00:00",
+      "pipeline_construction_seconds": 7.540174240712076,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.442597657907754
+      },
+      "active_trial": null,
+      "active_chunk": 7
+    },
+    "generate_prefix1": {
+      "status": "completed_chunk_latents",
+      "pid": 2031883,
+      "runs": [
+        {
+          "arm": "prefix1",
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [
+            {
+              "index": 0,
+              "frames": 13,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "ff9ee017296f2a8b00828114bbabdf8e8f6d4964a88768604a3955eb3421c60e",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_000.pt",
+              "file_sha256": "fce5b2f1fa4c71803be4ac8d6d6e696ea896ba29fe02b6cf1535dd6b2619cb35",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 1,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "a3f0355622bfb9c78f5945e030182cf6c28a2469458bd4d15b802673c1f9689c",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_001.pt",
+              "file_sha256": "6be3acea4a59d5044b0ee2c69fcc650cb6123d3049ca2931907abf757f1413c1",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 2,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "f1faad4fff1944b8fe991b807f96e68b28f49af43c2058b52b6d96bc734a2530",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_002.pt",
+              "file_sha256": "d8a66d88d8e9101a53969f7f9be2afa25b6a413fd75c4eebcb43f48833764085",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 3,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "dfb6a7fa80c0f8850f40d0da9d6aa91c0d3219af24da9522ce1e6fb07ae56a9d",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_003.pt",
+              "file_sha256": "ec14c0fd3b6b1e980a48a75edcba2f9ce64f1c0341bf411c6bd92083403e2f13",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 4,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "c39badad13f385c152e7dcc71d9e75cc7b5b04b6769a2606ba6d794e4d860b9c",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_004.pt",
+              "file_sha256": "3b2ce010be987cc4c30dcac11f5b38ad09d576e411531b61db18a3b84a664c0a",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 5,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "9d9aa55219b810ee9424b6bbec2378a754bed6748f56dbb45b9d1d28dbe29bfa",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_005.pt",
+              "file_sha256": "78add754f052cd0e4e3fb90dc4176894d1ab9c2cc56d0c293fcad99b8b5f2e8c",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 6,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "580a762bc2e82b0864a3e6ef6c4c46eaef8fbba1c863774f4a7369b15c281572",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_006.pt",
+              "file_sha256": "b9abab346de449199998b7ecf054c18c2c01f5e680e60074e69246538a944841",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            },
+            {
+              "index": 7,
+              "frames": 16,
+              "shape": [
+                4,
+                16,
+                60,
+                104
+              ],
+              "sha256": "0fab119a9c69e719b36c3a0add50858f321a5cee4f71c4c6cbe90e1ea9ae09fc",
+              "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/latent_007.pt",
+              "file_sha256": "4170a8b718e380a68d88ebde972df4565c83f41aa60826b04b33ef3b7bcc99d3",
+              "bytes": 800318,
+              "policy": {
+                "active_tokens": [
+                  6240,
+                  0,
+                  0,
+                  0
+                ],
+                "mean_steps": 1.0,
+                "score_summary": []
+              }
+            }
+          ],
+          "performance_eligible": false,
+          "quality_accepted": false,
+          "threshold_red": 0.375,
+          "threshold_stability": 0.3,
+          "prefix_steps": 1,
+          "initial_noise_shape": [
+            192,
+            16,
+            60,
+            104
+          ],
+          "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+          "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+          "prompt": "A slow panoramic sweep around Stonehenge on a misty, overcast day, capturing the ancient standing stones in serene stillness, with soft ambient wind and distant bird calls enhancing the timeless atmosphere.",
+          "rng_after": "3a697b4c375db60a912fe0422fa6b74093d73c42ed3fbeeaa690b8b7a83d3c45",
+          "frames": 125,
+          "peak_allocated_bytes": 9327296000
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "chunks": [],
+      "length": 4,
+      "kind": "generate",
+      "arm": "prefix1",
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "created_utc": "2026-11-17T23:26:54.721189+00:00",
+      "source_sha256": {
+        "probe_chunk_baselines_v2_95.py": "82f3fd9c34a9216dbb3f605b33c74001ab025fc7086df998188babd1bdf76f1d",
+        "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38"
+      },
+      "updated_utc": "2026-11-17T23:29:48.473478+00:00",
+      "pipeline_construction_seconds": 7.4550128928385675,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.445846339222044
+      },
+      "active_trial": null,
+      "active_chunk": 7
+    }
+  },
+  "remote_receipts": [
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_paper/status.json",
+      "bytes": 3707,
+      "sha256": "dfd5e1b970e125c43ebef51c3e03ab33ac6f07743d30e54a0e09764ac6218566"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/decode_prefix1/status.json",
+      "bytes": 3714,
+      "sha256": "1b4b0059568a05d054982f42db2ba571aa9f3ddd793a67257cc22150f8cdc95f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_all_active/status.json",
+      "bytes": 9201,
+      "sha256": "eb3fcb08ac2b163b33460f108471c2f3524d6abca75f030db58a32a89f493152"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_forced_shadow/status.json",
+      "bytes": 13579,
+      "sha256": "b5778c5f62dd1d9898453f5d6cb8036ac8989a4408d6ba37ca649e4b76c9ef4f"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_paper/status.json",
+      "bytes": 13734,
+      "sha256": "1dd17aebc5f36a7fc477030300923cb5c33255a9dbf2cdc272fa4fd9b63cc02c"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/generate_prefix1/status.json",
+      "bytes": 7881,
+      "sha256": "a3f48367d069fd853723dba61f479971c29cd2abf2717d9b592b68201272f803"
+    },
+    {
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r50_chunk_baselines/status.json",
+      "bytes": 14834,
+      "sha256": "be1eb274c205353c3a935cfb561e3c8f2ecbee43333b8ad72ff004b93fa9e23e"
+    }
+  ]
+}
