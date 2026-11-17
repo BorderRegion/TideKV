@@ -1,0 +1,35 @@
+\documentclass[UTF8,a4paper,zihao=-4,fontset=none]{ctexart}
+\usepackage[left=21mm,right=21mm,top=20mm,bottom=20mm,headheight=14pt,headsep=7mm,footskip=9mm]{geometry}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,xcolor,hyperref,fancyhdr,caption,enumitem}
+\definecolor{tide}{HTML}{087F8C}
+\definecolor{navy}{HTML}{173348}
+\definecolor{mist}{HTML}{EAF3F4}
+\definecolor{muted}{HTML}{526576}
+\hypersetup{colorlinks=true,linkcolor=tide,urlcolor=tide,pdftitle={TideKV：面向本地实时生成的低成本KV版本管理},pdfauthor={TideKV研究项目},pdfsubject={中文研究进展汇报：效果、机制与贡献}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{tide}TideKV\enspace /\enspace 朝汐}
+\fancyhead[R]{\small\color{muted}研究进展汇报 · 2026年11月17日}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\ctexset{section={format=\Large\bfseries\sffamily\color{navy},beforeskip=5pt,afterskip=13pt},subsection={format=\normalsize\bfseries\sffamily\color{tide},beforeskip=10pt,afterskip=5pt}}
+\linespread{1.18}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\setlist[itemize]{leftmargin=1.5em,itemsep=3pt,topsep=4pt}
+\captionsetup{font=small,labelfont=bf,labelsep=quad,skip=7pt,hypcap=false}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\lead}[1]{\par\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{5pt}\sffamily\color{navy}#1\vspace{5pt}}}\par\vspace{4pt}}
+\newcommand{\note}[1]{{\small\color{muted}#1}\par}
+\newcommand{\fig}[3]{\begin{center}\includegraphics[width=#2\linewidth]{figures/#1.pdf}\captionof{figure}{#3}\end{center}}
+\newcommand{\newpagehead}[1]{\clearpage\section*{#1}}
+\newcommand{\refentry}[3]{\par\noindent\hangindent=1.5em\small[#1]\enspace\href{#3}{#2}\par}
+\raggedbottom
+\emergencystretch=1.5em

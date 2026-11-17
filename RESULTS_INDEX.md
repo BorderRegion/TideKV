@@ -178,3 +178,5 @@ review21交付更新：用户指定的压缩包已通过IPv6直传至ac6 `/home/
 材料90：evidence/TideKV_Materials_90_summary.json、TideKV_Materials_90_review.txt、TideKV_Materials_90_validation.json、TideKV_Materials_90_delivery.json；materials/writing90含写作导航、33项结果、19组513行精确CSV、44条质量记录、17篇对照/21引文、证据索引与离线重算。完整ZIP在ac6 FTP，所有大媒体/张量仍留5080。
 
 贡献复核91：evidence/TideKV_Contribution_91_review.txt、summary.json、questions.json、analysis.json、backup_search.json、initial_diagnostic.json、validation.json、delivery.json。sources/audit_preservation_contracts_91.py和协议提供有限CPU可复核集合；analyze_contribution_91.py重算08/21/22/29/81。ac6补包TideKV_Contribution_Review_91.zip，不替换90。
+
+导师汇报92：paper/advisor92/包含9页中文PDF、LaTeX、4矢量图、导出/绘图/核验脚本、固定Git来源与验证回执。evidence/TideKV_Report_92_summary.json、delivery.json；ac6文件TideKV_Research_Report_zh.pdf。没有新增科学结果。

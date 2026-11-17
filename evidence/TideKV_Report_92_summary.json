@@ -1,0 +1,56 @@
+{
+  "schema": "tidekv_advisor_report92/v1",
+  "status": "completed",
+  "updated_utc": "2026-11-17T11:28:17.847777+00:00",
+  "base_commit": "ddcaa019491c4556f41d2171d53030656347e041",
+  "task": "Chinese coherent advisor-facing research report, advantages first, <=10 pages, no internal experiment identifiers in rendered report",
+  "artifact": {
+    "schema": "tidekv_advisor_report_delivery/v1",
+    "status": "verified",
+    "verified_utc": "2026-11-17T11:28:17.847777+00:00",
+    "host": "ac6",
+    "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
+    "local_path": "/home/jiu/vedio_kv_exp/deliverables/TideKV_Research_Report_zh.pdf",
+    "repository_path": "paper/advisor92/TideKV_Research_Report_zh.pdf",
+    "pages": 9,
+    "bytes": 407522,
+    "sha256": "cf2ea50c73d2577774e6ddb42be56f48b3c62a2dc9fcb6c831fac091298420e5",
+    "remote_sha256_verified": true,
+    "connection": "Existing authenticated IPv6 SSH multiplexed session",
+    "build_directory": "/dev/shm/tidekv_report92",
+    "temporary_cleanup": {
+      "path": "/home/ubuntu/.cache/pip/http-v2",
+      "logical_bytes_removed": 12895082,
+      "scope": "regenerable HTTP download cache only"
+    },
+    "available_bytes_after_delivery": 4071424,
+    "transfer": {
+      "source_archive_bytes": 36859,
+      "revised_source_bytes": 5068,
+      "verification_source_bytes": 3445,
+      "initial_preview_bytes": 1756804,
+      "final_assets_and_preview_bytes": 1566519,
+      "media_model_bytes": 0
+    },
+    "original_model_video_tensor_transfer_bytes": 0
+  },
+  "validation": "paper/advisor92/validation.json",
+  "visual_review": "paper/advisor92/visual_review.json",
+  "content": [
+    "Baseline-specific quantitative overview",
+    "Default and strong-control comparisons",
+    "Real-time output gaps and predeclared deadlines",
+    "Recovery-log and ownership savings",
+    "Read/retry obligations and ROB scope",
+    "Correctness and finite backup minima",
+    "Cohort-specific quality and speculation results",
+    "Specific contributions and related work",
+    "Mechanism-driven next questions"
+  ],
+  "figures": 4,
+  "scientific_results_changed": false,
+  "new_inference_runs": 0,
+  "new_human_labels": 0,
+  "protected_assets": "All previous paper/submission, paper/chinese88, sources, evidence and materials files preserved byte-for-byte.",
+  "next_action": "根据用户和导师的阅读反馈修订汇报或论文；不因报告交付自动启动GPU实验。现有科学判断仍以贡献复核91为准。"
+}
