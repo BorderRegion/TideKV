@@ -1,7 +1,5 @@
-本地单RTX5080持续交互、当前输入、实时期限、Q与显存；不预测未来动作。
-R45六组18个正式窗口全部有效。相同期限取消：优化普通22.396→Tide22.970FPS，配对中位+2.562%（三轮全正）；响应P95−18.634%、200ms迟到5/45→0/45，私有保护−81.081%/整路径allocated少274.016MiB。对外部TF24.010FPS，Tide吞吐−4.269%，但迟到16/45→0/45、响应P95−28.036%；输出间隔P95代价+48.478%。新绝对Q未评，旧接受结果不变。
-盲取消同规则另有+7.647%FPS，但期限普通组吞吐更高，优先报+2.562%。通用期限策略对Tide另带来+1.733%FPS、取消24→18、均0迟到，但响应P95上升10.015%，必须保留取舍。
-共同提前CPU发布和外部TF对默认+111.494%均不能算Tide独占；普通单帧undo是内部公平实现，TF是独立论文适配。
-已核对18计时窗口、源哈希、发布顺序和所有取消决策；四种恢复资格通过。当前没有GPU任务，不再按旧running摘要重启。
-原生约288ms生成本身超过200ms期限；TF约102ms生成进入可用范围，Tide进一步减少恢复/重复滚动，扩大能及时重试的区间。全部已选择重试37次按时完成；普通5次迟到中4次在预测无解区、1次约2.19ms估计误差。
-R42全片盲取消−1.971%与匹配取消块−7.868%仍保留，R45新输入和新端点不跨批拼收益。
+外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。
+
+Preserve R46 OOM and all R45 measured costs; run only the finite matched chunk grouping diagnosis with generation and full-WAN decoding in separate processes. Then reassess usable application configuration before any FPS sweep or human review. Include a fixed-one-step alternative and shared clean/next-first merge when making an adaptive/strongest-runtime claim.
+
+R45同期限恢复FPS+2.562%、私有保护−81.081%、迟到5/45→0/45是该本地工作点的实测。对未保护TF吞吐−4.269%、间隔P95+48.478%也必须报告。不得把当前画质失败外推覆盖所有历史接受结果。

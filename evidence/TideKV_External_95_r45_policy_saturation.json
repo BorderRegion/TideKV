@@ -1,0 +1,73 @@
+{
+  "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r45_deadline_live/policy_saturation_audit.json",
+  "sha256": "c163f7d0e18f5dc593d2efbf77bf7508b04f7aef4642f724ca35862df43b873b",
+  "bytes": 1781,
+  "data": {
+    "schema": "external95_policy_saturation_audit/v1",
+    "raw_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r45_deadline_live/status.json",
+    "raw_sha256": "33c89c3b45289c89c821bdcbbb78f085c29084304d20e07fc20423f8da9280b8",
+    "checked_utc": "2026-11-17T22:32:51.255320+00:00",
+    "rows": [
+      {
+        "arm": "native_four",
+        "timed_attempts": 69,
+        "patterns": {
+          "[1560, 1560, 1560, 1560]": 69
+        },
+        "first_step_only_attempts": 0,
+        "warmup_first_step_only_suffix_start": null,
+        "warmup_chunks": 66
+      },
+      {
+        "arm": "external_tf",
+        "timed_attempts": 147,
+        "patterns": {
+          "[1560, 0, 0, 0]": 147
+        },
+        "first_step_only_attempts": 147,
+        "warmup_first_step_only_suffix_start": 60,
+        "warmup_chunks": 66
+      },
+      {
+        "arm": "row_greedy",
+        "timed_attempts": 159,
+        "patterns": {
+          "[1560, 0, 0, 0]": 159
+        },
+        "first_step_only_attempts": 159,
+        "warmup_first_step_only_suffix_start": 60,
+        "warmup_chunks": 66
+      },
+      {
+        "arm": "tide_greedy",
+        "timed_attempts": 162,
+        "patterns": {
+          "[1560, 0, 0, 0]": 162
+        },
+        "first_step_only_attempts": 162,
+        "warmup_first_step_only_suffix_start": 60,
+        "warmup_chunks": 66
+      },
+      {
+        "arm": "row_deadline",
+        "timed_attempts": 156,
+        "patterns": {
+          "[1560, 0, 0, 0]": 156
+        },
+        "first_step_only_attempts": 156,
+        "warmup_first_step_only_suffix_start": 60,
+        "warmup_chunks": 66
+      },
+      {
+        "arm": "tide_deadline",
+        "timed_attempts": 159,
+        "patterns": {
+          "[1560, 0, 0, 0]": 159
+        },
+        "first_step_only_attempts": 159,
+        "warmup_first_step_only_suffix_start": 60,
+        "warmup_chunks": 66
+      }
+    ]
+  }
+}

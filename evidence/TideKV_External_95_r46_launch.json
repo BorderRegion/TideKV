@@ -1,0 +1,37 @@
+{
+  "pid": 2027695,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/run_chunk_contract_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract_launch/protocol.json"
+  ],
+  "launched_utc": "2026-11-17T22:31:57.883521+00:00",
+  "source_sha256": {
+    "probe_chunk_contract_95.py": "89abf2c33d152e215fca4645a752563f8571082e3814783d273a7443b5a687a0",
+    "run_chunk_contract_95.py": "bb25f021442ad723109d693d3442fd47eaaf8c5a6953407a2e4853ef4ce1a0de"
+  },
+  "protocol_sha256": "5aaa47dc13de0e875c0f56689eeed024faa79d15a7b4675156580574aa710824",
+  "preflight": [
+    {
+      "length": 4,
+      "initial_noise_latents": 192,
+      "generated_latents": 32,
+      "generated_frames": 125,
+      "decoder": "Full WAN with causal single-latent evaluation",
+      "GPU_used": false
+    },
+    {
+      "length": 1,
+      "initial_noise_latents": 192,
+      "generated_latents": 32,
+      "generated_frames": 125,
+      "decoder": "Full WAN with causal single-latent evaluation",
+      "GPU_used": false
+    }
+  ],
+  "performance_eligible": false,
+  "models_or_media_transfer_bytes": 0
+}

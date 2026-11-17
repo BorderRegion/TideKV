@@ -2,16 +2,16 @@
   "schema": "tidekv_current_state/v3",
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
-  "snapshot_utc": "2026-11-17T22:15:23.520357+00:00",
-  "updated_utc": "2026-11-17T22:15:23.520357+00:00",
+  "snapshot_utc": "2026-11-17T22:39:05.985638+00:00",
+  "updated_utc": "2026-11-17T22:39:05.985638+00:00",
   "goal_status": "active",
   "full_goal_complete": false,
-  "phase": "external95_deadline_live_complete",
-  "current_phase": "external95_deadline_live_complete",
+  "phase": "external95_quality_scope_repair",
+  "current_phase": "external95_quality_scope_repair",
   "active_GPU_job_at_last_check": null,
   "active_gpu_job": null,
-  "last_job_check": "2026-11-17T22:15:23.482441+00:00",
-  "next_action": "R45 is complete and source/timestamp/decision audits passed; no GPU job active. Consolidate the external-baseline comparison and measured realtime/storage tradeoff. Use existing remote clips only if extending to a new human-quality application claim; do not invent mandatory labels or rerun a tuning grid. R20 P4, XCache zero-opportunity, ring, R43/R44 replay remain closed.",
+  "last_job_check": "2026-11-17T22:39:05.985638+00:00",
+  "next_action": "Preserve R46 OOM and all R45 measured costs; run only the finite matched chunk grouping diagnosis with generation and full-WAN decoding in separate processes. Then reassess usable application configuration before any FPS sweep or human review. Include a fixed-one-step alternative and shared clean/next-first merge when making an adaptive/strongest-runtime claim.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -24,17 +24,17 @@
     "warning": "Historicalrunningstates are notcurrent; preserve for provenance only."
   },
   "external_baseline95": {
-    "status": "deadline_live_complete_audited",
+    "status": "quality_scope_repair",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
-    "baseline_origin": "Independent Speculative Forcing TF paper adaptation, author code unreleased; not author runtime or full paper replication.",
+    "baseline_origin": "Independent TF adaptation with missing shared clean/next-first merge; native_four is local one-latent/four-step control, not released default.",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "protocol": "evidence/TideKV_External_95_protocol.json",
     "latest_result": "evidence/TideKV_External_95_r45_live.json",
     "latest_qualification": "evidence/TideKV_External_95_r41_qualification.json",
-    "latest_failure": "evidence/TideKV_External_95_r44_failure.json",
-    "latest_result_summary": "R45六组18个正式窗口全部有效。相同期限取消：优化普通22.396→Tide22.970FPS，配对中位+2.562%（三轮全正）；响应P95−18.634%、200ms迟到5/45→0/45，私有保护−81.081%/整路径allocated少274.016MiB。对外部TF24.010FPS，Tide吞吐−4.269%，但迟到16/45→0/45、响应P95−28.036%；输出间隔P95代价+48.478%。新绝对Q未评，旧接受结果不变。",
-    "active_launch": "evidence/TideKV_External_95_r45_launch.json",
-    "performance_comparison_complete": true,
+    "latest_failure": "evidence/TideKV_External_95_r46_failure.json",
+    "latest_result_summary": "外部95补充审计：R45计时/恢复证据保留，但单latent四步对照不是官方默认；现有末帧发现严重结构失真。TF正式窗口783/783次均首步结束，且尚缺论文共用的clean＋下一首步合并优化，不能称完整作者强运行时或已接受画质结果。R46首块完整解码OOM、0有效对照，任务已退出；准备分离生成与离线解码的有限修复。历史已接受Matrix/Waypoint结果不变。",
+    "active_launch": null,
+    "performance_comparison_complete": false,
     "TF_finite_timing_complete": true,
     "quality_accepted": false,
     "latest_external_comparison": "evidence/TideKV_External_95_r45_live.json",
@@ -51,10 +51,12 @@
       "sources/probe_reduction_cause_95.py"
     ],
     "remaining": [
-      "Consolidated external-baseline interpretation and quality provenance for expanded application claims"
+      "Establish usable ordinary grouping configuration",
+      "Add simplest static step-count alternative if claiming adaptive benefit",
+      "Account for paper shared clean/next-first execution optimization"
     ],
-    "latest_diagnostic": "evidence/TideKV_External_95_r39_shared_reductions.json",
-    "quality_status": "new_external_TF_workpoint_not_assessed",
+    "latest_diagnostic": "evidence/TideKV_External_95_scope_quality_audit.json",
+    "quality_status": "assistant_observed_severe_distortion_in_current_late_frames_no_human_acceptance",
     "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
     "fresh_retry_CPU": "evidence/TideKV_External_95_fresh_retry_CPU.json",
     "fresh_retry_CPU_auxiliary": "evidence/TideKV_External_95_fresh_state_CPU.json",
@@ -75,7 +77,9 @@
     "R42_performance_complete": true,
     "R45_performance_complete": true,
     "deadline_outcome_audit": "evidence/TideKV_External_95_r45_deadline_outcomes.json",
-    "current_comparison": "evidence/TideKV_External_95_current_comparison.txt"
+    "current_comparison": "evidence/TideKV_External_95_current_comparison.txt",
+    "scope_quality_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
+    "policy_saturation": "evidence/TideKV_External_95_r45_policy_saturation.json"
   },
   "advisor_report_current": {
     "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
@@ -115,13 +119,12 @@
   "storage": "Largecompute/rawdata/models/videos remain5080; meteredtraffic minimized, necessarylarge transfersIPv6first; small sanitizedGit only.",
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
-  "last_turn_classification": "progress: sixarm18window online comparison complete; same-deadlineFPS+2.562%,miss5→0; vsunprotectedTF FPS−4.269%,miss16→0. Four ordinary misses outside predicted feasible retry region, one small normal-cost prediction error; all chosen rescues ontime.",
+  "last_turn_classification": "progress: corrected baseline fidelity/quality scope; finite chunk diagnosis failed on decoder OOM and is being repaired, no blind restart",
   "last_remote_job_check": {
-    "pid": 2025444,
+    "pid": 2027695,
     "process_exists": false,
-    "status": "completed_deadline_live",
-    "completed_runs": 24,
+    "status": "failed",
     "GPU_processes": "",
-    "checked_utc": "2026-11-17T22:15:23.482441+00:00"
+    "checked_utc": "2026-11-17T22:39:05.985638+00:00"
   }
 }

@@ -1,0 +1,76 @@
+{
+  "schema": "external95_scope_quality_audit/v1",
+  "checked_utc": "2026-11-17T22:39:05.985638+00:00",
+  "performance_preserved": "R41 recovery qualification and R42/R45 measured costs remain. Narrow their application/baseline interpretation; do not erase old accepted Matrix/Waypoint batches.",
+  "baseline_label_correction": "native_four in R45 is a local one-latent/chunk, four-denoising-step control with native operators. It is NOT the released four-latent default application configuration.",
+  "external_fidelity": {
+    "type": "independent Speculative Forcing TF paper adaptation; not author runtime replication",
+    "paper": "https://arxiv.org/html/2610.22347v1",
+    "author_readme": "https://github.com/naver-ai/speculative-forcing/blob/main/README.md",
+    "author_readme_blob": "86e85e37c712a4f02b37b6ba6c83b0271c7da24c",
+    "readme_status_at_review": "code under internal review, will be released",
+    "core": "all-token first step; accepted outputs/KV frozen; later active queries only; full assembled clean pass; first nearest-clean L2 and later draft-change L2",
+    "omitted_shared_optimization": "Appendix A merges previous clean pass and next first denoise. Current local driver synchronizes previous clean before next input admission, then generates separately. Merge must be shared by applicable controls; not yet implemented.",
+    "configuration_differences": "Paper four latent/chunk,6sink+18local; local one latent,6sink+12local,LightTAE,native Sage/rowwiseFP8,locally calibrated thresholds. Published H100 DiT-only throughput cannot compare directly with 5080 full-cycle FPS.",
+    "feasibility": "Upstream network supports per-token timesteps; segmented attention, causal ordering and current-input admission still need design. Do not declare merge impossible."
+  },
+  "policy_saturation": {
+    "source": "TideKV_External_95_r45_policy_saturation.json",
+    "TF_timed_attempts": 783,
+    "first_step_only": 783,
+    "warm_prefix_final_first_step_suffix_start": 60,
+    "interpretation": "Verifier saturates to one step in timed windows. R45 cannot establish adaptive token selection superiority over a simple fixed-one-step alternative. No new uniform-prefix baseline has run."
+  },
+  "visual_audit": {
+    "source_run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r45_deadline_live",
+    "human_labels_added": 0,
+    "observer": "assistant inspecting decoded fixed video frames",
+    "observations": [
+      {
+        "file": "visual_audit/native_four_87.png",
+        "bytes": 542845,
+        "sha256": "4166d5e952881bcd3367400b0eb999b84b76d97a0e92b7fac4f586ae438de0f4",
+        "observation": "severe saturated structural distortion at final timed frame"
+      },
+      {
+        "file": "visual_audit/external_tf_191.png",
+        "bytes": 709898,
+        "sha256": "0357a0f3901d57f669463640df0caab85a7beee1aa9d26e178d0465aecd3620d",
+        "observation": "dense textured/checker artifacts and severe structural distortion"
+      },
+      {
+        "file": "visual_audit/old_native4_fast_last.png",
+        "bytes": 378166,
+        "source_video": "/home/ws/work/kv_video_exp/runs/lingbot_baseline_completion_01/scene01_existing/01_existing_perf/preview.mp4",
+        "frames": 125,
+        "observation": "recognizable coherent stones,grass,sky; four-latent grouping"
+      },
+      {
+        "file": "visual_audit/old_short1_fast_last.png",
+        "bytes": 468140,
+        "source_video": "/home/ws/work/kv_video_exp/runs/lingbot_short_chunk_expandable_01/scene01_compiled/trial0/preview_30fps_offline.mp4",
+        "frames": 189,
+        "observation": "severe colored structural distortion; one-latent full-WAN path"
+      }
+    ],
+    "causal_limit": "Old clips differ in horizon/noise-bank/conditioning details; grouping is a hypothesis, not isolated causal proof. R45 clips have differing output/input trajectories and are generated-order playback, not matched wall-clock quality A/B.",
+    "current_application_claim": "Do not present R45 as accepted-quality realtime success. No useful new review package prepared."
+  },
+  "r46": {
+    "source": "TideKV_External_95_r46_failure.json",
+    "status": "failed",
+    "completed_chunks": 0,
+    "length1_started": false,
+    "cause": "CUDA OOM in first full-WAN decode: requested294MiB, free243.19MiB; no completed paired visual result.",
+    "next": "Preserve failed run. Separate latent generation and offline full-WAN decoding to remove co-resident model memory from this non-timing diagnosis. No precision/threshold/grid change."
+  },
+  "network": {
+    "four_PNG_payload_bytes": 2099049,
+    "full_video_or_model_transfer_bytes": 0,
+    "transport": "existing SSH IPv4 fallback; 5080 hostname yielded no genuine IPv6 AAAA",
+    "ac6_free_bytes_last_check": 21876817920,
+    "ac6_new_media_transfer_bytes": 0,
+    "deletions": []
+  },
+  "priority": "Fix usable ordinary configuration first; then simplest step-count baseline and missing common runtime optimization. Preserve established read-set/recovery benefits separately."
+}

@@ -1,0 +1,109 @@
+{
+  "r46": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract/status.json",
+    "sha256": "7b98b21ebef285fb68571d0cb9614f0c0854fbe8d96d98abec2eb41f0be47c7f",
+    "bytes": 4000,
+    "data": {
+      "status": "failed",
+      "pid": 2027695,
+      "jobs": [
+        {
+          "length": 4,
+          "pid": 2027698,
+          "command": [
+            "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+            "/home/ws/work/kv_video_exp/research/probe_chunk_contract_95.py",
+            "--length",
+            "4",
+            "--output",
+            "/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract/length4"
+          ],
+          "started_utc": "2026-11-17T22:31:57.915386+00:00",
+          "returncode": 1,
+          "finished_utc": "2026-11-17T22:32:55.936042+00:00",
+          "result_status": "failed"
+        }
+      ],
+      "created_utc": "2026-11-17T22:31:57.899913+00:00",
+      "protocol": {
+        "schema": "external95_chunk_contract_diagnosis/v1",
+        "prepared_utc": "2026-11-17T22:31:05.491909+00:00",
+        "question": "Does restoring the released four-latent grouping recover a usable ordinary video configuration, under the same125-frame horizon and192latent initial-noise bank?",
+        "reason": "R45 late native4step andTF frames have severe structural artifacts; an older four-latent native video is coherent while an older one-latent fullWAN video is distorted. Reuse previous precision/decoder diagnostics; do not repeat those grids.",
+        "arm_order": [
+          4,
+          1
+        ],
+        "scene": "01",
+        "seed": 20261108,
+        "denoising_steps": 4,
+        "clean_every_chunk": true,
+        "generated_latents": 32,
+        "generated_RGB_frames": 125,
+        "initial_noise_latents": 192,
+        "controls": "832x480, sixsink+12window, fullWANdecoder with complete causal tail andsingle-latentevaluation, preparedI2V same verified continuousencoder bank, nativeSage/FP8. NoTF, noROB, noforecast. Stationary already-known input only; this is not a motion responsiveness orFPS test.",
+        "grouping_scope": "Grouping changes autoregressive conditioning and later RNG layout naturally. Verify identical initial-noise-bank hashes; do not claim a pixel-paired stochastic trajectory or isolate every numerical shape effect.",
+        "gate": "Finite two-arm visual diagnosis; compiler events irrelevant because no timing claims. Store source/rawlatents/125framevideos andfixed0,32,64,96,124frames remotely. Preserve any failure; no automatic rerun grid.",
+        "stop": "If restorednative4 is also seriously distorted, investigate a single concrete conditioning/horizon cause from evidence. If restorednative4 is coherent andshort1 fails, prefer releasedgrouping and reevaluate real-time feasibility before moreperformancework. No automatic newhumanlabels ormedia archive.",
+        "source_sha256": {
+          "probe_chunk_contract_95.py": "89abf2c33d152e215fca4645a752563f8571082e3814783d273a7443b5a687a0",
+          "run_chunk_contract_95.py": "bb25f021442ad723109d693d3442fd47eaaf8c5a6953407a2e4853ef4ce1a0de"
+        }
+      },
+      "protocol_sha256": "5aaa47dc13de0e875c0f56689eeed024faa79d15a7b4675156580574aa710824",
+      "source_sha256": {
+        "run_chunk_contract_95.py": "bb25f021442ad723109d693d3442fd47eaaf8c5a6953407a2e4853ef4ce1a0de",
+        "probe_chunk_contract_95.py": "89abf2c33d152e215fca4645a752563f8571082e3814783d273a7443b5a687a0"
+      },
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "updated_utc": "2026-11-17T22:32:55.938042+00:00",
+      "active_length": 4,
+      "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/run_chunk_contract_95.py\", line 44, in main\n    assert job['returncode']==0 and job['result_status']=='completed_chunk_contract',job\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'length': 4, 'pid': 2027698, 'command': ['/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python', '/home/ws/work/kv_video_exp/research/probe_chunk_contract_95.py', '--length', '4', '--output', '/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract/length4'], 'started_utc': '2026-11-17T22:31:57.915386+00:00', 'returncode': 1, 'finished_utc': '2026-11-17T22:32:55.936042+00:00', 'result_status': 'failed'}\n"
+    }
+  },
+  "r46child": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r46_chunk_contract/length4/status.json",
+    "sha256": "54be2551e338323437713bbdb00a41564f180da06930d7493a6e668a2310965f",
+    "bytes": 10095,
+    "data": {
+      "status": "failed",
+      "pid": 2027698,
+      "runs": [
+        {
+          "length": 4,
+          "rng_before": "fc00cc2d75e4fd2e8a121bcf3f577b2291ded1ec920d4929f0c117222c8c18cf",
+          "chunks": [],
+          "performance_eligible": false,
+          "quality_accepted": false
+        }
+      ],
+      "rollouts": [],
+      "comparisons": [],
+      "length": 4,
+      "performance_eligible": false,
+      "human_quality_accepted": false,
+      "purpose": "Nativefourstep visual configuration diagnosis only; no FPS, TF, ROB or future controls.",
+      "source_sha256": {
+        "probe_chunk_contract_95.py": "89abf2c33d152e215fca4645a752563f8571082e3814783d273a7443b5a687a0",
+        "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+        "prepared_lingbot_image_01.py": "a8f5b3ca3aeef83efd1e14e7931bbb98195504a7ca311e0802c872d7758ac956",
+        "lingbot_temporal_decode_01.py": "e6d023e20f3717f80fd85be322a9cd74e67c1c324273df106fefa4236834dd38",
+        "probe_lingbot_video_01.py": "513a005ec2d0e27ae958ead0024fdda06ebb52971dacfda11a66ff0414dc0c93"
+      },
+      "updated_utc": "2026-11-17T22:32:53.774279+00:00",
+      "pipeline_construction_seconds": 7.624694369267672,
+      "image_preparation": {
+        "encoded_latents": 32,
+        "consecutive_equal_state_and_output_steps": 2,
+        "compared_state_tensors": 24,
+        "prepared_latent_bytes": 6389760,
+        "seconds": 5.4370181653648615
+      },
+      "active_trial": 0,
+      "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_chunk_contract_95.py\", line 109, in <module>\n    app.init(['--total-blocks',str(192//LENGTH),'--warmup-blocks','0','--no-ui','--seed','20261108'])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_chunk_contract_95.py\", line 44, in rollout\n    video=pipe.generate(index,cache,input=camera)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/integrations_v2/lingbot/impl/pipeline.py\", line 89, in generate\n    return super(WanInferencePipeline, self).generate(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 212, in generate\n    return self._generate(\n           ^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 273, in _generate\n    output = self.decoder(\n             ^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/lingbot_temporal_decode_01.py\", line 32, in forward\n    outputs=[super(SingleLatentWanDecoder,self).forward(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/recipes/wan/autoencoder/vae.py\", line 1520, in forward\n    x = self.vae.decode(z, cache=cache).transpose(1, 2)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/recipes/wan/autoencoder/vae.py\", line 1245, in decode\n    out = decoder(\n          ^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 473, in __call__\n    return super().__call__(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1047, in compile_wrapper\n    result = fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/recipes/wan/autoencoder/vae.py\", line 901, in forward\n    def forward(\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1298, in _fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/aot_autograd.py\", line 1273, in forward\n    return compiled_fn(full_args)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 777, in runtime_wrapper\n    all_outs = compiled_invoker.run(args, on_before_call=exit_prologue)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 523, in run\n    return call_func_at_runtime_with_args(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/utils.py\", line 126, in call_func_at_runtime_with_args\n    out = normalize_as_list(f(args))\n                            ^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2384, in __call__\n    return self.compiled_fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 850, in wrapper\n    return compiled_fn(runtime_args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 1055, in inner_fn\n    outs = compiled_fn(args)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_inductor/output_code.py\", line 725, in __call__\n    return self.current_callable(inputs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_inductor/utils.py\", line 3503, in run\n    out = model(new_inputs)\n          ^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/x3/cx3fuv3ktcm7fwovurnt6wxsk3udx2hhwkptuj4pnpdbctcmerli.py\", line 6416, in call\n    buf141 = empty_strided_cuda((4, 384, 240, 416), (38338560, 1, 159744, 384), torch.bfloat16)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 294.00 MiB. GPU 0 has a total capacity of 15.47 GiB of which 243.19 MiB is free. Including non-PyTorch memory, this process has 15.21 GiB memory in use. Of the allocated memory 14.58 GiB is allocated by PyTorch, and 247.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"
+    }
+  },
+  "GPU_processes": "",
+  "checked_utc": "2026-11-17T22:38:02.639635+00:00"
+}
