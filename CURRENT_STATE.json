@@ -1,23 +1,24 @@
 {
   "snapshot_utc": "2026-11-17T12:17:55.294406+00:00",
-  "goal_status": "complete",
+  "goal_status": "active_external_validation",
   "phase": "external_baseline95_running_qualification",
   "active_GPU_job_at_last_check": {
-    "pid": 1994654,
+    "pid": 1996144,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
       "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r3_qualification",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_qualification",
       "--blocks",
       "24",
-      "--reference",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r1_qualification/status.json"
+      "--only",
+      "forced_sparse",
+      "--shadow"
     ],
-    "launched_utc": "2026-11-17T13:12:34.130773+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r3_launch/job.log"
+    "launched_utc": "2026-11-17T13:28:45.580401+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_launch/job.log"
   },
-  "last_job_check": "2026-11-17T13:14:57.658370+00:00",
+  "last_job_check": "2026-11-17T13:32:13.476368+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "next_action": "Qualify independent Speculative Forcing TF reproduction on existing Lingbot local interactive configuration; no performance result yet.",
@@ -2872,7 +2873,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T13:14:57.658370+00:00",
+  "updated_utc": "2026-11-17T13:32:13.476368+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4501,19 +4502,20 @@
   },
   "active_cpu_job": null,
   "active_gpu_job": {
-    "pid": 1994654,
+    "pid": 1996144,
     "command": [
       "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
       "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
       "--output",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r3_qualification",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_qualification",
       "--blocks",
       "24",
-      "--reference",
-      "/home/ws/work/kv_video_exp/runs/external_baseline95_r1_qualification/status.json"
+      "--only",
+      "forced_sparse",
+      "--shadow"
     ],
-    "launched_utc": "2026-11-17T13:12:34.130773+00:00",
-    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r3_launch/job.log"
+    "launched_utc": "2026-11-17T13:28:45.580401+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r4_launch/job.log"
   },
   "active_cpu_analysis": null,
   "matrix_borrowed_tail58": {
@@ -4795,7 +4797,7 @@
     "unique_GPU_trials": 6,
     "all_processes_terminal": true
   },
-  "full_goal_complete": true,
+  "full_goal_complete": false,
   "unestablished_scientific_claims": [
     "Native-time acceptedQ and final correct-visible-response improvement in the same strong-baseline comparison.",
     "Independent useful prediction/signal contribution beyond simple policies.",
@@ -5505,14 +5507,15 @@
       "sources/lingbot_speculative_forcing_95.py",
       "sources/probe_lingbot_external_95.py"
     ],
-    "launch": "evidence/TideKV_External_95_r3_launch.json",
+    "launch": "evidence/TideKV_External_95_r4_launch.json",
     "initial_failure": "evidence/TideKV_External_95_initial_failure.json",
     "cpu_cache": "evidence/TideKV_External_95_cpu_cache.json",
-    "latest_qualification": "same-parent native sampler/RNG/current-tail equality check; first checkedchunk passed; full check pending",
+    "latest_qualification": "R3all-active24same-parent output/KV/RNGpassed; sparse-vs-dense separate rollouts differ3.26%-55.83%; R4directsameparentforwardqualificationrunning; no external performance result.",
     "failure_records": [
       "evidence/TideKV_External_95_initial_failure.json",
       "evidence/TideKV_External_95_r1_failure.json",
       "evidence/TideKV_External_95_r2_failure.json"
-    ]
+    ],
+    "evidence": "evidence/TideKV_External_95_r3_qualification.json"
   }
 }

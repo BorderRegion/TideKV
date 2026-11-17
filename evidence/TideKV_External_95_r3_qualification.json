@@ -1,0 +1,171 @@
+{
+  "status": "failed",
+  "sources": {
+    "probe_lingbot_external_95.py": "ccf0d429c7df144d34f7b1764ab9adae18a1b826267da7e0ac9dbcd130e8ee77",
+    "lingbot_speculative_forcing_95.py": "6428f07dd4c25791e8a2790f183a5b15d6e4f92b9d2893a7c29e467b22e34491"
+  },
+  "all_active_proof": {
+    "same_parent_output_equal": true,
+    "same_parent_cache_equal": true,
+    "same_parent_rng_equal": true
+  },
+  "sparse_gate": "numerical_difference_requires_review",
+  "sparse_dense_numerics": [
+    {
+      "index": 0,
+      "max_abs": 0.1171875,
+      "relative_rms": 0.03262528032064438
+    },
+    {
+      "index": 1,
+      "max_abs": 1.11328125,
+      "relative_rms": 0.0824945941567421
+    },
+    {
+      "index": 2,
+      "max_abs": 2.060546875,
+      "relative_rms": 0.1370318979024887
+    },
+    {
+      "index": 3,
+      "max_abs": 1.9453125,
+      "relative_rms": 0.16350099444389343
+    },
+    {
+      "index": 4,
+      "max_abs": 1.80078125,
+      "relative_rms": 0.20669342577457428
+    },
+    {
+      "index": 5,
+      "max_abs": 2.037109375,
+      "relative_rms": 0.23911942541599274
+    },
+    {
+      "index": 6,
+      "max_abs": 1.97265625,
+      "relative_rms": 0.2611970007419586
+    },
+    {
+      "index": 7,
+      "max_abs": 2.32421875,
+      "relative_rms": 0.2749563455581665
+    },
+    {
+      "index": 8,
+      "max_abs": 2.099609375,
+      "relative_rms": 0.2954789102077484
+    },
+    {
+      "index": 9,
+      "max_abs": 2.345703125,
+      "relative_rms": 0.3138313293457031
+    },
+    {
+      "index": 10,
+      "max_abs": 2.46484375,
+      "relative_rms": 0.3281295597553253
+    },
+    {
+      "index": 11,
+      "max_abs": 2.28125,
+      "relative_rms": 0.33781424164772034
+    },
+    {
+      "index": 12,
+      "max_abs": 2.27734375,
+      "relative_rms": 0.34934282302856445
+    },
+    {
+      "index": 13,
+      "max_abs": 2.359375,
+      "relative_rms": 0.36798223853111267
+    },
+    {
+      "index": 14,
+      "max_abs": 2.4296875,
+      "relative_rms": 0.39221101999282837
+    },
+    {
+      "index": 15,
+      "max_abs": 2.6171875,
+      "relative_rms": 0.40748727321624756
+    },
+    {
+      "index": 16,
+      "max_abs": 2.59375,
+      "relative_rms": 0.4297536611557007
+    },
+    {
+      "index": 17,
+      "max_abs": 2.517578125,
+      "relative_rms": 0.4483276307582855
+    },
+    {
+      "index": 18,
+      "max_abs": 2.6875,
+      "relative_rms": 0.46714553236961365
+    },
+    {
+      "index": 19,
+      "max_abs": 2.7578125,
+      "relative_rms": 0.4821113646030426
+    },
+    {
+      "index": 20,
+      "max_abs": 2.9453125,
+      "relative_rms": 0.5028501749038696
+    },
+    {
+      "index": 21,
+      "max_abs": 3.125,
+      "relative_rms": 0.5148859620094299
+    },
+    {
+      "index": 22,
+      "max_abs": 3.390625,
+      "relative_rms": 0.5291235446929932
+    },
+    {
+      "index": 23,
+      "max_abs": 3.640625,
+      "relative_rms": 0.5582905411720276
+    }
+  ],
+  "sparse_dense_rng_equal": true,
+  "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py\", line 167, in <module>\n    app.init(['--total-blocks',str(args.blocks),'--warmup-blocks','18',\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py\", line 71, in rollout\n    return self.run_one('paper', text, conditioning, image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py\", line 106, in run_one\n    video = pipeline.generate(index, cache, input=camera)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/integrations_v2/lingbot/impl/pipeline.py\", line 89, in generate\n    return super(WanInferencePipeline, self).generate(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 212, in generate\n    return self._generate(\n           ^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/pipeline/base.py\", line 258, in _generate\n    clean_latent, final_state = self.diffusion_model.generate(\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/src/flashdreams-lingbot-01/flashdreams/flashdreams/infra/diffusion/model/base.py\", line 199, in generate\n    clean_latent = self.scheduler.sample(\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/lingbot_speculative_forcing_95.py\", line 188, in sample\n    score = nearest_clean(token_clean, torch.cat(bank, dim=-2)) if bank else torch.full(\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/lingbot_speculative_forcing_95.py\", line 76, in nearest_clean\n    distance2 = (q.square().sum(-1)[:, None] + b.square().sum(-1)[None, :]\n                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^\nIndexError: too many indices for tensor of dimension 0\n",
+  "source_path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r3_qualification/status.json",
+  "arms": [
+    {
+      "arm": "native",
+      "chunks": 24,
+      "status": "completed",
+      "mean_steps": null
+    },
+    {
+      "arm": "all_active",
+      "chunks": 24,
+      "status": "completed",
+      "mean_steps": 4.0
+    },
+    {
+      "arm": "forced_dense",
+      "chunks": 24,
+      "status": "completed",
+      "mean_steps": 2.5
+    },
+    {
+      "arm": "forced_sparse",
+      "chunks": 24,
+      "status": "completed",
+      "mean_steps": 2.5
+    },
+    {
+      "arm": "paper",
+      "chunks": 0,
+      "status": "running",
+      "mean_steps": null
+    }
+  ],
+  "interpretation": "All-active24same-parentchecks passed. Synthetic forced masks actually evaluate2.5steps/token, not paper policy. Separate dense/sparse rollouts diverge3.26%-55.83%relativeRMS; no performance qualification. Paper policy failed firstchunk due unbatchednearest-neighborhelper; fixed byflatteningtokenaxis. Next direct same-parent sparse/dense forward probe isolates numerics from trajectory divergence."
+}

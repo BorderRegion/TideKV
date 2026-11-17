@@ -18,6 +18,28 @@ from lingbot_speculative_forcing_95 import SpeculativeForcing
 import probe_lingbot_short_chunk_01 as base
 
 
+class ShadowSparse(SpeculativeForcing):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.direct_errors = []
+
+    def predict(self, **kwargs):
+        active = self.active
+        if active is None or active.numel() == kwargs['network_input'].shape[-2]:
+            return super().predict(**kwargs)
+        self.dense = True
+        reference = super().predict(**kwargs)
+        self.dense = False
+        observed = super().predict(**kwargs)
+        a = reference.index_select(-2, active).float()
+        b = observed.index_select(-2, active).float()
+        self.direct_errors.append(dict(chunk=kwargs['autoregressive_index'],
+            timestep=float(kwargs['timestep']), active_tokens=active.numel(),
+            max_abs=float((a-b).abs().max()), relative_rms=float(
+                (a-b).square().mean().sqrt()/a.square().mean().sqrt().clamp_min(1e-8))))
+        return observed
+
+
 def digest_cache(cache):
     h = hashlib.sha256()
     for b in cache.network_cache.block_caches:
@@ -31,6 +53,10 @@ def digest_cache(cache):
 
 class Probe(base.ShortChunk):
     def rollout(self, trial, kind, text, conditioning, image):
+        if ONLY is not None:
+            if trial == 0:
+                return self.run_one(ONLY, text, conditioning, image)
+            return base.state['runs'][0]
         if trial == 0:
             if REFERENCE is not None:
                 record = json.loads(REFERENCE.read_text())
@@ -79,7 +105,8 @@ class Probe(base.ShortChunk):
         cache = pipeline.initialize_cache(text=[conditioning.prompt], image=image)
         folder = base.OUT / arm
         folder.mkdir(exist_ok=False)
-        control = None if arm == 'native' else SpeculativeForcing(
+        method_class = ShadowSparse if SHADOW else SpeculativeForcing
+        control = None if arm == 'native' else method_class(
             model.transformer, model.scheduler,
             mode='forced' if arm.startswith('forced') else arm,
             dense=arm == 'forced_dense')
@@ -112,6 +139,8 @@ class Probe(base.ShortChunk):
                     finished_seconds=time.monotonic()-before)
                 if control:
                     chunk['policy'] = control.rows[-1]
+                    if SHADOW:
+                        chunk['same_parent_sparse_errors'] = [r for r in control.direct_errors if r['chunk'] == index]
                     if arm.startswith('forced'):
                         torch.save(control.last_clean.cpu(), folder / f'latent{index}.pt')
                 row['chunks'].append(chunk)
@@ -137,8 +166,12 @@ if __name__ == '__main__':
     parser.add_argument('--blocks', type=int, default=24)
     parser.add_argument('--scene', default='00', choices=['00', '01'])
     parser.add_argument('--reference', type=Path)
+    parser.add_argument('--only', choices=['paper','forced_sparse','native','all_active'])
+    parser.add_argument('--shadow', action='store_true')
     args = parser.parse_args()
     REFERENCE = args.reference
+    ONLY, SHADOW = args.only, args.shadow
+    assert not SHADOW or ONLY == 'forced_sparse'
     base.ARGS = argparse.Namespace(length=1, decoder='compiled', scene=args.scene,
         blocks=args.blocks, warmup=18, compare_native=False)
     original_config = base.config
@@ -159,6 +192,7 @@ if __name__ == '__main__':
             ['probe_lingbot_external_95.py','lingbot_speculative_forcing_95.py']},
         original_commit=base.COMMIT, local_latent_chunk=1, local_history_total=18,
         paper_latent_chunk=4, performance_eligible=False, quality_accepted=False)
+    base.state.update(single_arm=ONLY, same_parent_sparse_shadow=SHADOW)
     base.save()
     app = Probe()
     try:

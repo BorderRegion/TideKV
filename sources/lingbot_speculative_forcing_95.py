@@ -69,7 +69,8 @@ def smooth_scores(score, frames, height, width):
 
 def nearest_clean(draft, bank):
     # Bounded temporary distance tiles, not an N x history x channels tensor.
-    a, b = draft[0].float(), bank[0].float()
+    a = draft.reshape(-1, draft.shape[-1]).float()
+    b = bank.reshape(-1, bank.shape[-1]).float()
     out = []
     for start in range(0, len(a), 256):
         q = a[start:start + 256]
@@ -252,6 +253,7 @@ def cpu_check():
     x = torch.randn(1, 12, 8)
     distances = nearest_clean(x, x)
     assert distances.max() < 0.003
+    assert torch.equal(distances, nearest_clean(x[0], x[0]))
     assert torch.allclose(smooth_scores(torch.ones(64), 1, 8, 8), torch.ones(64))
     assert not torch.cuda.is_initialized()
     print('CPU native-sampler equality, RNG, nearest-bank and smoothing checks passed')

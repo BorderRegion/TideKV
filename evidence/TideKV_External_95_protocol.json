@@ -77,5 +77,21 @@
     "Incremental TideKV benefit over external policy",
     "New compositeQ acceptance"
   ],
-  "recovery": "Check live5080processes/status before launching; never restart based on saved running flags."
+  "recovery": "Check live5080processes/status before launching; never restart based on saved running flags.",
+  "observed_native_schedule": {
+    "timesteps": [
+      999,
+      937,
+      833,
+      624
+    ],
+    "sigmas": [
+      0.9997997879981995,
+      0.9372654557228088,
+      0.833055317401886,
+      0.6246873140335083
+    ],
+    "source": "Pinned FlashDreams official Lingbot preset: sigma_max=.999,shift5,integer timesteps. Shared across local arms; differs slightly from paper rounded float listing."
+  },
+  "current_gate": "24all-active same-parent passed; sparse numerical qualification still open"
 }
