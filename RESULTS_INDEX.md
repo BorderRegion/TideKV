@@ -192,3 +192,5 @@ External95 latest: evidence/TideKV_External_95_r8_heldout.json; attention_numeri
 External95 active: evidence/TideKV_External_95_r13_launch.json; protocol live_protocol_v3; fused backend gate r12_numeric; prior layout/compaction failures preserved.
 
 External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; reflection: TideKV_External_95_reflection.txt; active native6arm: r15_launch/native_protocol; thresholdfit: r14_calibration.
+
+- [外部基线选择与实施来源](evidence/TideKV_External_95_baseline_plan.txt)：官方原生、Speculative Forcing、X-Cache 优先；WorldCache 与 ReelCache 按场景条件选择，内部消融单列。
