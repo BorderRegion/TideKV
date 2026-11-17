@@ -1,0 +1,163 @@
+"""Finite GPU qualification, not an end-to-end external performance claim."""
+import argparse
+import contextlib
+import dataclasses
+import gc
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+import time
+import traceback
+import torch
+import torch._dynamo.config as dynamo_config
+from flashdreams.recipes.taehv import TaehvVAEDecoderConfig
+from lingbot_speculative_forcing_95 import SpeculativeForcing
+import probe_lingbot_short_chunk_01 as base
+
+
+def digest_cache(cache):
+    h = hashlib.sha256()
+    for b in cache.network_cache.block_caches:
+        for t in (b.self_attn.cached_k(), b.self_attn.cached_v()):
+            h.update(t.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes())
+    return h.hexdigest()
+
+
+class Probe(base.ShortChunk):
+    def rollout(self, trial, kind, text, conditioning, image):
+        if trial == 0:
+            return self.run_one('native', text, conditioning, image)
+        if trial == 1:
+            row = self.run_one('all_active', text, conditioning, image)
+            native = base.state['runs'][0]
+            proof = dict(output_equal=[x['sha256'] for x in native['chunks']] ==
+                         [x['sha256'] for x in row['chunks']],
+                         cache_equal=native['cache_sha256'] == row['cache_sha256'],
+                         rng_equal=native['rng_after'] == row['rng_after'])
+            base.state['all_active_proof'] = proof
+            base.save()
+            assert all(proof.values()), proof
+            return row
+        dense = self.run_one('forced_dense', text, conditioning, image)
+        sparse = self.run_one('forced_sparse', text, conditioning, image)
+        errors = []
+        for i in range(base.ARGS.blocks):
+            a = torch.load(base.OUT / 'forced_dense' / f'latent{i}.pt', weights_only=True).float()
+            b = torch.load(base.OUT / 'forced_sparse' / f'latent{i}.pt', weights_only=True).float()
+            errors.append(dict(index=i, max_abs=float((a-b).abs().max()),
+                relative_rms=float((a-b).square().mean().sqrt() / a.square().mean().sqrt().clamp_min(1e-8))))
+        base.state['sparse_dense_numerics'] = errors
+        base.state['sparse_dense_rng_equal'] = dense['rng_after'] == sparse['rng_after']
+        base.save()
+        assert base.state['sparse_dense_rng_equal']
+        # Record measured differences before deciding performance qualification.
+        # Do not silently loosen numerical tolerance to pass the audit.
+        if max(x['relative_rms'] for x in errors) > 0.01:
+            base.state['sparse_gate'] = 'numerical_difference_requires_review'
+            base.save()
+        return self.run_one('paper', text, conditioning, image)
+
+    def run_one(self, arm, text, conditioning, image):
+        pipeline = self._pipeline
+        model = pipeline.diffusion_model
+        torch.manual_seed(20261108)
+        model._rng = None
+        pipeline.text_encoder = base.PreparedPromptEncoder(text['prompt'], text['embedding']).to('cuda')
+        cache = pipeline.initialize_cache(text=[conditioning.prompt], image=image)
+        folder = base.OUT / arm
+        folder.mkdir(exist_ok=False)
+        control = None if arm == 'native' else SpeculativeForcing(
+            model.transformer, model.scheduler,
+            mode='forced' if arm.startswith('forced') else arm,
+            dense=arm == 'forced_dense')
+        row = dict(arm=arm, rng_before=base.tensor_sha(model.rng.get_state()), chunks=[],
+            status='running', performance_eligible=False)
+        base.state['runs'].append(row)
+        base.state['active_arm'] = arm
+        base.save()
+        gc.collect()
+        torch.cuda.empty_cache()
+        torch.cuda.reset_peak_memory_stats()
+        before = time.monotonic()
+        with control.install() if control else contextlib.nullcontext():
+            for index in range(base.ARGS.blocks):
+                count = pipeline.get_num_output_frames(index)
+                # Fixed current-input path for semantic qualification only.
+                # Performance follow-up must use real independent arrivals.
+                yaw = 0.0 if index < 8 else 0.02 * math.sin((index-8) / 4)
+                pose = torch.eye(4, device='cuda').repeat(count, 1, 1)
+                pose[..., 0, 0] = math.cos(yaw); pose[..., 0, 2] = math.sin(yaw)
+                pose[..., 2, 0] = -math.sin(yaw); pose[..., 2, 2] = math.cos(yaw)
+                camera = base.CamCtrlInput(poses=pose, world_scale=1.,
+                    intrinsics=conditioning.base_intrinsics.repeat(count, 1).to('cuda'))
+                video = pipeline.generate(index, cache, input=camera)
+                cpu = video.cpu()
+                pipeline.finalize(index, cache)
+                torch.cuda.synchronize()
+                assert torch.isfinite(cpu).all()
+                chunk = dict(index=index, frames=count, sha256=base.tensor_sha(cpu),
+                    finished_seconds=time.monotonic()-before)
+                if control:
+                    chunk['policy'] = control.rows[-1]
+                    if arm.startswith('forced'):
+                        torch.save(control.last_clean.cpu(), folder / f'latent{index}.pt')
+                row['chunks'].append(chunk)
+                if index % 4 == 0:
+                    base.save()
+                del video, cpu, camera, pose
+        row.update(status='completed', elapsed_including_audit_seconds=time.monotonic()-before,
+            peak_allocated_bytes=torch.cuda.max_memory_allocated(),
+            peak_reserved_bytes=torch.cuda.max_memory_reserved(),
+            rng_after=base.tensor_sha(model.rng.get_state()),
+            cache_sha256=digest_cache(cache.transformer_cache))
+        if control:
+            row['mean_steps'] = sum(x['mean_steps'] for x in control.rows) / len(control.rows)
+        base.save()
+        del cache, control
+        gc.collect(); torch.cuda.empty_cache()
+        return row
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--blocks', type=int, default=24)
+    parser.add_argument('--scene', default='00', choices=['00', '01'])
+    args = parser.parse_args()
+    base.ARGS = argparse.Namespace(length=1, decoder='compiled', scene=args.scene,
+        blocks=args.blocks, warmup=18, compare_native=False)
+    original_config = base.config
+    def config(a):
+        return dataclasses.replace(original_config(a), decoder=TaehvVAEDecoderConfig(
+            checkpoint_path=str(base.A/'taehv/lighttaew2_1.pth'), use_compile=True, use_cuda_graph=False))
+    base.config = config
+    assert subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=base.SOURCE, text=True).strip() == base.COMMIT
+    assert not subprocess.check_output(['git', 'status', '--porcelain'], cwd=base.SOURCE, text=True).strip()
+    assert not subprocess.check_output(['nvidia-smi', '--query-compute-apps=pid', '--format=csv,noheader'], text=True).strip()
+    base.OUT = args.output
+    assert base.OUT.is_relative_to(base.R/'runs')
+    base.OUT.mkdir(exist_ok=False)
+    base.state = dict(status='running_qualification', pid=os.getpid(), runs=[], rollouts=[],
+        comparisons=[], scene=args.scene, blocks=args.blocks,
+        purpose='Independent Speculative Forcing TF local-scene adaptation qualification; not official code or performance reproduction.',
+        sources={n:base.file_sha(Path(__file__).with_name(n)) for n in
+            ['probe_lingbot_external_95.py','lingbot_speculative_forcing_95.py']},
+        original_commit=base.COMMIT, local_latent_chunk=1, local_history_total=18,
+        paper_latent_chunk=4, performance_eligible=False, quality_accepted=False)
+    base.save()
+    app = Probe()
+    try:
+        with dynamo_config.patch(recompile_limit=64, fail_on_recompile_limit_hit=True,
+                                 suppress_errors=False), base.continued_image_encoding():
+            app.init(['--total-blocks',str(args.blocks),'--warmup-blocks','18',
+                      '--no-ui','--seed','20261108'])
+        base.state['status'] = 'completed_qualification_records'
+        base.state['active_arm'] = None
+    except BaseException:
+        base.state.update(status='failed', error=traceback.format_exc())
+        raise
+    finally:
+        app.close(); base.save()

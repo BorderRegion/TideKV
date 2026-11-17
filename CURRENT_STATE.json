@@ -1,8 +1,20 @@
 {
   "snapshot_utc": "2026-11-17T12:17:55.294406+00:00",
   "goal_status": "complete",
-  "phase": "external_baseline95_qualification",
-  "active_GPU_job_at_last_check": null,
+  "phase": "external_baseline95_running_qualification",
+  "active_GPU_job_at_last_check": {
+    "pid": 1993287,
+    "command": [
+      "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+      "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
+      "--output",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_qualification",
+      "--blocks",
+      "24"
+    ],
+    "launched_utc": "2026-11-17T12:56:59.048924+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_launch/job.log"
+  },
   "last_job_check": "2026-11-16T12:49:02.636472+00:00",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
@@ -2858,7 +2870,7 @@
       "resolution": "User supplied all-accepted verbal review29; numeric scores not supplied"
     }
   ],
-  "updated_utc": "2026-11-17T12:52:52.699562+00:00",
+  "updated_utc": "2026-11-17T12:59:03.095007+00:00",
   "review21_verbal": {
     "status": "received_user_verbal_review_all_accepted",
     "recorded_utc": "2026-11-15T02:08:51.984741+00:00",
@@ -4486,7 +4498,19 @@
     "new_human_labels_required": false
   },
   "active_cpu_job": null,
-  "active_gpu_job": null,
+  "active_gpu_job": {
+    "pid": 1993287,
+    "command": [
+      "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+      "/home/ws/work/kv_video_exp/research/probe_lingbot_external_95.py",
+      "--output",
+      "/home/ws/work/kv_video_exp/runs/external_baseline95_qualification",
+      "--blocks",
+      "24"
+    ],
+    "launched_utc": "2026-11-17T12:56:59.048924+00:00",
+    "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_launch/job.log"
+  },
   "active_cpu_analysis": null,
   "matrix_borrowed_tail58": {
     "status": "completed_independently_audited",
@@ -4612,7 +4636,7 @@
     "candidate_status": "not_GPU_qualified_or_costed",
     "read61_numeric_outcomes": false
   },
-  "current_phase": "external_baseline95_qualification",
+  "current_phase": "external_baseline95_running_qualification",
   "producer_boundary63": {
     "status": "completed_GPU_and_independent_native_KV_cost_audit",
     "summary": "Matrix_Producer_Boundary_63_summary.json",
@@ -5471,7 +5495,12 @@
   },
   "external_baseline95": {
     "protocol": "evidence/TideKV_External_95_protocol.json",
-    "status": "implementation_qualification",
-    "user_scene_reminder": "local single-GPU real-time interactive video; no future action prediction"
+    "status": "running_qualification",
+    "user_scene_reminder": "local single-GPU real-time interactive video; no future action prediction",
+    "sources": [
+      "sources/lingbot_speculative_forcing_95.py",
+      "sources/probe_lingbot_external_95.py"
+    ],
+    "launch": "evidence/TideKV_External_95_launch.json"
   }
 }
