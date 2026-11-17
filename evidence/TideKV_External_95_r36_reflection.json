@@ -1,0 +1,49 @@
+{
+  "schema": "external95_kernel_arguments_reflection/v1",
+  "updated_utc": "2026-11-17T19:55:41.011976+00:00",
+  "source": "TideKV_External_95_r36_kernel_args.json",
+  "status": "completed_first_block_equal_later_difference",
+  "first_reduction_all_inputs_outputs_and_configuration_exact": true,
+  "first_sixteen_compiled_launch_buffers_exact": true,
+  "first_attention_all_Q_K_V_mean_output_exact": true,
+  "first_different_attention_call": 1,
+  "native_repeated_and_after_exact": true,
+  "paired_outputs": [
+    {
+      "left": "native_cold",
+      "right": "native_repeat",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    },
+    {
+      "left": "native_repeat",
+      "right": "ring",
+      "RGB_exact": false,
+      "latent_exact": false,
+      "RGB_relative_RMS": 0.024211348965764046,
+      "latent_relative_RMS": 0.029027054086327553,
+      "first_network_input_exact": true,
+      "first_flow_exact": false,
+      "first_flow_relative_RMS": 0.012545730918645859
+    },
+    {
+      "left": "native_repeat",
+      "right": "native_after",
+      "RGB_exact": true,
+      "latent_exact": true,
+      "RGB_relative_RMS": 0.0,
+      "latent_relative_RMS": 0.0,
+      "first_network_input_exact": true,
+      "first_flow_exact": true,
+      "first_flow_relative_RMS": 0.0
+    }
+  ],
+  "interpretation": "In this process the formerly differing firstreduction selected identicalconfigs and produced identicaloutputs, while latermathstilldiverged. Configuration variability remains a hypothesis tointervene on; do notclaim R35cache-only fixsucceeded.",
+  "reduction_cause_probe37": "Preparedsource only, NOTlaunched: actualR36firstreductionconfigs match and nofirstprefixdifference artifact, so contrast prerequisite absent.",
+  "next": "R38shares firstobserved nativeconfig for reductions whose complete generatedsource matches after function-name normalization. Includesdtype/ABI/alignment/hints/compiler metadata; firstcallonlywrapper, unchangedGPUarithmetic. Unknownring kernels logged, noforce-match."
+}

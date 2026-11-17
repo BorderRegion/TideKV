@@ -1,0 +1,28 @@
+{
+  "pid": 2020700,
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_ring_shared_reductions_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions",
+    "--thresholds",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r14_native_calibration/calibration/calibration.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_frozen_attention.json"
+  ],
+  "launched_utc": "2026-11-17T19:54:07.013256+00:00",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r38_shared_reductions_launch/job.log",
+  "source_sha256": {
+    "probe_ring_shared_reductions_95.py": "e93220b1492b02be4fee517fa684d7f29b97694e98585588cb089123fc866aba",
+    "lingbot_ring_value_95.py": "fed37b03b2a8330974b30d25ae4f06a2adc62a8e2595272aafe73c42d197ce60",
+    "lingbot_speculative_forcing_95.py": "cd2d9bdbb9a5d3ad025af281411a3bd3351d2e2eff75ce0c8641663eafa603dd",
+    "lingbot_bucketed_forcing_95.py": "6f3cb884227a5c0e23dd7b9bc1fea15a9052324134ef596effa6baaf64335381",
+    "instrument_compiled_prefix_args_95.py": "868340cc33f1b06497d16d24047dd9e03e503117b7ba015ed21ddf4b5054373e",
+    "probe_lingbot_short_chunk_01.py": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_frozen_attention_95.py": "1c473183d53123867f3fa4bc8a4f18956afebb27fb2c081aa11efda42f07b002",
+    "lingbot_shared_reductions_95.py": "abc71a16bb0b5e9622cd762bb895cceb700202328eeaab5b1fc4bf8e4e252a3a"
+  },
+  "observer_AST_preflight_launches": 16,
+  "scope": "Intervene by sharing observed native configurations for generated reduction kernels with identical fullsource except name. Four firstchunks, untimed. No threshold/precision changes.",
+  "models_or_media_bytes": 0
+}
