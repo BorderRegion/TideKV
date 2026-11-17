@@ -1,0 +1,21 @@
+{
+  "schema": "external95_replay_metrics_checks/v1",
+  "passed": true,
+  "hand_computed_fixed_work_FPS_change_percent": 25.0,
+  "saved_ms": 20.0,
+  "discarded_work_counted_but_not_output": true,
+  "compilation_exclusion": true,
+  "detected_corruptions": [
+    "FPS",
+    "logical_input",
+    "discarded_RGB",
+    "state",
+    "policy"
+  ],
+  "CUDA_used": false,
+  "checked_utc": "2026-11-17T21:19:41.950370+00:00",
+  "source_sha256": {
+    "analyze_fresh_replay_95.py": "1c5b6f0d5f0bf9c1b5543342cb1027f2a393e638b4bc03cb1331a9b616ada061",
+    "check_fresh_replay_metrics_95.py": "143a8022b05cd2fb9252406c0844a6fb81c28b93a41f449c793bc70de093e408"
+  }
+}

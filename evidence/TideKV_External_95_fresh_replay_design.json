@@ -1,0 +1,108 @@
+{
+  "schema": "external95_fresh_replay_design/v1",
+  "frozen_utc": "2026-11-17T21:13:43.106114+00:00",
+  "question": "Isolate complete recovery-protection execution cost from different cancellation counts in R42.",
+  "source_run": "external_baseline95_r42_fresh_live",
+  "trace_file_sha256": "6d62aeb3e95e220c44ed777d9d3b6bbde3e46aa5b0bfca8e8b459902d14da30e",
+  "trace_selection": "All six timing-eligible cancel runs, deduplicated by ordered index/attempt/input_id/yaw/rejected content only; no performance selection.",
+  "round_orders": [
+    [
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace03",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      }
+    ],
+    [
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace03",
+        "arm": "row"
+      }
+    ],
+    [
+      {
+        "trace": "trace03",
+        "arm": "row"
+      },
+      {
+        "trace": "trace03",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace02",
+        "arm": "row"
+      },
+      {
+        "trace": "trace02",
+        "arm": "tide"
+      },
+      {
+        "trace": "trace01",
+        "arm": "row"
+      },
+      {
+        "trace": "trace01",
+        "arm": "tide"
+      }
+    ]
+  ],
+  "warmup_chunks": 66,
+  "noise_bank": 192,
+  "scene": "01",
+  "seed": 20261108,
+  "qualification": "Round0 and every measured replay must match source accepted RGB, all attempt TF policies and RNG; both implementations must match accepted/rejected RGB and full final state. No absoluteQ inference.",
+  "measurement": "Round0 excluded; two alternating measured rounds per each of three unique observed traces. All snapshot, rejected work, CPUcopy, recovery and final maintenance drain included. Zero in-window graph/JIT/autotune events required.",
+  "endpoint": "Fixed-work execution time and serviceFPS only; not live deadline/response measurements. All actual-arrival conclusions remain R42.",
+  "unchanged": "TF thresholds, P1clean, attention/FP8 backend, scene, seed, dense-first retry semantics; no future-action prediction claim.",
+  "baseline": "Internal optimized evicted-row undo vs same-position live-readset protection, both on independently adapted external TF. Information-equivalent ordinary minimum backup can match.",
+  "stop": "One finite causal comparison, preserve failures. No threshold/backend/scene grid. Decide at most one common deadline-aware policy intervention after result.",
+  "source_sha256": {
+    "probe_fresh_replay_95.py": "03f43c04375dea453702b3c2cefd15dbd0a5c22767d202f89e9af2447250cf7f"
+  },
+  "logical_checks": {
+    "three_unique_traces": true,
+    "all_six_cancel_origins": true,
+    "contiguous_positions": true,
+    "max_one_retry": true,
+    "source_hashes_valid": true
+  }
+}
