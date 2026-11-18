@@ -1,0 +1,25 @@
+{
+  "schema": "external95_shared_pair_reflection/v1",
+  "updated_utc": "2026-11-18T01:01:37.405844+00:00",
+  "outcome": "Complete core measurements; inherited postprocessing KeyError retained, no GPU rerun",
+  "facts": [
+    "All four eager paths exact for both flows, 150 layer tensors,30 metadata records.",
+    "Compiled serial repeat exact; compiled batch finite with exact metadata but different arithmetic.",
+    "Three eligible paired costs: wall median464.894→443.921ms; paired median−4.518%; allocated peak+415.181MiB.",
+    "Compiled parent clean flow relativeRMS9.099% is discarded output; childfirst1.596%; max layer tensor13.079%. These are numerical diagnostics, not human quality."
+  ],
+  "first_principles": [
+    "Only row-independent GEMMs/FFN are batched; both attentions and almost all FLOPs remain. Savings are limited by kernel efficiency and eliminated launch/weight-read overhead, not halving work.",
+    "This is a common execution adaptation and must be shared by both externalTF and Tide. It is not an exclusive Tide improvement.",
+    "A~21ms pair saving cannot by itself make the R54 minimum306.8ms path meet200ms, and deferring clean may increase current-input critical-path work. End-to-end measurements must include final drain and actual input timing.",
+    "Merging extends transient activation live ranges; measured+415MiB must not be silently netted against the distinctR54 protection savings.",
+    "Eager equality establishes dependency arithmetic, but compiled differences require continuous output checks before an accepted-quality speed claim."
+  ],
+  "next": "Finite shared pipeline integration: serial-deferred must match native same-parent output/full cache/RNG; then serial/merged native and TF on one frozen modest-yaw continuous input sequence. No timing, new recovery claim or action prediction.",
+  "stop": [
+    "No rerun of R56 for report-only failure.",
+    "No backend/precision/threshold grid to force equality.",
+    "No automatic200ms cancel grid before feasible measured cost."
+  ],
+  "retained_R54": "same-function Tide private−94.488%, allocated−1096.875MiB, pairedFPS+0.207%; no independently arriving inputs/humanQ in that batch"
+}

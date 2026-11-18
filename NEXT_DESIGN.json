@@ -1,11 +1,11 @@
 {
-  "schema": "tidekv_next_design/v28",
-  "status": "external95_shared_pair_split_running",
-  "updated_utc": "2026-11-18T00:48:11.565518+00:00",
+  "schema": "tidekv_next_design/v29",
+  "status": "external95_merged_pipeline_qualification_running",
+  "updated_utc": "2026-11-18T01:03:58.659393+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "核对R56 PID2038453和实际状态。收集eager_split、compiled数值及固定三配对网络成本；不从编译失败推断方案无效或加速。若通过再判断共同流水线是否值得接入，新的恢复契约另行验证。不得重复R54FPS/200ms取消或精度后端网格。",
+  "next_action": "现场核实R57 PID2039768；先看延期串行RGB/latent/完整cache/RNG等价，再收集原生与TF的serial/merged四段固定当前相机序列及抽帧。该批不计FPS、不做恢复/独立输入结论。通过后才设计合并排程下的新恢复边界与共同性能比较；不重开精度/阈值/200ms取消网格。",
   "next_required_work": [
     "Qualify and implement common parent-clean/next-first execution",
     "Reassess feasible input-response experiment from actual costs",
@@ -23,7 +23,8 @@
   ],
   "new_human_review_required": false,
   "required_remaining_experiments": [
-    "One bounded matching-parent shared-execution qualification before a shared performance comparison"
+    "Actual shared pipeline integration and continuous output screen before protected shared-run comparisons",
+    "Define and qualify child rejection after merged parent clean without undoing accepted-parent progress, if integration is viable"
   ],
   "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
@@ -56,7 +57,7 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": "evidence/TideKV_External_95_r56_launch.json",
+  "active_launch": "evidence/TideKV_External_95_r57_launch.json",
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
@@ -64,15 +65,17 @@
     "R44"
   ],
   "latest_external_result": "evidence/TideKV_External_95_r54_capacity.json",
-  "latest_external_reflection": "evidence/TideKV_External_95_r54_reflection.json",
+  "latest_external_reflection": "evidence/TideKV_External_95_r56_reflection.json",
   "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
   "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_capacity_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
   "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json",
-  "last_completed_launch": "evidence/TideKV_External_95_r54_launch.json",
+  "last_completed_launch": "evidence/TideKV_External_95_r56_launch.json",
   "shared_pair_protocol": "evidence/TideKV_External_95_r56_protocol.json",
   "shared_pair_source": "sources/lingbot_clean_first_pair_95.py",
-  "shared_pair_split_source": "sources/lingbot_clean_first_split_95.py"
+  "shared_pair_split_source": "sources/lingbot_clean_first_split_95.py",
+  "shared_pipeline_protocol": "evidence/TideKV_External_95_r57_protocol.json",
+  "shared_pipeline_source": "sources/lingbot_merged_pipeline_95.py"
 }

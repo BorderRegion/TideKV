@@ -1,3 +1,5 @@
+新增网络级诊断（R56，非应用FPS）：合并clean/first对三配对耗时中位−4.518%，464.894→443.921ms；allocated峰值+415.181MiB。eager依赖全等，compiled数值不同，尚无连续人评/恢复资格。公共优化，不能与下表Tide增量相加。来源r56_analysis/reflection；当前运行见CURRENT_STATE。
+
 最新容量与保护结果（R54，2026-11-18 UTC）：四latent五组容量对照完成，15/15正式窗口有效。Tide对同功能优化普通保护，配对FPS中位+0.207%（三轮全正），完整路径allocated峰值少1,096.875MiB（−9.653%），私有保护−94.488%；三轮各16块输出/RNG与未保护TF一致。对未保护TF吞吐约持平（配对−0.019%，方向混合）。原生四步14.323、TF13.442、固定一步31.359FPS；新工作点无独立输入/新人工Q，不能据此宣称200ms实时。当前无GPU任务。
 来源：evidence/TideKV_External_95_r54_analysis.json；反思：evidence/TideKV_External_95_r54_reflection.json。
 

@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T00:25:31.933412+00:00",
+  "updated_utc": "2026-11-18T01:03:58.659393+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -720,5 +720,12 @@
     "reflection": "evidence/TideKV_External_95_r54_reflection.json",
     "new_FPS": true,
     "new_human_labels": false
+  },
+  "shared_pair_diagnostic95": {
+    "summary": "共享clean/first核心实验完成：四种eager执行逐位一致；编译合并网络对耗时464.894→443.921ms，三配对中位−4.518%，allocated峰值增加415.181MiB。编译父clean/子first flow相对RMS9.099%/1.596%，数值差异不当人评。原脚本收尾KeyError保留，六个有效计时窗口无需重跑。R57已接入实际流水线，先做同父串行等价，再做原生/TF四组连续生成诊断。",
+    "analysis": "evidence/TideKV_External_95_r56_analysis.json",
+    "application_FPS": false,
+    "human_quality_accepted": false,
+    "independent_Tide_gain": false
   }
 }

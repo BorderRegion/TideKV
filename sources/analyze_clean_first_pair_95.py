@@ -1,4 +1,9 @@
-"""Summarize the finite R55 network-pair diagnostic without application claims."""
+"""Summarize a finite network-pair diagnostic without application claims.
+
+R56 completed its frozen core but inherited ShortChunk.init's incompatible
+post-rollout report. Keep that failure visible; validate the saved core
+instead of rerunning GPU work or changing the original status artifact.
+"""
 import argparse
 import hashlib
 import json
@@ -7,7 +12,18 @@ from pathlib import Path
 
 
 def analyze(state):
-    assert state['status']=='completed_shared_pair',state['status']
+    postprocess_failed = False
+    if state['status'] != 'completed_shared_pair':
+        error = state.get('error', '')
+        assert state['status'] == 'failed', state['status']
+        assert 'probe_lingbot_short_chunk_01.py\", line 97, in init' in error
+        assert error.rstrip().endswith("KeyError: 'rng_before'")
+        assert state['active_phase'] == 'network_cost'
+        # ShortChunk calls rollout three times; this probe deliberately
+        # returns the first result for later trials. They are not replicates.
+        assert len(state['rollouts']) == 3
+        assert all(r == state['runs'][0] for r in state['rollouts'])
+        postprocess_failed = True
     assert len(state['runs'])==1 and state['dependency_qualified']
     row=state['runs'][0]
     assert len(row['bootstrap'])==6 and len(row['cost_pairs'])==6
@@ -16,6 +32,12 @@ def analyze(state):
     assert q['compiled_serial']['all_equal']
     indexed={(x['round'],x['arm']):x for x in row['cost_pairs']}
     assert len(indexed)==6
+    expected=[(i,arm) for i,order in enumerate(state['protocol']['cost_orders']) for arm in order]
+    assert [(x['round'],x['arm']) for x in row['cost_pairs']] == expected
+    for x in row['cost_pairs']:
+        assert x['eligible'] == (x['new_graphs']==0 and x['new_kernels']==0 and
+            all(d['forbidden_bench_calls']==0 for d in x['attention_delta']))
+    assert q['compiled_batched']['finite'] and q['compiled_batched']['all_layer_metadata_equal']
     pairs=[]
     for rnd in range(3):
         a=indexed[rnd,'compiled_batched'];b=indexed[rnd,'compiled_serial']
@@ -28,8 +50,12 @@ def analyze(state):
                         stream_time_change_percent=100*(a['stream_interval_ms']/b['stream_interval_ms']-1))
         pairs.append(item)
     valid=[p for p in pairs if p['eligible']]
-    return dict(schema='external95_shared_pair_analysis/v1',dependency_qualified=True,
+    return dict(schema='external95_shared_pair_analysis/v2',dependency_qualified=True,
+        original_status=state['status'], postprocess_failed=postprocess_failed,
+        core_experiment_complete=True, original_error=state.get('error'),
+        protocol_sha256=state['protocol_sha256'],
         eager_batch_exact=q['eager_batched']['all_equal'],
+        eager_split_exact=q.get('eager_split',{}).get('all_equal'),
         compiled_batch_exact=q['compiled_batched']['all_equal'],
         compiled_batch_max_relative_RMS=q['compiled_batched']['max_relative_RMS'],
         compiled_flow_differences=q['compiled_batched']['flows'],

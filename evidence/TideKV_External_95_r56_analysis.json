@@ -1,0 +1,86 @@
+{
+  "schema": "external95_shared_pair_analysis/v2",
+  "dependency_qualified": true,
+  "original_status": "failed",
+  "postprocess_failed": true,
+  "core_experiment_complete": true,
+  "original_error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_clean_first_split_95.py\", line 264, in <module>\n    app.init(['--total-blocks','48','--warmup-blocks','0','--no-ui','--seed','20261108'])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 97, in init\n    rng_before_equal=a['rng_before']==b['rng_before'],rng_after_equal=a['rng_after']==b['rng_after'],\n                     ~^^^^^^^^^^^^^^\nKeyError: 'rng_before'\n",
+  "protocol_sha256": "67fa35b0deaaeeab0e3d6ead030b73beb5ff1fe1e6afe951f93aecb3654a878c",
+  "eager_batch_exact": true,
+  "eager_split_exact": true,
+  "compiled_batch_exact": false,
+  "compiled_batch_max_relative_RMS": 0.1307877153158188,
+  "compiled_flow_differences": {
+    "parent_clean": {
+      "equal": false,
+      "finite": true,
+      "relative_RMS": 0.0909871757030487,
+      "max_absolute": 1.23046875
+    },
+    "child_first": {
+      "equal": false,
+      "finite": true,
+      "relative_RMS": 0.01595625840127468,
+      "max_absolute": 0.1875
+    }
+  },
+  "paired_costs": [
+    {
+      "round": 0,
+      "eligible": true,
+      "serial_wall_ms": 464.557249,
+      "batched_wall_ms": 443.568624,
+      "serial_stream_ms": 464.50445556640625,
+      "batched_stream_ms": 443.5139465332031,
+      "allocated_peak_difference_MiB": 415.18115234375,
+      "wall_time_change_percent": -4.517984606887493,
+      "stream_time_change_percent": -4.51890370084993
+    },
+    {
+      "round": 1,
+      "eligible": true,
+      "serial_wall_ms": 465.194788,
+      "batched_wall_ms": 443.921117,
+      "serial_stream_ms": 465.1385498046875,
+      "batched_stream_ms": 443.8647766113281,
+      "allocated_peak_difference_MiB": 415.18115234375,
+      "wall_time_change_percent": -4.573067357753812,
+      "stream_time_change_percent": -4.573642241068232
+    },
+    {
+      "round": 2,
+      "eligible": true,
+      "serial_wall_ms": 464.893682,
+      "batched_wall_ms": 443.947127,
+      "serial_stream_ms": 464.8469543457031,
+      "batched_stream_ms": 443.9007568359375,
+      "allocated_peak_difference_MiB": 415.18115234375,
+      "wall_time_change_percent": -4.505665663144032,
+      "stream_time_change_percent": -4.506041679728446
+    }
+  ],
+  "valid_pairs": 3,
+  "paired_median_wall_time_change_percent": -4.517984606887493,
+  "paired_median_stream_time_change_percent": -4.51890370084993,
+  "medians": {
+    "compiled_serial": {
+      "host_wall_ms": 464.893682,
+      "stream_interval_ms": 464.8469543457031,
+      "peak_allocated_bytes": 9204943360
+    },
+    "compiled_batched": {
+      "host_wall_ms": 443.921117,
+      "stream_interval_ms": 443.8647766113281,
+      "peak_allocated_bytes": 9640292352
+    }
+  },
+  "scopes": [
+    "One fixed actual parent5/child6, different supplied camera conditions.",
+    "Network pair only. No encoder, decoder, independent input latency, full applicationFPS or human-Q claim.",
+    "Host full-state snapshots restore inputs outside every timed interval; not an application offload method.",
+    "Same-operation eager dependency proof is separate from compiled arithmetic numerical differences.",
+    "No rollback qualification under the merged schedule. All applicable baselines must share this common optimization.",
+    "Three technical paired samples, not an estimated distribution across scenes or an author runtime reproduction."
+  ],
+  "source_sha256": "d5773b23d25633a61571addc05839a0a4e294bcc0c7045cb46f25523f91c49f8"
+}

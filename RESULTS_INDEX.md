@@ -238,3 +238,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 - [期限取消六组完整结果](evidence/TideKV_External_95_r45_live.json)、[成本分项](evidence/TideKV_External_95_r45_components.json)、[计时/恢复资格回执](evidence/TideKV_External_95_r45_receipt.json)、[每次响应与决策审计](evidence/TideKV_External_95_r45_deadline_outcomes.json)、[反思与机制归因](evidence/TideKV_External_95_r45_reflection.json)。同期限强普通+2.562%FPS/5→0迟到；对外部TF−4.269%FPS/16→0迟到。
 
 External95 R54：evidence/TideKV_External_95_r54_capacity.json及analysis/reflection/visual；远端runs/external_baseline95_r54_capacity。20次运行、15正式窗口，真实RGB留5080。来源重算脚本sources/analyze_chunk_capacity_95.py，CPU抽帧脚本render_chunk_capacity_screen_95.py。
+
+External95 R56：evidence/TideKV_External_95_r56_shared_pair.json、analysis/reflection；原始status仍failed，记录保留收尾KeyError，六个核心计时有效。R57：r57_protocol/launch，sources/lingbot_merged_pipeline_95.py和probe_merged_pipeline_95.py。
