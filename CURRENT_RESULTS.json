@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T02:40:38.222552+00:00",
+  "updated_utc": "2026-11-18T09:15:09.301283+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -521,7 +521,8 @@
     "TideKV_External_95_r62_all_attempts.json": "8bada25759a28a8b687e34d3288f6d1b5cddc7eea6d059f8058b919f10eaf7ca",
     "TideKV_External_95_r62_reflection.json": "7ceb51758f426edddfab8ba82a7e9b59b2521ad85e971e4aeb807170f1213658",
     "TideKV_External_95_completion_audit.json": "e7ecd0559a3f0a71bf7701bff2dd5e0b9c29b87479745bc8f7b3bbf69a1a5dd0",
-    "TideKV_External_95_report_delivery.json": "de8951665080ba5ea8abed3bca9dc38faee6bacefd381f4fc59ecebe13a781c0"
+    "TideKV_External_95_report_delivery.json": "de8951665080ba5ea8abed3bca9dc38faee6bacefd381f4fc59ecebe13a781c0",
+    "evidence/TideKV_Grid97/summary.json": "998ac1b0c308cb5b7954614dd72da3a85ff40e5875a64e99d1d3b3fec382caca"
   },
   "scientific_status": "NARROW_GO_version_lifetime_and_recovery_mechanism; native60_endpoint=NO_GO_native60_capacity",
   "new_experiments": {
@@ -799,5 +800,12 @@
       "evidence/TideKV_External_95_completion_audit.json",
       "evidence/TideKV_External_95_report_delivery.json"
     ]
+  },
+  "input_grid97": {
+    "source": "evidence/TideKV_Grid97/summary.json",
+    "paired": "evidence/TideKV_Grid97/paired_comparison.json",
+    "baseline": "Internal same policy, ordinary row restoration vs TideKV",
+    "endpoint": "exact-input host RGB",
+    "summary": "相同撤销规则下，TideKV 将输入响应 P95 从196.18降至174.94 ms（−10.83%），各次运行的出块间隔 P95 均值从208.31降至184.92 ms（−11.23%）。12/12条件的这两项指标方向一致。84次同历史、同输入的实际撤销中，判定撤销到替代画面主机就绪平均106.80→83.54 ms（−21.78%），84次全部缩短。"
   }
 }

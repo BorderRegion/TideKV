@@ -1,71 +1,19 @@
 {
-  "status": "running",
-  "running_scene": "02",
-  "child": 2054738,
+  "status": "completed",
+  "checked_utc": "2026-11-18T09:15:37.473973+00:00",
+  "running_scene": null,
+  "child": null,
   "finished_scenes": [
     "scene00",
-    "scene01"
+    "scene01",
+    "scene02"
   ],
   "counts": {
     "scene00": 48,
     "scene01": 48,
-    "scene02": 0
+    "scene02": 48
   },
-  "aggregated_counts": 96,
-  "matched_cancellations": 65,
-  "groups": [
-    {
-      "arm": "observe",
-      "runs": 24,
-      "events": 120,
-      "misses": 73,
-      "missing": 0,
-      "cancel": 0,
-      "frames_3s_mean": 96,
-      "mean_run_gap_P95_ms": 163.08020101458334,
-      "latency_ms_p95": 261.0516757,
-      "worst_gap_ms": 168.929312,
-      "peak_MiB_mean": 8341.572265625
-    },
-    {
-      "arm": "ordinary",
-      "runs": 24,
-      "events": 120,
-      "misses": 95,
-      "missing": 0,
-      "cancel": 0,
-      "frames_3s_mean": 96,
-      "mean_run_gap_P95_ms": 165.58491193541667,
-      "latency_ms_p95": 265.91847205,
-      "worst_gap_ms": 171.146079,
-      "peak_MiB_mean": 8335.66796875
-    },
-    {
-      "arm": "row",
-      "runs": 24,
-      "events": 120,
-      "misses": 0,
-      "missing": 0,
-      "cancel": 84,
-      "frames_3s_mean": 84,
-      "mean_run_gap_P95_ms": 208.32737428541668,
-      "latency_ms_p95": 196.54513229999998,
-      "worst_gap_ms": 261.504283,
-      "peak_MiB_mean": 8341.572265625
-    },
-    {
-      "arm": "tide",
-      "runs": 24,
-      "events": 120,
-      "misses": 0,
-      "missing": 0,
-      "cancel": 97,
-      "frames_3s_mean": 84,
-      "mean_run_gap_P95_ms": 184.94720445208333,
-      "latency_ms_p95": 174.0094299,
-      "worst_gap_ms": 240.471423,
-      "peak_MiB_mean": 8341.572265625
-    }
-  ],
-  "checked_utc": "2026-11-18T08:57:04.750787+00:00"
+  "aggregated_counts": 144,
+  "matched_cancellations": 84,
+  "source": "TideKV_Grid97/summary.json"
 }

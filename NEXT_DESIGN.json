@@ -1,14 +1,12 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "input_grid97",
-  "updated_utc": "2026-11-18T08:24:27.852742+00:00",
+  "status": "completed_input_grid97",
+  "updated_utc": "2026-11-18T09:15:09.301283+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": "external95_r62",
+  "last_performance_batch": "input_grid97",
   "completed_series": "80-83",
-  "next_action": "先在每个场景对照未撤销的同父参考，检查接受输出、物理缓存和随机数状态，再测轨迹和输入时刻的交叉影响。",
-  "next_required_work": [
-    "同控制的三场景输入轨迹与节奏网格，外部比较结论保留。"
-  ],
+  "next_action": "三场景交叉验证与归因完成。现有数据可用于报告末页的扩展表，主机尾延迟与每三秒产出同时列出。",
+  "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
     "learned selectors61/64",
@@ -74,5 +72,6 @@
   "shared_cost_design": "evidence/TideKV_External_95_shared_cost_design.json",
   "published_history_protocol": "evidence/TideKV_External_95_r60_protocol.json",
   "published_history_retry_protocol": "evidence/TideKV_External_95_r61_protocol.json",
-  "published_history_cost_protocol": "evidence/TideKV_External_95_r62_protocol.json"
+  "published_history_cost_protocol": "evidence/TideKV_External_95_r62_protocol.json",
+  "grid97": "evidence/TideKV_Grid97/结论与归因.txt"
 }
