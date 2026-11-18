@@ -4,7 +4,6 @@ import gc
 import hashlib
 import inspect
 import json
-import statistics
 import textwrap
 import time
 
@@ -193,6 +192,7 @@ def do_run(env, parent, arm, seed, audit):
                   recovery_gpu_ms=recover_begin.elapsed_time(recover_end),
                   decision_first_ms=1000*(first_time-decision),decision_full_ms=1000*(finished-decision),
                   candidate_first_ms=1000*(first_time-begin),peak_allocated=peak, frames=accepted.shape[1],
+                  first_frames=first.shape[1],
                   rejected_differs=None if rejected is None else not torch.equal(rejected,replacement))
     if audit:
         result["accepted"] = snapshot_state(kv,cross,vae,replacement,accepted,rng)
