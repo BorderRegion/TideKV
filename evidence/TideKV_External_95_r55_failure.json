@@ -1,0 +1,3284 @@
+{
+  "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair/status.json",
+  "sha256": "442af88755603dc603580f992bd9c28fbf08e945ac9cb5633fbc654a28894c3f",
+  "bytes": 105035,
+  "generated_source": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair/failed_generated_graph_remote_only.py",
+    "sha256": "bce10ab30e18b2c9907c3a971a9bdae9bbb1b529dca98f9174a341a7ebeb192e",
+    "bytes": 1793930
+  },
+  "checked_utc": "2026-11-18T00:45:32.659087+00:00",
+  "process": "    PID     ELAPSED STAT\n",
+  "GPU": "",
+  "data": {
+    "status": "failed",
+    "pid": 2035264,
+    "runs": [
+      {
+        "bootstrap": [
+          {
+            "index": 0,
+            "RGB_sha256": "93e3980398d5e7fe32ec70c41017f4078af1893e5b291511d87c9c80bfaa148d"
+          },
+          {
+            "index": 1,
+            "RGB_sha256": "51b4be38639b58442ba41d91d534a1f4cb32978eb848b6d8bfd8c1cd0a817448"
+          },
+          {
+            "index": 2,
+            "RGB_sha256": "326712b2c9f2decf078f41b7832af8e20a72eacb53470da4406ed43755757089"
+          },
+          {
+            "index": 3,
+            "RGB_sha256": "e520240dc2d50dd95f6a8dca7257bdf0e511686875a68d9198fc4219e2f74c0a"
+          },
+          {
+            "index": 4,
+            "RGB_sha256": "969f379ed435da67c53f317242ca0aedd283a22cdb7d2b9addca3203eb6138cc"
+          },
+          {
+            "index": 5,
+            "RGB_sha256": "5058acf6cc5d75f841ebede190fa310b4aa8a7364851f17258ad3d8b138165a5"
+          }
+        ],
+        "qualifications": {
+          "eager_serial": {
+            "flows": {
+              "parent_clean": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              },
+              "child_first": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              }
+            },
+            "layers": [
+              {
+                "layer": 0,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 1,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 2,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 3,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 4,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 5,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 6,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 7,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 8,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 9,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 10,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 11,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 12,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 13,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 14,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 15,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 16,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 17,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 18,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 19,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 20,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 21,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 22,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 23,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 24,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 25,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 26,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 27,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 28,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 29,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              }
+            ],
+            "all_equal": true,
+            "finite": true,
+            "max_relative_RMS": 0.0,
+            "all_layer_metadata_equal": true
+          },
+          "eager_interleaved": {
+            "flows": {
+              "parent_clean": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              },
+              "child_first": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              }
+            },
+            "layers": [
+              {
+                "layer": 0,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 1,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 2,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 3,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 4,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 5,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 6,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 7,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 8,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 9,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 10,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 11,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 12,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 13,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 14,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 15,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 16,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 17,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 18,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 19,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 20,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 21,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 22,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 23,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 24,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 25,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 26,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 27,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 28,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 29,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              }
+            ],
+            "all_equal": true,
+            "finite": true,
+            "max_relative_RMS": 0.0,
+            "all_layer_metadata_equal": true
+          },
+          "eager_batched": {
+            "flows": {
+              "parent_clean": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              },
+              "child_first": {
+                "equal": true,
+                "finite": true,
+                "relative_RMS": 0.0,
+                "max_absolute": 0.0
+              }
+            },
+            "layers": [
+              {
+                "layer": 0,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 1,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 2,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 3,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 4,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 5,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 6,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 7,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 8,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 9,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 10,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 11,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 12,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 13,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 14,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 15,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 16,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 17,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 18,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 19,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 20,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 21,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 22,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 23,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 24,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 25,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 26,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 27,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 28,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              },
+              {
+                "layer": 29,
+                "metadata_equal": true,
+                "K": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "V": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_scale": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "camera_shift": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                },
+                "key_history_sum": {
+                  "equal": true,
+                  "finite": true,
+                  "relative_RMS": 0.0,
+                  "max_absolute": 0.0
+                }
+              }
+            ],
+            "all_equal": true,
+            "finite": true,
+            "max_relative_RMS": 0.0,
+            "all_layer_metadata_equal": true
+          }
+        },
+        "cost_pairs": [],
+        "noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+        "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+        "diagnostic_host_backup_bytes": 6592942608,
+        "captured_inputs": {
+          "x": "b74f075ae85673061bfb53e0837f40b7192cf8e3065df797f23efda74436c815",
+          "timestep": "7ba37aa08ed85296a0b46d6dcb2bddda7000ad1696d27998a16a1e752dc75096",
+          "plucker": "0bdcaacac1b1490056ccf8a26d5a4a07783d322e18e855727d809916b34c2f97",
+          "rope": "317d8ae6a69eeebc6e1257a1dfbfd1a0a3a89de2e6e23040b3c772af794f7b99",
+          "parent_x": "d8237db0471aef623b428df46822907d1d0f4b64c13d9045c902c7a8e5b50ace"
+        },
+        "captured_shapes": {
+          "x": [
+            6240,
+            144
+          ],
+          "timestep": [],
+          "plucker": [
+            6240,
+            1536
+          ],
+          "rope": [
+            6240,
+            1,
+            1,
+            128
+          ]
+        },
+        "input_scope": "Explicitly supplied parent0/child0.12rad camera. No predicted future action or arrival measurement.",
+        "eager_dependency_qualified": true
+      }
+    ],
+    "rollouts": [],
+    "comparisons": [],
+    "protocol": {
+      "schema": "external95_clean_first_pair_protocol/v1",
+      "frozen_utc": "2026-11-18T00:34:17.211330+00:00",
+      "source_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+      "parent_index": 5,
+      "child_index": 6,
+      "parent_yaw": 0.0,
+      "child_yaw": 0.12,
+      "scene": "01",
+      "resolution": [
+        832,
+        480
+      ],
+      "latent_frames_per_chunk": 4,
+      "sink_frames": 6,
+      "window_frames": 12,
+      "denoising_steps": 4,
+      "reference_noise_steps": 48,
+      "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+      "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+      "dependency_reference": "Eager original serial parent-clean then child-first, same actual parent snapshot and captured current inputs. Eager unchanged blocks interleaved per layer must match both flows, allKV/camera/history sums and metadata.",
+      "batching": "Batch only row-independent QKV/output projection and FFN. Separate original attention geometry, original two timestep modulations, parent camera consumed before child overwrites.",
+      "numeric_diagnostics": "Record eager-batched and compiled-batched differences without treating an arbitrary zero-pixel threshold as human quality. Require finite output and exact cache metadata. All rawflow tensors stayremote. Repeatability required for the serial reference.",
+      "cost_orders": [
+        [
+          "compiled_serial",
+          "compiled_batched"
+        ],
+        [
+          "compiled_batched",
+          "compiled_serial"
+        ],
+        [
+          "compiled_serial",
+          "compiled_batched"
+        ]
+      ],
+      "timing": "Network-pair-only host wall and CUDA stream interval after fixed warmup. Host full-state restore and hashing excluded. No newTorchgraph/Tritonkernel/attentionbench in eligible windows.",
+      "stop": "One frozen parent/child. Stop on same-operation dependency mismatch, nonfinite output, metadata mismatch or execution error; preserve failures. No precision/backend/threshold grid. No end-to-end or quality claim.",
+      "limits": [
+        "No pipeline integration",
+        "No recovery qualification for merged execution",
+        "No future input prediction",
+        "No independent arrivals or physical display",
+        "No new human scores",
+        "Shared baseline optimization, not Tide-only contribution"
+      ],
+      "sources_sha256": {
+        "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+        "probe_clean_first_pair_95.py": "5ab8dd72dacb23cfe874713f0c3c5184f93cdf12e491fe0fcd16a8db8cd47310"
+      }
+    },
+    "protocol_sha256": "73ffb0c5bca3e8df5f1eefb680bf7fadf8297436cc9f32b52a92a437b34a9a04",
+    "human_quality_accepted": false,
+    "application_FPS": false,
+    "full_pipeline_integration": false,
+    "retry_qualification": false,
+    "scope": "One matched actual network state; host snapshots outside timing; no end-to-end claim.",
+    "source_sha256": {
+      "probe_clean_first_pair_95.py": "5ab8dd72dacb23cfe874713f0c3c5184f93cdf12e491fe0fcd16a8db8cd47310",
+      "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+      "lingbot_host_reference_95.py": "d7563fc85e006bb5541eec48926e9cd9714d405714fb80018355dbd64b2db806",
+      "lingbot_chunk_frozen_attention_95.py": "a91e1f71f3575c2d0bb7367ea1032ffc5a2f671759b1c2846b807bf081019f7e"
+    },
+    "updated_utc": "2026-11-18T00:44:02.969936+00:00",
+    "pipeline_construction_seconds": 7.7754250429570675,
+    "image_preparation": {
+      "encoded_latents": 32,
+      "consecutive_equal_state_and_output_steps": 2,
+      "compared_state_tensors": 24,
+      "prepared_latent_bytes": 6389760,
+      "seconds": 5.437625397928059
+    },
+    "active_trial": 0,
+    "active_phase": "compiled_batched",
+    "active_chunk": 5,
+    "error": "Traceback (most recent call last):\n  File \"/home/ws/work/kv_video_exp/research/probe_clean_first_pair_95.py\", line 261, in <module>\n    app.init(['--total-blocks','48','--warmup-blocks','0','--no-ui','--seed','20261108'])\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_lingbot_short_chunk_01.py\", line 91, in init\n    result=self.rollout(trial,kind,text,conditioning,image)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_clean_first_pair_95.py\", line 193, in rollout\n    restored(kind)\n  File \"/home/ws/work/kv_video_exp/research/probe_clean_first_pair_95.py\", line 171, in restored\n    return execute(kind)\n           ^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/probe_clean_first_pair_95.py\", line 166, in execute\n    if kind=='compiled_batched':return compiled(**kwargs)\n                                       ^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 473, in __call__\n    return super().__call__(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1047, in compile_wrapper\n    result = fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1778, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1789, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/research/lingbot_clean_first_pair_95.py\", line 78, in forward\n    def forward(self, parent_x, child_x, parent_timestep, child_timestep,\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py\", line 1298, in _fn\n    return fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/aot_autograd.py\", line 1273, in forward\n    return compiled_fn(full_args)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 777, in runtime_wrapper\n    all_outs = compiled_invoker.run(args, on_before_call=exit_prologue)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 523, in run\n    return call_func_at_runtime_with_args(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/utils.py\", line 126, in call_func_at_runtime_with_args\n    out = normalize_as_list(f(args))\n                            ^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 2384, in __call__\n    return self.compiled_fn(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 850, in wrapper\n    return compiled_fn(runtime_args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py\", line 1055, in inner_fn\n    outs = compiled_fn(args)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_inductor/output_code.py\", line 725, in __call__\n    return self.current_callable(inputs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/lib/python3.12/site-packages/torch/_inductor/utils.py\", line 3503, in run\n    out = model(new_inputs)\n          ^^^^^^^^^^^^^^^^^\n  File \"/home/ws/work/kv_video_exp/cache/torchinductor-lingbot-01/ns/cnsaeozqejqajefjebsq2ktt3rxwpai4gr2qzbype4vpw2hwojxq.py\", line 15876, in call\n    return (buf3729, buf3735, 2 + s104, max(s44, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s92, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s61, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s52, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s15, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s113, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s122, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s139, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s155, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s172, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s189, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s205, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s222, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s239, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s256, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s273, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s290, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s307, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s324, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s341, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s358, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s375, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s392, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s409, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s426, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s443, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s460, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s477, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s494, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, 2 + s104, max(s511, min(s105, s105 + ((-1)*s12))), s105, 1 + s104, )\n                                  ^^^^\nNameError: name 's104' is not defined. Did you mean: 's14'?\n"
+  }
+}

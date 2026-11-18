@@ -1,0 +1,21 @@
+{
+  "schema": "external95_shared_pair_failure_reflection/v1",
+  "updated_utc": "2026-11-18T00:46:56.080493+00:00",
+  "status": "R55_failed_before_timing",
+  "failure": "Inductor generated return tuple referenced undefined symbolic integer s104 during first compiled batched call.",
+  "not_failures": [
+    "Eager serial repeat exact",
+    "Eager original-block interleaving exact",
+    "Eager batched QKV/output/FFN exact",
+    "No observed NaN, application OOM, or model-quality failure inferred"
+  ],
+  "source": "evidence/TideKV_External_95_r55_failure.json",
+  "generated_graph": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair/failed_generated_graph_remote_only.py",
+    "sha256": "bce10ab30e18b2c9907c3a971a9bdae9bbb1b529dca98f9174a341a7ebeb192e",
+    "bytes": 1793930
+  },
+  "formal_cost_rows": 0,
+  "repair": "Keep native after_update/before_update Python metadata transitions outside compiled tensor graphs. Split each layer at its parent-read/child-roll boundary, preserving the same batched arithmetic. No generated-code patch or precision/backend/threshold sweep.",
+  "next": "R56 repeats the same single matched parent, also qualifies eager split, then tests split compiled execution with the original fixed cost orders. Full pipeline and recovery integration remain pending."
+}
