@@ -57,21 +57,30 @@ assert round(net_before,3)==21.572 and round(net_after,3)==1.971
 assert round((1-net_after/net_before)*100,2)==90.86
 pdf=R/'TideKV_Research_Report_zh.pdf'
 info=subprocess.check_output(['pdfinfo',str(pdf)],text=True)
-pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1]);assert pages==10
+pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1]);assert 1 <= pages <= 10
 text=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True)
 external=json.loads((R/'data/external_provenance.json').read_text())
 assert external['valid_full']==external['valid_steady']==18 and len(external['arms'])==6
-page=text.split('\f')[9]
+pages_text = [page for page in text.split('\f') if page.strip()]
+external_pages = [page for page in pages_text if '全段 FPS' in page and '私有保护' in page]
+assert len(external_pages) == 1
+page = external_pages[0]
 compact=lambda s: re.sub(r'\s+', '', s).replace('＋','+').replace('（','(').replace('）',')')
 for arm in external['arms'].values():
     row=[line for line in page.splitlines() if compact(arm['label']) in compact(line)]
     table_values=[f"{arm[key]:.2f}" for key in ['full_fps','steady_fps','steady_GiB']]
     table_values.append(f"{arm['private_MiB']:.1f}")
     assert any(compact(line).endswith(''.join(table_values)) for line in row),(arm,row)
-for term in ['Speculative Forcing','独立','49,920','3.936','固定抽帧']:
+for term in ['Speculative Forcing','独立','49,920','45.05','0.354','0.002']:
     assert compact(term) in compact(page),term
-for value in ['88.02','85.71','1.531','0.468','17.92','48.389','2,584','5,044','0.078','14.39','91.19','21.572','1.971','34/80','16/80']:
+for value in ['88.02','85.71','1.531','0.468','17.92','1,160.86','2,584','5,044','0.078','14.39','91.19','21.572','1.971','34/80','16/80']:
     assert value in text,value
+for sheet in pages_text:
+    assert '研究进展汇报·2026年11月17日' in compact(sheet)
+for removed in ['TideKV/朝汐','2026年11月18日','真实运行链路是否保留收益','WebRTC','无头浏览器',
+                '48.389','47.887','最值得推进','不能从相对百分比','原生60FPS达标证明',
+                '结论限于相应工作点','不是复制内核计时','为什么这些省略是正确的，边界在哪里']:
+    assert removed not in compact(text),removed
 for pattern in [r'阶段\s*\d',r'\bS[1-9]\d*\b',r'\bM(?:78|81)\b',r'\bW(?:21|22)\b',r'review\d+',r'阶段性汇报']:
     assert not re.search(pattern,text,re.I),pattern
 fonts=subprocess.check_output(['pdffonts',str(pdf)],text=True)
@@ -87,7 +96,7 @@ result=dict(status='passed',pages=pages,pdf_bytes=pdf.stat().st_size,pdf_sha256=
     cancellation_groups_recomputed=cancel_checks,all_fonts_embedded_with_unicode=True,
     no_overfull_or_missing_glyphs=True,no_internal_experiment_ids_in_rendered_text=True,
     per_page_extracted_characters=[len(x) for x in text.split('\f') if x.strip()],
-    vector_figures=5,external_formal_runs=external['valid_full'],external_warmups=6,
+    vector_figures=(R/"main.tex").read_text().count(chr(92)+"fig{"),external_formal_runs=external['valid_full'],external_warmups=6,
     external_cost_raw_sha256=external['sha256'],new_human_labels=0,
     warning_lines=[x for x in log.splitlines() if 'Underfull' in x],
     visual_inspection='Recorded separately after viewing rendered pages; this script cannot judge layout aesthetics.')

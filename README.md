@@ -2,7 +2,7 @@
 
 相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。 私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。
 
-固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。 [六组数值与来源](evidence/TideKV_External_95_current_comparison.txt) · [恢复验证](evidence/TideKV_External_95_r61_analysis.json) · [十页中文汇报](paper/advisor92/TideKV_Research_Report_zh.pdf)。
+固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。 [六组数值与来源](evidence/TideKV_External_95_current_comparison.txt) · [恢复验证](evidence/TideKV_External_95_r61_analysis.json) · [七页中文汇报](paper/advisor92/TideKV_Research_Report_zh.pdf)。
 
 范围：R45计时/恢复成本有效，但其单latent工作点画质失败，且TF全为首步退出、缺论文共享维护合并；不是完整作者强运行时或已接受质量案例。历史Matrix/Waypoint已接受结果保持。详见[适配与画质审计](evidence/TideKV_External_95_scope_quality_audit.json)、[统一分块诊断](evidence/TideKV_External_95_r48_reflection.json)。
 
@@ -30,8 +30,7 @@
 
 最新贡献复核91：[机制与应用论证](evidence/TideKV_Contribution_91_review.txt)、[问题处理结果](evidence/TideKV_Contribution_91_questions.json)、[可重算数据](evidence/TideKV_Contribution_91_analysis.json)、[补包](evidence/TideKV_Contribution_91_delivery.json)。合法回退范围决定必要备份；相同信息的普通最小备份可匹配，旧200ms期限收益保留，当前77在线Q/容量扩展仍未建立。
 
-导师汇报：[9页中文PDF](paper/advisor92/TideKV_Research_Report_zh.pdf)、[源码说明](paper/advisor92/README.txt)、[校验](paper/advisor92/validation.json)、[交付](evidence/TideKV_Report_92_delivery.json)。ac6 `/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf`。本次用户明确授权汇报正文及科研配图，旧稿件保持。
 
 历史重读：[复核与评价修正](evidence/TideKV_History_93_review.txt)、[原始数值重算及Git核验](evidence/TideKV_History_93_audit.json)。同可见性尾部、实际取消和跨后端低成本保护已有证据；有限CPU最小备份不等于外部系统端到端匹配。
 
-当前汇报：[10页中文PDF](paper/advisor92/TideKV_Research_Report_zh.pdf)、[修订说明](evidence/TideKV_Report_94_revision.txt)、[交付校验](evidence/TideKV_Report_94_delivery.json)。原9页版本保留在Git历史；FTP同名文件已更新。
+当前导师汇报日期为 2026 年 11 月 17 日，第 2–3 页解释机制，第 4 页给出六组外部算法对照。[PDF](paper/advisor92/TideKV_Research_Report_zh.pdf) · [交付校验](evidence/TideKV_Report_96_delivery.json)。

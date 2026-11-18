@@ -27,13 +27,13 @@ for name, label in labels.items():
     arm = arms[name]
     lines.append(f"{label} & {arm['full_episode_FPS_median']:.2f} & {arm['steady_publication_FPS_median']:.2f} & {arm['steady_allocated_peak_MiB_median']/1024:.2f} & {arm['private_snapshot_MiB']:.1f} " + r'\\')
 lines.extend([r'\bottomrule\end{tabular}\end{center}',
-              r'\note{每组为同一轨迹三轮计时的中位数。全段从开始生成到排空末次维护，稳态统计最后八块的主机发布。撤销组在同一位置丢弃一次未发布候选并重试。}'])
+              r'\note{每组取同一轨迹三轮的中位数。全段统计 253 帧，含末次维护；稳态统计最后八块的 128 帧。显存为框架分配峰值。后两组在相同位置撤销一个候选并重试。}'])
 
-def change(method, baseline):
+def change(method, baseline, endpoint='steady'):
     c = pairs[method, baseline]
     assert c['steady_eligible_pairs'] == c['full_eligible_pairs'] == 3
     assert all(all(p['output_policy_RNG_equal'].values()) for p in c['pairs'])
-    return f"{c['steady_paired_median_FPS_change_percent']:+.3f}"
+    return f"{c[f'{endpoint}_paired_median_FPS_change_percent']:+.3f}"
 
 tide, row = arms['tide_tf_merged'], arms['row_tf_merged']
 normal = change('tide_tf_merged', 'row_tf_merged')
@@ -45,8 +45,14 @@ retry_audit = json.loads((repo/'evidence/TideKV_External_95_r62_all_attempts.jso
 assert retry_audit['raw_sha256'] == hashlib.sha256(raw.read_bytes()).hexdigest()
 assert retry_audit['cancel_pairs'] == 3
 saved = retry_audit['cancel_median_saved_ms']['ready_rejected_to_retry_publication_ms']
-lines.extend(['',f'对同样支持撤销的普通实现，TideKV 的稳态吞吐在正常生成时变化 {normal}\\%，含一次撤销时变化 {cancel}\\%。相对无保护的外部算法，增加 TideKV 恢复功能后稳态吞吐变化 {external}\\%。撤销恢复本身从 {latencies[0]:.2f} ms 降至 {latencies[1]:.2f} ms。普通保护与 TideKV 的全段分配峰值分别为 {full_peaks[0]:.2f} 和 {full_peaks[1]:.2f} GiB。'])
-lines.append(f'从被撤销候选已经到达主机，到替代画面发布，三轮配对的中位时间缩短 {saved:.2f} ms。两种实现均生成并丢弃了同一个候选，重试后的输出也相同。')
+full_cancel = change('tide_cancel_tf_merged', 'row_cancel_tf_merged', 'full')
+assert full_peaks[0] == full_peaks[1]
+lines.extend([
+    '',
+    fr'从普通保护换为 TideKV，GPU 恢复时间由 {latencies[0]:.2f} 降到 {latencies[1]:.2f} ms。从旧候选已到主机到替代画面发布，配对中位时间缩短 \textbf{{{saved:.2f} ms}}。两组全段显存峰值均为 {full_peaks[0]:.2f} GiB，峰值出现在前八块。',
+    '',
+    fr'与自建普通保护相比，TideKV 的正常稳态吞吐变化为 {normal}\%；含一次撤销时，稳态变化为 {cancel}\%，全段为 {full_cancel}\%。若以单独运行的外部算法作参照，增加 TideKV 恢复能力后，正常稳态吞吐变化为 {external}\%。各百分比先在同轮配对，再取中位数。',
+])
 (report/'data/external_comparison.tex').write_text('\n'.join(lines)+'\n')
 provenance = {
     'raw': str(raw.relative_to(repo)),
