@@ -153,3 +153,5 @@ TideKV（朝汐）长期证据账本
 70. External95四latent静态资格完成：R50四生成两解码完成；原生同父8块精确，强制稀疏24次最大flow相对RMS3.019%保留数值标记。TF平均3.842728步、每块仍4forward；TF/固定一步五个抽帧及固定一步末帧全尺寸结构正常。R51复用R48相同latent只做lightVAE解码，五帧也正常，离线decoder峰值3,360,017,920B不是完整应用显存。R48/R50跨进程同输入但latent不逐位相同，首块相对RMS约3.23%；不将视觉参考当精确oracle，不重开编译网格。R52实际模型三组恢复资格已启动，无新FPS或人评；固定一步纳入后续强简单基线。来源r50_chunk_baselines、r51_light_decode、r50_reflection、r52_launch。
 
 71. External95四latent恢复参照修正：R52原生8块、普通3块，在第2块出现RGB1.605%/latent1.316%相对RMS与最后active6150/6148差异，发生时尚无保护或重试；不归为恢复机制失败。共同128查询分桶迁移到6240token，80真实缓存写入/NaN占位检查通过；完整CPU父状态参照12次恢复及别名检查通过。R53同父先检查预热后的无保护重复，再做普通/Tide各6拒绝，当前实际GPU运行中。完整host备份只作诊断，不能当offload或方法成本收益；不重开精度/编译配置网格。较长原文窗口24latent还跨V布局优化门槛，未启动。来源r52_failure/reflection、chunk_bucket_CPU、host_parent_CPU、r53_launch。
+
+72. External95四latent实际恢复通过：R53三处同父参考重复精确，普通/Tide各6次NaN拒绝后RGB/latent/TF/完整KV/辅助/RNG精确。普通私有KV1,150,156,800B+共同aux67,092,736B，Tide仅共同aux；1,160.8596→63.9846MiB（−94.4882%），不是整卡或FPS。普通恢复KV clone/copy源码载荷5,750,784,000B→0，辅助仍需恢复。诊断host全副本6,598,533,648B仅参照，不计应用收益；4440注意力调用中0在线调优。R54五组容量已启动，未出新FPS。旧length2匹配运动实验已回读，响应未修复/无接受性，不重开分块网格。来源r53_same_parent/analysis、prior_grouping_reuse、r54_launch。

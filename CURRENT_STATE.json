@@ -2,32 +2,34 @@
   "schema": "tidekv_current_state/v3",
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
-  "snapshot_utc": "2026-11-17T23:53:31.114538+00:00",
-  "updated_utc": "2026-11-17T23:53:31.114538+00:00",
+  "snapshot_utc": "2026-11-18T00:07:31.892644+00:00",
+  "updated_utc": "2026-11-18T00:07:31.892644+00:00",
   "goal_status": "active",
   "full_goal_complete": false,
-  "phase": "external95_fourframe_same_parent_running",
-  "current_phase": "external95_fourframe_same_parent_running",
+  "phase": "external95_fourframe_capacity_running",
+  "current_phase": "external95_fourframe_capacity_running",
   "active_GPU_job_at_last_check": {
-    "pid": 2033768,
-    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r53_same_parent",
-    "launch": "evidence/TideKV_External_95_r53_launch.json",
+    "pid": 2034412,
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity",
+    "launch": "evidence/TideKV_External_95_r54_launch.json",
     "status_at_last_check": "running",
-    "active": "bootstrap",
-    "last_completed_or_active_chunk": 2,
-    "performance_eligible": false
+    "round": 0,
+    "active": "native4",
+    "last_completed_or_active_chunk": null,
+    "formal_results_available": false
   },
   "active_gpu_job": {
-    "pid": 2033768,
-    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r53_same_parent",
-    "launch": "evidence/TideKV_External_95_r53_launch.json",
+    "pid": 2034412,
+    "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity",
+    "launch": "evidence/TideKV_External_95_r54_launch.json",
     "status_at_last_check": "running",
-    "active": "bootstrap",
-    "last_completed_or_active_chunk": 2,
-    "performance_eligible": false
+    "round": 0,
+    "active": "native4",
+    "last_completed_or_active_chunk": null,
+    "formal_results_available": false
   },
-  "last_job_check": "2026-11-17T23:52:07.116795+00:00",
-  "next_action": "Verify actual R53 PID/status; do not restart on timeout. Require warmed unprotected same-parent repetition before judging row/Tide recovery. Collect finite qualification, then correct-grouping runtime capacity with native4/prefix1/independentTF and all applicable shared execution improvements. Preserve R52 pre-recovery mismatch, no repeated precision/compilergrid. Longer publishedhistory24 is only a subsequent justified memory/fidelity candidate; Vlayout guard and common controls must be accounted for.",
+  "last_job_check": "2026-11-18T00:06:35.193009+00:00",
+  "next_action": "Poll actual R54 PID/status, collect allfixed20runs and15measuredwindows withcompile/JIT/attention gates. Reportnative4/prefix1/independentTF andmatchednormalprotection separately; nohostreferenceorforcedcancelcost inthese timings. Useactualgeneration/clean/copycost todecide feasibledeadlinefollowup, no no-opgrid. Sharedclean/nextfirstruntimegap remains. Recoveredoldlength2movementfailuremeans do notreopenchunksizegrid. Naturalpublished24framehistorycandidate remainsunlaunched andrequiresaccountingforVlayoutguard.",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -40,16 +42,16 @@
     "warning": "Historicalrunningstates are notcurrent; preserve for provenance only."
   },
   "external_baseline95": {
-    "status": "fourframe_same_parent_running",
+    "status": "external95_fourframe_capacity_running",
     "user_scene_reminder": "local single-RTX5080 continuous interactive video; independently arriving present inputs; real-time deadlines, acceptable compositeQ, boundedVRAM; never predict future actions",
     "baseline_origin": "Independent TF adaptation with missing shared clean/next-first merge; native_four is local one-latent/four-step control, not released default.",
     "baseline_plan": "evidence/TideKV_External_95_baseline_plan.txt",
     "protocol": "evidence/TideKV_External_95_protocol.json",
     "latest_result": "evidence/TideKV_External_95_r45_live.json",
-    "latest_qualification": "evidence/TideKV_External_95_r41_qualification.json",
+    "latest_qualification": "evidence/TideKV_External_95_r53_same_parent.json",
     "latest_failure": "evidence/TideKV_External_95_r52_failure.json",
-    "latest_result_summary": "四latent静态画面/轻量解码初筛保持；R52在首次保护前的第2块重复不一致，不能归为恢复失败。已迁移共同查询分桶/固定注意力配置，CPU80项缓存写入和12次同父恢复通过。R53使用远端内存完整父状态作诊断参照，实际模型有限恢复检查运行中，无新FPS或人评。",
-    "active_launch": "evidence/TideKV_External_95_r53_launch.json",
+    "latest_result_summary": "四latent实际模型同父恢复通过：三位置、普通/Tide各6次NaN拒绝后，输出/投机决策/完整KV及辅助状态/RNG一致。私有保护1,160.860→63.985MiB（−94.488%），实际少1,096.875MiB KV备份；不是整卡显存或FPS。R54五组完整流水线容量计时运行中，含原生四步、固定一步、TF及两类同功能保护。",
+    "active_launch": "evidence/TideKV_External_95_r54_launch.json",
     "performance_comparison_complete": false,
     "TF_finite_timing_complete": true,
     "quality_accepted": false,
@@ -61,16 +63,16 @@
     "xcache_timing_started": false,
     "profile_scope": "R26trajectorycostonly; profile_eligible false for R20pair; reference_noise_steps application CLI override documented. Future actualbank192 asserted.",
     "resource_packing": "evidence/TideKV_External_95_resource_packing.json",
-    "latest_reflection": "evidence/TideKV_External_95_r52_reflection.json",
+    "latest_reflection": "evidence/TideKV_External_95_r53_analysis.json",
     "prepared_not_launched": [
       "sources/probe_ring_live_95.py",
       "sources/probe_reduction_cause_95.py"
     ],
     "remaining": [
-      "Complete actual-model fourframe recovery qualification",
-      "Measure usable correct-grouping runtime capacity with fixedprefix1 included",
-      "Account for common sharedclean/nextfirst runtime gap",
-      "Establish motion and realtime response for any new application claim"
+      "Collect finitecorrect-grouping capacityagainstnative4,prefix1,TFandnormalprotection",
+      "Usecapacitytospecifyfeasible realtime freshness/recovery test",
+      "Accountforcommonclean/nextfirst executiongap",
+      "Keepmotion/absolutequality andhost/physicaldisplay scope explicit"
     ],
     "latest_diagnostic": "evidence/TideKV_External_95_r50_chunk_baselines.json",
     "quality_status": "native4/TF/prefix1 staticfixedsamplescoherent; same-latentlightVAEcoherent; nohumanordynamicacceptance",
@@ -97,7 +99,7 @@
     "current_comparison": "evidence/TideKV_External_95_current_comparison.txt",
     "scope_quality_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
     "policy_saturation": "evidence/TideKV_External_95_r45_policy_saturation.json",
-    "diagnostic_progress": "四latent静态画面/轻量解码初筛保持；R52在首次保护前的第2块重复不一致，不能归为恢复失败。已迁移共同查询分桶/固定注意力配置，CPU80项缓存写入和12次同父恢复通过。R53使用远端内存完整父状态作诊断参照，实际模型有限恢复检查运行中，无新FPS或人评。",
+    "diagnostic_progress": "四latent实际模型同父恢复通过：三位置、普通/Tide各6次NaN拒绝后，输出/投机决策/完整KV及辅助状态/RNG一致。私有保护1,160.860→63.985MiB（−94.488%），实际少1,096.875MiB KV备份；不是整卡显存或FPS。R54五组完整流水线容量计时运行中，含原生四步、固定一步、TF及两类同功能保护。",
     "fourframe_design": "evidence/TideKV_External_95_chunk_baselines_v2_design.json",
     "fourframe_CPU": "evidence/TideKV_External_95_chunk_forcing_v2_CPU.json",
     "fourframe_native_same_parent_passed": true,
@@ -110,9 +112,12 @@
     "fourframe_sparse_max_relative_rms": 0.030187532305717468,
     "latest_decoder_diagnostic": "evidence/TideKV_External_95_r51_light_decode.json",
     "fourframe_model_recovery_design": "evidence/TideKV_External_95_chunk_same_parent_design.json",
-    "fourframe_model_recovery_qualified": false,
+    "fourframe_model_recovery_qualified": true,
     "common_fourframe_bucketing_CPU": "evidence/TideKV_External_95_chunk_bucket_CPU.json",
-    "host_reference_CPU": "evidence/TideKV_External_95_host_parent_CPU.json"
+    "host_reference_CPU": "evidence/TideKV_External_95_host_parent_CPU.json",
+    "fourframe_recovery_analysis": "evidence/TideKV_External_95_r53_analysis.json",
+    "fourframe_capacity_design": "evidence/TideKV_External_95_chunk_capacity_design.json",
+    "prior_grouping_reuse": "evidence/TideKV_External_95_prior_grouping_reuse.json"
   },
   "advisor_report_current": {
     "remote_path": "/home/ubuntu/ftp/TideKV_Research_Report_zh.pdf",
@@ -147,18 +152,19 @@
     "Closedlearnedselectors61/64",
     "Qwenpressuregrid",
     "OldFP8qualitybranches",
-    "Anyjobsolelyfromhistoricalrunningstate"
+    "Anyjobsolelyfromhistoricalrunningstate",
+    "Closedpairedlength2movementgridafterLingbot_Paired_Chunk_01"
   ],
   "storage": "Largecompute/rawdata/models/videos remain5080; meteredtraffic minimized, necessarylarge transfersIPv6first; small sanitizedGit only.",
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
-  "last_turn_classification": "progress: R52 pre-recovery repeatability failure localized; common fourframe runtime and hostoracle CPU checked; R53 realmodel same-parent validation launched",
+  "last_turn_classification": "progress: R53 actualsameparent full-modelrecovery passed; privateprotection-94.488%; recoveredclosedlength2evidence; R54finitefivearmcapacitylaunched",
   "last_remote_job_check": {
-    "pid": 2033768,
+    "pid": 2034412,
     "process_exists": true,
     "status": "running",
-    "active": "bootstrap",
-    "chunk": 2,
-    "checked_utc": "2026-11-17T23:52:07.116795+00:00"
+    "active": "native4",
+    "round": 0,
+    "checked_utc": "2026-11-18T00:06:35.193009+00:00"
   }
 }

@@ -1,0 +1,44 @@
+{
+  "schema": "external95_prior_grouping_reuse/v1",
+  "reviewed_utc": "2026-11-17T23:59:23.023424+00:00",
+  "source": "/home/jiu/vedio_kv_exp/Lingbot_Paired_Chunk_01_summary.json",
+  "source_sha256": "6fff82841d5e5b49bd4b5cdd677e779b6360caae2c033bfd7f5de3e0158fbd3b",
+  "protocol_sha256": "15798d5d10309fed9f031273feb9b3d847ace8c24740f652f8d80b6e4ba21579",
+  "original_run": "/home/ws/work/kv_video_exp/runs/lingbot_paired_chunk_01/paired_chunk_analysis.json",
+  "configuration": "scene00, length1vs2, matched189framepair-heldyawtrace, native4steps,P1clean,FP8Sagecompiled,LightTAE,seed20261108; warmwithin-armrepeats bitexact",
+  "length2": {
+    "warm_FPS": [
+      12.802402799484137,
+      12.784655626168083
+    ],
+    "warm_max_gap_ms": [
+      626.4754619915038,
+      627.1727660205215
+    ],
+    "fullhistory_lag1_median": {
+      "median_observed_motion_px": 8.867534618053343,
+      "median_endpoint_error_px": 20.621562823085874,
+      "normalized_median_endpoint_error": 0.9763210479977843,
+      "gain_least_squares": 0.12987135152277526,
+      "median_direction_cosine": 0.3996852309909369
+    },
+    "fullhistory_lag2_median": {
+      "median_observed_motion_px": 5.362310170494927,
+      "median_endpoint_error_px": 21.372081360570405,
+      "normalized_median_endpoint_error": 1.0371594994548805,
+      "gain_least_squares": -0.09392588049113186,
+      "median_direction_cosine": -0.060608538121469574
+    }
+  },
+  "independent_quality_accepted": false,
+  "decision": "Do not reopenlength2grid. Priorpairedcontrolfailedtorepairmovementresponse; originalstopinstructionapplies. NewR50staticnative4screenisnotcontradictedbyolderdifferentworkload, anddoesnotcertifydynamics.",
+  "original_limits": [
+    "Diagnostic correspondences on compressed previews, not calibratedQ, response-onset certification or actual input/display latency.",
+    "Lags1..2 mean4,8offline video-frame intervals from the last endpoint before the pose change; they are not measured wallclock latencies.",
+    "The long chunk is delivered as a block; visible intermediate frames are not proven available at these nominal playback times.",
+    "Conditional tracking medians can favor stable regions; unassessable samples remain counted.",
+    "Length changes attention and sampling grouping. Model outputs need not match across lengths, and this does not isolate one kernel.",
+    "All warm within-configuration output/RNG repeats are verified, but only round1video is analyzed because the repeated raw outputs are identical."
+  ],
+  "new_GPU_runs": 0
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "external95_fourframe_actual_recovery_analysis/v1",
+  "updated_utc": "2026-11-18T00:06:35.224936+00:00",
+  "status": "qualified_same_parent_actual_model",
+  "source": "evidence/TideKV_External_95_r53_same_parent.json",
+  "source_remote_status_sha256": "ce5ccbe5a7ca3087905104e58e8f566e7fe9cfdc0bff3cf5dbba9de979cfc51a",
+  "configuration": "fourlatent,832x480,scene01staticacceptedpose,changedcurrentcameraonrejectedattempts,original4stepTFwithpublishedthresholds,P1clean,18retainedlatentframes,lightVAE,sharedquery128buckets/frozenattention",
+  "unprotected_same_parent_repeated_positions": [
+    5,
+    6,
+    7
+  ],
+  "protected_results": {
+    "row_undo": {
+      "private_KV_copy_bytes": 1150156800,
+      "auxiliary_snapshot_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 5750784000,
+      "private_total_bytes": 1217249536,
+      "rejected_attempts": 6
+    },
+    "tide_retry": {
+      "private_KV_copy_bytes": 0,
+      "auxiliary_snapshot_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0,
+      "private_total_bytes": 67092736,
+      "rejected_attempts": 6
+    }
+  },
+  "private_snapshot_comparison": {
+    "ordinary_MiB": 1160.859619140625,
+    "Tide_MiB": 63.984619140625,
+    "saved_MiB": 1096.875,
+    "reduction_percent": 94.48816910454751,
+    "scope": "Actual GPU tensors owned by protection checkpoint; no CPU RNG, no total-device-memory or throughput claim"
+  },
+  "semantic_results": "Allthreepositions, bothcontrollers, RGB/latent/TFpolicy/fullKV/keyhistorysum/camera/encoder/decoder/TFhistory/RNG exact tosame-parentreference aftertwopoisonedrejections.12 totalrejections,6acceptedprotectedcomparisons.",
+  "copy_payload": {
+    "ordinary_restore_KV_bytes": 5750784000,
+    "Tide_restore_KV_bytes": 0,
+    "common_auxiliary_snapshot_bytes": 67092736,
+    "scope": "Source-counted clone/copy payload, not measuredDRAMtraffic/time. Auxiliary restoration still occurs."
+  },
+  "diagnostic_host_reference_bytes": [
+    6598533648
+  ],
+  "whole_run_peak_allocated_bytes": 12295618560,
+  "whole_run_peak_scope": "One mixedqualification run, includesbothprotectionarms. Cannot inferper-armwholeGPU saving fromthispeak.",
+  "common_runtime": {
+    "attention_dispatch": [
+      {
+        "calls": 4440,
+        "exact_profile_calls": 2970,
+        "nearest_profile_calls": 1470,
+        "forbidden_bench_calls": 0
+      },
+      {
+        "calls": 0,
+        "exact_profile_calls": 0,
+        "nearest_profile_calls": 0,
+        "forbidden_bench_calls": 0
+      }
+    ],
+    "attribution": "Sharedshape/attentionruntime fix, not TideKV novelty",
+    "no_online_attention_benchmarks": true
+  },
+  "quality_scope": "Recovery equivalence, notnewhumanacceptance, dynamicquality, or realtime response. R50staticvisualscreen remainsaseparateconfigurationstudy.",
+  "R52_scope": "Previouslyfailedacrossrollouts beforeanyprotection; doesnotcontradictnew sameparentproof. No causalisolationbetweenbucketing/frozenconfiguration/parentmatching isclaimed.",
+  "next": "FiniteR54fivearm capacity measurement. Explicitly retainprefix1. Sharedclean/nextfirstmerge remainsa runtimegap beforecompleteauthorbaselineclaims. No closedlength2grid."
+}

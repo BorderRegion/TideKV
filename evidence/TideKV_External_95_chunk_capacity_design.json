@@ -1,0 +1,71 @@
+{
+  "schema": "external95_fourframe_capacity/v1",
+  "prepared_utc": "2026-11-18T00:05:26.669577+00:00",
+  "question": "What is usable correct-grouping full-pipeline producer capacity, and what normal protection cost remains after eliminating private KV backup?",
+  "reason": "R53actualsameparentreferenceandbothrecoverycontrollerspassed. Beforeanotherdeadlinepolicytestmeasureactualgeneration/clean/copycosts oncoherentfourframeconfiguration. Includecheapfixedprefix1 asstrongsimplecontrol.",
+  "arms": {
+    "native4": "Native original four-step sampler, current localconfiguration/commonpreparation/lightdecoder",
+    "prefix1": "Firsttrainedstep prefix, fullP1clean, nativeRNGdrawsconsumed; fixedsimplebaseline",
+    "tf": "IndependentpublishedTFadaptation, original.375/.300thresholds, shared128querypadding/frozenattention",
+    "row_tf": "SameTFwithoptimizedevictedfour-frameundoandauxiliaryprotection, noaborts",
+    "tide_tf": "SameTFwithretry-readsetprotectionandidenticalauxiliarystate, noaborts"
+  },
+  "round_orders": [
+    [
+      "native4",
+      "prefix1",
+      "tf",
+      "row_tf",
+      "tide_tf"
+    ],
+    [
+      "tf",
+      "prefix1",
+      "native4",
+      "tide_tf",
+      "row_tf"
+    ],
+    [
+      "row_tf",
+      "tide_tf",
+      "tf",
+      "native4",
+      "prefix1"
+    ],
+    [
+      "prefix1",
+      "native4",
+      "row_tf",
+      "tf",
+      "tide_tf"
+    ]
+  ],
+  "warmup_chunks": 8,
+  "chunks_per_run": 16,
+  "measurement": "Round0warmingonly; exactly3technicalroundswith8timedchunks=128RGBframesperwindow. CPU RGBready beforeP1clean; allfinalclean drained. No filteringforpositiveoutcomes orautomaticreruns.",
+  "configuration": "scene01staticcurrentpose,seed20261108,832x480,4latent/chunk,6sink+12local,4trainedsteps,P1clean,existinglightVAE,originalSageFP8. Initialnoise192latents andsamepreparedimage. Allcontrols shareapplicableimplementedruntimefixes.",
+  "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+  "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+  "performance_gate": "Measuredwindowmusthave0newTorchgraphs,0newTritonkernels,and0onlineattentionbenchmarks. Invalidrowsretained. Fixed3roundsonly.",
+  "recorded": [
+    "Full-cycleFPS",
+    "Generation-to-CPUcostincludingprotection",
+    "Clean/generation/copy/snapshotstreamintervals",
+    "Actualallocated/reservedpeak",
+    "PrivateKV/auxiliarysnapshotbytes",
+    "Logicalandexecutedtokensteps",
+    "Output/RNGhashes aftertiming",
+    "LastRGBchunkfor3unprotectedarms keptremote"
+  ],
+  "limits": [
+    "Staticcapacity, noindependentlyarrivinginputs or physicalscreenmeasurement",
+    "Noabortcost orfreshnessbenefit claimed",
+    "Noautomaticnewhumanqualitylabel; R50wasstaticshortscreen",
+    "Sharedclean/nextfirstmerge stillmissing; notcompleteauthorruntime",
+    "Three technicalrepeats are not scene/generalizationevidence"
+  ],
+  "stop": "Finite20runs. Preserve failures/invalidtiming. Usecosts todecide whethera200msfresh-inputretryisfeasible; do notlaunch a no-opdeadlinegrid or failedqualityshortchunkbranch.",
+  "source_sha256": "2cfbbbc2b5901c94d0dcd28c38a0cbd525db00cbf693523733154c80f882227c",
+  "no_new_downloads": true,
+  "no_models_or_video_transfers": true
+}
