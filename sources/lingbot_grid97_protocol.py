@@ -24,7 +24,10 @@ def order(scene, repeat):
     for motion,timing in groups:
         arms=['row','tide']
         if (canonical.index((motion,timing))+int(scene)+repeat)%2: arms.reverse()
-        rows.extend((motion,timing,arm) for arm in arms)
+        others=['ordinary','observe']
+        if (canonical.index((motion,timing))+repeat)%2: others.reverse()
+        sequence=arms+others if (canonical.index((motion,timing))+int(scene)+repeat)%2 else others+arms
+        rows.extend((motion,timing,arm) for arm in sequence)
     return rows
 
 
@@ -55,14 +58,17 @@ def check():
     for scene in SCENES:
         for r in (1,2,3):
             d=order(scene,r)
-            assert len(d)==len(set(d))==8
+            assert len(d)==len(set(d))==16
             assert all(d[i][:2]==d[i+1][:2] for i in range(0,len(d),2))
+            assert all(len({x[:2] for x in d[i:i+4]})==1 for i in range(0,16,4))
     return dict(scenes=SCENES,commands=MOTIONS,arrival_seconds=TIMES,policy=POLICY,bootstrap_blocks=18,blocks=48,formal_repeats=3,
-      matrix_cells=12,formal_rollouts=72,orders={s:{str(i):order(s,i) for i in [1,2,3]} for s in SCENES},
+      matrix_cells=12,formal_rollouts=144,orders={s:{str(i):order(s,i) for i in [1,2,3]} for s in SCENES},
       configuration='Original last-page 832x480 Lingbot len1; four warm denoise steps and one interactive step, retain prior clean history except every fourth block; fixed seed; no new human-Q claim.',
       movement='C2W absolute matrices integrated from last accepted camera pose; distance and yaw per frame; abandoned attempts do not advance published position. A control update always changes speed or turn.',
       timing='Five actual delivered command changes per rollout plus initial stationary state. Both schedules finish at 2.5s; output counting window 3s. Only delivered commands visible to inference.',
       comparison='Both rollback implementations share the identical predecode GPU fence and latest-observed-input rule; maximum one cancellation per output position. Both use native model and optimized row restore kernel.',
+      contrasts=['ordinary: sample on admission and always finish', 'observe: prepare row rollback, fence and sample but always finish', 'row: same preparation, cancel when stale', 'tide: same cancellation, held physical position on retry'],
+      amendment='Two additional last-page controls for distinguishing input priority from recovery cost, before the first timed result; preflight v1 excluded.',
       qualification='For each scene a no-cancel reference and two fault-injected actual-model rollouts at fresh and retain positions must agree on accepted RGB, physical final cache and RNG. Aborted trials change camera and Tide poisons the dead tail. Exclude qualification/compilation from timed comparisons.',
       metrics='200ms actual arrival to CPU RGB for each exact input ID; missing counts as miss. Released frames within three seconds, maximum gap, cancellations, memory, cancelled checkpoint and replacement timing. Separately inspect prefix-matched events and complete live-policy results.',
       stopping='Run all predeclared cells. If live outcomes regress, inspect admission, cancellation frequency, checkpoint lifecycle and whether both arms did the same work before assigning cause. No trajectory, seed or timing selection after measurement.')

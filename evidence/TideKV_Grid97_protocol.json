@@ -81,13 +81,23 @@
   "blocks": 48,
   "formal_repeats": 3,
   "matrix_cells": 12,
-  "formal_rollouts": 72,
+  "formal_rollouts": 144,
   "orders": {
     "00": {
       "1": [
         [
           "smooth",
           "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
           "row"
         ],
         [
@@ -106,6 +116,16 @@
           "row"
         ],
         [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
+        ],
+        [
           "stop_turn",
           "uniform",
           "tide"
@@ -114,6 +134,26 @@
           "stop_turn",
           "uniform",
           "row"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
         ],
         [
           "stop_turn",
@@ -139,6 +179,26 @@
         ],
         [
           "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
           "uniform",
           "row"
         ],
@@ -150,6 +210,16 @@
         [
           "smooth",
           "uniform",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
           "row"
         ],
         [
@@ -166,6 +236,16 @@
           "smooth",
           "clustered",
           "row"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "ordinary"
         ]
       ],
       "3": [
@@ -181,6 +261,26 @@
         ],
         [
           "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
           "clustered",
           "row"
         ],
@@ -198,6 +298,26 @@
           "stop_turn",
           "uniform",
           "row"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
         ],
         [
           "stop_turn",
@@ -216,6 +336,16 @@
         [
           "smooth",
           "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "uniform",
           "row"
         ],
         [
@@ -234,6 +364,16 @@
           "row"
         ],
         [
+          "smooth",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
           "stop_turn",
           "clustered",
           "tide"
@@ -242,6 +382,26 @@
           "stop_turn",
           "clustered",
           "row"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
         ],
         [
           "stop_turn",
@@ -267,6 +427,26 @@
         ],
         [
           "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
           "clustered",
           "row"
         ],
@@ -278,6 +458,16 @@
         [
           "smooth",
           "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
           "row"
         ],
         [
@@ -294,6 +484,16 @@
           "smooth",
           "uniform",
           "row"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "observe"
         ]
       ],
       "3": [
@@ -308,6 +508,16 @@
           "row"
         ],
         [
+          "smooth",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
           "stop_turn",
           "clustered",
           "tide"
@@ -319,6 +529,26 @@
         ],
         [
           "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
           "uniform",
           "row"
         ],
@@ -326,6 +556,16 @@
           "stop_turn",
           "uniform",
           "tide"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
         ],
         [
           "smooth",
@@ -344,6 +584,16 @@
         [
           "smooth",
           "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
           "row"
         ],
         [
@@ -362,6 +612,16 @@
           "row"
         ],
         [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
+        ],
+        [
           "stop_turn",
           "uniform",
           "tide"
@@ -370,6 +630,26 @@
           "stop_turn",
           "uniform",
           "row"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
         ],
         [
           "stop_turn",
@@ -395,6 +675,26 @@
         ],
         [
           "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
           "uniform",
           "row"
         ],
@@ -406,6 +706,16 @@
         [
           "smooth",
           "uniform",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
           "row"
         ],
         [
@@ -422,12 +732,32 @@
           "smooth",
           "clustered",
           "row"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "ordinary"
         ]
       ],
       "3": [
         [
           "smooth",
           "clustered",
+          "ordinary"
+        ],
+        [
+          "smooth",
+          "clustered",
+          "observe"
+        ],
+        [
+          "smooth",
+          "clustered",
           "row"
         ],
         [
@@ -447,6 +777,26 @@
         ],
         [
           "stop_turn",
+          "uniform",
+          "observe"
+        ],
+        [
+          "stop_turn",
+          "uniform",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "ordinary"
+        ],
+        [
+          "stop_turn",
+          "clustered",
+          "observe"
+        ],
+        [
+          "stop_turn",
           "clustered",
           "row"
         ],
@@ -464,6 +814,16 @@
           "smooth",
           "uniform",
           "row"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "observe"
+        ],
+        [
+          "smooth",
+          "uniform",
+          "ordinary"
         ]
       ]
     }
@@ -472,6 +832,13 @@
   "movement": "C2W absolute matrices integrated from last accepted camera pose; distance and yaw per frame; abandoned attempts do not advance published position. A control update always changes speed or turn.",
   "timing": "Five actual delivered command changes per rollout plus initial stationary state. Both schedules finish at 2.5s; output counting window 3s. Only delivered commands visible to inference.",
   "comparison": "Both rollback implementations share the identical predecode GPU fence and latest-observed-input rule; maximum one cancellation per output position. Both use native model and optimized row restore kernel.",
+  "contrasts": [
+    "ordinary: sample on admission and always finish",
+    "observe: prepare row rollback, fence and sample but always finish",
+    "row: same preparation, cancel when stale",
+    "tide: same cancellation, held physical position on retry"
+  ],
+  "amendment": "Two additional last-page controls for distinguishing input priority from recovery cost, before the first timed result; preflight v1 excluded.",
   "qualification": "For each scene a no-cancel reference and two fault-injected actual-model rollouts at fresh and retain positions must agree on accepted RGB, physical final cache and RNG. Aborted trials change camera and Tide poisons the dead tail. Exclude qualification/compilation from timed comparisons.",
   "metrics": "200ms actual arrival to CPU RGB for each exact input ID; missing counts as miss. Released frames within three seconds, maximum gap, cancellations, memory, cancelled checkpoint and replacement timing. Separately inspect prefix-matched events and complete live-policy results.",
   "stopping": "Run all predeclared cells. If live outcomes regress, inspect admission, cancellation frequency, checkpoint lifecycle and whether both arms did the same work before assigning cause. No trajectory, seed or timing selection after measurement."

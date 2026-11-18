@@ -17,6 +17,7 @@ from flashdreams.recipes.taehv import TaehvVAEDecoderConfig
 import probe_lingbot_short_chunk_01 as base
 from lingbot_candidate_checkpoint_01 import cache_digest
 from lingbot_cancellable_control_01 import CancelCandidate, CancellableControl
+from lingbot_closed_loop_control_01 import ClosedLoopControl
 from lingbot_grid97_protocol import MOTIONS, TIMES, POLICY, advance, order
 from lingbot_grid97_recovery import GridRecovery
 from lingbot_kv_restore_kernel_01 import optimized_restoration
@@ -79,19 +80,21 @@ class Probe(base.ShortChunk):
             latest=source.sample() if source else None
             entry['gate_input_id']=latest['input_id'] if latest else None
             entry['gate_ns']=CLOCK()
-            if entry['attempt']==0 and (index in FORCED if qualification else latest['input_id']!=entry['input_id']):
+            if arm!='observe' and entry['attempt']==0 and (index in FORCED if qualification else latest['input_id']!=entry['input_id']):
                 raise CancelCandidate()
         if arm=='native':
             control=CancellableControl(POLICY,snapshots=False)
+        elif arm=='ordinary':
+            control=ClosedLoopControl(POLICY)
         else:
-            control=GridRecovery(arm,gate,poison=qualification and arm=='tide')
+            control=GridRecovery('row' if arm=='observe' else arm,gate,poison=qualification and arm=='tide')
         digest_at={18,19,23,25}
         graphs=counters['stats']['unique_graphs']
         kernels=jit['count']
         try:
             with contextlib.ExitStack() as stack:
-                if arm=='native':stack.enter_context(optimized_restoration())
-                stack.enter_context(control.install(pipe))
+                if arm in ('ordinary','native'):stack.enter_context(optimized_restoration())
+                stack.enter_context(control.install() if arm=='ordinary' else control.install(pipe))
                 for index in range(26 if qualification else 48):
                     if index==18:
                         torch.cuda.synchronize()
@@ -161,6 +164,7 @@ def equality(x):
 
 def run(app):
     q={}
+    native=None
     for arm in ('native','row','tide'):
         print('qualification',arm,flush=True)
         row=app.measure(arm,'stop_turn','uniform',True)
@@ -168,11 +172,12 @@ def run(app):
         aborts=[a['index'] for a in row['attempts'] if a['cancelled']]
         assert aborts==([] if arm=='native' else list(FORCED))
         q[arm]=equality(row)
+        if arm=='native':native=row
         if arm!='native':
             for key in q['native']:
                 assert q[arm][key]==q['native'][key],(arm,key)
     write(args.out/'qualification.json',dict(passed=True,forced=FORCED,checks=list(q['native'])))
-    for arm in ('row','tide'):
+    for arm in ('ordinary','observe','row','tide'):
         print('warmup',arm,flush=True)
         write(args.out/f'warmup_{arm}.json',app.measure(arm,'stop_turn','clustered',False))
     for repeat in (1,2,3):
@@ -182,8 +187,9 @@ def run(app):
             row['repeat']=repeat
             write(args.out/f'formal_{repeat}_{motion}_{timing}_{arm}.json',row)
             assert row['new_graphs']==row['new_triton_kernels']==0
-            assert row['initial_rng']==q['native']['rng'] or row['initial_rng']==json.loads((args.out/'qualification_native.json').read_text())['initial_rng']
-    write(args.out/'complete.json',dict(passed=True,rows=24))
+            assert row['initial_rng']==native['initial_rng']
+            assert [c['sha256'] for c in row['chunks'][:18]]==q['native']['rgb'][:18]
+    write(args.out/'complete.json',dict(passed=True,rows=48))
 
 
 if __name__=='__main__':
