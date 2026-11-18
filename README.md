@@ -1,5 +1,7 @@
 # TideKV（朝汐）
 
+报告末页的增补实验已启动。三个官方场景共用平稳前进与走停转向两种控制序列，每种序列分别按等间隔和簇发时刻送达。恢复时从 [固定协议](evidence/TideKV_Grid97_protocol.json) 和 [最近一次远端状态](evidence/TideKV_Grid97_launch.json) 查起。
+
 相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。 私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。
 
 固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。 [六组数值与来源](evidence/TideKV_External_95_current_comparison.txt) · [恢复验证](evidence/TideKV_External_95_r61_analysis.json) · [七页中文汇报](paper/advisor92/TideKV_Research_Report_zh.pdf)。

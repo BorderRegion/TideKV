@@ -3,15 +3,27 @@
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
   "snapshot_utc": "2026-11-18T02:40:38.222552+00:00",
-  "updated_utc": "2026-11-18T03:35:41.362809+00:00",
-  "goal_status": "complete",
-  "full_goal_complete": true,
-  "phase": "external95_bounded_external_comparison_completed",
-  "current_phase": "external95_bounded_external_comparison_completed",
-  "active_GPU_job_at_last_check": null,
-  "active_gpu_job": null,
-  "last_job_check": "2026-11-18T02:37:49.630621+00:00",
-  "next_action": "本轮预先确定的对照已结束。后续若要主张可接受画质下的期限收益，需在同一工作点观察独立输入到达、主机或显示端点及本批接受性。",
+  "updated_utc": "2026-11-18T08:24:27.852742+00:00",
+  "goal_status": "active",
+  "full_goal_complete": false,
+  "phase": "input_grid97",
+  "current_phase": "input_grid97",
+  "active_GPU_job_at_last_check": {
+    "snapshot": "running",
+    "host": "5080",
+    "pid": 2051555,
+    "directory": "/home/ws/work/kv_video_exp/runs/tidekv_grid97_v1",
+    "checked_utc": "2026-11-18T08:24:27.852742+00:00"
+  },
+  "active_gpu_job": {
+    "snapshot": "running",
+    "host": "5080",
+    "pid": 2051555,
+    "directory": "/home/ws/work/kv_video_exp/runs/tidekv_grid97_v1",
+    "checked_utc": "2026-11-18T08:24:27.852742+00:00"
+  },
+  "last_job_check": "2026-11-18T08:24:27.852742+00:00",
+  "next_action": "先在每个场景对照未撤销的同父参考，检查接受输出、物理缓存和随机数状态，再测轨迹和输入时刻的交叉影响。",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -207,5 +219,6 @@
     "error": null,
     "gpu": ""
   },
-  "completion_scope": "Commissioned bounded external comparison and mechanism improvement. Human-quality-constrained 200 ms end-to-end claim remains unestablished."
+  "completion_scope": "Commissioned bounded external comparison and mechanism improvement. Human-quality-constrained 200 ms end-to-end claim remains unestablished.",
+  "grid97_protocol": "evidence/TideKV_Grid97_protocol.json"
 }
