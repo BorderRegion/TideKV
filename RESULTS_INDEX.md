@@ -1,3 +1,5 @@
+当前实验完成度可查[计划与实测逐项复核](evidence/TideKV_Experiment_Coverage_98.txt)。
+
 最新实时输入比较包含三场景、两种运动、两种时序和四组同机实现。[逐格结果](evidence/TideKV_Grid97/cells.csv) · [配对撤销](evidence/TideKV_Grid97/matched_cancellations.csv) · [结论](evidence/TideKV_Grid97/结论与归因.txt)。
 
 最新外部对照已完成。[六组结果](evidence/TideKV_External_95_current_comparison.txt) · [正确性](evidence/TideKV_External_95_r61_analysis.json) · [归因与范围](evidence/TideKV_External_95_r62_reflection.json) · [目标核查](evidence/TideKV_External_95_completion_audit.json)。
