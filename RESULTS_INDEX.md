@@ -240,3 +240,5 @@ External95 completed BF16 pilot: evidence/TideKV_External_95_r13_live.json; refl
 External95 R54：evidence/TideKV_External_95_r54_capacity.json及analysis/reflection/visual；远端runs/external_baseline95_r54_capacity。20次运行、15正式窗口，真实RGB留5080。来源重算脚本sources/analyze_chunk_capacity_95.py，CPU抽帧脚本render_chunk_capacity_screen_95.py。
 
 External95 R56：evidence/TideKV_External_95_r56_shared_pair.json、analysis/reflection；原始status仍failed，记录保留收尾KeyError，六个核心计时有效。R57：r57_protocol/launch，sources/lingbot_merged_pipeline_95.py和probe_merged_pipeline_95.py。
+
+External95 R57：r57_merged_pipeline/analysis/visual/reflection；4×253RGB、延期串行全状态精确，抽帧为诊断。Merged recovery：merged_retry_CPU、r58_protocol/launch，sources/lingbot_merged_retry_95.py/check_merged_retry_95.py/probe_merged_retry_95.py。

@@ -1,0 +1,177 @@
+{
+  "schema": "external95_merged_retry_CPU/v1",
+  "status": "passed",
+  "cases": [
+    {
+      "index": 5,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 5,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 6,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 6,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 7,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 7,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 8,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 5120
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 8,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    }
+  ],
+  "omitted_parent_clean_negative_controls": [
+    {
+      "index": 5,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 6,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 7,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 8,
+      "output_mismatch_detected": true
+    }
+  ],
+  "GPU_used": false,
+  "trained_network": false,
+  "performance": false,
+  "human_quality": false,
+  "scope": "Actual cache/camera/decoder/TF components, single-layer deterministic proxy flow; GPU merged compiled parent state requires separate qualification.",
+  "sources_sha256": {
+    "lingbot_merged_retry_95.py": "7f03b9dff8844909e269b9a693a40ef0b8785bc82a6095e032b1afe6d0530474",
+    "check_merged_retry_95.py": "9b300726aea9d10f1390fc6b40eebb33269e7a2244f29e7fa39d6517424c4faa"
+  }
+}

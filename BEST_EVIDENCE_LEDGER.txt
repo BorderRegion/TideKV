@@ -1,4 +1,4 @@
-当前入口：最新共享网络对成本/范围见76；完整路径容量见73/R54，同父恢复见72/R53。R57运行状态到5080核实。
+当前入口：共享流水线与新恢复CPU见77；共享网络对成本见76；完整路径容量见73/R54。R58现场状态到5080核实。
 
 TideKV（朝汐）长期证据账本
 
@@ -163,3 +163,5 @@ TideKV（朝汐）长期证据账本
 75. External95共享执行依赖通过及编译边界修复：共享clean/first真实模型eager检查通过：串行重复、逐层交错及批量QKV/输出投影/FFN的两次flow与全部层状态精确。R55整图编译因生成返回值引用未定义符号s104失败，0正式成本；不是画质或恢复失败。原记录和生成代码保留。R56把缓存索引更新放到编译图外，保持同一算术/精度/输入，已启动有限复核。R54数值保持。 生成图源码1,793,930B保持在R55远端，不传输；失败是首次compiled_batched返回符号未定义，非SM候选资源告警本身，GPU进程已退出。R56精确保持30层parent读完再roll的顺序，before/after两段张量编译之间执行原生Python元数据更新。来源r55_failure/reflection、r56_protocol/launch。
 
 76. External95共享网络对成本：共享clean/first核心实验完成：四种eager执行逐位一致；编译合并网络对耗时464.894→443.921ms，三配对中位−4.518%，allocated峰值增加415.181MiB。编译父clean/子first flow相对RMS9.099%/1.596%，数值差异不当人评。原脚本收尾KeyError保留，六个有效计时窗口无需重跑。R57已接入实际流水线，先做同父串行等价，再做原生/TF四组连续生成诊断。 R56核心结果由原始状态完整保存；父cleanflow为丢弃输出，但KV层数值差异仍需连续检查。普通/TF均共享合并，不是Tide独占；无新FPS/人评/恢复或实时结论。来源r56_shared_pair/analysis/reflection、r57_protocol/launch。
+
+77. External95共享流水线及恢复边界：共享合并已接入真实流水线：延期串行与原生同父RGB/latent/完整cache/RNG精确；原生/TF各serial和merged四组253帧完成，合并各15对并排空末次维护。20张固定抽帧结构正常，仅助手诊断；批量同父RGB/latent相对RMS3.309%/2.301%，不等同人评。新恢复CPU16次NaN拒绝、8接受和4个撤回父维护反例通过；R58正在真实模型验证保留已完成父clean的单候选恢复。 批次TF平均3.958/3.960步，动态图中节省很少；无新正式FPS。所有四组RNG终态相同，初帧跨rollout也有差异，抽帧不作数值oracle。R58参照是每层parentclean完成/childroll之前的实际KV，诊断host副本非offload收益。来源r57_merged_pipeline/analysis/visual/reflection、merged_retry_CPU、r58_protocol/launch。

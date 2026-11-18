@@ -84,7 +84,7 @@
     ],
     "author_status": "evidence/TideKV_External_95_author_availability_r54.json"
   },
-  "current_implementation": "R56sharedpair complete with retained report-only failure; R57 actualpipeline qualification running",
+  "current_implementation": "R57actualpipeline deferredserial exact; fourcontinuousscreens complete; R58merged recoveryqualification running",
   "pipeline_integration_source_audit": {
     "paths": [
       "flashdreams/infra/pipeline/base.py:218-281,284-318",
@@ -101,9 +101,12 @@
     "source": "https://arxiv.org/html/2610.22347v1#S3.SS3.SSS1",
     "result": "Training-free redundancy and stability use raw L2 distances. Normalization by median final-token norm belongs to the oracle convergence gap, not these training-free scores. Existing adapter is consistent on this point; no normalization change or threshold search is warranted."
   },
-  "updated_utc": "2026-11-18T01:03:58.659393+00:00",
+  "updated_utc": "2026-11-18T01:18:42.610281+00:00",
   "latest_cost": "evidence/TideKV_External_95_r56_analysis.json",
-  "latest_reflection": "evidence/TideKV_External_95_r56_reflection.json",
+  "latest_reflection": "evidence/TideKV_External_95_r57_reflection.json",
   "pipeline_protocol": "evidence/TideKV_External_95_r57_protocol.json",
-  "pipeline_source": "sources/lingbot_merged_pipeline_95.py"
+  "pipeline_source": "sources/lingbot_merged_pipeline_95.py",
+  "pipeline_result": "evidence/TideKV_External_95_r57_merged_pipeline.json",
+  "recovery_protocol": "evidence/TideKV_External_95_r58_protocol.json",
+  "recovery_CPU": "evidence/TideKV_External_95_merged_retry_CPU.json"
 }

@@ -1,0 +1,80 @@
+{
+  "schema": "external95_merged_pipeline_analysis/v1",
+  "analyzed_utc": "2026-11-18T01:15:50.191995+00:00",
+  "source_status_sha256": "017a2e18aa04e2034ce3983d4a18ca255e56f019096b994b2aa6d8aebd813d39",
+  "rows": [
+    {
+      "arm": "native_serial",
+      "chunks": 16,
+      "RGB_frames": 253,
+      "merged_pairs": 0,
+      "final_drain_complete": true,
+      "mean_token_steps": 4.0,
+      "mean_executed_steps": 4.0
+    },
+    {
+      "arm": "native_merged",
+      "chunks": 16,
+      "RGB_frames": 253,
+      "merged_pairs": 15,
+      "final_drain_complete": true,
+      "mean_token_steps": 4.0,
+      "mean_executed_steps": 4.0
+    },
+    {
+      "arm": "tf_serial",
+      "chunks": 16,
+      "RGB_frames": 253,
+      "merged_pairs": 0,
+      "final_drain_complete": true,
+      "mean_token_steps": 3.9579827724358974,
+      "mean_executed_steps": 3.963782051282051
+    },
+    {
+      "arm": "tf_merged",
+      "chunks": 16,
+      "RGB_frames": 253,
+      "merged_pairs": 15,
+      "final_drain_complete": true,
+      "mean_token_steps": 3.9600861378205128,
+      "mean_executed_steps": 3.9673076923076924
+    }
+  ],
+  "serial_deferred_exact": {
+    "RGB": {
+      "equal": true,
+      "finite": true,
+      "relative_RMS": 0.0,
+      "max_absolute": 0.0
+    },
+    "latent": {
+      "equal": true,
+      "finite": true,
+      "relative_RMS": 0.0,
+      "max_absolute": 0.0
+    },
+    "full_cache_digest_equal": true,
+    "rng_equal": true
+  },
+  "batched_differences": {
+    "RGB": {
+      "equal": false,
+      "finite": true,
+      "relative_RMS": 0.03309406340122223,
+      "max_absolute": 0.87109375
+    },
+    "latent": {
+      "equal": false,
+      "finite": true,
+      "relative_RMS": 0.023009659722447395,
+      "max_absolute": 0.59765625
+    },
+    "full_cache_digest_equal": false,
+    "rng_equal": true
+  },
+  "all_four_rng_equal": true,
+  "formal_FPS": false,
+  "human_quality_accepted": false,
+  "recovery_qualified": false,
+  "scope": "One current-camera diagnostic sequence, four arms; compiled numeric differences retained; offline playback not real-time delivery."
+}

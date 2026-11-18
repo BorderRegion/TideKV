@@ -1,0 +1,64 @@
+{
+  "schema": "external95_merged_retry_protocol/v1",
+  "frozen_utc": "2026-11-18T01:15:50.191995+00:00",
+  "source_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "scene": "01",
+  "resolution": [
+    832,
+    480
+  ],
+  "latent_frames_per_chunk": 4,
+  "sink_frames": 6,
+  "window_frames": 12,
+  "reference_noise_steps": 48,
+  "denoising_steps": 4,
+  "arms": [],
+  "candidate_indices": [
+    6,
+    7,
+    8
+  ],
+  "protected_arms": [
+    "row",
+    "tide"
+  ],
+  "rejected_yaws": [
+    0.12,
+    0.15
+  ],
+  "accepted_yaw": 0.03,
+  "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+  "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+  "question": "Does zero privateKV recovery remain valid when accepted-parentclean and childfirst execute together, without undoing committedparentprogress?",
+  "oracle": "Perlayer fullhost snapshot immediately after mergedparentclean and beforechildroll; combinewithpre-child auxiliary/RNG. Diagnosticcopies outside all performance claims.",
+  "qualification": [
+    "One fixed warmmergedpair perposition; collectactualparentclean; changedchildcamera mustleave all150parent tensors/metadata exact.",
+    "Fromactualcommittedparent one warmunprotectedretry then referenceandrepeat mustmatch RGB/latent/TF/fullstate/RNG.",
+    "Eachsame-functioncontrol starts atsamependingparent, rejects two suppliedcurrentcameras withNaNdeadslots, accepts commoncamera; compare toactualcommittedparentreference.",
+    "Acceptedcandidate resolvescheckpoint beforeitsclean; becomesnexttruependingparent. Finaldrain required."
+  ],
+  "timing": "No timing or applicationFPS. Fullhost/parentcopies anddiagnostic hashing are notapplication memory/offload.",
+  "stop": "Stop onnonfinite, reference/recovery mismatch, metadata violation orruntimeerror. Preservefailures; no precision/backend/threshold grid.",
+  "restrictions": [
+    "Maturefullcache",
+    "Oneunpublishedcandidate",
+    "Samepositiondense-firstretry",
+    "No arbitraryrollback/mid-layercancel",
+    "No futureactionprediction",
+    "No independentarrivals/humanQ"
+  ],
+  "sources_sha256": {
+    "probe_merged_retry_95.py": "2e9d6b745934bdd77322c87ddaba14c51959ed7cefd3029d4d5ab5cd2a31f84a",
+    "lingbot_merged_retry_95.py": "7f03b9dff8844909e269b9a693a40ef0b8785bc82a6095e032b1afe6d0530474",
+    "lingbot_merged_pipeline_95.py": "410e44d6584e5851fd92e2a9985e6da1a39c68ec2aa8b05eece05e1333cca7f5",
+    "probe_merged_pipeline_95.py": "5e3ecbe684946f9065dfce8a52efa3720eb6be193d988af182d7e1fb997a5ae2",
+    "lingbot_clean_first_split_95.py": "41d8846354d5a52d369518d7c263ddc34fb310dc6f6b62e99b86effbd19c213f",
+    "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+    "lingbot_host_reference_95.py": "d7563fc85e006bb5541eec48926e9cd9714d405714fb80018355dbd64b2db806",
+    "lingbot_chunk_retry_95.py": "944c6a5dc088e8d6c9676c2456eb51a999d2527f97eea45c26f91fe325c8935e",
+    "lingbot_chunk_bucketed_95.py": "880b50c965f71994f6c04d6034baf8841ec747dc638dddaf8604046902da9851",
+    "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+    "lingbot_chunk_frozen_attention_95.py": "a91e1f71f3575c2d0bb7367ea1032ffc5a2f671759b1c2846b807bf081019f7e",
+    "probe_chunk_recovery_model_95.py": "00327f2b20b532ab0df123fb2f28a2b49caee222decc9226a555a42b8be0489f"
+  }
+}

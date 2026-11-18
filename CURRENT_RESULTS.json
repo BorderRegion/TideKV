@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T01:03:58.659393+00:00",
+  "updated_utc": "2026-11-18T01:18:42.610281+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -727,5 +727,11 @@
     "application_FPS": false,
     "human_quality_accepted": false,
     "independent_Tide_gain": false
+  },
+  "shared_pipeline_diagnostic95": {
+    "summary": "共享合并已接入真实流水线：延期串行与原生同父RGB/latent/完整cache/RNG精确；原生/TF各serial和merged四组253帧完成，合并各15对并排空末次维护。20张固定抽帧结构正常，仅助手诊断；批量同父RGB/latent相对RMS3.309%/2.301%，不等同人评。新恢复CPU16次NaN拒绝、8接受和4个撤回父维护反例通过；R58正在真实模型验证保留已完成父clean的单候选恢复。",
+    "analysis": "evidence/TideKV_External_95_r57_analysis.json",
+    "application_FPS": false,
+    "human_quality_accepted": false
   }
 }
