@@ -1,0 +1,81 @@
+{
+  "schema": "external95_shared_cost_design/v1",
+  "updated_utc": "2026-11-18T01:24:32.808350+00:00",
+  "status": "prepared_design_not_launched",
+  "entry": "R58 actualmergedrecovery qualification mustpass; verifyliveprocess/GPU beforelaunch.",
+  "question": "With the common merged execution present, how much memory/runtime does Tide add or save relative to externalTF and optimized same-function ordinary undo?",
+  "arms": [
+    "native_serial",
+    "native_merged",
+    "prefix1_merged",
+    "tf_merged",
+    "row_tf_merged",
+    "tide_tf_merged",
+    "row_cancel_tf_merged",
+    "tide_cancel_tf_merged"
+  ],
+  "input": "Same frozen16chunk modestcurrent-yaw sequence asR57; no independentinputarrival claim.",
+  "repetition": "One discardedwarmround,threefixedcounterbalancedformalrounds; no seed/threshold/backend grid.",
+  "normal_controls": "Compare externalTF to native_merged andprefix1_merged; Tide normal to row_tf_merged andunprotectedtf_merged; commonmerge gains native_serial→native_merged separate.",
+  "cancellation_controls": "One prespecified fully generated butunpublished rejection atindex10, same supplied changedcurrentcamera inbothcontrols, thenretry acceptedcurrentcamera. Mechanismcost, not naturalQreject rate oronline deadline policy.",
+  "steady_endpoint": "128acceptedRGBframes divided bypublish15−publish7. This includes clean7..14 andgenerate8..15 inbothschedules. Never call onlygenerate8..15 plusdrain a matchedwindow.",
+  "full_endpoint": "253acceptedRGBframes divided bystart_generate0→final_clean15drained. All clean work charged; initialization/startup separately reported.",
+  "input_endpoint": "Current input admission→CPU-ready output, reported separately fromoutputFPS. Deferring clean may increase this criticalpath even when throughputimproves.",
+  "compile": "Track Torchgraphs/Tritonkernels/frozenattentionbenches for fullandsteady windows separately. Never silentlyreclassify contaminatedfullFPS asvalid.",
+  "memory": "WholePyTorchallocatedpeaks,privateKVandaux separately. Combinepre-steadymax andafterdrainmax for fullpeak; reserved/deviceusage notconflated.",
+  "quality": "R57fixedsamples arediagnostic only. Compare same-function normal outputs/TF/RNG withinround; canceledrowvsTide outputs separately, do notrequire themtoequalthe differentbatched/unbatched nocancel numericaltrajectory.",
+  "stop": "Onefrozenbatch. No repetitive grids forpositiveFPS. No unchanged200mslivegrid: existingminimumgenerationcost exceedsit.",
+  "timing_boundary_CPU_checks": {
+    "serial": {
+      "steady_generates": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "steady_cleans": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "full_episode_generates": 16,
+      "full_episode_cleans": 16,
+      "terminal_clean_index": 15
+    },
+    "merged": {
+      "steady_generates": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "steady_cleans": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "full_episode_generates": 16,
+      "full_episode_cleans": 16,
+      "terminal_clean_index": 15
+    }
+  },
+  "scope": "IndependentexternalTFpaperadaptation onlocal18history/FP8/Sage/lightVAE, notofficialauthorruntime/H100comparison. New FPS andhumanQ remainpending."
+}

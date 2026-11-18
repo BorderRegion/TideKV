@@ -1,0 +1,39 @@
+{
+  "schema": "external95_merged_retry_reflection/v1",
+  "updated_utc": "2026-11-18T01:34:18.895241+00:00",
+  "status": "actual_merged_recovery_passed",
+  "result": "Threeactualparents: completedparentclean independent ofsuppliedchildcamera; actualcommittedparent reference repeat exact; ordinary/Tideeach6NaNrejects followedby6total acceptedcomparisons exactRGB/latent/TF/fullstate/RNG.",
+  "private_storage": {
+    "row": {
+      "KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "total_bytes": 1217249536,
+      "private_MiB": 1160.859619140625,
+      "recovery_KV_copy_payload_values": [
+        5750784000
+      ]
+    },
+    "tide": {
+      "KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "total_bytes": 67092736,
+      "private_MiB": 63.984619140625,
+      "recovery_KV_copy_payload_values": [
+        0
+      ]
+    }
+  },
+  "private_storage_change_percent": -94.48816910454751,
+  "mechanism": "Parentclean is irrevocable progress ofanalready publishedparent. Childaux checkpoint isatadmission; ordinaryKVundo isperlayer AFTERparentclean BEFOREchildroll. Tide retains thatrolledclean history andoverwrites deadchildslots withdensefirst onretry. Childpublication releasesprotection beforeitsown deferredclean.",
+  "novelty_scope": "This establishes a concrete lifecycle/recovery implementation undercommonmergedexecution. Generaltransactions/liveness/batching areexistingprinciples; same-read-set ordinaryminimalbackup canmatch omission.",
+  "numerical_reference": "Do notcompare retryto anunbatched recomputedparent: R56compiledparent arithmetic differs. Oraclecaptures actualmergedparent perlayer; diagnosticfullCPUcopies areoutsideapplicationcosts.",
+  "performance": "PrivateKV1,150,156,800B→0 andsharedaux67,092,736B confirmed; no new wholeallocatedpeak/FPS fromthisqualification. Source-count restoreKVclone/copy5,750,784,000B→0 isnotmeasuredtraffic/time.",
+  "next": "R59finite8arm common-runtime costs, one discardedwarmround plus3fixedformalrounds. Normal andoneprespecifiedrejection separately. Completeepisodeandpublicationboundarywindows bothrecorded.",
+  "pitfalls": [
+    "Do notmergeR54allocated−9.653%withR56operator−4.518%intooneapplicationnumber.",
+    "Do notcallprescribedrejection anobservedQfailure/onlineinputpolicy.",
+    "Do notdouble-charge incomingparentclean byreusingoldwarmwindow."
+  ],
+  "no_new_download": true,
+  "new_human_review_required": false
+}

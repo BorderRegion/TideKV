@@ -1,0 +1,31 @@
+{
+  "pid": 2041107,
+  "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r59_merged_cost",
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_merged_cost_95.py",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_r59_protocol.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_chunk_attention_profiles.json",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r59_merged_cost"
+  ],
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r59_merged_cost_launch/job.log",
+  "launched_utc": "2026-11-18T01:29:49.488575+00:00",
+  "protocol_sha256": "db61fa1cc2099730eb344e8fbe266ddc45686974e1c96ee849396bfca425d925",
+  "source_sha256": {
+    "probe_merged_cost_95.py": "e7f52d7789d62dd76260934b9899f75b67601bb6d8773458df0aab72aa46366e",
+    "analyze_merged_retry_95.py": "fed362625acc49f11ceed27482c54856161c09f2d7e95b667b28134e1e0abc33",
+    "lingbot_merged_retry_95.py": "7f03b9dff8844909e269b9a693a40ef0b8785bc82a6095e032b1afe6d0530474",
+    "lingbot_merged_pipeline_95.py": "410e44d6584e5851fd92e2a9985e6da1a39c68ec2aa8b05eece05e1333cca7f5",
+    "probe_merged_pipeline_95.py": "5e3ecbe684946f9065dfce8a52efa3720eb6be193d988af182d7e1fb997a5ae2",
+    "lingbot_clean_first_split_95.py": "41d8846354d5a52d369518d7c263ddc34fb310dc6f6b62e99b86effbd19c213f",
+    "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+    "lingbot_chunk_retry_95.py": "944c6a5dc088e8d6c9676c2456eb51a999d2527f97eea45c26f91fe325c8935e",
+    "lingbot_chunk_bucketed_95.py": "880b50c965f71994f6c04d6034baf8841ec747dc638dddaf8604046902da9851",
+    "lingbot_chunk_forcing_v2_95.py": "5a3c39df0baab92ecd2d157cb5f11203bb61bde6f02d40c567cb26c91db0bfe5",
+    "lingbot_chunk_frozen_attention_95.py": "a91e1f71f3575c2d0bb7367ea1032ffc5a2f671759b1c2846b807bf081019f7e"
+  },
+  "preflight": "R58fullactualrecovery passed, rawhash pinned; sourcehashes/CPUimport passed; priorprocess exited/GPUempty; publication-windowwork counts matched"
+}

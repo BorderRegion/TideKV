@@ -242,3 +242,5 @@ External95 R54：evidence/TideKV_External_95_r54_capacity.json及analysis/reflec
 External95 R56：evidence/TideKV_External_95_r56_shared_pair.json、analysis/reflection；原始status仍failed，记录保留收尾KeyError，六个核心计时有效。R57：r57_protocol/launch，sources/lingbot_merged_pipeline_95.py和probe_merged_pipeline_95.py。
 
 External95 R57：r57_merged_pipeline/analysis/visual/reflection；4×253RGB、延期串行全状态精确，抽帧为诊断。Merged recovery：merged_retry_CPU、r58_protocol/launch，sources/lingbot_merged_retry_95.py/check_merged_retry_95.py/probe_merged_retry_95.py。
+
+External95 R58：r58_merged_retry/analysis/reflection，12NaN拒绝/6接受精确；R59：shared_cost_design、r59_protocol/launch，probe_merged_cost_95.py/analyze_merged_cost_95.py。终端排空与连续发布窗口分别记账。
