@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "completed_input_grid97",
-  "updated_utc": "2026-11-18T09:52:39.629117+00:00",
+  "status": "completed_self_forcing99",
+  "updated_utc": "2026-11-18T11:44:55.386472+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": "input_grid97",
+  "last_performance_batch": "self_forcing99",
   "completed_series": "80-83",
-  "next_action": "三场景交叉验证与归因完成。现有数据可用于报告末页的扩展表，主机尾延迟与每三秒产出同时列出。",
+  "next_action": "Self Forcing 默认缓存与满滑窗的同位置重试已验证。论文可据此说明适用条件和官方原生已具备该能力的边界。",
   "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -73,5 +73,23 @@
   "published_history_protocol": "evidence/TideKV_External_95_r60_protocol.json",
   "published_history_retry_protocol": "evidence/TideKV_External_95_r61_protocol.json",
   "published_history_cost_protocol": "evidence/TideKV_External_95_r62_protocol.json",
-  "grid97": "evidence/TideKV_Grid97/结论与归因.txt"
+  "grid97": "evidence/TideKV_Grid97/结论与归因.txt",
+  "self_forcing99": {
+    "status": "completed_verified",
+    "protocol": "evidence/TideKV_Self_Forcing_99_protocol.json",
+    "summary": "evidence/TideKV_Self_Forcing_99/summary.json",
+    "default": "evidence/TideKV_Self_Forcing_99/default_result.json",
+    "report": "evidence/TideKV_Self_Forcing_99/结论.md",
+    "remote": "/home/ws/work/kv_video_exp/runs/self_forcing99",
+    "job": "complete",
+    "exact": true,
+    "private_backup_mib_eliminated": 822.65625,
+    "explicit_to_direct_first_ms": [
+      1591.8849155617256,
+      1585.229578583191
+    ],
+    "native_direct_first_ms": 1587.910874436299,
+    "native_direct_private_backup_mib": 0,
+    "formal_seeds": 3
+  }
 }

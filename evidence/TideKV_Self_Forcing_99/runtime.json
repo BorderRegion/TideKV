@@ -1,0 +1,52 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080, 595.99.02, 16303 MiB",
+  "libraries": {
+    "torch": "2.12.0+cu132",
+    "torchvision": "0.27.0+cu132",
+    "diffusers": "0.39.0",
+    "einops": "0.8.2",
+    "transformers": "5.17.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "ftfy": "6.3.1"
+  },
+  "weights_reused": {
+    "Wan2.1_VAE.pth": {
+      "path": "/home/ws/work/kv_video_exp/resources/lingbot_local_realtime_01/vae/Wan2.1_VAE.pth",
+      "size": 507609880
+    },
+    "models_t5_umt5-xxl-enc-bf16.pth": {
+      "path": "/home/ws/work/kv_video_exp/resources/base/models_t5_umt5-xxl-enc-bf16.pth",
+      "size": 11361920418
+    }
+  },
+  "source_files": {
+    "wan/modules/causal_model.py": "ae2644311ad212977260549e4b6034618647b82e2ee47a244bdaac50d8ff0778",
+    "wan/modules/model.py": "f15214485a5297e6f9e79684bbad80acbcdc88c3272596b256a739a734529449",
+    "wan/modules/vae.py": "a4c1d9362f25a1bef463ac51caed4097317c007d4d87887b02a3a733fdbc48d5",
+    "wan/modules/attention.py": "02ad719a76e6bdec79d18fc62b094ef2ad7c28b2d593c9f395ae1226041b7c9d",
+    "utils/wan_wrapper.py": "da919629bac4472cd9072223f1ab03200de276e202ab0d9b91e6789d500ff8fa",
+    "pipeline/causal_inference.py": "a06f5653f266dce154116f85d33cee3f2923e8531fbb15b4702b3751abdaab69",
+    "configs/self_forcing_dmd.yaml": "f248ae59463c1b557868e88384be69e5d6d6c41a740726424dfa24f0f02db4d4"
+  },
+  "config": {
+    "_class_name": "WanModel",
+    "_diffusers_version": "0.30.0",
+    "dim": 1536,
+    "eps": 1e-06,
+    "ffn_dim": 8960,
+    "freq_dim": 256,
+    "in_dim": 16,
+    "model_type": "t2v",
+    "num_heads": 12,
+    "num_layers": 30,
+    "out_dim": 16,
+    "text_len": 512
+  },
+  "context.pt": {
+    "sha256": "b26ee8c9b108e206abc6154d9372ba2ab6edf8e845d03ecdcb6ab719e6903921"
+  },
+  "stage/config.json": {
+    "sha256": "ab37994c43740513f94b3ba6233a784035a67b43c8cde83c8f31aa90468c67ce"
+  }
+}

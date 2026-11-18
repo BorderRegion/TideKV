@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T09:15:09.301283+00:00",
+  "updated_utc": "2026-11-18T11:44:55.386472+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -807,5 +807,23 @@
     "baseline": "Internal same policy, ordinary row restoration vs TideKV",
     "endpoint": "exact-input host RGB",
     "summary": "相同撤销规则下，TideKV 将输入响应 P95 从196.18降至174.94 ms（−10.83%），各次运行的出块间隔 P95 均值从208.31降至184.92 ms（−11.23%）。12/12条件的这两项指标方向一致。84次同历史、同输入的实际撤销中，判定撤销到替代画面主机就绪平均106.80→83.54 ms（−21.78%），84次全部缩短。"
+  },
+  "self_forcing99": {
+    "status": "completed_verified",
+    "protocol": "evidence/TideKV_Self_Forcing_99_protocol.json",
+    "summary": "evidence/TideKV_Self_Forcing_99/summary.json",
+    "default": "evidence/TideKV_Self_Forcing_99/default_result.json",
+    "report": "evidence/TideKV_Self_Forcing_99/结论.md",
+    "remote": "/home/ws/work/kv_video_exp/runs/self_forcing99",
+    "job": "complete",
+    "exact": true,
+    "private_backup_mib_eliminated": 822.65625,
+    "explicit_to_direct_first_ms": [
+      1591.8849155617256,
+      1585.229578583191
+    ],
+    "native_direct_first_ms": 1587.910874436299,
+    "native_direct_private_backup_mib": 0,
+    "formal_seeds": 3
   }
 }

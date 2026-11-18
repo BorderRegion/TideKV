@@ -3,15 +3,15 @@
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
   "snapshot_utc": "2026-11-18T02:40:38.222552+00:00",
-  "updated_utc": "2026-11-18T11:32:24.313622+00:00",
+  "updated_utc": "2026-11-18T11:44:55.386472+00:00",
   "goal_status": "complete",
   "full_goal_complete": true,
-  "phase": "completed_input_grid97",
-  "current_phase": "self_forcing99_in_progress",
+  "phase": "completed_self_forcing99",
+  "current_phase": "completed_self_forcing99",
   "active_GPU_job_at_last_check": null,
   "active_gpu_job": null,
-  "last_job_check": "2026-11-18T09:52:39.629117+00:00",
-  "next_action": "三场景交叉验证与归因完成。现有数据可用于报告末页的扩展表，主机尾延迟与每三秒产出同时列出。",
+  "last_job_check": "2026-11-18T11:44:55.386472+00:00",
+  "next_action": "Self Forcing 默认缓存与满滑窗的同位置重试已验证。论文可据此说明适用条件和官方原生已具备该能力的边界。",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -211,10 +211,21 @@
   "grid97_reflection": "evidence/TideKV_Grid97/结论与归因.txt",
   "latest_experiment_coverage": "evidence/TideKV_Experiment_Coverage_98.txt",
   "self_forcing99": {
-    "status": "in_progress_remote",
+    "status": "completed_verified",
     "protocol": "evidence/TideKV_Self_Forcing_99_protocol.json",
-    "remote_run": "/home/ws/work/kv_video_exp/runs/self_forcing99",
-    "download": "5080 only, curl -6, verified content ranges; resume existing parts",
-    "resume_check": "Check weight.log, formal01.log, formal01/result.json and default01/result.json on the 5080 before launching."
+    "summary": "evidence/TideKV_Self_Forcing_99/summary.json",
+    "default": "evidence/TideKV_Self_Forcing_99/default_result.json",
+    "report": "evidence/TideKV_Self_Forcing_99/结论.md",
+    "remote": "/home/ws/work/kv_video_exp/runs/self_forcing99",
+    "job": "complete",
+    "exact": true,
+    "private_backup_mib_eliminated": 822.65625,
+    "explicit_to_direct_first_ms": [
+      1591.8849155617256,
+      1585.229578583191
+    ],
+    "native_direct_first_ms": 1587.910874436299,
+    "native_direct_private_backup_mib": 0,
+    "formal_seeds": 3
   }
 }
