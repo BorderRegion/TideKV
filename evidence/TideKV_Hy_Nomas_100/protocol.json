@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/Tencent-Hunyuan/Hy-Nomas/tree/5ecf99c981432d40a3e6b8788432f007f7acc28b",
+  "question": "After undoing a committed segment with archived INT8 temporal-context history, can TideKV beat native and an optimized ordinary incremental restoration under identical rollback semantics?",
+  "target": "Single RTX 5080, host archived KV, same compact GPU layout, no extra retained parent snapshot for the primary comparison. Native rollback must restore readable parent history now, including text. No assumption about the next user action.",
+  "working_point": "Generated post-quantization tensors, 54 independent layers, 16 heads x 128, 880 tokens/latent frame (22 x 40), four latents/segment, varying synthetic text lengths/masks. GPU history budget 18 frames, gamma 2, same memory geometry and archive for all arms. Fixed child->parent 28->24, 36->32, 52->48, 68->64. Conditioning inference, decoding and UI excluded.",
+  "arms": {
+    "official": "Unchanged upstream archived rollback and full reconstruction from CPU.",
+    "fast_full": "Optimized full CPU transfer using the same contiguous span/async executor as incremental.",
+    "incremental": "Strong ordinary control: map already resident frame/text identities to GPU slots, source absent rows from CPU. Protect overlapping live moves.",
+    "tide": "Plan from required parent version ranges and available child GPU/host versions independently. Shared efficient executor, same archive, validation and final publication."
+  },
+  "endpoints": "Completed host wall time for upstream rollback method through synchronized GPU cache visibility; logical H2D KV and scale payload, separately mask, GPU relocation/scratch. Per-cell paired means over 8 technical repeats following warmup, rotated order. Control equality of all readable K/V, scales, full mask, layout, frame identities, action tails, archive state, counter and RNG.",
+  "decision": "If both optimized algorithms produce identical per-range source, destination and byte counts and neither has further read exclusions under this contract, differences in timing alone do not justify downloading model weights. Only a distinct advantage over strong incremental would trigger full-stack feasibility and a model run."
+}
