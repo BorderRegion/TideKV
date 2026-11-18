@@ -1,3 +1,5 @@
+最新配置说明（R60）：发布24history诊断完成，TF平均3.936步、后8块全四步；固定一步后段明显模糊，native/TF固定抽帧结构正常。此批不计FPS；下面R59仍18history，不能移植数值。R61验证24history实际恢复。
+
 当前八组共同运行时对照（R59）
 
 832×480、四latent分块、6sink+12local、原四步、FP8/Sage/lightVAE、同一相机轨迹。8预热+24正式运行；各正式窗口0新Torch图/0新Triton核/0在线attention调优。下列每组3次技术重复。

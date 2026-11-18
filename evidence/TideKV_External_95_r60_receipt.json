@@ -1,0 +1,38 @@
+{
+  "collected_utc": "2026-11-18T02:05:27.182999+00:00",
+  "remote": "/home/ws/work/kv_video_exp/runs/external_baseline95_r60_paper_window/status.json",
+  "raw_bytes": 57582,
+  "compressed_transfer_bytes": 10313,
+  "sha256": "1f4982ac0818cc2d75940943607cbcb1bef61dd6e56dd0d9f9c674a338633dcb",
+  "status": "completed_paper_window",
+  "protocol_sha256": "6e746cf62b0d97497d6788a45ce4f3bf1e157bbf83f7d3edd9746dbb88916d3d",
+  "media_transfer_bytes": 0,
+  "process_check": {
+    "checked_utc": "2026-11-18T02:05:10.681448+00:00",
+    "pid": 2041764,
+    "process_exists": false,
+    "status": "completed_paper_window",
+    "active_phase": null,
+    "active_arm": null,
+    "active_chunk": 15,
+    "runs": [
+      {
+        "arm": "native_merged",
+        "chunks": 16,
+        "preview_complete": true
+      },
+      {
+        "arm": "tf_merged",
+        "chunks": 16,
+        "preview_complete": true
+      },
+      {
+        "arm": "prefix1_merged",
+        "chunks": 16,
+        "preview_complete": true
+      }
+    ],
+    "error": null,
+    "GPU": "0 %, 15 MiB\n"
+  }
+}

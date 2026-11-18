@@ -1,0 +1,20 @@
+{
+  "pid": 2042871,
+  "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r61_published_history_retry",
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r61_published_history_retry_launch/job.log",
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_published_history_retry_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r61_published_history_retry",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_r61_protocol.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r60_paper_window/frozen_attention_profiles.json"
+  ],
+  "launched_utc": "2026-11-18T02:09:31.125191+00:00",
+  "protocol_sha256": "d3485ac6231fc80316442703ae87cac0186381ad12efcea06459e685486f7a37",
+  "application_FPS": false,
+  "new_downloads": false,
+  "uploaded_source_protocol_bytes": 18085
+}

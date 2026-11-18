@@ -1,0 +1,175 @@
+{
+  "schema": "external95_published_history_retry_CPU/v1",
+  "window_frames": 18,
+  "total_history_frames": 24,
+  "status": "passed",
+  "cases": [
+    {
+      "index": 6,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 6,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 7,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 7,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 8,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 8,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 9,
+      "kind": "row",
+      "rejections": [
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        },
+        {
+          "private_KV_bytes": 1024,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 8192
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    },
+    {
+      "index": 9,
+      "kind": "tide",
+      "rejections": [
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        },
+        {
+          "private_KV_bytes": 0,
+          "auxiliary_bytes": 384,
+          "recovery_KV_copy_payload": 0
+        }
+      ],
+      "output_fullcache_history_RNG_equal": true,
+      "commit_before_child_clean": true
+    }
+  ],
+  "omitted_parent_clean_negative_controls": [
+    {
+      "index": 6,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 7,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 8,
+      "output_mismatch_detected": true
+    },
+    {
+      "index": 9,
+      "output_mismatch_detected": true
+    }
+  ],
+  "GPU_used": false,
+  "trained_network": false,
+  "performance": false,
+  "human_quality": false,
+  "scope": "Actual cache/camera/decoder/TF components, single-layer deterministic proxy flow; GPU merged compiled parent state requires separate qualification."
+}

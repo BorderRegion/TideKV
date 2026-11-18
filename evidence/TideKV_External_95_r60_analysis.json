@@ -1,0 +1,212 @@
+{
+  "schema": "external95_published_history_analysis/v1",
+  "arms": {
+    "native_merged": {
+      "chunks": 16,
+      "frames": 253,
+      "merged_pairs": 15,
+      "final_drains": 1
+    },
+    "tf_merged": {
+      "chunks": 16,
+      "frames": 253,
+      "merged_pairs": 15,
+      "final_drains": 1,
+      "full": {
+        "mean_steps": 3.936207932692308,
+        "mean_executed_steps": 3.942948717948718,
+        "commit_step_histogram": [
+          1918,
+          145,
+          325,
+          97452
+        ],
+        "early_fraction": 0.02391826923076923,
+        "scores": [
+          {
+            "step": 0,
+            "observed_chunks": 16,
+            "minimum_over_chunk_minima": 0.3116915225982666,
+            "median_of_chunk_medians": 0.9308813810348511,
+            "threshold": 0.375
+          },
+          {
+            "step": 1,
+            "observed_chunks": 16,
+            "minimum_over_chunk_minima": 0.19053302705287933,
+            "median_of_chunk_medians": 0.9046742618083954,
+            "threshold": 0.3
+          },
+          {
+            "step": 2,
+            "observed_chunks": 16,
+            "minimum_over_chunk_minima": 0.16592176258563995,
+            "median_of_chunk_medians": 0.7057287693023682,
+            "threshold": 0.3
+          }
+        ]
+      },
+      "steady": {
+        "mean_steps": 4.0,
+        "mean_executed_steps": 4.0,
+        "commit_step_histogram": [
+          0,
+          0,
+          0,
+          49920
+        ],
+        "early_fraction": 0.0,
+        "scores": [
+          {
+            "step": 0,
+            "observed_chunks": 8,
+            "minimum_over_chunk_minima": 0.446229487657547,
+            "median_of_chunk_medians": 1.118793547153473,
+            "threshold": 0.375
+          },
+          {
+            "step": 1,
+            "observed_chunks": 8,
+            "minimum_over_chunk_minima": 0.39654427766799927,
+            "median_of_chunk_medians": 1.1557865142822266,
+            "threshold": 0.3
+          },
+          {
+            "step": 2,
+            "observed_chunks": 8,
+            "minimum_over_chunk_minima": 0.35573500394821167,
+            "median_of_chunk_medians": 0.7797745168209076,
+            "threshold": 0.3
+          }
+        ]
+      }
+    },
+    "prefix1_merged": {
+      "chunks": 16,
+      "frames": 253,
+      "merged_pairs": 15,
+      "final_drains": 1,
+      "full": {
+        "mean_steps": 1.0,
+        "mean_executed_steps": 1.0,
+        "commit_step_histogram": [
+          99840,
+          0,
+          0,
+          0
+        ],
+        "early_fraction": 1.0,
+        "scores": []
+      },
+      "steady": {
+        "mean_steps": 1.0,
+        "mean_executed_steps": 1.0,
+        "commit_step_histogram": [
+          49920,
+          0,
+          0,
+          0
+        ],
+        "early_fraction": 1.0,
+        "scores": []
+      }
+    }
+  },
+  "qualification": {
+    "native": {
+      "RGB": {
+        "equal": true,
+        "finite": true,
+        "relative_RMS": 0.0,
+        "max_absolute": 0.0
+      },
+      "latent": {
+        "equal": true,
+        "finite": true,
+        "relative_RMS": 0.0,
+        "max_absolute": 0.0
+      },
+      "full_cache_digest_equal": true,
+      "rng_equal": true
+    },
+    "serial": {
+      "RGB": {
+        "equal": true,
+        "finite": true,
+        "relative_RMS": 0.0,
+        "max_absolute": 0.0
+      },
+      "latent": {
+        "equal": true,
+        "finite": true,
+        "relative_RMS": 0.0,
+        "max_absolute": 0.0
+      },
+      "full_cache_digest_equal": true,
+      "rng_equal": true
+    },
+    "batched": {
+      "RGB": {
+        "equal": false,
+        "finite": true,
+        "relative_RMS": 0.044126786291599274,
+        "max_absolute": 0.94921875
+      },
+      "latent": {
+        "equal": false,
+        "finite": true,
+        "relative_RMS": 0.028780413791537285,
+        "max_absolute": 1.1875
+      },
+      "full_cache_digest_equal": false,
+      "rng_equal": true
+    }
+  },
+  "cache_layout": {
+    "k_shape": [
+      1,
+      37440,
+      12,
+      128
+    ],
+    "v_shape": [
+      1,
+      37440,
+      12,
+      128
+    ],
+    "k_stride": [
+      57507840,
+      1536,
+      128,
+      1
+    ],
+    "v_stride": [
+      57507840,
+      1536,
+      128,
+      1
+    ]
+  },
+  "actual_sampler": {
+    "timesteps": [
+      999,
+      937,
+      833,
+      624
+    ],
+    "sigmas": [
+      0.9997997879981995,
+      0.9372654557228088,
+      0.833055317401886,
+      0.6246873140335083
+    ],
+    "scope": "Unchanged released local sampler; paper prints ideal shifted floating timesteps."
+  },
+  "application_FPS": false,
+  "human_quality_accepted": false,
+  "recovery_qualified": false,
+  "scope": "One 24-latent-history local configuration and fixed current-yaw trajectory; independent TF adaptation, not author runtime or causal isolation of arithmetic/layout effects.",
+  "raw_status_sha256": "1f4982ac0818cc2d75940943607cbcb1bef61dd6e56dd0d9f9c674a338633dcb",
+  "protocol_sha256": "6e746cf62b0d97497d6788a45ce4f3bf1e157bbf83f7d3edd9746dbb88916d3d"
+}

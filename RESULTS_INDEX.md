@@ -246,3 +246,5 @@ External95 R57：r57_merged_pipeline/analysis/visual/reflection；4×253RGB、�
 External95 R58：r58_merged_retry/analysis/reflection，12NaN拒绝/6接受精确；R59：shared_cost_design、r59_protocol/launch，probe_merged_cost_95.py/analyze_merged_cost_95.py。终端排空与连续发布窗口分别记账。
 
 External95 R59完成：r59_merged_cost/analysis/components/receipt/analyzer_checks/reflection；公共执行、正常/单次取消、全段/稳态分别报告。R60：r60_protocol/launch/CPU，sources/probe_paper_window_95.py；只验证发布历史24配置。
+
+External95 R60：r60_paper_window/analysis/visual/receipt/reflection；24history三组各253帧，TF后段全四步、prefix1后段模糊。R61：published_history_retry_CPU、r61_protocol/launch；sources/prepare_published_history_95.py与probe_published_history_retry_95.py。六组成本源码已准备未启动。

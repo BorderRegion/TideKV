@@ -1,0 +1,125 @@
+{
+  "schema": "external95_published_history_reflection/v1",
+  "updated_utc": "2026-11-18T02:12:49.586884+00:00",
+  "status": "finite_configuration_diagnostic_complete",
+  "summary": "论文24latent历史配置诊断完成：native/TF/prefix1各253帧，延期串行同父输出/完整KV/RNG精确；合并数值不同但有限。TF平均3.936步，提前接受2.392%；后8块49,920token全部四步，增加历史没有恢复稳态提前结束。native/TF固定抽帧结构正常，固定一步192/252帧明显模糊；无新增人评或FPS。",
+  "question_answer": "Matching published6sink+18local atthisfixedlocaltrajectory does not restore steadyTF earlycommit. The eightlatechunks have minimumsmoothedscores above thresholds at all three verification steps.",
+  "TF": {
+    "chunks": 16,
+    "frames": 253,
+    "merged_pairs": 15,
+    "final_drains": 1,
+    "full": {
+      "mean_steps": 3.936207932692308,
+      "mean_executed_steps": 3.942948717948718,
+      "commit_step_histogram": [
+        1918,
+        145,
+        325,
+        97452
+      ],
+      "early_fraction": 0.02391826923076923,
+      "scores": [
+        {
+          "step": 0,
+          "observed_chunks": 16,
+          "minimum_over_chunk_minima": 0.3116915225982666,
+          "median_of_chunk_medians": 0.9308813810348511,
+          "threshold": 0.375
+        },
+        {
+          "step": 1,
+          "observed_chunks": 16,
+          "minimum_over_chunk_minima": 0.19053302705287933,
+          "median_of_chunk_medians": 0.9046742618083954,
+          "threshold": 0.3
+        },
+        {
+          "step": 2,
+          "observed_chunks": 16,
+          "minimum_over_chunk_minima": 0.16592176258563995,
+          "median_of_chunk_medians": 0.7057287693023682,
+          "threshold": 0.3
+        }
+      ]
+    },
+    "steady": {
+      "mean_steps": 4.0,
+      "mean_executed_steps": 4.0,
+      "commit_step_histogram": [
+        0,
+        0,
+        0,
+        49920
+      ],
+      "early_fraction": 0.0,
+      "scores": [
+        {
+          "step": 0,
+          "observed_chunks": 8,
+          "minimum_over_chunk_minima": 0.446229487657547,
+          "median_of_chunk_medians": 1.118793547153473,
+          "threshold": 0.375
+        },
+        {
+          "step": 1,
+          "observed_chunks": 8,
+          "minimum_over_chunk_minima": 0.39654427766799927,
+          "median_of_chunk_medians": 1.1557865142822266,
+          "threshold": 0.3
+        },
+        {
+          "step": 2,
+          "observed_chunks": 8,
+          "minimum_over_chunk_minima": 0.35573500394821167,
+          "median_of_chunk_medians": 0.7797745168209076,
+          "threshold": 0.3
+        }
+      ]
+    }
+  },
+  "actual_sampler": {
+    "timesteps": [
+      999,
+      937,
+      833,
+      624
+    ],
+    "sigmas": [
+      0.9997997879981995,
+      0.9372654557228088,
+      0.833055317401886,
+      0.6246873140335083
+    ],
+    "scope": "Unchanged released local sampler; paper prints ideal shifted floating timesteps."
+  },
+  "evidence": {
+    "raw": "evidence/TideKV_External_95_r60_paper_window.json",
+    "raw_sha256": "1f4982ac0818cc2d75940943607cbcb1bef61dd6e56dd0d9f9c674a338633dcb",
+    "analysis": "evidence/TideKV_External_95_r60_analysis.json",
+    "visual": "evidence/TideKV_External_95_r60_visual.json"
+  },
+  "interpretation": [
+    "The published24-history setting is now implemented in both KV storage and verifier history. Model/context geometry changed genuinely; this is not dummy memory filling.",
+    "The nativeV cache becomes contiguous at37440keys due to the upstream32768guard. The configuration intervention changes storage/quantization execution too, so it does not isolate only a nearest-history-bank effect.",
+    "Native and deferredserial same-parent RGB/latent/cache/RNG exact. Batched same-parent RGB/latent relativeRMS4.4127%/2.8780%; finite and RNGsame, not numerical exactness or humanQ.",
+    "Allthree continuous arms complete15mergedpairs andone terminaldrain withsame finalRNG. Frozenattention has0onlinebenchmark calls during the continuous screens.",
+    "TF late minimumscores: redundancy0.44623>0.375; stability0.39654/0.35574>0.300. No early exit is therefore explained by actual policy scores, not by a measured queue/rollback bottleneck.",
+    "One-step late visual blur makes its high throughput insufficient evidence of equal-quality performance. The diagnosis does not assign human rejection labels to this or the previous18historybatch.",
+    "Both nativefour-step andTF fixedsamples preserve structure; fixedsamples do not establish motionacceptance, visual response or full-streamQ.",
+    "Local FP8/Sage/lightVAE, actual integer sampler and singlemodestyaw scene remain differences from the authorH100benchmark. This is an independent implementation and transfer test, not a refutation of the published method.",
+    "The user goal still prioritizes local currentinput/deadlines/Q/VRAM. Current fourlatentfullstep cost makes another unchanged200ms cancellation sweep uninformative. Preserve historical acceptedMatrix/Waypoint advantages separately."
+  ],
+  "next": "核对R61 PID2042871并收集24history真实模型同父恢复结果；通过后只做6组固定公共运行时成本：native、TF、普通/Tide正常及同位置一次撤销。复用R59计时边界，保护/外部算法/整段与稳态显存各自报告。固定一步后段模糊不作为同等质量加速；不调阈值/精度或重开未变200ms网格。",
+  "bounded_followup": "R61threeactualparent recovery qualification atchangedgeometry; only ifpassed freeze sixarm costs with one warmup andthree formal rounds. Then consolidate externalcomparison and objectivecoverage; no automaticparametergrid.",
+  "recovery_CPU": "evidence/TideKV_External_95_published_history_retry_CPU.json",
+  "prepared_cost_sources": [
+    "sources/probe_published_cost_95.py",
+    "sources/analyze_published_cost_95.py"
+  ],
+  "cost_not_launched": true,
+  "no_new_downloads": true,
+  "diagnostic_media_transferred_bytes": 240732,
+  "full_video_transfer_bytes": 0,
+  "new_human_review_required": false
+}

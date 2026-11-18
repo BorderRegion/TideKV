@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T01:53:07.040964+00:00",
+  "updated_utc": "2026-11-18T02:12:49.586884+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -748,5 +748,12 @@
     "human_quality_accepted": false,
     "whole_episode_peak_reduced": false,
     "steady_allocated_reduced": true
+  },
+  "published_history_diagnostic95": {
+    "summary": "论文24latent历史配置诊断完成：native/TF/prefix1各253帧，延期串行同父输出/完整KV/RNG精确；合并数值不同但有限。TF平均3.936步，提前接受2.392%；后8块49,920token全部四步，增加历史没有恢复稳态提前结束。native/TF固定抽帧结构正常，固定一步192/252帧明显模糊；无新增人评或FPS。",
+    "analysis": "evidence/TideKV_External_95_r60_analysis.json",
+    "visual": "evidence/TideKV_External_95_r60_visual.json",
+    "application_FPS": false,
+    "human_quality_accepted": false
   }
 }
