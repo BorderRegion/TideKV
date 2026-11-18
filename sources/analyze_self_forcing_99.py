@@ -31,7 +31,7 @@ def main():
                 assert row["rejected_differs"] is True
     formal = [r for r in rows if not r["warmup"]]
     metrics = ("decision_first_ms","decision_full_ms","candidate_first_ms","following_ms",
-               "recovery_gpu_ms","backup_bytes","peak_allocated")
+               "recovery_gpu_ms","backup_bytes","peak_allocated","peak_to_decision","live_at_decision")
     arm_means = {arm:{m:mean(i[m] for i in formal if i["arm"]==arm) for m in metrics} for arm in arms}
     pairs = {}
     for base in ("native","undo"):

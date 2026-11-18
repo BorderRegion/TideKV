@@ -164,7 +164,10 @@ def do_run(env, parent, arm, seed, audit):
     rejected = None
     if arm != "oracle":
         rejected, _ = sample(gen, ctx[0:1], steps, kv, cross, CAP, seed, False)
-    decision = synced()
+    synced()
+    peak_to_decision = torch.cuda.max_memory_allocated()
+    live_at_decision = torch.cuda.memory_allocated()
+    decision = time.perf_counter()
     recover_begin, recover_end = [torch.cuda.Event(enable_timing=True) for _ in range(2)]
     recover_begin.record()
     if arm == "undo":
@@ -175,7 +178,8 @@ def do_run(env, parent, arm, seed, audit):
             c["cursor"] = CAP
             c["local_end_index"].fill_(CAP)
             c["global_end_index"].fill_(CAP)
-        del backup
+        # Drop the loop variables as well as the list before starting the retry.
+        del backup, k, v, old
     for c in cross:
         c["is_init"] = False
     recover_end.record()
@@ -191,7 +195,8 @@ def do_run(env, parent, arm, seed, audit):
     result = dict(arm=arm, seed=seed, backup_bytes=backup_bytes,
                   recovery_gpu_ms=recover_begin.elapsed_time(recover_end),
                   decision_first_ms=1000*(first_time-decision),decision_full_ms=1000*(finished-decision),
-                  candidate_first_ms=1000*(first_time-begin),peak_allocated=peak, frames=accepted.shape[1],
+                  candidate_first_ms=1000*(first_time-begin), peak_allocated=peak, frames=accepted.shape[1],
+                  peak_to_decision=peak_to_decision, live_at_decision=live_at_decision,
                   first_frames=first.shape[1],
                   rejected_differs=None if rejected is None else not torch.equal(rejected,replacement))
     if audit:
