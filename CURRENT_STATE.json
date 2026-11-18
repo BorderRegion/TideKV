@@ -3,11 +3,11 @@
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
   "snapshot_utc": "2026-11-18T02:40:38.222552+00:00",
-  "updated_utc": "2026-11-18T09:52:39.629117+00:00",
+  "updated_utc": "2026-11-18T11:32:24.313622+00:00",
   "goal_status": "complete",
   "full_goal_complete": true,
   "phase": "completed_input_grid97",
-  "current_phase": "completed_input_grid97",
+  "current_phase": "self_forcing99_in_progress",
   "active_GPU_job_at_last_check": null,
   "active_gpu_job": null,
   "last_job_check": "2026-11-18T09:52:39.629117+00:00",
@@ -209,5 +209,12 @@
   "grid97_progress": "evidence/TideKV_Grid97/terminal.json",
   "grid97_summary": "evidence/TideKV_Grid97/summary.json",
   "grid97_reflection": "evidence/TideKV_Grid97/结论与归因.txt",
-  "latest_experiment_coverage": "evidence/TideKV_Experiment_Coverage_98.txt"
+  "latest_experiment_coverage": "evidence/TideKV_Experiment_Coverage_98.txt",
+  "self_forcing99": {
+    "status": "in_progress_remote",
+    "protocol": "evidence/TideKV_Self_Forcing_99_protocol.json",
+    "remote_run": "/home/ws/work/kv_video_exp/runs/self_forcing99",
+    "download": "5080 only, curl -6, verified content ranges; resume existing parts",
+    "resume_check": "Check weight.log, formal01.log, formal01/result.json and default01/result.json on the 5080 before launching."
+  }
 }
