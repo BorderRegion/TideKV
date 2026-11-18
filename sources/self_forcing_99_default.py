@@ -10,11 +10,8 @@ def main():
     out.mkdir(exist_ok=False)
     torch.set_num_threads(4)
     with torch.inference_mode():
-        gen, vae, ctx, steps, cls, native, _, weights = load()
-        gen.model.local_attn_size = -1
-        for block in gen.model.blocks:
-            block.self_attn.local_attn_size = -1
-            block.self_attn.max_attention_size = 32760
+        gen, vae, ctx, steps, cls, native, _, weights = load(window=-1)
+        assert gen.model.local_attn_size == -1
         # Both the no-candidate oracle and direct re-entry use unmodified native attention.
         env = (gen, vae, ctx, steps, cls, native, native, weights)
         kv = [{"k":torch.zeros((1,32760,12,128),device=DEVICE,dtype=DTYPE),

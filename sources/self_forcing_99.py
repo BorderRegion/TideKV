@@ -60,7 +60,7 @@ def fast_forward(cls, attn):
     return namespace["forward"]
 
 
-def load():
+def load(window=6):
     configure()
     from utils.wan_wrapper import WanDiffusionWrapper, CausalWanModel, FlowMatchScheduler, WanVAEWrapper
     from wan.modules import attention as kernels, model
@@ -74,7 +74,7 @@ def load():
     gen = WanDiffusionWrapper.__new__(WanDiffusionWrapper)
     torch.nn.Module.__init__(gen)
     gen.model = CausalWanModel(**{k:v for k,v in config.items() if not k.startswith("_")},
-                               local_attn_size=6, sink_size=0)
+                               local_attn_size=window, sink_size=0)
     gen.model.num_frame_per_block = 3
     gen.uniform_timestep = False
     gen.scheduler = FlowMatchScheduler(shift=5., sigma_min=0., extra_one_step=True)
