@@ -1,0 +1,52 @@
+{
+  "schema": "external95_clean_first_pair_protocol/v1",
+  "frozen_utc": "2026-11-18T00:34:17.211330+00:00",
+  "source_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "parent_index": 5,
+  "child_index": 6,
+  "parent_yaw": 0.0,
+  "child_yaw": 0.12,
+  "scene": "01",
+  "resolution": [
+    832,
+    480
+  ],
+  "latent_frames_per_chunk": 4,
+  "sink_frames": 6,
+  "window_frames": 12,
+  "denoising_steps": 4,
+  "reference_noise_steps": 48,
+  "initial_noise_sha256": "9fa61cf6729ac3ec8c51d46c72b7f32d3603d0accba9b4431569c88480784db1",
+  "image_sha256": "fa06db413438e686e9719854adb119d60007b8bf0c82d83007494387c7ed00ab",
+  "dependency_reference": "Eager original serial parent-clean then child-first, same actual parent snapshot and captured current inputs. Eager unchanged blocks interleaved per layer must match both flows, allKV/camera/history sums and metadata.",
+  "batching": "Batch only row-independent QKV/output projection and FFN. Separate original attention geometry, original two timestep modulations, parent camera consumed before child overwrites.",
+  "numeric_diagnostics": "Record eager-batched and compiled-batched differences without treating an arbitrary zero-pixel threshold as human quality. Require finite output and exact cache metadata. All rawflow tensors stayremote. Repeatability required for the serial reference.",
+  "cost_orders": [
+    [
+      "compiled_serial",
+      "compiled_batched"
+    ],
+    [
+      "compiled_batched",
+      "compiled_serial"
+    ],
+    [
+      "compiled_serial",
+      "compiled_batched"
+    ]
+  ],
+  "timing": "Network-pair-only host wall and CUDA stream interval after fixed warmup. Host full-state restore and hashing excluded. No newTorchgraph/Tritonkernel/attentionbench in eligible windows.",
+  "stop": "One frozen parent/child. Stop on same-operation dependency mismatch, nonfinite output, metadata mismatch or execution error; preserve failures. No precision/backend/threshold grid. No end-to-end or quality claim.",
+  "limits": [
+    "No pipeline integration",
+    "No recovery qualification for merged execution",
+    "No future input prediction",
+    "No independent arrivals or physical display",
+    "No new human scores",
+    "Shared baseline optimization, not Tide-only contribution"
+  ],
+  "sources_sha256": {
+    "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+    "probe_clean_first_pair_95.py": "5ab8dd72dacb23cfe874713f0c3c5184f93cdf12e491fe0fcd16a8db8cd47310"
+  }
+}

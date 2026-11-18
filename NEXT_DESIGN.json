@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "external95_shared_execution_preparation",
-  "updated_utc": "2026-11-18T00:25:31.933412+00:00",
+  "status": "external95_shared_pair_running",
+  "updated_utc": "2026-11-18T00:36:27.466517+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "补齐共用parent-clean/next-first执行：先复用已有波前及Lingbot分段前向，做一个同父状态的有限依赖/实际模型资格，再决定是否计时。所有适用基线共享优化。R54最快固定一步的生成到CPU最短306.836ms，停止在该路径重复200ms取消网格；不重开1/2latent画质、阈值或精度网格。新的合并排程必须重新检查子候选恢复，不能直接继承R53零私有KV保证。",
+  "next_action": "核对R55实际PID2035264和status，不因观察超时重启。完成固定eager依赖对照及compiled三配对网络成本，区分数值诊断、语义、纯网络成本和应用端点。成功后才接入共同流水线；合并排程的恢复须另做资格。失败保留，不开精度/后端网格。",
   "next_required_work": [
     "Qualify and implement common parent-clean/next-first execution",
     "Reassess feasible input-response experiment from actual costs",
@@ -56,7 +56,7 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": null,
+  "active_launch": "evidence/TideKV_External_95_r55_launch.json",
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
@@ -71,5 +71,7 @@
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
   "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json",
-  "last_completed_launch": "evidence/TideKV_External_95_r54_launch.json"
+  "last_completed_launch": "evidence/TideKV_External_95_r54_launch.json",
+  "shared_pair_protocol": "evidence/TideKV_External_95_r55_protocol.json",
+  "shared_pair_source": "sources/lingbot_clean_first_pair_95.py"
 }

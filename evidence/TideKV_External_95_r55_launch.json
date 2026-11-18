@@ -1,0 +1,22 @@
+{
+  "pid": 2035264,
+  "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair",
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_clean_first_pair_95.py",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_r55_protocol.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_chunk_attention_profiles.json",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair"
+  ],
+  "log": "/home/ws/work/kv_video_exp/runs/external_baseline95_r55_shared_pair_launch/job.log",
+  "launched_utc": "2026-11-18T00:35:00.697059+00:00",
+  "protocol_sha256": "73ffb0c5bca3e8df5f1eefb680bf7fadf8297436cc9f32b52a92a437b34a9a04",
+  "source_sha256": {
+    "lingbot_clean_first_pair_95.py": "3aa58b172f54255408fbdd9e3379715797137468efc90317f5a121ad1f75fea3",
+    "probe_clean_first_pair_95.py": "5ab8dd72dacb23cfe874713f0c3c5184f93cdf12e491fe0fcd16a8db8cd47310"
+  },
+  "preflight": "CPU import passed without CUDA initialization"
+}
