@@ -1,0 +1,37 @@
+{
+  "schema": "external95_shared_cost_reflection/v1",
+  "updated_utc": "2026-11-18T01:53:07.040964+00:00",
+  "status": "frozen_cost_complete",
+  "summary": "公共合并执行下8组成本对照完成，24/24正式full与steady窗口有效。同输出/同恢复功能，Tide正常steady吞吐配对+0.262%、全段+0.158%；一次固定撤销时+0.499%/+0.318%，三轮全正。私有保护少94.488%，稳态allocated少1,096.875MiB（9.653%），全段allocated峰值相同。撤销恢复12.260→0.238ms（−98.057%）。对无保护TF正常steady吞吐−0.083%，以很小成本增加恢复功能。",
+  "baseline_scope": "TF is an independent paper adaptation; optimized row undo is an internal same-function control; original local four-step and uniform prefix are separately labelled. All applicable controls share merged execution.",
+  "evidence": {
+    "analysis": "evidence/TideKV_External_95_r59_analysis.json",
+    "components": "evidence/TideKV_External_95_r59_components.json",
+    "raw": "evidence/TideKV_External_95_r59_merged_cost.json",
+    "raw_sha256": "5957c79f594d8cd8bcb5dc9ba63f8f3db95f5154ec658e0bb90e2056466edbfb",
+    "formal_full_windows": 24,
+    "formal_steady_windows": 24,
+    "normal_and_cancel_matching_pairs": 3
+  },
+  "interpretation": [
+    "The concrete recovery saving survives the common merged schedule: already committed parent clean is retained; dead candidate slots are overwritten on same-position retry. It removes one chunk of KV undo and inverse/repeated roll work.",
+    "All matched protected comparisons have equal accepted RGB hashes, policy traces and RNG over three 16-chunk repeats. Full physical state qualification is R58, not newly inferred from hashes alone.",
+    "Ordinary and Tide have the same full-episode allocated peak of11726.016MiB. Mature-window allocated changes11362.680→10265.805MiB; those are different endpoints. No measured whole-run capacity crossing.",
+    "Normal snapshot/retirement savings are only a few ms per approximately1.10s chunk. One prescribed rejection adds about one extra full generation; cheaper rollback cannot remove that compute. Hence small end-to-end gains despite98%lower recovery cost.",
+    "TF accepted-token mean3.9613 over the complete episode, exactly4.0 in the steady window. On this trajectory there is essentially no late token-work reduction, while verifier costs remain.",
+    "Common merged execution improves native steady FPS by1.778% and full FPS by1.890%; that is public execution improvement, not Tide-exclusive.",
+    "Uniform one-step reaches32.996steadyFPS/34.150fullFPS but changes denoising and has no matching new dynamic quality label; do not attribute its125%steady increase to Tide.",
+    "Normal Tide vs unprotectedTF steady−0.0825% is the measured incremental price of recoverability. Do not compare protected and unprotected as identical capabilities.",
+    "The full peak time was not logged per operation. Common initial/terminal work can dominate it; the data do not identify a particular allocation as its unique cause.",
+    "R57 fixed samples remain diagnostic, not labels for R59. Three technical repeats on one modest-yaw trace do not establish a natural online quality-rejection rate or deadline success."
+  ],
+  "first_principles": "Saved bytes matter to latency only when their transfer/protection work lies on the critical path; memory matters to capacity only when it determines the relevant peak. Generate work dominates this full-quality local point. Use real history configuration to check baseline fidelity before concluding anything about the external algorithm.",
+  "next_question": "核对R60 PID2041764：只将模型及验证器历史改为论文6sink+18local，保持4latent、原阈值/采样/精度/输入；先检查新V布局下同父集成，再冻结硬件配置并生成native/TF/prefix1各253帧。收集提前接受分布和固定画面；不把诊断墙钟当FPS，不自动重开精度/阈值/200ms网格。",
+  "stopped": [
+    "UnchangedR59 repetitions",
+    "Unchanged200ms online cancellation grid",
+    "Threshold/window/precision sweeps to seek a positive number"
+  ],
+  "no_new_downloads": true,
+  "new_human_review_required": false
+}

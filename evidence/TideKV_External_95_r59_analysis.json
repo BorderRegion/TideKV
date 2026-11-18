@@ -1,0 +1,568 @@
+{
+  "schema": "external95_shared_cost_analysis/v1",
+  "arms": {
+    "native_serial": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 0.0,
+      "full_episode_FPS_median": 15.005244084301642,
+      "full_allocated_peak_MiB_median": 11724.4921875,
+      "steady_publication_FPS_median": 14.401454197098587,
+      "steady_allocated_peak_MiB_median": 10171.3505859375,
+      "accepted_call_to_CPU_ms_median": 1100.2190405000001,
+      "accepted_call_to_CPU_ms_min": 1097.999491,
+      "publication_gap_P95_ms_median": 1111.31964975,
+      "terminal_drain_ms_median": 202.969012,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0
+    },
+    "native_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 0.0,
+      "full_episode_FPS_median": 15.285772700273084,
+      "full_allocated_peak_MiB_median": 11724.4921875,
+      "steady_publication_FPS_median": 14.660800129779602,
+      "steady_allocated_peak_MiB_median": 10171.3505859375,
+      "accepted_call_to_CPU_ms_median": 1091.3330565,
+      "accepted_call_to_CPU_ms_min": 1090.072687,
+      "publication_gap_P95_ms_median": 1091.68631105,
+      "terminal_drain_ms_median": 203.872309,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0
+    },
+    "prefix1_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 0.0,
+      "full_episode_FPS_median": 34.14983380392169,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 32.99594827567831,
+      "steady_allocated_peak_MiB_median": 10176.6826171875,
+      "accepted_call_to_CPU_ms_median": 484.7014865,
+      "accepted_call_to_CPU_ms_min": 483.738089,
+      "publication_gap_P95_ms_median": 485.330595,
+      "terminal_drain_ms_median": 203.574559,
+      "mean_accepted_token_steps": 1.0,
+      "mean_accepted_executed_steps": 1.0
+    },
+    "tf_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 0.0,
+      "full_episode_FPS_median": 14.888435848105606,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 14.58903732327996,
+      "steady_allocated_peak_MiB_median": 10176.6826171875,
+      "accepted_call_to_CPU_ms_median": 1096.3683780000001,
+      "accepted_call_to_CPU_ms_min": 1094.501795,
+      "publication_gap_P95_ms_median": 1097.2131946,
+      "terminal_drain_ms_median": 203.566764,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0
+    },
+    "row_tf_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 1160.859619140625,
+      "full_episode_FPS_median": 14.856202951369731,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 14.54098123895302,
+      "steady_allocated_peak_MiB_median": 11362.6796875,
+      "accepted_call_to_CPU_ms_median": 1099.88969,
+      "accepted_call_to_CPU_ms_min": 1098.137535,
+      "publication_gap_P95_ms_median": 1100.716984,
+      "terminal_drain_ms_median": 203.928556,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0
+    },
+    "tide_tf_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 63.984619140625,
+      "full_episode_FPS_median": 14.879616303152513,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 14.578981250447056,
+      "steady_allocated_peak_MiB_median": 10265.8046875,
+      "accepted_call_to_CPU_ms_median": 1097.2479395,
+      "accepted_call_to_CPU_ms_min": 1095.120647,
+      "publication_gap_P95_ms_median": 1098.00456775,
+      "terminal_drain_ms_median": 203.834967,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0
+    },
+    "row_cancel_tf_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 1160.859619140625,
+      "full_episode_FPS_median": 14.089392937511535,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 13.154868296306955,
+      "steady_allocated_peak_MiB_median": 11362.6796875,
+      "accepted_call_to_CPU_ms_median": 1100.002596,
+      "accepted_call_to_CPU_ms_min": 924.546388,
+      "publication_gap_P95_ms_median": 1702.7028805000004,
+      "terminal_drain_ms_median": 204.222739,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0,
+      "reject_resolution_stream_ms_median": 12.260000228881836,
+      "reject_recovery_KV_copy_payload_values": [
+        5750784000
+      ]
+    },
+    "tide_cancel_tf_merged": {
+      "valid_full_windows": 3,
+      "valid_steady_windows": 3,
+      "private_snapshot_MiB": 63.984619140625,
+      "full_episode_FPS_median": 14.133659253519504,
+      "full_allocated_peak_MiB_median": 11726.015625,
+      "steady_publication_FPS_median": 13.223052270242363,
+      "steady_allocated_peak_MiB_median": 10265.8046875,
+      "accepted_call_to_CPU_ms_median": 1097.0282395,
+      "accepted_call_to_CPU_ms_min": 901.710301,
+      "publication_gap_P95_ms_median": 1684.3444699000004,
+      "terminal_drain_ms_median": 203.814488,
+      "mean_accepted_token_steps": 4.0,
+      "mean_accepted_executed_steps": 4.0,
+      "reject_resolution_stream_ms_median": 0.23817600309848785,
+      "reject_recovery_KV_copy_payload_values": [
+        0
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "method": "tide_tf_merged",
+      "baseline": "row_tf_merged",
+      "matching_accepted_trace_required": true,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.20552072225257234,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.2624824273222748
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.1575998379897081,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.28571064784244093
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.1559721088873145,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.2613304485411305
+        }
+      ],
+      "capability_scope": "Both provide matched rollback",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": 0.1575998379897081,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": 0.2624824273222748
+    },
+    {
+      "method": "tide_tf_merged",
+      "baseline": "tf_merged",
+      "matching_accepted_trace_required": true,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 63.984619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.04840307764915064,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.09885086932629461
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 63.984619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.059237552171842456,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.08252875138109461
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 63.984619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.06353554997515776,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.06866934799441005
+        }
+      ],
+      "capability_scope": "Protection added to unprotectedTF",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": -0.059237552171842456,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": -0.08252875138109461
+    },
+    {
+      "method": "row_tf_merged",
+      "baseline": "tf_merged",
+      "matching_accepted_trace_required": true,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 1160.859619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.25340300421725637,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.3603873432023619
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 1160.859619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.21649619251290497,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.36719029744589626
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 1160.859619140625,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -0.21916582130900863,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.32913965440035664
+        }
+      ],
+      "capability_scope": "Protection added to unprotectedTF",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": -0.21916582130900863,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": -0.3603873432023619
+    },
+    {
+      "method": "tide_cancel_tf_merged",
+      "baseline": "row_cancel_tf_merged",
+      "matching_accepted_trace_required": true,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.3318863345106893,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.49911692581827705
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.314181854422646,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.49165828324539973
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": true,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": -1096.875,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 0.31779935560884987,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 0.5183174198296614
+        }
+      ],
+      "capability_scope": "Both provide matched rollback",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": 0.31779935560884987,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": 0.49911692581827705
+    },
+    {
+      "method": "tf_merged",
+      "baseline": "native_merged",
+      "matching_accepted_trace_required": false,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -2.537114916524985,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.4133218879113554
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -2.599390033847482,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.4894876532275605
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": -2.5962683789885976,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": -0.4597644295821879
+        }
+      ],
+      "capability_scope": "Different algorithm or common execution comparison",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": -2.5962683789885976,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": -0.4597644295821879
+    },
+    {
+      "method": "native_merged",
+      "baseline": "native_serial",
+      "matching_accepted_trace_required": false,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 1.8901072955019416,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 1.7752467222927004
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 1.8695371724404497,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 1.800831562782479
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": true,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 0.0,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 1.9024062538031794,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 1.7776602862473734
+        }
+      ],
+      "capability_scope": "Different algorithm or common execution comparison",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": 1.8901072955019416,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": 1.7776602862473734
+    },
+    {
+      "method": "prefix1_merged",
+      "baseline": "native_merged",
+      "matching_accepted_trace_required": false,
+      "pairs": [
+        {
+          "round": 1,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 123.61274032121531,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 125.33058033271409
+        },
+        {
+          "round": 2,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 123.40927392771968,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 125.06239757443814
+        },
+        {
+          "round": 3,
+          "output_policy_RNG_equal": {
+            "RGB": false,
+            "policy": false,
+            "RNG": true
+          },
+          "full_allocated_peak_change_MiB": 1.5234375,
+          "private_snapshot_change_MiB": 0.0,
+          "full_timing_eligible": true,
+          "full_same_work_eligible": true,
+          "full_FPS_change_percent": 123.31386752782888,
+          "steady_timing_eligible": true,
+          "steady_same_work_eligible": true,
+          "steady_FPS_change_percent": 125.05458901804136
+        }
+      ],
+      "capability_scope": "Different algorithm or common execution comparison",
+      "full_eligible_pairs": 3,
+      "full_paired_median_FPS_change_percent": 123.40927392771968,
+      "steady_eligible_pairs": 3,
+      "steady_paired_median_FPS_change_percent": 125.06239757443814
+    }
+  ],
+  "formal_full_windows": 24,
+  "formal_steady_windows": 24,
+  "scope": [
+    "Independent TF adaptation with common merged execution; local18history/FP8/Sage/lightVAE, not authorH100runtime.",
+    "CPU publication capacity and prescribed rejection cost; no independent arrival, deadline-success or physical display claim.",
+    "Admission-to-CPU may include queued parent clean; it is not measured real user input latency.",
+    "Complete episode charges terminal clean; steady publication window contains equal clean/generate counts.",
+    "R57 sample inspection is not humanQ. Different algorithms and serial/merged arithmetic need separate quality interpretation.",
+    "Three technical pairs on one trajectory; no broad distribution or statistical significance claim.",
+    "Same-read-set ordinary minimal backup can also omit dead KV. Large parent-host copies are absent from this cost run."
+  ],
+  "raw_status_sha256": "5957c79f594d8cd8bcb5dc9ba63f8f3db95f5154ec658e0bb90e2056466edbfb",
+  "protocol_sha256": "db61fa1cc2099730eb344e8fbe266ddc45686974e1c96ee849396bfca425d925"
+}

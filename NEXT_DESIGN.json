@@ -1,15 +1,15 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "external95_shared_runtime_cost_running",
-  "updated_utc": "2026-11-18T01:34:18.895241+00:00",
+  "status": "external95_published_history_diagnostic_running",
+  "updated_utc": "2026-11-18T01:53:07.040964+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "现场核对R59 PID2041107并收集固定32次运行；正式full/steady计时资格分别核验，再检查同功能接受输出/策略/RNG。统计Tide对普通及未保护TF、公共合并、外部TF和固定一步各自增量，反思实际可行实时区间；不重复阈值/精度/未变200ms网格。",
+  "next_action": "核对R60 PID2041764：只将模型及验证器历史改为论文6sink+18local，保持4latent、原阈值/采样/精度/输入；先检查新V布局下同父集成，再冻结硬件配置并生成native/TF/prefix1各253帧。收集提前接受分布和固定画面；不把诊断墙钟当FPS，不自动重开精度/阈值/200ms网格。",
   "next_required_work": [
-    "Collect R59actualterminal state withoutrestarting from stale summaries",
-    "Separate publicmerge/externalalgorithm/privaterecovery gains andcosts",
-    "Reflect onreal-timefeasibility andupdate externalcomparison evidence before choosing any further experiment"
+    "Verify actual R60 PID/status; do not restart from summaries",
+    "Separate verifier saturation/configuration fidelity from Tide recovery cost",
+    "After diagnostic, decide a bounded next action or close this extension; no open-ended parameter sweep"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -23,7 +23,7 @@
   ],
   "new_human_review_required": false,
   "required_remaining_experiments": [
-    "Complete frozen R59 common-runtime normal/cancel costs and check matching outputs/timing eligibility"
+    "Finish frozenR60 one published24history configuration; assess integration, TF acceptance and fixed samples before any cost/online extension"
   ],
   "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
@@ -45,9 +45,9 @@
   "new_quality_status": "R57twentyprespecifiedframes coherent; no fullmotion/humanacceptance.",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "Qualify and implement common parent-clean/next-first execution",
-    "Reassess feasible input-response experiment from actual costs",
-    "Keep quality, storage, and same-function protection increments separate"
+    "Verify actual R60 PID/status; do not restart from summaries",
+    "Separate verifier saturation/configuration fidelity from Tide recovery cost",
+    "After diagnostic, decide a bounded next action or close this extension; no open-ended parameter sweep"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
@@ -56,22 +56,22 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": "evidence/TideKV_External_95_r59_launch.json",
+  "active_launch": "evidence/TideKV_External_95_r60_launch.json",
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
     "R43",
     "R44"
   ],
-  "latest_external_result": "evidence/TideKV_External_95_r54_capacity.json",
-  "latest_external_reflection": "evidence/TideKV_External_95_r58_reflection.json",
+  "latest_external_result": "evidence/TideKV_External_95_r59_merged_cost.json",
+  "latest_external_reflection": "evidence/TideKV_External_95_r59_reflection.json",
   "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
   "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_capacity_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
   "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json",
-  "last_completed_launch": "evidence/TideKV_External_95_r58_launch.json",
+  "last_completed_launch": "evidence/TideKV_External_95_r59_launch.json",
   "shared_pair_protocol": "evidence/TideKV_External_95_r56_protocol.json",
   "shared_pair_source": "sources/lingbot_clean_first_pair_95.py",
   "shared_pair_split_source": "sources/lingbot_clean_first_split_95.py",
@@ -79,5 +79,6 @@
   "shared_pipeline_source": "sources/lingbot_merged_pipeline_95.py",
   "merged_retry_protocol": "evidence/TideKV_External_95_r58_protocol.json",
   "shared_cost_protocol": "evidence/TideKV_External_95_r59_protocol.json",
-  "shared_cost_design": "evidence/TideKV_External_95_shared_cost_design.json"
+  "shared_cost_design": "evidence/TideKV_External_95_shared_cost_design.json",
+  "published_history_protocol": "evidence/TideKV_External_95_r60_protocol.json"
 }

@@ -1,0 +1,399 @@
+{
+  "schema": "external95_shared_cost_components/v1",
+  "arms": {
+    "native_serial": {
+      "full_mean_accepted_steps": 4.0,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.00035200000274926424,
+        "generation": 905.9673156738281,
+        "CPU_copy": 2.0869439840316772,
+        "resolution": 0.005504000000655651
+      }
+    },
+    "native_merged": {
+      "full_mean_accepted_steps": 4.0,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.00033599999733269215,
+        "generation": 1089.2279052734375,
+        "CPU_copy": 2.083471894264221,
+        "resolution": 0.005791999865323305
+      }
+    },
+    "prefix1_merged": {
+      "full_mean_accepted_steps": 1.0,
+      "steady_mean_accepted_steps": 1.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.002015999983996153,
+        "generation": 482.6112365722656,
+        "CPU_copy": 2.08296000957489,
+        "resolution": 0.01241600001230836
+      }
+    },
+    "tf_merged": {
+      "full_mean_accepted_steps": 3.961338141025641,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.003488000016659498,
+        "generation": 1094.2606201171875,
+        "CPU_copy": 2.082543969154358,
+        "resolution": 0.01360000018030405
+      }
+    },
+    "row_tf_merged": {
+      "full_mean_accepted_steps": 3.961338141025641,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.22595199942588806,
+        "generation": 1097.5518798828125,
+        "CPU_copy": 2.0798239707946777,
+        "resolution": 0.17179200053215027
+      }
+    },
+    "tide_tf_merged": {
+      "full_mean_accepted_steps": 3.961338141025641,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 0,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.22673600167036057,
+        "generation": 1094.9191284179688,
+        "CPU_copy": 2.0886560678482056,
+        "resolution": 0.07673599943518639
+      }
+    },
+    "row_cancel_tf_merged": {
+      "full_mean_accepted_steps": 3.961338141025641,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 3,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.2250239998102188,
+        "generation": 1097.6793823242188,
+        "CPU_copy": 2.0841920375823975,
+        "resolution": 0.17422400414943695
+      },
+      "rejected_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.22511999309062958,
+        "generation": 1098.312744140625,
+        "CPU_copy": 2.0816640853881836,
+        "resolution": 12.260000228881836
+      }
+    },
+    "tide_cancel_tf_merged": {
+      "full_mean_accepted_steps": 3.961338141025641,
+      "steady_mean_accepted_steps": 4.0,
+      "formal_accepted_chunks": 48,
+      "formal_rejected_chunks": 3,
+      "accepted_steady_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.22515200078487396,
+        "generation": 1094.6887817382812,
+        "CPU_copy": 2.089471936225891,
+        "resolution": 0.07673599943518639
+      },
+      "rejected_CUDA_interval_medians_ms": {
+        "admission_snapshot": 0.2287359982728958,
+        "generation": 1095.1669921875,
+        "CPU_copy": 2.0842559337615967,
+        "resolution": 0.23817600309848785
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "method": "tide_tf_merged",
+      "baseline": "row_tf_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 34.894911,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 23.026952
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 26.7969,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 25.088132
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 26.522455,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 22.944194
+        }
+      ]
+    },
+    {
+      "method": "tide_tf_merged",
+      "baseline": "tf_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -8.218252,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -89.1220703125,
+          "steady_allocated_change_percent": 0.8757477624582677,
+          "steady_wall_saved_ms": -8.671949
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -10.072236,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -89.1220703125,
+          "steady_allocated_change_percent": 0.8757477624582677,
+          "steady_wall_saved_ms": -7.246815
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -10.803975,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -89.1220703125,
+          "steady_allocated_change_percent": 0.8757477624582677,
+          "steady_wall_saved_ms": -6.029006
+        }
+      ]
+    },
+    {
+      "method": "row_tf_merged",
+      "baseline": "tf_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -43.113163,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -1185.9970703125,
+          "steady_allocated_change_percent": 11.654063656357504,
+          "steady_wall_saved_ms": -31.698901
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -36.869136,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -1185.9970703125,
+          "steady_allocated_change_percent": 11.654063656357504,
+          "steady_wall_saved_ms": -32.334947
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": -37.32643,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -1185.9970703125,
+          "steady_allocated_change_percent": 11.654063656357504,
+          "steady_wall_saved_ms": -28.9732
+        }
+      ]
+    },
+    {
+      "method": "tide_cancel_tf_merged",
+      "baseline": "row_cancel_tf_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 59.380032,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 48.306071
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 56.240219,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 47.605741
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 56.903085,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 1096.875,
+          "steady_allocated_change_percent": -9.65331268826194,
+          "steady_wall_saved_ms": 50.173461
+        }
+      ]
+    },
+    {
+      "method": "tf_merged",
+      "baseline": "native_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": -430.56265,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": -36.223892
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": -441.715762,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": -42.946233
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": -441.204915,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": -40.338508
+        }
+      ]
+    },
+    {
+      "method": "native_merged",
+      "baseline": "native_serial",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 312.623727,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 0.0,
+          "steady_allocated_change_percent": 0.0,
+          "steady_wall_saved_ms": 154.941113
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 309.433428,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 0.0,
+          "steady_allocated_change_percent": 0.0,
+          "steady_wall_saved_ms": 157.226371
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": 0.0,
+          "full_allocated_change_percent": 0.0,
+          "full_wall_saved_ms": 314.897794,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": 0.0,
+          "steady_allocated_change_percent": 0.0,
+          "steady_wall_saved_ms": 155.250103
+        }
+      ]
+    },
+    {
+      "method": "prefix1_merged",
+      "baseline": "native_merged",
+      "pairs": [
+        {
+          "round": 1,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": 9143.28313,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": 4854.504045
+        },
+        {
+          "round": 2,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": 9142.810616,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": 4851.500783
+        },
+        {
+          "round": 3,
+          "full_eligible": true,
+          "full_allocated_saved_MiB": -1.5234375,
+          "full_allocated_change_percent": 0.012993633119773307,
+          "full_wall_saved_ms": 9140.344804,
+          "steady_eligible": true,
+          "steady_allocated_saved_MiB": -5.33203125,
+          "steady_allocated_change_percent": 0.052422057473577865,
+          "steady_wall_saved_ms": 4852.82787
+        }
+      ]
+    }
+  ],
+  "reject_resolution_change_percent": -98.05729201752054,
+  "private_protection_change_percent": -94.48816910454751,
+  "scope": [
+    "CUDA intervals include host enqueue gaps; accepted generation includes lazy row KV snapshots.",
+    "Admission can wait for preceding clean on the same CUDA stream; it is not independent user-input response.",
+    "A prescribed full rejected candidate is counted as actual work; it is not a measured online rejection rate.",
+    "Steady allocated reduction and full-episode peak are separate. The full peak is unchanged in the matched arms.",
+    "No per-operation peak timestamp was saved; identical full peaks do not locate one particular allocation.",
+    "Do not add medians of overlapping/differently sampled intervals to claim an exact total decomposition."
+  ],
+  "raw_status_sha256": "5957c79f594d8cd8bcb5dc9ba63f8f3db95f5154ec658e0bb90e2056466edbfb"
+}
