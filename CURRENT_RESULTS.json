@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T02:12:49.586884+00:00",
+  "updated_utc": "2026-11-18T02:40:38.222552+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -462,6 +462,25 @@
       "sources": [
         "TideKV_External_95_r42_prefix_audit.json"
       ]
+    },
+    {
+      "id": "lingbot_external95_published_history_cost",
+      "topic": "单卡可恢复的外部投机算法",
+      "model": "Lingbot 1.3B",
+      "baseline": "Independent Speculative Forcing adaptation; ordinary protected rollback is an internal functional control.",
+      "result": "相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。 私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。 单次撤销的 GPU 恢复耗时 22.736→0.236 ms；从候选已到 CPU 至替代画面发布，三轮配对节省 45.050 ms。从被撤销候选开始生成至替代发布节省 47.165 ms。",
+      "quality": "同功能配对所有尝试 RGB、按步 token 数和 RNG 匹配。无新增人评。",
+      "scope": "当前六组共十八次正式运行使用单张 RTX 5080、同一相机轨迹、每块四个潜帧和 24 潜帧历史，均通过编译与在线调优检查。抽帧来自相同配置的另一运行，原生/外部算法的跨进程逐块哈希均不同；正式同功能配对输出一致，尚无本批人工接受标签。计时端点为主机发布，未设置独立输入到达。",
+      "sources": [
+        "TideKV_External_95_r61_analysis.json",
+        "TideKV_External_95_r62_protocol.json",
+        "TideKV_External_95_r62_result.json",
+        "TideKV_External_95_r62_analysis.json",
+        "TideKV_External_95_r62_all_attempts.json",
+        "TideKV_External_95_r62_reflection.json",
+        "TideKV_External_95_completion_audit.json",
+        "TideKV_External_95_report_delivery.json"
+      ]
     }
   ],
   "sources_sha256": {
@@ -494,7 +513,15 @@
     "TideKV_Browser_82_summary.json": "a1ff39c40e0a7fa3f76ac39cb4eeaa94e8848c12498d6c9c7189c79fc478bf8d",
     "TideKV_Supplement_83_summary.json": "52331c18ba47b1d1226541a9744c53667e48647f646c923721a2cfd08b195685",
     "Waypoint_Cost_P8_33_summary.json": "c0ff4554161d679e20026a31cc196e14decdbe1777eb5812aee28185f8dd3107",
-    "TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb"
+    "TideKV_P4_Same_Visibility_86_audit.json": "00b6a17696b09f7a5945683066967de3094c27d3f64976249efe81105fc39edb",
+    "TideKV_External_95_r61_analysis.json": "7951e477649156bd1148bbbbab30c189da79585282b4fed1c1e329233bf6a577",
+    "TideKV_External_95_r62_protocol.json": "bad6ff9253556366b40ec98315fff0c41274310ac31dd942753852acdda2bd0d",
+    "TideKV_External_95_r62_result.json": "84bd70274fc3348cbe6401c4f469e7ba8bc670ba8c1cbbb9bd5026ebcaed1fcf",
+    "TideKV_External_95_r62_analysis.json": "4b4dca9db2d2eb7a862ddd3970914cf4664b56c383c02502934106caeafccf91",
+    "TideKV_External_95_r62_all_attempts.json": "8bada25759a28a8b687e34d3288f6d1b5cddc7eea6d059f8058b919f10eaf7ca",
+    "TideKV_External_95_r62_reflection.json": "7ceb51758f426edddfab8ba82a7e9b59b2521ad85e971e4aeb807170f1213658",
+    "TideKV_External_95_completion_audit.json": "e7ecd0559a3f0a71bf7701bff2dd5e0b9c29b87479745bc8f7b3bbf69a1a5dd0",
+    "TideKV_External_95_report_delivery.json": "de8951665080ba5ea8abed3bca9dc38faee6bacefd381f4fc59ecebe13a781c0"
   },
   "scientific_status": "NARROW_GO_version_lifetime_and_recovery_mechanism; native60_endpoint=NO_GO_native60_capacity",
   "new_experiments": {
@@ -755,5 +782,22 @@
     "visual": "evidence/TideKV_External_95_r60_visual.json",
     "application_FPS": false,
     "human_quality_accepted": false
+  },
+  "published_history_cost95": {
+    "decision": "固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。",
+    "summary": "相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。",
+    "memory": "私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。",
+    "recovery": "单次撤销的 GPU 恢复耗时 22.736→0.236 ms；从候选已到 CPU 至替代画面发布，三轮配对节省 45.050 ms。从被撤销候选开始生成至替代发布节省 47.165 ms。",
+    "scope": "当前六组共十八次正式运行使用单张 RTX 5080、同一相机轨迹、每块四个潜帧和 24 潜帧历史，均通过编译与在线调优检查。抽帧来自相同配置的另一运行，原生/外部算法的跨进程逐块哈希均不同；正式同功能配对输出一致，尚无本批人工接受标签。计时端点为主机发布，未设置独立输入到达。",
+    "sources": [
+      "evidence/TideKV_External_95_r61_analysis.json",
+      "evidence/TideKV_External_95_r62_protocol.json",
+      "evidence/TideKV_External_95_r62_result.json",
+      "evidence/TideKV_External_95_r62_analysis.json",
+      "evidence/TideKV_External_95_r62_all_attempts.json",
+      "evidence/TideKV_External_95_r62_reflection.json",
+      "evidence/TideKV_External_95_completion_audit.json",
+      "evidence/TideKV_External_95_report_delivery.json"
+    ]
   }
 }

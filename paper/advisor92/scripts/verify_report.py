@@ -59,6 +59,17 @@ pdf=R/'TideKV_Research_Report_zh.pdf'
 info=subprocess.check_output(['pdfinfo',str(pdf)],text=True)
 pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M)[1]);assert pages==10
 text=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True)
+external=json.loads((R/'data/external_provenance.json').read_text())
+assert external['valid_full']==external['valid_steady']==18 and len(external['arms'])==6
+page=text.split('\f')[9]
+compact=lambda s: re.sub(r'\s+', '', s).replace('＋','+').replace('（','(').replace('）',')')
+for arm in external['arms'].values():
+    row=[line for line in page.splitlines() if compact(arm['label']) in compact(line)]
+    table_values=[f"{arm[key]:.2f}" for key in ['full_fps','steady_fps','steady_GiB']]
+    table_values.append(f"{arm['private_MiB']:.1f}")
+    assert any(compact(line).endswith(''.join(table_values)) for line in row),(arm,row)
+for term in ['Speculative Forcing','独立','49,920','3.936','固定抽帧']:
+    assert compact(term) in compact(page),term
 for value in ['88.02','85.71','1.531','0.468','17.92','48.389','2,584','5,044','0.078','14.39','91.19','21.572','1.971','34/80','16/80']:
     assert value in text,value
 for pattern in [r'阶段\s*\d',r'\bS[1-9]\d*\b',r'\bM(?:78|81)\b',r'\bW(?:21|22)\b',r'review\d+',r'阶段性汇报']:
@@ -76,7 +87,8 @@ result=dict(status='passed',pages=pages,pdf_bytes=pdf.stat().st_size,pdf_sha256=
     cancellation_groups_recomputed=cancel_checks,all_fonts_embedded_with_unicode=True,
     no_overfull_or_missing_glyphs=True,no_internal_experiment_ids_in_rendered_text=True,
     per_page_extracted_characters=[len(x) for x in text.split('\f') if x.strip()],
-    vector_figures=5,new_inference_runs=0,new_human_labels=0,
+    vector_figures=5,external_formal_runs=external['valid_full'],external_warmups=6,
+    external_cost_raw_sha256=external['sha256'],new_human_labels=0,
     warning_lines=[x for x in log.splitlines() if 'Underfull' in x],
     visual_inspection='Recorded separately after viewing rendered pages; this script cannot judge layout aesthetics.')
 (R/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')

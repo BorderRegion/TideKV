@@ -1,0 +1,109 @@
+{
+  "matched": [
+    {
+      "cancelled": false,
+      "repeat": 1,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 16
+    },
+    {
+      "cancelled": false,
+      "repeat": 2,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 16
+    },
+    {
+      "cancelled": false,
+      "repeat": 3,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 16
+    },
+    {
+      "cancelled": true,
+      "repeat": 1,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 17,
+      "ordinary": {
+        "reject_and_retry_ms": 2026.779623,
+        "ready_rejected_to_retry_publication_ms": 926.143291,
+        "publish_gap_ms": 2026.812546,
+        "recovery_stream_ms": 12.260000228881836
+      },
+      "tide": {
+        "reject_and_retry_ms": 1998.716863,
+        "ready_rejected_to_retry_publication_ms": 901.970307,
+        "publish_gap_ms": 1998.74632,
+        "recovery_stream_ms": 0.23535999655723572
+      },
+      "paired_saved_ms": {
+        "reject_and_retry_ms": 28.0627599999998,
+        "ready_rejected_to_retry_publication_ms": 24.17298399999993,
+        "publish_gap_ms": 28.066226000000142,
+        "recovery_stream_ms": 12.0246402323246
+      }
+    },
+    {
+      "cancelled": true,
+      "repeat": 2,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 17,
+      "ordinary": {
+        "reject_and_retry_ms": 2026.621711,
+        "ready_rejected_to_retry_publication_ms": 926.371837,
+        "publish_gap_ms": 2026.655415,
+        "recovery_stream_ms": 12.263839721679688
+      },
+      "tide": {
+        "reject_and_retry_ms": 1999.664555,
+        "ready_rejected_to_retry_publication_ms": 902.164578,
+        "publish_gap_ms": 1999.69359,
+        "recovery_stream_ms": 0.2415039986371994
+      },
+      "paired_saved_ms": {
+        "reject_and_retry_ms": 26.95715599999994,
+        "ready_rejected_to_retry_publication_ms": 24.207259000000022,
+        "publish_gap_ms": 26.961824999999862,
+        "recovery_stream_ms": 12.022335723042488
+      }
+    },
+    {
+      "cancelled": true,
+      "repeat": 3,
+      "matching_all_attempts_including_discard": true,
+      "steady_cost_eligible": true,
+      "matched_attempt_count": 17,
+      "ordinary": {
+        "reject_and_retry_ms": 2027.173326,
+        "ready_rejected_to_retry_publication_ms": 925.934422,
+        "publish_gap_ms": 2027.219013,
+        "recovery_stream_ms": 12.258111953735352
+      },
+      "tide": {
+        "reject_and_retry_ms": 2000.021598,
+        "ready_rejected_to_retry_publication_ms": 902.087682,
+        "publish_gap_ms": 2000.057597,
+        "recovery_stream_ms": 0.23817600309848785
+      },
+      "paired_saved_ms": {
+        "reject_and_retry_ms": 27.15172800000005,
+        "ready_rejected_to_retry_publication_ms": 23.846740000000068,
+        "publish_gap_ms": 27.161415999999917,
+        "recovery_stream_ms": 12.019935950636864
+      }
+    }
+  ],
+  "cancel_pairs": 3,
+  "cancel_median_saved_ms": {
+    "reject_and_retry_ms": 27.15172800000005,
+    "ready_rejected_to_retry_publication_ms": 24.17298399999993,
+    "publish_gap_ms": 27.161415999999917,
+    "recovery_stream_ms": 12.022335723042488
+  },
+  "scope": "reject_and_retry starts at admission of the first, ultimately rejected candidate. ready_rejected_to_retry_publication starts when that candidate is available on CPU, just before abort. Both end at accepted retry publication. recovery_stream uses GPU events around resolution. Policy equality uses recorded per-step token counts. Arrival deadlines and display are separate endpoints.",
+  "raw_sha256": "5957c79f594d8cd8bcb5dc9ba63f8f3db95f5154ec658e0bb90e2056466edbfb"
+}

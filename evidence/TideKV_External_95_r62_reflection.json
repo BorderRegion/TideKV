@@ -1,0 +1,200 @@
+{
+  "schema": "tidekv_external95_final_reflection/v1",
+  "created_utc": "2026-11-18T02:39:57.825718+00:00",
+  "comparison": "相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。",
+  "memory": "私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。",
+  "recovery": "单次撤销的 GPU 恢复耗时 22.736→0.236 ms；从候选已到 CPU 至替代画面发布，三轮配对节省 45.050 ms。从被撤销候选开始生成至替代发布节省 47.165 ms。",
+  "scope": "当前六组共十八次正式运行使用单张 RTX 5080、同一相机轨迹、每块四个潜帧和 24 潜帧历史，均通过编译与在线调优检查。抽帧来自相同配置的另一运行，原生/外部算法的跨进程逐块哈希均不同；正式同功能配对输出一致，尚无本批人工接受标签。计时端点为主机发布，未设置独立输入到达。",
+  "conclusion": "固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。",
+  "allocator_phases_MiB": {
+    "native_merged": {
+      "prefix": 13369.8046875,
+      "steady": 11816.6630859375,
+      "steady_through_drain": 11816.6630859375,
+      "full": 13369.8046875
+    },
+    "tf_merged": {
+      "prefix": 13371.328125,
+      "steady": 11823.5185546875,
+      "steady_through_drain": 11823.5185546875,
+      "full": 13371.328125
+    },
+    "row_tf_merged": {
+      "prefix": 13371.328125,
+      "steady": 13009.515625,
+      "steady_through_drain": 13009.515625,
+      "full": 13371.328125
+    },
+    "tide_tf_merged": {
+      "prefix": 13371.328125,
+      "steady": 11912.640625,
+      "steady_through_drain": 11912.640625,
+      "full": 13371.328125
+    },
+    "row_cancel_tf_merged": {
+      "prefix": 13371.328125,
+      "steady": 13009.515625,
+      "steady_through_drain": 13009.515625,
+      "full": 13371.328125
+    },
+    "tide_cancel_tf_merged": {
+      "prefix": 13371.328125,
+      "steady": 11912.640625,
+      "steady_through_drain": 11912.640625,
+      "full": 13371.328125
+    }
+  },
+  "steady_components": {
+    "native_merged": {
+      "per_run_mean_token_steps": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.0025279999244958162,
+        "generation": 1290.9620361328125,
+        "CPU_copy": 2.134495973587036,
+        "resolution": 0.00558399991132319
+      },
+      "steady_min_admission_to_CPU_ms": 1292.015399
+    },
+    "tf_merged": {
+      "per_run_mean_token_steps": [
+        3.9365484775641026,
+        3.9365484775641026,
+        3.9365484775641026
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.003648000070825219,
+        "generation": 1297.8547973632812,
+        "CPU_copy": 2.13264000415802,
+        "resolution": 0.013935999944806099
+      },
+      "steady_min_admission_to_CPU_ms": 1297.970064
+    },
+    "row_tf_merged": {
+      "per_run_mean_token_steps": [
+        3.9365484775641026,
+        3.9365484775641026,
+        3.9365484775641026
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.22993599623441696,
+        "generation": 1300.36376953125,
+        "CPU_copy": 2.1320160627365112,
+        "resolution": 0.1789119988679886
+      },
+      "steady_min_admission_to_CPU_ms": 1299.987571
+    },
+    "tide_tf_merged": {
+      "per_run_mean_token_steps": [
+        3.9365484775641026,
+        3.9365484775641026,
+        3.9365484775641026
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.22835199534893036,
+        "generation": 1297.6030883789062,
+        "CPU_copy": 2.134752035140991,
+        "resolution": 0.07657600194215775
+      },
+      "steady_min_admission_to_CPU_ms": 1299.16074
+    },
+    "row_cancel_tf_merged": {
+      "per_run_mean_token_steps": [
+        3.9365484775641026,
+        3.9365484775641026,
+        3.9365484775641026
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.2316640019416809,
+        "generation": 1300.432373046875,
+        "CPU_copy": 2.1318399906158447,
+        "resolution": 0.18014400452375412
+      },
+      "steady_min_admission_to_CPU_ms": 1102.27168
+    },
+    "tide_cancel_tf_merged": {
+      "per_run_mean_token_steps": [
+        3.9365484775641026,
+        3.9365484775641026,
+        3.9365484775641026
+      ],
+      "steady_accepted_CUDA_median_ms": {
+        "admission_snapshot": 0.22868800163269043,
+        "generation": 1298.05517578125,
+        "CPU_copy": 2.1376320123672485,
+        "resolution": 0.07815999910235405
+      },
+      "steady_min_admission_to_CPU_ms": 1058.829305
+    }
+  },
+  "quality_diagnostic_to_timing_cross_process": [
+    {
+      "arm": "native_merged",
+      "repeat": 1,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    },
+    {
+      "arm": "native_merged",
+      "repeat": 2,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    },
+    {
+      "arm": "native_merged",
+      "repeat": 3,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    },
+    {
+      "arm": "tf_merged",
+      "repeat": 1,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    },
+    {
+      "arm": "tf_merged",
+      "repeat": 2,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    },
+    {
+      "arm": "tf_merged",
+      "repeat": 3,
+      "matching_RGB_chunks": 0,
+      "total_chunks": 16,
+      "end_RNG_equal": true
+    }
+  ],
+  "cross_process_scope": "Only exact RGB chunk hashes tie fixed visual samples to a timed trajectory. Numerical differences across processes with the same configured model remain possible. No new human labels.",
+  "time_boundaries": {
+    "full": "253 RGB from generate0 admission to clean15 drain; excludes cache init and model loading",
+    "steady": "128 RGB, publish7 to publish15",
+    "memory": "PyTorch allocated bytes after cache initialization; prefix ends at publish7, post includes terminal clean"
+  },
+  "causal_interpretation": [
+    "A fresh same-position retry overwrites the candidate slot before it can be read. Retain the completed parent clean, undo ring position, recover auxiliary state and RNG. An ordinary implementation following this exact read-set rule can obtain the same saving.",
+    "The largest relative change is in protection, once per rejection. The frozen test rejects one fully generated unpublished candidate among 16 accepted chunks. Both execute the doomed denoising and the replacement. Steady later tokens execute all four steps, so removing KV copies cannot remove those forward passes.",
+    "Two finite histories were measured. Differences across batches are descriptive and also include layout/dispatch; they do not establish an isolated causal effect of history length.",
+    "R45 single-latent comparison and fixed-one-step examples retain their quality limitations. Faster execution alone did not repair accepted quality. Independent-arrival and human acceptance measurements from other settings must remain separate."
+  ],
+  "inputs": {
+    "evidence/TideKV_External_95_r59_all_attempts.json": "b559d00b3e444209b8cd15ef1544235879489e22ea61a8e38ee0aa5d8103083e",
+    "evidence/TideKV_External_95_r60_visual.json": "be75800b120fb5ce05866dcd591274de82957df7a7a6d0d361d0a3f08534847d",
+    "evidence/TideKV_External_95_r60_paper_window.json": "1f4982ac0818cc2d75940943607cbcb1bef61dd6e56dd0d9f9c674a338633dcb",
+    "evidence/TideKV_External_95_r61_result.json": "db4721249dae4e0d2c236fbe8cc71b82846f583126af16a6f423d924fa178685",
+    "evidence/TideKV_External_95_r61_analysis.json": "7951e477649156bd1148bbbbab30c189da79585282b4fed1c1e329233bf6a577",
+    "evidence/TideKV_External_95_r62_protocol.json": "bad6ff9253556366b40ec98315fff0c41274310ac31dd942753852acdda2bd0d",
+    "evidence/TideKV_External_95_r62_result.json": "84bd70274fc3348cbe6401c4f469e7ba8bc670ba8c1cbbb9bd5026ebcaed1fcf",
+    "evidence/TideKV_External_95_r62_analysis.json": "4b4dca9db2d2eb7a862ddd3970914cf4664b56c383c02502934106caeafccf91",
+    "evidence/TideKV_External_95_r62_all_attempts.json": "8bada25759a28a8b687e34d3288f6d1b5cddc7eea6d059f8058b919f10eaf7ca"
+  }
+}

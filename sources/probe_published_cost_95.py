@@ -135,6 +135,8 @@ class Probe(HistoryProbe):
             row.update(steady_start_ns=steady_start,steady_end_ns=steady_end,
                 full_start_ns=full_start,full_end_ns=full_end,
                 terminal_drain_ms=(full_end-steady_end)/1e6,
+                prefix_peak_allocated_bytes=prefix_peak,
+                steady_through_drain_peak_allocated_bytes=torch.cuda.max_memory_allocated(),
                 full_peak_allocated_bytes=max(prefix_peak,torch.cuda.max_memory_allocated()),
                 full_peak_reserved_bytes=max(prefix_reserved_peak,torch.cuda.max_memory_reserved()),
                 full_counters=counter_delta(full_after,full_before),
@@ -178,6 +180,7 @@ if __name__=='__main__':
     recovery=json.loads(gate.read_text())
     assert recovery['protocol']['window_frames']==PROTOCOL['window_frames']==18
     assert validate_recovery(recovery)['recovery_qualified']
+    assert base.file_sha(args.attention_profiles)==PROTOCOL['attention_profiles_sha256']
     assert PROTOCOL['arms']==[] and len(PROTOCOL['round_orders'])==4
     expected=sorted(PROTOCOL['round_orders'][0])
     assert len(expected)==len(set(expected))==6 and all(sorted(x)==expected for x in PROTOCOL['round_orders'])

@@ -1,4 +1,4 @@
-当前入口：External95 R54容量已完成，R53同父恢复通过；最新状态/下一步以CURRENT_STATE和CURRENT_DECISION为准。旧running按历史读取。
+最新外部对照已完成。[六组结果](evidence/TideKV_External_95_current_comparison.txt) · [正确性](evidence/TideKV_External_95_r61_analysis.json) · [归因与范围](evidence/TideKV_External_95_r62_reflection.json) · [目标核查](evidence/TideKV_External_95_completion_audit.json)。
 
 # TideKV 证据索引
 

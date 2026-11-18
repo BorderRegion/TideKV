@@ -1,0 +1,16 @@
+{
+  "pid": 2043390,
+  "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r62_published_cost",
+  "command": [
+    "/home/ws/work/kv_video_exp/envs/flashdreams-lingbot-01/bin/python",
+    "/home/ws/work/kv_video_exp/research/probe_published_cost_95.py",
+    "--output",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r62_published_cost",
+    "--protocol",
+    "/home/ws/work/kv_video_exp/research/TideKV_External_95_r62_protocol.json",
+    "--attention-profiles",
+    "/home/ws/work/kv_video_exp/runs/external_baseline95_r60_paper_window/frozen_attention_profiles.json"
+  ],
+  "protocol_sha256": "bad6ff9253556366b40ec98315fff0c41274310ac31dd942753852acdda2bd0d",
+  "launched_utc": "2026-11-18T02:20:45.018549+00:00"
+}

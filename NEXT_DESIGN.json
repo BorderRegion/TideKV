@@ -1,16 +1,12 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "external95_published_history_recovery_running",
-  "updated_utc": "2026-11-18T02:12:49.586884+00:00",
+  "status": "external95_bounded_external_comparison_completed",
+  "updated_utc": "2026-11-18T02:40:38.222552+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": 82,
+  "last_performance_batch": "external95_r62",
   "completed_series": "80-83",
-  "next_action": "核对R61 PID2042871并收集24history真实模型同父恢复结果；通过后只做6组固定公共运行时成本：native、TF、普通/Tide正常及同位置一次撤销。复用R59计时边界，保护/外部算法/整段与稳态显存各自报告。固定一步后段模糊不作为同等质量加速；不调阈值/精度或重开未变200ms网格。",
-  "next_required_work": [
-    "Verify actual R61 PID/status; preserve anyfailure",
-    "Onlyafterqualification freeze recoveryhash and six-arm protocol",
-    "Afterfinitecosts consolidate comparison/limitations and audit full objective; noautomatic newgrid"
-  ],
+  "next_action": "本轮预先确定的对照已结束。后续若要主张可接受画质下的期限收益，需在同一工作点观察独立输入到达、主机或显示端点及本批接受性。",
+  "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
     "learned selectors61/64",
@@ -22,10 +18,7 @@
     "Unchanged R54 200ms cancellation"
   ],
   "new_human_review_required": false,
-  "required_remaining_experiments": [
-    "Complete frozenR61same-parent recovery at24history",
-    "Ifqualified: finite6arm publishedhistorycosts withmatchingsemantic/timing gates, no thresholdsearch"
-  ],
+  "required_remaining_experiments": [],
   "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
   "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
@@ -36,20 +29,16 @@
   "chinese_reading": "paper/chinese88/TideKV_Chinese_88.pdf",
   "bilingual_delivery": "evidence/TideKV_Chinese_88_delivery.json",
   "review_questions": "evidence/TideKV_Contribution_91_questions.json",
-  "manuscript_work": "Chinese advisor report revised:10pages/five vector figures. Frozen existing evidence only; user authorized report edit and storage cleanup if needed.",
+  "manuscript_work": "Ten-page Chinese advisor report with updated baseline provenance and six measured external-method arms.",
   "writing_materials": "materials/writing90/00_START_HERE.txt",
   "mechanism_derivation": "evidence/TideKV_Contribution_91_review.txt",
   "advisor_report": "paper/advisor92/TideKV_Research_Report_zh.pdf",
   "latest_historical_review": "evidence/TideKV_History_93_review.txt",
-  "report_followup": "Correct baseline-origin labels after valid external measurements; historical report94 not yet changed.",
-  "advisor_report_delivery": "evidence/TideKV_Report_94_delivery.json",
+  "report_followup": "Completed and delivered on ac6.",
+  "advisor_report_delivery": "evidence/TideKV_External_95_report_delivery.json",
   "new_quality_status": "R60native/TF fixedsamples coherent; prefix1lateblur, no newhumanlabel.",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
-  "external_baseline_priority": [
-    "Verify actual R61 PID/status; preserve anyfailure",
-    "Onlyafterqualification freeze recoveryhash and six-arm protocol",
-    "Afterfinitecosts consolidate comparison/limitations and audit full objective; noautomatic newgrid"
-  ],
+  "external_baseline_priority": [],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
   "closed_current_branch": "TF+P4afterR20; native-RNG X-Cache after0/696reuse. No threshold/backend/noise grid.",
@@ -57,22 +46,22 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": "evidence/TideKV_External_95_r61_launch.json",
+  "active_launch": null,
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
     "R43",
     "R44"
   ],
-  "latest_external_result": "evidence/TideKV_External_95_r59_merged_cost.json",
-  "latest_external_reflection": "evidence/TideKV_External_95_r60_reflection.json",
-  "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
+  "latest_external_result": "evidence/TideKV_External_95_r62_analysis.json",
+  "latest_external_reflection": "evidence/TideKV_External_95_r62_reflection.json",
+  "latest_scope_audit": "evidence/TideKV_External_95_completion_audit.json",
   "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_capacity_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
   "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json",
-  "last_completed_launch": "evidence/TideKV_External_95_r60_launch.json",
+  "last_completed_launch": "evidence/TideKV_External_95_r62_launch.json",
   "shared_pair_protocol": "evidence/TideKV_External_95_r56_protocol.json",
   "shared_pair_source": "sources/lingbot_clean_first_pair_95.py",
   "shared_pair_split_source": "sources/lingbot_clean_first_split_95.py",
@@ -82,5 +71,6 @@
   "shared_cost_protocol": "evidence/TideKV_External_95_r59_protocol.json",
   "shared_cost_design": "evidence/TideKV_External_95_shared_cost_design.json",
   "published_history_protocol": "evidence/TideKV_External_95_r60_protocol.json",
-  "published_history_retry_protocol": "evidence/TideKV_External_95_r61_protocol.json"
+  "published_history_retry_protocol": "evidence/TideKV_External_95_r61_protocol.json",
+  "published_history_cost_protocol": "evidence/TideKV_External_95_r62_protocol.json"
 }

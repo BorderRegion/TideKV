@@ -1,0 +1,81 @@
+{
+  "schema": "tidekv_external95_bounded_goal_audit/v1",
+  "created_utc": "2026-11-18T02:40:38.222552+00:00",
+  "status": "completed_finite_external_comparison_and_improvement_validation",
+  "decision": "固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。",
+  "unestablished": [
+    "在这一新配置中同时验证人工可接受、真实到达、200 ms 和显示端收益",
+    "直接运行作者原版系统的 FPS 或跨场景普遍加速",
+    "普适学习预测器或多个用户动作候选的并行收益"
+  ],
+  "checks": [
+    {
+      "question": "适用场景及来源",
+      "finding": "单 RTX 5080，当前输入。Matrix 对照为官方默认；Speculative Forcing 为独立移植，普通保护为自建同功能控制。",
+      "sources": {
+        "evidence/TideKV_External_95_protocol.json": "802eefd5d5294ab8dff997c1bbe5d8de8bec1b531dfbde56374489889c115601"
+      }
+    },
+    {
+      "question": "外部算法及公共优化",
+      "finding": "论文阈值、每块四潜帧、6+18 历史；公共 clean/下一首步合并。FP8、轻解码器与本地整数采样仍限定范围。",
+      "sources": {
+        "evidence/TideKV_External_95_r60_analysis.json": "ed8694b411c52c3be20b0a70c9cb98a5600806da10d3d74d3a73e70b1fe453c3",
+        "evidence/TideKV_External_95_r62_protocol.json": "bad6ff9253556366b40ec98315fff0c41274310ac31dd942753852acdda2bd0d"
+      }
+    },
+    {
+      "question": "负面结果及机理",
+      "finding": "原保护或调度在生成侧引入额外代价，四步模型后半段提前退出机会耗尽；固定一步出现后段模糊。",
+      "sources": {
+        "evidence/TideKV_External_95_r60_reflection.json": "fd6b7a931878dbb7f7bb83072ca4da2ef0159f2358b10a3e6aece5f0371f5b1c",
+        "evidence/TideKV_External_95_r60_visual.json": "be75800b120fb5ce05866dcd591274de82957df7a7a6d0d361d0a3f08534847d",
+        "evidence/TideKV_External_95_scope_quality_audit.json": "919cf21f7a83976a6ef34a0170e1f74094d3d21d41864087821f942776d643d9",
+        "evidence/TideKV_External_95_r59_components.json": "cf65822736e1d0987d3be6b40611b3c8f8f6b7dad35dfc2553f94f4a775b0a79"
+      }
+    },
+    {
+      "question": "恢复最小状态验证",
+      "finding": "三处同父参考、十二次拒绝、六次接受比较通过，核对状态、输出及 RNG。恢复拷贝载荷根据源码计数。",
+      "sources": {
+        "evidence/TideKV_External_95_r61_analysis.json": "7951e477649156bd1148bbbbab30c189da79585282b4fed1c1e329233bf6a577",
+        "evidence/TideKV_External_95_r61_result.json": "db4721249dae4e0d2c236fbe8cc71b82846f583126af16a6f423d924fa178685"
+      }
+    },
+    {
+      "question": "全段、稳态与显存",
+      "finding": "六种配置、三轮正式重复、两种固定计时端点；同语义组对齐所有生成尝试和末端 RNG。按阶段报告分配峰值。",
+      "sources": {
+        "evidence/TideKV_External_95_r62_result.json": "84bd70274fc3348cbe6401c4f469e7ba8bc670ba8c1cbbb9bd5026ebcaed1fcf",
+        "evidence/TideKV_External_95_r62_analysis.json": "4b4dca9db2d2eb7a862ddd3970914cf4664b56c383c02502934106caeafccf91",
+        "evidence/TideKV_External_95_r62_all_attempts.json": "8bada25759a28a8b687e34d3288f6d1b5cddc7eea6d059f8058b919f10eaf7ca",
+        "evidence/TideKV_External_95_r62_reflection.json": "7ceb51758f426edddfab8ba82a7e9b59b2521ad85e971e4aeb807170f1213658"
+      }
+    },
+    {
+      "question": "独立输入与质量边界",
+      "finding": "旧单潜帧在线工作点测过真实到达和期限，但画质失败；新工作点完成容量和撤销成本测量、新人工接受性及达标的联合结论尚未建立。",
+      "sources": {
+        "evidence/TideKV_External_95_r45_deadline_outcomes.json": "be9328e2fb34b97bfeba307fcc1bd6bf39b1d0de415401dc74794726175e98a6",
+        "evidence/TideKV_External_95_scope_quality_audit.json": "919cf21f7a83976a6ef34a0170e1f74094d3d21d41864087821f942776d643d9",
+        "evidence/TideKV_External_95_r60_visual.json": "be75800b120fb5ce05866dcd591274de82957df7a7a6d0d361d0a3f08534847d"
+      }
+    },
+    {
+      "question": "第二种外部算法",
+      "finding": "X-Cache 原阈值在 696 次机会中未触发；全算和强制触发有资格测试，未将该工作量报告为外部 FPS 收益。",
+      "sources": {
+        "evidence/TideKV_External_95_r24_xcache_qualification.json": "3d7bb4e291e16948a11664c7f9f1555781237b8e7e5f273c7017314c0c7859c8"
+      }
+    },
+    {
+      "question": "交付、传输与停止",
+      "finding": "模型、原视频和张量留 5080；中文十页报告覆盖默认、自建和外部论文比较，经 IPv6 更新 ac6。保留失败记录，本轮冻结对照已结束。",
+      "sources": {
+        "evidence/TideKV_External_95_report_delivery.json": "de8951665080ba5ea8abed3bca9dc38faee6bacefd381f4fc59ecebe13a781c0",
+        "evidence/TideKV_External_95_r61_receipt.json": "d8b93c450b34a6d1fb2f87d02a27763ef7ea5245e51fc96364178d5d2510753c",
+        "evidence/TideKV_External_95_r62_receipt.json": "d99545e293c2f0c58cc58bae5b48485edf70dd77439ae571e659e00c6a857dbf"
+      }
+    }
+  ]
+}

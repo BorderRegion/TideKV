@@ -1,0 +1,55 @@
+{
+  "raw": "evidence/TideKV_External_95_r62_result.json",
+  "sha256": "84bd70274fc3348cbe6401c4f469e7ba8bc670ba8c1cbbb9bd5026ebcaed1fcf",
+  "protocol_sha256": "bad6ff9253556366b40ec98315fff0c41274310ac31dd942753852acdda2bd0d",
+  "valid_full": 18,
+  "valid_steady": 18,
+  "arms": {
+    "native_merged": {
+      "label": "原生四步",
+      "full_fps": 13.420128082075845,
+      "steady_fps": 12.376005724430174,
+      "steady_GiB": 11.53971004486084,
+      "private_MiB": 0.0
+    },
+    "tf_merged": {
+      "label": "外部论文算法（独立适配）",
+      "full_fps": 13.4122692297474,
+      "steady_fps": 12.305754533541613,
+      "steady_GiB": 11.546404838562012,
+      "private_MiB": 0.0
+    },
+    "row_tf_merged": {
+      "label": "同算法＋普通保护（自建）",
+      "full_fps": 13.39088897824566,
+      "steady_fps": 12.279122593583674,
+      "steady_GiB": 12.704605102539062,
+      "private_MiB": 1160.859619140625
+    },
+    "tide_tf_merged": {
+      "label": "同算法＋TideKV",
+      "full_fps": 13.413318499645136,
+      "steady_fps": 12.306604410962343,
+      "steady_GiB": 11.633438110351562,
+      "private_MiB": 63.984619140625
+    },
+    "row_cancel_tf_merged": {
+      "label": "普通保护＋一次撤销",
+      "full_fps": 12.651226757198017,
+      "steady_fps": 11.101787203814423,
+      "steady_GiB": 12.704605102539062,
+      "private_MiB": 1160.859619140625
+    },
+    "tide_cancel_tf_merged": {
+      "label": "TideKV＋一次撤销",
+      "full_fps": 12.69604210592042,
+      "steady_fps": 11.163910911106887,
+      "steady_GiB": 11.633438110351562,
+      "private_MiB": 63.984619140625
+    }
+  },
+  "pairing": "median of three within-round FPS ratios",
+  "timing": "CPU publication; first image/text preparation and cache initialization excluded",
+  "quality_source": "evidence/TideKV_External_95_r60_visual.json",
+  "rollback_source": "evidence/TideKV_External_95_r61_analysis.json"
+}

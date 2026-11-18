@@ -1,26 +1,30 @@
 {
-  "reviewed_utc": "2026-11-17T12:16:23.859510+00:00",
-  "pdf_sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
-  "pages_inspected": [
+  "reviewed_utc": "2026-11-18T02:40:38.201074+00:00",
+  "result": "passed",
+  "pdf_sha256": "8b8e82f988403fb32984422d3a0b898b215e40d630338e957e241abd2e08f591",
+  "previously_reviewed_pdf_sha256": "de4efbd11f369a1fe3a490a141a9972b175657f6bbf934e9eb63bdb5daf58970",
+  "pages_visually_inspected": [
     1,
+    9,
+    10
+  ],
+  "render_width_pixels": 1100,
+  "verified_identical_body_pixels_pages": [
     2,
     3,
     4,
     5,
     6,
     7,
-    8,
-    9,
-    10
+    8
   ],
-  "render_width_pixels": 1100,
-  "method": "Manually inspected all rendered pages in four contact sheets with view_image",
-  "result": "passed",
+  "unchanged_body_render_width": 800,
+  "unchanged_body_excluded_header_pixels": 100,
   "checks": [
-    "Ten intentional pages, no blank pages or split sections",
-    "All five vector figures legible with no label overlap",
-    "Tables, captions, equations and references fit within margins",
-    "Natural Chinese progression without internal experiment identifiers"
+    "All six baseline-origin rows and absolute cost values are legible.",
+    "Page 9 references fit above the footer.",
+    "Ten pages; five earlier vector figures retain the reviewed layout.",
+    "Both different-run diagnostic samples and lack of new human ratings are identified."
   ],
   "new_labels": 0
 }

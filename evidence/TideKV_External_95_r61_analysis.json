@@ -1,0 +1,142 @@
+{
+  "schema": "external95_merged_retry_analysis/v1",
+  "recovery_qualified": true,
+  "actual_parent_camera_independence_positions": 3,
+  "unprotected_repeat_positions": 3,
+  "rejected_candidates": 12,
+  "protected_accepted_comparisons": 6,
+  "private_storage": {
+    "row": {
+      "KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "total_bytes": 1217249536,
+      "private_MiB": 1160.859619140625,
+      "recovery_KV_copy_payload_values": [
+        9201254400
+      ]
+    },
+    "tide": {
+      "KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "total_bytes": 67092736,
+      "private_MiB": 63.984619140625,
+      "recovery_KV_copy_payload_values": [
+        0
+      ]
+    }
+  },
+  "private_storage_change_percent": -94.48816910454751,
+  "checkpoint_KV_saved_MiB": 1096.875,
+  "rows": [
+    {
+      "index": 6,
+      "kind": "row",
+      "attempt": 0,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 6,
+      "kind": "row",
+      "attempt": 1,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 6,
+      "kind": "tide",
+      "attempt": 0,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    },
+    {
+      "index": 6,
+      "kind": "tide",
+      "attempt": 1,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    },
+    {
+      "index": 7,
+      "kind": "row",
+      "attempt": 0,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 7,
+      "kind": "row",
+      "attempt": 1,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 7,
+      "kind": "tide",
+      "attempt": 0,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    },
+    {
+      "index": 7,
+      "kind": "tide",
+      "attempt": 1,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    },
+    {
+      "index": 8,
+      "kind": "row",
+      "attempt": 0,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 8,
+      "kind": "row",
+      "attempt": 1,
+      "private_KV_bytes": 1150156800,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 9201254400
+    },
+    {
+      "index": 8,
+      "kind": "tide",
+      "attempt": 0,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    },
+    {
+      "index": 8,
+      "kind": "tide",
+      "attempt": 1,
+      "private_KV_bytes": 0,
+      "auxiliary_bytes": 67092736,
+      "recovery_KV_copy_payload_bytes": 0
+    }
+  ],
+  "application_FPS": false,
+  "whole_GPU_memory_saving": false,
+  "human_quality_accepted": false,
+  "scopes": [
+    "One mature unpublished child; rejection after completed generation and before publication.",
+    "Actual batched parent clean remains committed across retries. Dense first step overwrites dead candidate slots.",
+    "Auxiliary/RNG checkpoint at child admission; ordinary row backup after parent clean, before child roll.",
+    "Publication releases child undo before its own later clean; no revocation of published frames.",
+    "Diagnostic full host snapshots and per-layer copies excluded from application memory and timing.",
+    "Recovery copy payload is source-level clone/copy counting, not measured DRAM traffic or saved time.",
+    "Both controls share the externalTF and merged execution. Same-read-set minimal backup can also omit dead KV."
+  ],
+  "raw_status_sha256": "db4721249dae4e0d2c236fbe8cc71b82846f583126af16a6f423d924fa178685",
+  "protocol_sha256": "d3485ac6231fc80316442703ae87cac0186381ad12efcea06459e685486f7a37"
+}

@@ -1,10 +1,8 @@
 # TideKV（朝汐）
 
-当前进展：论文24latent历史配置诊断完成：native/TF/prefix1各253帧，延期串行同父输出/完整KV/RNG精确；合并数值不同但有限。TF平均3.936步，提前接受2.392%；后8块49,920token全部四步，增加历史没有恢复稳态提前结束。native/TF固定抽帧结构正常，固定一步192/252帧明显模糊；无新增人评或FPS。
+相同外部投机算法、输出和撤销功能下，TideKV 相对普通保护的稳态吞吐变化为 +0.219%，含一次撤销为 +0.560%；全段分别为 +0.164% 和 +0.354%。相对无保护的外部算法，正常稳态为 +0.002%。 私有保护 1,160.860→63.985 MiB，减少 94.488%；稳态分配峰值少 1,096.875 MiB（8.431%）。普通/Tide 的全段分配峰值分别为 13,371.328/13,371.328 MiB，峰值均发生于前八块。
 
-最新性能：R59同功能steady+0.262%、一次固定取消+0.499%；私有保护−94.488%、稳态allocated少1.07GiB，全段峰值相同。不是外部算法全部收益；完整表见current_comparison。
-
-下一步：核对R61 PID2042871并收集24history真实模型同父恢复结果；通过后只做6组固定公共运行时成本：native、TF、普通/Tide正常及同位置一次撤销。复用R59计时边界，保护/外部算法/整段与稳态显存各自报告。固定一步后段模糊不作为同等质量加速；不调阈值/精度或重开未变200ms网格。
+固定对照和机制验证已完成。可支持的主张是按重试的合法读取范围减少保护状态与撤销成本。一般性的整段加速和满足画质要求的 200 ms 显示响应仍未建立。 [六组数值与来源](evidence/TideKV_External_95_current_comparison.txt) · [恢复验证](evidence/TideKV_External_95_r61_analysis.json) · [十页中文汇报](paper/advisor92/TideKV_Research_Report_zh.pdf)。
 
 范围：R45计时/恢复成本有效，但其单latent工作点画质失败，且TF全为首步退出、缺论文共享维护合并；不是完整作者强运行时或已接受质量案例。历史Matrix/Waypoint已接受结果保持。详见[适配与画质审计](evidence/TideKV_External_95_scope_quality_audit.json)、[统一分块诊断](evidence/TideKV_External_95_r48_reflection.json)。
 
