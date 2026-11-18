@@ -1,0 +1,689 @@
+{
+  "schema": "external95_fourframe_capacity_analysis/v1",
+  "raw_status": "completed_fourframe_capacity",
+  "protocol_sha256": "1315c52f56e34284e819a3b1f3e630820976b6888311d943e3b327194e05cc41",
+  "human_quality_accepted": false,
+  "independent_inputs": false,
+  "complete_author_runtime": false,
+  "arms": {
+    "native4": {
+      "valid_windows": 3,
+      "complete_cycle_fps": {
+        "median": 14.322629299392906,
+        "minimum": 14.306105112630657,
+        "maximum": 14.339820950833431,
+        "p95": 14.338101785689378
+      },
+      "cycle_ms": {
+        "median": 1117.7271855,
+        "minimum": 1114.523221,
+        "maximum": 1119.176486,
+        "p95": 1118.630185
+      },
+      "generation_to_CPU_ms": {
+        "median": 914.683869,
+        "minimum": 911.997563,
+        "maximum": 915.877911,
+        "p95": 915.4940051
+      },
+      "release_gap_ms": {
+        "median": 1117.414818,
+        "minimum": 1114.592733,
+        "maximum": 1119.00539,
+        "p95": 1118.945224
+      },
+      "allocated_peak_MiB": {
+        "median": 10171.3505859375,
+        "minimum": 10171.3505859375,
+        "maximum": 10171.3505859375,
+        "p95": 10171.3505859375
+      },
+      "reserved_peak_MiB": {
+        "median": 12268.0,
+        "minimum": 12268.0,
+        "maximum": 12268.0,
+        "p95": 12268.0
+      },
+      "private_snapshot_MiB": {
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "p95": 0.0
+      },
+      "mean_token_steps": 4.0,
+      "mean_executed_token_steps": 4.0,
+      "CUDA_intervals_ms": {
+        "snapshot": {
+          "median": 0.004431999986991286,
+          "minimum": 0.004031999967992306,
+          "maximum": 0.013824000023305416,
+          "p95": 0.005988800199702383
+        },
+        "generate": {
+          "median": 907.6312255859375,
+          "minimum": 904.8858032226562,
+          "maximum": 908.7200927734375,
+          "p95": 908.3578704833984
+        },
+        "copy": {
+          "median": 7.088079929351807,
+          "minimum": 6.983295917510986,
+          "maximum": 7.423840045928955,
+          "p95": 7.235430431365967
+        },
+        "clean": {
+          "median": 202.9346694946289,
+          "minimum": 201.9352264404297,
+          "maximum": 203.52569580078125,
+          "p95": 203.49385986328124
+        }
+      }
+    },
+    "prefix1": {
+      "valid_windows": 3,
+      "complete_cycle_fps": {
+        "median": 31.359309710878023,
+        "minimum": 31.35908725519376,
+        "maximum": 31.39958197407804,
+        "p95": 31.395554747758037
+      },
+      "cycle_ms": {
+        "median": 510.0590585,
+        "minimum": 509.109504,
+        "maximum": 511.188999,
+        "p95": 510.601201
+      },
+      "generation_to_CPU_ms": {
+        "median": 307.53171299999997,
+        "minimum": 306.835877,
+        "maximum": 308.152805,
+        "p95": 308.09178915
+      },
+      "release_gap_ms": {
+        "median": 509.90248,
+        "minimum": 508.907447,
+        "maximum": 510.890228,
+        "p95": 510.749448
+      },
+      "allocated_peak_MiB": {
+        "median": 10176.6826171875,
+        "minimum": 10176.6826171875,
+        "maximum": 10176.6826171875,
+        "p95": 10176.6826171875
+      },
+      "reserved_peak_MiB": {
+        "median": 12294.0,
+        "minimum": 12294.0,
+        "maximum": 12294.0,
+        "p95": 12294.0
+      },
+      "private_snapshot_MiB": {
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "p95": 0.0
+      },
+      "mean_token_steps": 1.0,
+      "mean_executed_token_steps": 1.0,
+      "CUDA_intervals_ms": {
+        "snapshot": {
+          "median": 0.004544000141322613,
+          "minimum": 0.004064000211656094,
+          "maximum": 0.006527999881654978,
+          "p95": 0.0052383999107405545
+        },
+        "generate": {
+          "median": 300.1769256591797,
+          "minimum": 299.7476501464844,
+          "maximum": 301.01141357421875,
+          "p95": 300.8898956298828
+        },
+        "copy": {
+          "median": 7.128352165222168,
+          "minimum": 7.017568111419678,
+          "maximum": 7.597919940948486,
+          "p95": 7.297358250617981
+        },
+        "clean": {
+          "median": 202.37841033935547,
+          "minimum": 201.95420837402344,
+          "maximum": 203.0129852294922,
+          "p95": 202.8397430419922
+        }
+      }
+    },
+    "tf": {
+      "valid_windows": 3,
+      "complete_cycle_fps": {
+        "median": 13.441991490923453,
+        "minimum": 13.428771104595949,
+        "maximum": 13.449982320387027,
+        "p95": 13.44918323744067
+      },
+      "cycle_ms": {
+        "median": 1195.3401205,
+        "minimum": 1144.877312,
+        "maximum": 1240.864329,
+        "p95": 1238.40909305
+      },
+      "generation_to_CPU_ms": {
+        "median": 992.536572,
+        "minimum": 942.207648,
+        "maximum": 1037.812375,
+        "p95": 1035.6407692
+      },
+      "release_gap_ms": {
+        "median": 1218.571279,
+        "minimum": 1145.081732,
+        "maximum": 1240.790898,
+        "p95": 1238.701043
+      },
+      "allocated_peak_MiB": {
+        "median": 10176.6826171875,
+        "minimum": 10176.6826171875,
+        "maximum": 10176.6826171875,
+        "p95": 10176.6826171875
+      },
+      "reserved_peak_MiB": {
+        "median": 12296.0,
+        "minimum": 12296.0,
+        "maximum": 12296.0,
+        "p95": 12296.0
+      },
+      "private_snapshot_MiB": {
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "p95": 0.0
+      },
+      "mean_token_steps": 3.6354366987179487,
+      "mean_executed_token_steps": 3.6641025641025644,
+      "CUDA_intervals_ms": {
+        "snapshot": {
+          "median": 0.004384000087156892,
+          "minimum": 0.003936000168323517,
+          "maximum": 0.00687999976798892,
+          "p95": 0.006187199871055783
+        },
+        "generate": {
+          "median": 985.1713256835938,
+          "minimum": 934.9918212890625,
+          "maximum": 1030.7227783203125,
+          "p95": 1028.5761352539062
+        },
+        "copy": {
+          "median": 7.141263961791992,
+          "minimum": 6.8618879318237305,
+          "maximum": 7.867936134338379,
+          "p95": 7.38424961566925
+        },
+        "clean": {
+          "median": 202.84295654296875,
+          "minimum": 202.0779571533203,
+          "maximum": 203.32179260253906,
+          "p95": 203.10009841918946
+        }
+      }
+    },
+    "row_tf": {
+      "valid_windows": 3,
+      "complete_cycle_fps": {
+        "median": 13.413483466010552,
+        "minimum": 13.404350995155092,
+        "maximum": 13.415756442878251,
+        "p95": 13.415529145191481
+      },
+      "cycle_ms": {
+        "median": 1197.174878,
+        "minimum": 1147.576702,
+        "maximum": 1242.39755,
+        "p95": 1242.29550645
+      },
+      "generation_to_CPU_ms": {
+        "median": 994.6270185,
+        "minimum": 944.363309,
+        "maximum": 1039.411082,
+        "p95": 1039.00126825
+      },
+      "release_gap_ms": {
+        "median": 1220.924338,
+        "minimum": 1147.659871,
+        "maximum": 1242.274645,
+        "p95": 1242.170986
+      },
+      "allocated_peak_MiB": {
+        "median": 11362.6796875,
+        "minimum": 11362.6796875,
+        "maximum": 11362.6796875,
+        "p95": 11362.6796875
+      },
+      "reserved_peak_MiB": {
+        "median": 12296.0,
+        "minimum": 12296.0,
+        "maximum": 12296.0,
+        "p95": 12296.0
+      },
+      "private_snapshot_MiB": {
+        "median": 1160.859619140625,
+        "minimum": 1160.859619140625,
+        "maximum": 1160.859619140625,
+        "p95": 1160.859619140625
+      },
+      "mean_token_steps": 3.6354366987179487,
+      "mean_executed_token_steps": 3.6641025641025644,
+      "CUDA_intervals_ms": {
+        "snapshot": {
+          "median": 3.0475999116897583,
+          "minimum": 3.0362560749053955,
+          "maximum": 3.082335948944092,
+          "p95": 3.075843131542206
+        },
+        "generate": {
+          "median": 984.3430480957031,
+          "minimum": 934.1572875976562,
+          "maximum": 1029.28076171875,
+          "p95": 1028.7897644042969
+        },
+        "copy": {
+          "median": 7.160959959030151,
+          "minimum": 7.012608051300049,
+          "maximum": 7.541344165802002,
+          "p95": 7.326089572906494
+        },
+        "clean": {
+          "median": 202.98400115966797,
+          "minimum": 202.13343811035156,
+          "maximum": 203.333984375,
+          "p95": 203.27050323486327
+        }
+      }
+    },
+    "tide_tf": {
+      "valid_windows": 3,
+      "complete_cycle_fps": {
+        "median": 13.432145494290898,
+        "minimum": 13.42618785978884,
+        "maximum": 13.452241581002571,
+        "p95": 13.450231972331403
+      },
+      "cycle_ms": {
+        "median": 1195.5953690000001,
+        "minimum": 1145.444176,
+        "maximum": 1241.501697,
+        "p95": 1240.12232305
+      },
+      "generation_to_CPU_ms": {
+        "median": 992.6620665,
+        "minimum": 942.921163,
+        "maximum": 1038.400489,
+        "p95": 1036.95817585
+      },
+      "release_gap_ms": {
+        "median": 1219.149244,
+        "minimum": 1146.124967,
+        "maximum": 1242.11485,
+        "p95": 1240.346559
+      },
+      "allocated_peak_MiB": {
+        "median": 10265.8046875,
+        "minimum": 10265.8046875,
+        "maximum": 10265.8046875,
+        "p95": 10265.8046875
+      },
+      "reserved_peak_MiB": {
+        "median": 12296.0,
+        "minimum": 12296.0,
+        "maximum": 12296.0,
+        "p95": 12296.0
+      },
+      "private_snapshot_MiB": {
+        "median": 63.984619140625,
+        "minimum": 63.984619140625,
+        "maximum": 63.984619140625,
+        "p95": 63.984619140625
+      },
+      "mean_token_steps": 3.6354366987179487,
+      "mean_executed_token_steps": 3.6641025641025644,
+      "CUDA_intervals_ms": {
+        "snapshot": {
+          "median": 0.22884799540042877,
+          "minimum": 0.22297599911689758,
+          "maximum": 0.2630400061607361,
+          "p95": 0.2514175891876221
+        },
+        "generate": {
+          "median": 985.1919250488281,
+          "minimum": 935.605224609375,
+          "maximum": 1031.05224609375,
+          "p95": 1029.6401733398438
+        },
+        "copy": {
+          "median": 7.141183853149414,
+          "minimum": 6.975103855133057,
+          "maximum": 7.445375919342041,
+          "p95": 7.36377899646759
+        },
+        "clean": {
+          "median": 203.04257202148438,
+          "minimum": 202.4944305419922,
+          "maximum": 203.6387481689453,
+          "p95": 203.23530960083008
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "tf_vs_native4": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -6.205367790137483,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -6.040173862166654,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -6.240880610062605,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": -6.205367790137483,
+        "minimum": -6.240880610062605,
+        "maximum": -6.040173862166654,
+        "p95": -6.0566932549637365
+      },
+      "protected_execution_outputs_matched": false
+    },
+    "prefix1_vs_native4": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 118.96774082282451,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 119.20228786234301,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 118.9478384148571,
+          "allocated_peak_difference_MiB": 5.33203125,
+          "private_snapshot_change_percent": null
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": 118.96774082282451,
+        "minimum": 118.9478384148571,
+        "maximum": 119.20228786234301,
+        "p95": 119.17883315839116
+      },
+      "protected_execution_outputs_matched": false
+    },
+    "tf_vs_prefix1": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -57.16509114200732,
+          "allocated_peak_difference_MiB": 0.0,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -57.135563203227505,
+          "allocated_peak_difference_MiB": 0.0,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": false,
+            "active_tokens_all_chunks": false,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -57.17741720186117,
+          "allocated_peak_difference_MiB": 0.0,
+          "private_snapshot_change_percent": null
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": -57.16509114200732,
+        "minimum": -57.17741720186117,
+        "maximum": -57.135563203227505,
+        "p95": -57.138515997105486
+      },
+      "protected_execution_outputs_matched": false
+    },
+    "row_tf_vs_tf": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -0.2544678252617283,
+          "allocated_peak_difference_MiB": 1185.9970703125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -0.2800217199495858,
+          "allocated_peak_difference_MiB": 1185.9970703125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -0.11384242434636649,
+          "allocated_peak_difference_MiB": 1185.9970703125,
+          "private_snapshot_change_percent": null
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": -0.2544678252617283,
+        "minimum": -0.2800217199495858,
+        "maximum": -0.11384242434636649,
+        "p95": -0.12790496443790267
+      },
+      "protected_execution_outputs_matched": true
+    },
+    "tide_tf_vs_tf": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 0.016797498775300568,
+          "allocated_peak_difference_MiB": 89.1220703125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -0.07324804988311229,
+          "allocated_peak_difference_MiB": 89.1220703125,
+          "private_snapshot_change_percent": null
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": -0.019236643375541984,
+          "allocated_peak_difference_MiB": 89.1220703125,
+          "private_snapshot_change_percent": null
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": -0.019236643375541984,
+        "minimum": -0.07324804988311229,
+        "maximum": 0.016797498775300568,
+        "p95": 0.013194084560216313
+      },
+      "protected_execution_outputs_matched": true
+    },
+    "tide_tf_vs_row_tf": {
+      "pairs": [
+        {
+          "round": 1,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 0.27195736803711235,
+          "allocated_peak_difference_MiB": -1096.875,
+          "private_snapshot_change_percent": -94.48816910454751
+        },
+        {
+          "round": 2,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 0.20735430716378733,
+          "allocated_peak_difference_MiB": -1096.875,
+          "private_snapshot_change_percent": -94.48816910454751
+        },
+        {
+          "round": 3,
+          "eligible": true,
+          "observed_equal": {
+            "RGB_all_chunks": true,
+            "active_tokens_all_chunks": true,
+            "RNG_before": true,
+            "RNG_after": true
+          },
+          "fps_change_percent": 0.09471360523520822,
+          "allocated_peak_difference_MiB": -1096.875,
+          "private_snapshot_change_percent": -94.48816910454751
+        }
+      ],
+      "paired_fps_change_percent": {
+        "median": 0.20735430716378733,
+        "minimum": 0.09471360523520822,
+        "maximum": 0.27195736803711235,
+        "p95": 0.26549706194977984
+      },
+      "protected_execution_outputs_matched": true
+    }
+  },
+  "invalid_formal_windows": [],
+  "valid_formal_windows": 15,
+  "scope": [
+    "253 RGB frames/run, static camera; final 128 frames timed, final clean drained.",
+    "No cancellation, independently arriving input, physical display, or new human acceptance.",
+    "CUDA intervals include host enqueue gaps and are not pure GPU kernel durations.",
+    "Three technical rounds in one process, one scene/seed; not generalization confidence intervals.",
+    "Same-function protection comparisons are distinct from externally published TF policy versus native.",
+    "Shared clean/next-first merge remains absent; no complete author runtime replication claim.",
+    "No current RGB/hash match implies unrecorded full-state equivalence; R53 qualifies same-parent recovery separately."
+  ],
+  "raw_sha256": "e8cc0d563f1b1e48f3026e9874a43182a9f6aa59d8b1eaa1ccbecf23d007968f"
+}

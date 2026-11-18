@@ -1,0 +1,89 @@
+{
+  "schema": "external95_fourframe_capacity_visual_screen/v1",
+  "source_status_sha256": "e8cc0d563f1b1e48f3026e9874a43182a9f6aa59d8b1eaa1ccbecf23d007968f",
+  "source_script_sha256": "27239c591ab3073ffc4f3cddd814a2f0f845f190a7a039b9ab9338f2b833ae86",
+  "samples": [
+    {
+      "arm": "native4",
+      "frame": 237,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/native4_frame237.png",
+      "sha256": "14a027355348cc880ed17defb13831498b47f598981685cd07d55aac22707de7",
+      "bytes": 472033
+    },
+    {
+      "arm": "native4",
+      "frame": 244,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/native4_frame244.png",
+      "sha256": "ba2dd74e1d493d0ae3c5819ca29cbc2c8530d8a22cbe8959d6381616dbfabe4f",
+      "bytes": 470209
+    },
+    {
+      "arm": "native4",
+      "frame": 252,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/native4_frame252.png",
+      "sha256": "3cdcf532caf15aa7d3444c8b67342b6bc3baccdea4816d09294502d4c31e0454",
+      "bytes": 471088
+    },
+    {
+      "arm": "tf",
+      "frame": 237,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/tf_frame237.png",
+      "sha256": "b974ca5aa1895d0c88dac505f68bd2b1a33445fb0da170d8563c6d20d27e0197",
+      "bytes": 469436
+    },
+    {
+      "arm": "tf",
+      "frame": 244,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/tf_frame244.png",
+      "sha256": "6c4195fae77176b28fe36a33741ca1c516becd73c1471b952b03103e7095d35b",
+      "bytes": 468764
+    },
+    {
+      "arm": "tf",
+      "frame": 252,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/tf_frame252.png",
+      "sha256": "3d54252527fc8f50e90565e8ee8f9592e5283f6811d83518f28323f0dc43f9c9",
+      "bytes": 469673
+    },
+    {
+      "arm": "prefix1",
+      "frame": 237,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/prefix1_frame237.png",
+      "sha256": "20b31990c7f41575e9fb6253c1721af1d5925cc90c0c1b7e76ea9ff52902bae2",
+      "bytes": 480654
+    },
+    {
+      "arm": "prefix1",
+      "frame": 244,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/prefix1_frame244.png",
+      "sha256": "7687fd7ebf4d43411a03cd08c93b960f67dfe38db5fc98915bea2d1fcd1e86dc",
+      "bytes": 479694
+    },
+    {
+      "arm": "prefix1",
+      "frame": 252,
+      "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/prefix1_frame252.png",
+      "sha256": "5713ff226526316e3760be1a3fc0f363b6a48f45bacd7f8707e731d51ceddf24",
+      "bytes": 480640
+    }
+  ],
+  "contact_sheet": {
+    "path": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity/fixed_frame_screen/fixed_frame_audit.jpg",
+    "sha256": "520cbda844efc7c17cf926ebe9a15b8bd3ef81e3350980860287b3bd0b756c28",
+    "bytes": 239628
+  },
+  "GPU_used": false,
+  "human_quality_accepted": false,
+  "scope": "Three prespecified frames in the saved final chunk of three round1 static rollouts; no full-sequence/motion acceptance.",
+  "transfer": {
+    "bytes": 239628,
+    "models_or_video_bytes": 0,
+    "route": "ExistingSSHIPv4fallback: prior IPv6 verification found no real AAAA on5080; necessary 239628B diagnostic only",
+    "local_path": "/tmp/tidekv95_r54_visual/fixed_frame_audit.jpg"
+  },
+  "assistant_inspection": {
+    "structural_screen": "All nine fixed samples retain coherent stones, grass, and sky. No gross color collapse or geometry failure is visible in this static last chunk.",
+    "differences": "The three policies produce somewhat different scene appearance and framing; not pixel-equivalent.",
+    "quality_scope": "Assistant image inspection only, no motion/full-sequence or human acceptance label."
+  }
+}

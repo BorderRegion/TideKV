@@ -1,16 +1,15 @@
 {
   "schema": "tidekv_next_design/v28",
-  "status": "external95_fourframe_capacity_running",
-  "updated_utc": "2026-11-18T00:07:31.892644+00:00",
+  "status": "external95_shared_execution_preparation",
+  "updated_utc": "2026-11-18T00:25:31.933412+00:00",
   "current_method": "frozen77",
   "last_performance_batch": 82,
   "completed_series": "80-83",
-  "next_action": "Poll actual R54 PID/status, collect allfixed20runs and15measuredwindows withcompile/JIT/attention gates. Reportnative4/prefix1/independentTF andmatchednormalprotection separately; nohostreferenceorforcedcancelcost inthese timings. Useactualgeneration/clean/copycost todecide feasibledeadlinefollowup, no no-opgrid. Sharedclean/nextfirstruntimegap remains. Recoveredoldlength2movementfailuremeans do notreopenchunksizegrid. Naturalpublished24framehistorycandidate remainsunlaunched andrequiresaccountingforVlayoutguard.",
+  "next_action": "补齐共用parent-clean/next-first执行：先复用已有波前及Lingbot分段前向，做一个同父状态的有限依赖/实际模型资格，再决定是否计时。所有适用基线共享优化。R54最快固定一步的生成到CPU最短306.836ms，停止在该路径重复200ms取消网格；不重开1/2latent画质、阈值或精度网格。新的合并排程必须重新检查子候选恢复，不能直接继承R53零私有KV保证。",
   "next_required_work": [
-    "Collect finitecorrect-grouping capacityagainstnative4,prefix1,TFandnormalprotection",
-    "Usecapacitytospecifyfeasible realtime freshness/recovery test",
-    "Accountforcommonclean/nextfirst executiongap",
-    "Keepmotion/absolutequality andhost/physicaldisplay scope explicit"
+    "Qualify and implement common parent-clean/next-first execution",
+    "Reassess feasible input-response experiment from actual costs",
+    "Keep quality, storage, and same-function protection increments separate"
   ],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -18,12 +17,13 @@
     "Qwen pressure grids",
     "native60 capacity tuning",
     "previous failed FP8 quality branches",
-    "Closedpairedlength2movementgrid"
+    "Closedpairedlength2movementgrid",
+    "Unchanged R54 capacity",
+    "Unchanged R54 200ms cancellation"
   ],
   "new_human_review_required": false,
   "required_remaining_experiments": [
-    "Completefinitefivearmcapacity",
-    "Feasible real-timecomparisonderivedfromactualcosts"
+    "One bounded matching-parent shared-execution qualification before a shared performance comparison"
   ],
   "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
@@ -42,12 +42,12 @@
   "latest_historical_review": "evidence/TideKV_History_93_review.txt",
   "report_followup": "Correct baseline-origin labels after valid external measurements; historical report94 not yet changed.",
   "advisor_report_delivery": "evidence/TideKV_Report_94_delivery.json",
-  "new_quality_status": "native4/TF/prefix1 staticfixedsamplescoherent; same-latentlightVAEcoherent; nohumanordynamicacceptance",
+  "new_quality_status": "Nine late static samples atframes237/244/252 coherent acrossnative4/TF/prefix1; no new human/motion acceptance",
   "external_baseline_selection": "evidence/TideKV_External_95_baseline_plan.txt",
   "external_baseline_priority": [
-    "Collectfinitefivearmcapacity",
-    "Useactualcoststoselectrealtimefollowup",
-    "Sharedruntimecomparisonandconditionalnaturalhistorypressure"
+    "Qualify and implement common parent-clean/next-first execution",
+    "Reassess feasible input-response experiment from actual costs",
+    "Keep quality, storage, and same-function protection increments separate"
   ],
   "xcache_preflight": "evidence/TideKV_External_95_xcache_preflight.txt",
   "latest_runtime_scope_erratum": "evidence/TideKV_External_95_runtime_scope_erratum.json",
@@ -56,19 +56,20 @@
   "fresh_retry_design": "evidence/TideKV_External_95_fresh_retry_design.json",
   "fresh_retry_protocol": "evidence/TideKV_External_95_fresh_retry_protocol.json",
   "fresh_performance_design": "evidence/TideKV_External_95_fresh_performance_design.json",
-  "active_launch": "evidence/TideKV_External_95_r54_launch.json",
+  "active_launch": null,
   "fresh_replay_design": "evidence/TideKV_External_95_fresh_replay_aligned_design.json",
   "deadline_live_design": "evidence/TideKV_External_95_deadline_live_design.json",
   "closed_cross_process_replay": [
     "R43",
     "R44"
   ],
-  "latest_external_result": "evidence/TideKV_External_95_r45_live.json",
-  "latest_external_reflection": "evidence/TideKV_External_95_r53_analysis.json",
+  "latest_external_result": "evidence/TideKV_External_95_r54_capacity.json",
+  "latest_external_reflection": "evidence/TideKV_External_95_r54_reflection.json",
   "latest_scope_audit": "evidence/TideKV_External_95_scope_quality_audit.json",
   "latest_diagnostic_design": "evidence/TideKV_External_95_chunk_capacity_design.json",
   "fourframe_recovery_design": "evidence/TideKV_External_95_chunk_recovery_design.json",
   "sparse_numerical_review_required_at_last_check": true,
   "prepared_light_decoder_screen": "evidence/TideKV_External_95_chunk_light_decode_design.json",
-  "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json"
+  "shared_execution_source_audit": "evidence/TideKV_External_95_shared_execution_design.json",
+  "last_completed_launch": "evidence/TideKV_External_95_r54_launch.json"
 }

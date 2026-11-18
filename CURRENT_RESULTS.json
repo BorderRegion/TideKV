@@ -3,7 +3,7 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-18T00:07:31.892644+00:00",
+  "updated_utc": "2026-11-18T00:25:31.933412+00:00",
   "rows": [
     {
       "id": "lingbot_implementation",
@@ -696,13 +696,13 @@
     }
   },
   "external95_fourframe_screen": {
-    "summary": "四latent有限检查完成：原生同父8块精确；TF平均3.843步，固定一步和TF的静态五个抽帧均保持结构。同一原生latent的lightVAE抽帧也正常。24次稀疏flow比较最大相对RMS3.019%，仍需按数值差异报告；无新FPS/人评。R52实际模型三组恢复资格运行中。",
+    "summary": "R50原生同父8块精确；TF和固定一步125帧静态抽样正常；24次强制稀疏flow最大相对RMS3.019%保留。R51同latent轻量解码抽样正常，无新增人评。",
     "reflection": "evidence/TideKV_External_95_r50_reflection.json",
     "new_FPS": false,
     "new_human_labels": false
   },
   "external95_fourframe_recovery": {
-    "summary": "四latent实际模型同父恢复通过：三位置、普通/Tide各6次NaN拒绝后，输出/投机决策/完整KV及辅助状态/RNG一致。私有保护1,160.860→63.985MiB（−94.488%），实际少1,096.875MiB KV备份；不是整卡显存或FPS。R54五组完整流水线容量计时运行中，含原生四步、固定一步、TF及两类同功能保护。",
+    "summary": "R53三处同父恢复通过；普通与Tide各6次拒绝后输出、完整状态和RNG精确。私有保护−94.488%，性能另见R54。",
     "analysis": "evidence/TideKV_External_95_r53_analysis.json",
     "private_snapshot": {
       "ordinary_MiB": 1160.859619140625,
@@ -712,6 +712,13 @@
       "scope": "Actual GPU tensors owned by protection checkpoint; no CPU RNG, no total-device-memory or throughput claim"
     },
     "new_FPS": false,
+    "new_human_labels": false
+  },
+  "external95_fourframe_capacity": {
+    "summary": "四latent五组容量对照完成，15/15正式窗口有效。Tide对同功能优化普通保护，配对FPS中位+0.207%（三轮全正），完整路径allocated峰值少1,096.875MiB（−9.653%），私有保护−94.488%；三轮各16块输出/RNG与未保护TF一致。对未保护TF吞吐约持平（配对−0.019%，方向混合）。原生四步14.323、TF13.442、固定一步31.359FPS；新工作点无独立输入/新人工Q，不能据此宣称200ms实时。当前无GPU任务。",
+    "analysis": "evidence/TideKV_External_95_r54_analysis.json",
+    "reflection": "evidence/TideKV_External_95_r54_reflection.json",
+    "new_FPS": true,
     "new_human_labels": false
   }
 }

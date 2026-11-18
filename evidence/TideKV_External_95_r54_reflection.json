@@ -1,0 +1,102 @@
+{
+  "schema": "external95_fourframe_capacity_reflection/v1",
+  "updated_utc": "2026-11-18T00:22:34.476562+00:00",
+  "status": "finite_capacity_completed_and_reviewed",
+  "source": "evidence/TideKV_External_95_r54_analysis.json",
+  "run": "/home/ws/work/kv_video_exp/runs/external_baseline95_r54_capacity",
+  "GPU_process_exit_verified_utc": "2026-11-18T00:19:48.011332+00:00",
+  "valid_formal_windows": 15,
+  "invalid_formal_windows": 0,
+  "findings": {
+    "same_function_protection": {
+      "paired_FPS_percent": {
+        "median": 0.20735430716378733,
+        "minimum": 0.09471360523520822,
+        "maximum": 0.27195736803711235,
+        "p95": 0.26549706194977984
+      },
+      "allocated_peak_saved_MiB": 1096.875,
+      "allocated_peak_reduction_percent": 9.65331268826194,
+      "private_snapshot_reduction_percent": 94.48816910454751,
+      "snapshot_stream_median_ms": {
+        "row": 3.0475999116897583,
+        "Tide": 0.22884799540042877
+      },
+      "all_48_chunks_per_arm_match_TF": true,
+      "interpretation": "Private KV elision removes a real 1,096.875MiB allocation and about2.82ms snapshot interval/chunk; generation dominates the roughly1.19s full cycle, hence only0.207% paired median FPS. Allocated is PyTorch allocated peak, not total device usage."
+    },
+    "Tide_vs_unprotected_TF": {
+      "paired_FPS_percent": {
+        "median": -0.019236643375541984,
+        "minimum": -0.07324804988311229,
+        "maximum": 0.016797498775300568,
+        "p95": 0.013194084560216313
+      },
+      "allocated_overhead_MiB": 89.1220703125,
+      "interpretation": "Near-zero normal-path throughput penalty with recovery capability; mixed timing direction, not an acceleration claim over unprotected TF."
+    },
+    "external_policy": {
+      "TF_vs_native4_paired_FPS_percent": {
+        "median": -6.205367790137483,
+        "minimum": -6.240880610062605,
+        "maximum": -6.040173862166654,
+        "p95": -6.0566932549637365
+      },
+      "logical_steps": 3.6354366987179487,
+      "executed_steps": 3.6641025641025644,
+      "interpretation": "TF skips some work but is slower than native4 here. Fewer logical token steps do not by themselves establish faster execution. Verifier/gather/attention overhead is not yet causally decomposed; no author-performance failure claim."
+    },
+    "fixed_prefix": {
+      "FPS": 31.359309710878023,
+      "minimum_generation_to_CPU_ms": 306.835877,
+      "static_visual": "Nine fixed late samples across native4/TF/prefix1 are structurally coherent; no motion or human acceptance."
+    },
+    "realtime_feasibility": {
+      "deadline_ms": 200,
+      "minimum_generation_to_CPU_ms": {
+        "native4": 911.997563,
+        "prefix1": 306.835877,
+        "tf": 942.207648,
+        "row_tf": 944.363309,
+        "tide_tf": 942.921163
+      },
+      "decision": "Do not launch a200ms cancellation grid on this unchanged callback path. Even the fastest measured prefix1 generation interval exceeds200ms before any wait for admission. This is a measured configuration limit, not a universal model/method lower bound."
+    }
+  },
+  "first_principles": [
+    "Removing storage does not remove the dominant denoising and decoding work. The saved snapshot is significant for capacity but only a few milliseconds on this GPU.",
+    "Same-function recovery comparison and external sampling-policy comparison answer different questions. The external policy being slower does not invalidate the observed storage/elision benefit.",
+    "A sequence of16 output frames per callback can sustain31FPS while its first newly conditioned callback still takes~308ms. Buffering frames smooths presentation but cannot make a fresh input appear earlier.",
+    "The common clean pass takes~203ms. A clean/next-first shared implementation must preserve layer-specific history and camera reads; it does not authorize predicting future inputs.",
+    "The next shared execution implementation must benefit all applicable arms, and its gains remain separate from the TideKV protection increment."
+  ],
+  "next": {
+    "priority": "Prepare one bounded qualification of shared parent-clean/next-first execution, reusing the existing Matrix wavefront proof and Lingbot sliced forward; no broad timing or threshold sweep.",
+    "requirements": [
+      "Preserve parent history until that layer finishes its read.",
+      "Delay child camera overwrite until parent layer has consumed its modulation.",
+      "Keep timestep conditioning and accepted-child KV update order exact.",
+      "Choose child control only from already arrived input.",
+      "Qualify recovery separately before transferring the zero-private-KV guarantee.",
+      "Use one matching-parent model qualification and a common serial reference before any throughput claim."
+    ],
+    "stop": [
+      "No unchanged200ms cancellation grid.",
+      "No closed one/two-latent quality grid.",
+      "No repeated FPS rounds merely to enlarge the tiny positive result.",
+      "No threshold/backend/precision grid to make TF look positive."
+    ]
+  },
+  "scope": [
+    "One static scene/seed and3 technical rounds; not application-level real-time or human-Q proof.",
+    "R53 actual recovery qualification is separate; R54 has no injected aborts.",
+    "Shared clean/next-first merge remains absent, so these are independent TF-adaptation measurements, not the complete author runtime.",
+    "Historical accepted Matrix/Waypoint evidence and failed one-latent results are retained."
+  ],
+  "artifacts": {
+    "raw": "evidence/TideKV_External_95_r54_capacity.json",
+    "analysis": "evidence/TideKV_External_95_r54_analysis.json",
+    "visual": "evidence/TideKV_External_95_r54_visual.json",
+    "recompute": "sources/analyze_chunk_capacity_95.py"
+  }
+}

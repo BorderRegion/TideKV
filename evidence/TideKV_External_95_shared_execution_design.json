@@ -56,5 +56,32 @@
     "fact": "Defaultfinalize callsfullpredict_flowanddiscardsflow. LastblockwritesKVinside self-attention; its subsequentcamera/crossattention/FFN and finalhead onlyfeeddiscardedflow in thisevalpath.",
     "candidate": "A specializedclean tail may omit computationafterlastrequiredKVwrite. Query/attentionelisioninside thatself-attentionneedsadditionaloperator/sourceverification; compileralreadyremovinganyofthishasnotbeenmeasured.",
     "attribution": "Commondead-outputelimination, notTideexclusivenovelty. Noimplementation/timingclaim; do notdistractfrom sameparentqualificationandrealcapacity."
+  },
+  "r54_capacity_followup": {
+    "updated_utc": "2026-11-18T00:24:21.966653+00:00",
+    "status": "bounded implementation preparation, not launched",
+    "reason": "Correct-grouping capacity now measured. Native4~14.323FPS, independentTF~13.442FPS, fixedprefix1~31.359FPS. Full clean stream interval~203ms. Even prefix1 minimum generation-to-CPU~306.836ms, so unchanged200ms cancellation is infeasible.",
+    "reuse": [
+      "Existing Matrix wavefront read-before-write proof and source rather than a new scheduling theory.",
+      "Existing Lingbot SlicedClean patch embedding, timestep preparation and block decomposition.",
+      "R53 same-parent host reference only for diagnostics, excluded from performance."
+    ],
+    "implementation_steps": [
+      "First qualify parent-clean/child-first layer order with the actual cache hooks and two independent modulation states.",
+      "Batch only dependency-independent projections, cross-attention queries and FFN rows; keep the parent attention read before child roll/write. Arithmetic batching is a common optimization.",
+      "Use existing original attention backend/profile geometry for separate parent and child attention; do not combine attention masks by assumption.",
+      "Before model integration, verify actual global before/after-update hooks and camera preparation are delayed correctly.",
+      "Begin with one matched-parent model comparison and finite cost check. Only then integrate into all applicable policy/protection arms."
+    ],
+    "rollback_boundary": "For the first implementation, admit or reject the child only after the merged first pass is complete. Parent clean progress must remain committed; an old checkpoint must not roll it back. Capture child auxiliary state at admission and separately qualify retry read sets. No mid-layer cancellation claim.",
+    "quality": "Numerical diagnostics are separate from human acceptability; no invented zero-pixel-error requirement across new batched GEMMs. Preserve failures and do not open a precision/backend grid.",
+    "not_claimed": [
+      "No shared model implementation yet",
+      "No proven speedup from batching",
+      "No complete author runtime replication",
+      "No feasible200ms application demonstrated",
+      "No guarantee ofzero privateKV under the new merged scheduling until qualified"
+    ],
+    "author_status": "evidence/TideKV_External_95_author_availability_r54.json"
   }
 }
