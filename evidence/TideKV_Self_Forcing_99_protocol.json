@@ -1,0 +1,18 @@
+{
+  "target": "Self Forcing official DMD, a separately trained causal video diffusion model",
+  "official_repository": "https://github.com/guandeh17/Self-Forcing/tree/33593df3e81fa3ec10239271dd2c100facac6de1",
+  "checkpoint": "gdhe17/Self-Forcing@2f8b779212da279d212c22a509b66ad6552f350e/checkpoints/self_forcing_dmd.pt",
+  "platform": "single local RTX 5080, 16 GiB; large files retained on this host",
+  "working_point": "832x480, official 4 warped DMD steps + clean context update, BF16, 3 latent frames/block. Supported local attention with 6 latent frames, no sink. Warm 2 blocks to capacity, then reject one block before decoder publication. A deliberately short rolling window, not the default 21-frame context.",
+  "contract": "1 unpublished candidate. Same absolute position and replacement RNG as no-candidate execution, changed text condition A to B, cross conditioning invalidated. One further accepted block checks future state. Natural candidate arrivals and input-to-display latency are outside this trace.",
+  "arms": {
+    "oracle": "no rejected candidate; fresh B from accepted parent",
+    "native": "upstream sliding-cache body, change prompt and overwrite on same-position retry",
+    "undo": "optimized two-block contiguous slide, preserve one evicted block, reverse slide, restore evicted block and cursor, replay B",
+    "direct": "identical optimized slide, substitute B at same position without undoing self-KV. Ordinary direct re-entry and TideKV have the same operations under this contract."
+  },
+  "shared_fast_slide": "exactly two equal-size blocks; survivors occupy the other nonoverlapping half. Copy them once on a new full-window position. Common host cursor eliminates scalar device reads. Keep BF16, native layer, attention kernel and context unchanged.",
+  "timing": "One unmeasured qualification/warmup per arm. Three paired seeds with rotated order. Synchronize reject boundary. Primary: reject decision to first replacement RGB on host (actual first VAE call). Secondary: full accepted block to CPU, elapsed since candidate starts, CUDA event recovery, private backup payload, peak allocated, subsequent block. No checksum or diagnostics inside timing.",
+  "correctness": "Compare clean replacement and following latent, all decoded uint8 RGB, all 30 layers of live self K/V and positions, text K/V, cached VAE features and explicit RNG state, against never-running the rejected candidate. Check rejected candidate differs and no invalidations occur on steady B continuation.",
+  "stopping_rule": "Exact equality for same semantics, both tested positions, including follow-on state. A native direct retry already taking the same action gets zero mechanism-specific credit. Use measured numbers per endpoint; do not call forced correction an interactive workload or infer FPS or quality generalization."
+}
