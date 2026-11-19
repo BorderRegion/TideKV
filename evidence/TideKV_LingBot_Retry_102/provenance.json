@@ -1,0 +1,29 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080, 595.99.02, 16303 MiB",
+  "source_sha256": {
+    "probe_lingbot_retry_102": "029af0dc6d6e400a48e9111f0cc5af0790a59407ccf02e53b64d202c0f6fa6da",
+    "lingbot_retry_ablation_102": "a613f6d09d26afefccc438ed2004b2be9b1d9c953a60c5366377e8b12285e8bf",
+    "analyze_lingbot_retry_102": "a9ba5dd2e76b574c2905cdee45f0a317f6cf3ee2f153fd9ab8b779487b6b032f",
+    "probe_lingbot_grid97": "78904c9e7c58f1f7cead700d8f8542124b5ea80fd8d8ff440c98b67cfc4386f1",
+    "lingbot_grid97_recovery": "3ffdb6aa500822f89a5c458a6221ec6ca6b90aab84fae0a7cfc09e3f9ce08c7b",
+    "lingbot_retry_position_95": "f20160b85948ff5a87ee2ae1ae28e3705d35e601853f09f40f170f12d6a5d365",
+    "lingbot_candidate_checkpoint_01": "bc72c6c40cf882bbdac1f54bbe367ced6fd373e20e46dcab487e45851a6d5b2b",
+    "lingbot_kv_journal_01": "a5756e8314177c72ccbfe420f9b41d69b85b5a9bb4ae555486405124d3af6176",
+    "lingbot_kv_restore_kernel_01": "6bda1c2a5f0899434fa1233ddcdd8541b91c3cf723ebbffcdc9ce685eb160d17",
+    "probe_lingbot_short_chunk_01": "f16b29415568e2585ef7e5dfef5a0cfddba1da0b3690ef67919b3724d775f1eb",
+    "lingbot_cancellable_control_01": "f5531db35f35aa19e78951ce6a4d37144d0d1a20cceb6d8a8b35e0e26d0188e3",
+    "lingbot_grid97_protocol": "d6df9e81b179054fe56865a637c9ada52608345432c735cfc2c677a6e72bf385",
+    "complete_lingbot_baseline_probes_01": "717193c4abeee68d615f562432e654dcd9fc1585db359779599662c902992c60"
+  },
+  "environment": "complete_lingbot_baseline_probes_01.environment(True); offline mode; existing torchinductor/triton caches",
+  "python": "envs/flashdreams-lingbot-01/bin/python",
+  "seed": 20261108,
+  "dimensions": [
+    832,
+    480
+  ],
+  "decoder": "compiled Taehv VAE; no CUDA graph",
+  "policy": "one_retain_p4",
+  "scene": "00",
+  "command": "probe_lingbot_retry_102.py --out ../runs/tidekv_lingbot_retry102/data --protocol lingbot_retry_102_protocol.json"
+}

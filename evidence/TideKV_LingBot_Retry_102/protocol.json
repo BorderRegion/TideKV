@@ -1,0 +1,19 @@
+{
+  "schema": "tidekv_lingbot_retry102/v1",
+  "trace": "runs/tidekv_grid97_v2/scene00/formal_1_smooth_uniform_row.json",
+  "sha256": "17e75e87f5404c5d20d1b01a831b55ce2e34ac7be663039d058039a9ffe118b1",
+  "selection": "First canonical archived ordinary trajectory, which contains both a refresh and a retain cancellation. Replay every attempt command and cancellation, all 48 positions.",
+  "cancel": [26,29,32,35],
+  "cache_digest_at": [26,29,47],
+  "arms": ["row","row_share","roll_copy","tide","ordinary_direct"],
+  "policy": "One candidate at a time, fixed predecode rejection, retry same position, always accept the retry; refresh clean KV every fourth mature block. No speculative forecast of inputs.",
+  "row": "Archived optimized physical rollback, repeat native roll and capture a new retry row when needed.",
+  "row_share": "Same physical rollback and forward roll, retain the original eviction row for retry when its later clean-history commit needs it.",
+  "roll_copy": "Retain the shifted window and overwrite the rejected tail; nonrefresh retry gets an independent device copy of the original eviction backup.",
+  "tide": "Unmodified grid97 TideKV implementation: retain the shift and borrow the pending original row if clean history must be recovered.",
+  "ordinary_direct": "Hand-written direct rule using the fixed P4 schedule and one serial retry, using the same native primitives and no general version planner.",
+  "reference": "Same input commands on accepted attempts, skip rejected attempts entirely. Self-attention/encoder/decoder state and metadata via full cache_digest at designated positions, all accepted RGB blocks and final RNG.",
+  "formal": "Five cyclic rotations with each arm in each run position once; each round uses all four recorded cancellation events. Each arm first completes a separate full qualification outside timing. No recompilation accepted in formal runs.",
+  "primary_ms": "Predecode rejection gate (CUDA synchronized) to accepted replacement RGB copied to host, before cache finalization. Also measure recovered time, retry preparation bytes and end-of-finalize time. Compute paired deltas by round and index; refresh and nonrefresh reported separately. Repetitions replay one trajectory.",
+  "traffic": "Only small source files, digests and derived summaries leave/enter the 5080. No downloads."
+}
