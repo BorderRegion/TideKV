@@ -1,4 +1,4 @@
-官方实现、外部论文适配与自建消融的现有数据及缺口见[实时外部对照复核](evidence/TideKV_External_Evidence_Gaps_103.md)。
+KV 版本规则的正确性、收益归因及外部实现的适用边界见[机制与外部对照复核](evidence/TideKV_External_Evidence_Gaps_103.md)。
 
 当前实验完成度可查[计划与实测逐项复核](evidence/TideKV_Experiment_Coverage_98.txt)。
 

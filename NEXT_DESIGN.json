@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v29",
   "status": "completed_lingbot_retry102",
-  "updated_utc": "2026-11-19T02:15:11.691830+00:00",
+  "updated_utc": "2026-11-19T02:38:14.223573+00:00",
   "current_method": "frozen77",
   "last_performance_batch": "lingbot_retry102",
   "completed_series": "80-83",
-  "next_action": "同位置重试分项和同信息手写普通对照已核验，固定轨迹已闭环。",
+  "next_action": "按恢复语义整理 KV 版本机制的正确性、实际省下的搬运和对外部实现的适用边界。LingBot 若要主张胜过具体外部恢复方法，需同语义直接对照。",
   "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -19,7 +19,7 @@
   ],
   "new_human_review_required": false,
   "required_remaining_experiments": [],
-  "new_experiment_entry_condition": "Only a specific expanded application claim with explicit policy/recovery semantics and a matching strong control. Do not rerun closed correctness/transfer or unchanged77FPS grids.",
+  "new_experiment_entry_condition": "补测应回答具体机制或外部比较问题，先确认合法读取、恢复要求与匹配基线；沿用已完成的正确性和迁移证据。",
   "related_work_entry": "evidence/TideKV_Related_Work_89.json",
   "baseline_scope": "Use existing applicable same-function controls. Relatedness alone does not require a port of every prior method; add one only for a specific comparative claim.",
   "completed_paper": "paper/submission/TideKV.pdf",
