@@ -1,3 +1,5 @@
+官方实现、外部论文适配与自建消融的现有数据及缺口见[实时外部对照复核](evidence/TideKV_External_Evidence_Gaps_103.md)。
+
 当前实验完成度可查[计划与实测逐项复核](evidence/TideKV_Experiment_Coverage_98.txt)。
 
 最新实时输入比较包含三场景、两种运动、两种时序和四组同机实现。[逐格结果](evidence/TideKV_Grid97/cells.csv) · [配对撤销](evidence/TideKV_Grid97/matched_cancellations.csv) · [结论](evidence/TideKV_Grid97/结论与归因.txt)。
