@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "completed_hy_nomas100",
-  "updated_utc": "2026-11-19T00:00:22.076448+00:00",
+  "status": "completed_lingbot_retry102",
+  "updated_utc": "2026-11-19T02:15:11.691830+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": "hy_nomas100",
+  "last_performance_batch": "lingbot_retry102",
   "completed_series": "80-83",
-  "next_action": "Hy-Nomas 同功能回退对照已完成。跨架构复用记为应用证据；相对普通增量恢复未观测到独立增益。",
+  "next_action": "同位置重试分项和同信息手写普通对照已核验，固定轨迹已闭环。",
   "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -108,5 +108,19 @@
     "source": "evidence/TideKV_Retry_Audit_101/核对.md",
     "type": "read-only coverage review, no new GPU experiment",
     "required_new_runs": []
+  },
+  "lingbot_retry102": {
+    "status": "completed_verified",
+    "report": "evidence/TideKV_LingBot_Retry_102/结论.md",
+    "summary": "evidence/TideKV_LingBot_Retry_102/summary.json",
+    "protocol": "evidence/TideKV_LingBot_Retry_102/protocol.json",
+    "remote": "/home/ws/work/kv_video_exp/runs/tidekv_lingbot_retry102",
+    "trajectory_count": 1,
+    "real_trace_positions": 4,
+    "formal_runs": 25,
+    "paired_per_arm": 20,
+    "mean_saved_ms": 23.2153033,
+    "percent_saved": 21.765626778234452,
+    "active_gpu_job": null
   }
 }

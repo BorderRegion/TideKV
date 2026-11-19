@@ -3,15 +3,15 @@
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
   "snapshot_utc": "2026-11-18T02:40:38.222552+00:00",
-  "updated_utc": "2026-11-19T00:00:22.076448+00:00",
+  "updated_utc": "2026-11-19T02:15:11.691830+00:00",
   "goal_status": "complete",
   "full_goal_complete": true,
-  "phase": "completed_hy_nomas100",
-  "current_phase": "completed_hy_nomas100",
+  "phase": "completed_lingbot_retry102",
+  "current_phase": "completed_lingbot_retry102",
   "active_GPU_job_at_last_check": null,
   "active_gpu_job": null,
-  "last_job_check": "2026-11-19T00:00:22.076448+00:00",
-  "next_action": "Hy-Nomas 同功能回退对照已完成。跨架构复用记为应用证据；相对普通增量恢复未观测到独立增益。",
+  "last_job_check": "2026-11-19T02:15:11.691830+00:00",
+  "next_action": "同位置重试分项和同信息手写普通对照已核验，固定轨迹已闭环。",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -192,11 +192,11 @@
   "storage": "Largecompute/rawdata/models/videos remain5080; meteredtraffic minimized, necessarylarge transfersIPv6first; small sanitizedGit only.",
   "repository_url": "https://github.com/BorderRegion/TideKV",
   "source_of_truth": "CurrentremotePID/proc/GPU + immutable run/source receipts; currentmemory + BEST_EVIDENCE_LEDGER; archivedrunningstates notlive.",
-  "last_turn_classification": "reviewed frozen experiments against protocols, GPU records and historical acceptance criteria",
+  "last_turn_classification": "Fixed-trace recovery ablation on RTX 5080, checked against native reference and same-information control",
   "last_remote_job_check": {
-    "utc": "2026-11-19T00:00:22.076448+00:00",
-    "status": "complete, no GPU processes",
-    "run": "/home/ws/work/kv_video_exp/runs/hy_nomas100"
+    "utc": "2026-11-19T02:15:11.691830+00:00",
+    "status": "completed, GPU released",
+    "run": "/home/ws/work/kv_video_exp/runs/tidekv_lingbot_retry102"
   },
   "completion_scope": "Commissioned bounded external comparison and mechanism improvement. Human-quality-constrained 200 ms end-to-end claim remains unestablished.",
   "grid97_protocol": "evidence/TideKV_Grid97_protocol.json",
@@ -233,5 +233,19 @@
     "full_model_downloaded": false,
     "formal_sha256": "a6b30b717d7bc5053c90a64051ab487868cee86b8a331cc18c64c3711ba81fec",
     "continuation_sha256": "7fdcfcbf4f521b67a9990cfef8419c38f4f0501833c13b271e7374aefbb2dd09"
+  },
+  "lingbot_retry102": {
+    "status": "completed_verified",
+    "report": "evidence/TideKV_LingBot_Retry_102/结论.md",
+    "summary": "evidence/TideKV_LingBot_Retry_102/summary.json",
+    "protocol": "evidence/TideKV_LingBot_Retry_102/protocol.json",
+    "remote": "/home/ws/work/kv_video_exp/runs/tidekv_lingbot_retry102",
+    "trajectory_count": 1,
+    "real_trace_positions": 4,
+    "formal_runs": 25,
+    "paired_per_arm": 20,
+    "mean_saved_ms": 23.2153033,
+    "percent_saved": 21.765626778234452,
+    "active_gpu_job": null
   }
 }

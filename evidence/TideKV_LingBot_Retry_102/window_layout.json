@@ -1,0 +1,13 @@
+{
+  "row_payload_bytes": 287539200,
+  "source_sha256": "e700c2a1533e8c267de1661b2debcb412d2541ed45bb8ecfa3bf29e275c6e028",
+  "file": "src/flashdreams-lingbot-01/flashdreams/flashdreams/core/attention/kvcache.py",
+  "upstream_commit": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "sink_chunks": 6,
+  "local_chunks": 12,
+  "shift": 1,
+  "live_rows_moved_each_direction": 11,
+  "logical_live_history_mib_per_direction": 3016.40625,
+  "logical_live_history_gib_both_directions": 5.89141845703125,
+  "interpretation": "Code-derived logical row payload, excludes restored eviction payload, temporary clones, reads/writes and hardware counters. Ordinary undo restores eleven shifted rows plus eviction row. Native forward uses clone/copy for eleven live rows per layer."
+}
