@@ -1,0 +1,19 @@
+{
+  "upstream_revision": "5ecf99c981432d40a3e6b8788432f007f7acc28b",
+  "fetch": "Small pinned source files only. No checkpoint, data set, frames or raw tensors transferred between hosts.",
+  "torch": "2.12.0+cu132",
+  "gpu": "RTX 5080",
+  "remote_root": "/home/ws/work/kv_video_exp/runs/hy_nomas100",
+  "files": {
+    "int8_kv_cache.py": "234b8fdbb0472f75bc49f01cb0ce83cc1317b71031fa19e93e9b3125026b954a",
+    "kv_cache_storage.py": "53fdb67aaa967b9195f17c1d829feb12cd1e17dfa21a4e5bc0a8492790f8f0c3",
+    "uniform_history_cache.py": "041c1ce891d89f7271d0182ea4b64fd7d58b777fc5130f9426de1ce8dc753840",
+    "causal_ar.py": "95fe1bae025e5474b185033e12986ab9934bc5054cd95f79df1830ad04c37b9a",
+    "inference_metrics.py": "2d583f5764e1866a67f56eb256e55fe45bcfcc5fba68a0dc4713aa03d69407e5"
+  },
+  "recorded_outputs": {
+    "formal.json": "a6b30b717d7bc5053c90a64051ab487868cee86b8a331cc18c64c3711ba81fec",
+    "followup.json": "7fdcfcbf4f521b67a9990cfef8419c38f4f0501833c13b271e7374aefbb2dd09",
+    "summary.json": "f1f00f1276683acd81b052e0f13f838046d0337fad590f4a60c92506e2f5ee70"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "schema": "tidekv_next_design/v29",
-  "status": "completed_self_forcing99",
-  "updated_utc": "2026-11-18T11:44:55.386472+00:00",
+  "status": "completed_hy_nomas100",
+  "updated_utc": "2026-11-19T00:00:22.076448+00:00",
   "current_method": "frozen77",
-  "last_performance_batch": "self_forcing99",
+  "last_performance_batch": "hy_nomas100",
   "completed_series": "80-83",
-  "next_action": "Self Forcing 默认缓存与满滑窗的同位置重试已验证。论文可据此说明适用条件和官方原生已具备该能力的边界。",
+  "next_action": "Hy-Nomas 同功能回退对照已完成。跨架构复用记为应用证据；相对普通增量恢复未观测到独立增益。",
   "next_required_work": [],
   "completed_experiment_reference": "history/Before_Review84_NEXT_DESIGN.json",
   "no_automatic_restart": [
@@ -91,5 +91,17 @@
     "native_direct_first_ms": 1587.910874436299,
     "native_direct_private_backup_mib": 0,
     "formal_seeds": 3
+  },
+  "hy_nomas100": {
+    "status": "completed_verified",
+    "report": "evidence/TideKV_Hy_Nomas_100/结论.md",
+    "summary": "evidence/TideKV_Hy_Nomas_100/summary.json",
+    "protocol": "evidence/TideKV_Hy_Nomas_100/protocol.json",
+    "remote": "/home/ws/work/kv_video_exp/runs/hy_nomas100",
+    "n": 128,
+    "active_gpu_job": null,
+    "full_model_downloaded": false,
+    "formal_sha256": "a6b30b717d7bc5053c90a64051ab487868cee86b8a331cc18c64c3711ba81fec",
+    "continuation_sha256": "7fdcfcbf4f521b67a9990cfef8419c38f4f0501833c13b271e7374aefbb2dd09"
   }
 }

@@ -1,0 +1,154 @@
+{
+  "formal_n": 128,
+  "warmup_n": 16,
+  "technical_repeats": 8,
+  "weight_free": true,
+  "all_equal": true,
+  "verified_missing_rows_bound": true,
+  "cells": [
+    {
+      "child": 28,
+      "parent": 24,
+      "resident_images": 11,
+      "kv_scale_full_bytes": 3657747456,
+      "kv_scale_minimum_h2d_bytes": 1405071360,
+      "mask_bytes": 865944,
+      "saved_payload_pct": 61.58643053130457,
+      "mean_ms": {
+        "official": 1081.0265015,
+        "fast_full": 74.031301625,
+        "incremental": 38.134622,
+        "tide": 38.052018125000004
+      },
+      "median_ms": {
+        "official": 1092.7568099999999,
+        "fast_full": 74.0003475,
+        "incremental": 38.0319885,
+        "tide": 38.003855
+      },
+      "tide_time_saved_pct": {
+        "official": 96.4800106128573,
+        "fast_full": 48.60009578414595,
+        "incremental": 0.21661123322527231
+      },
+      "incremental_minus_tide_paired_ms": [
+        -0.06423300000000154,
+        -0.19199700000000064,
+        -0.2740129999999965,
+        -0.2203710000000001,
+        0.45673199999999525,
+        0.4717210000000023,
+        0.44351699999999994,
+        0.03947499999999593
+      ]
+    },
+    {
+      "child": 36,
+      "parent": 32,
+      "resident_images": 9,
+      "kv_scale_full_bytes": 3676907520,
+      "kv_scale_minimum_h2d_bytes": 1806520320,
+      "mask_bytes": 870480,
+      "saved_payload_pct": 50.86848635235732,
+      "mean_ms": {
+        "official": 1253.2971025,
+        "fast_full": 77.83468025,
+        "incremental": 46.52466125,
+        "tide": 46.59352525
+      },
+      "median_ms": {
+        "official": 1182.0111335000001,
+        "fast_full": 77.2675375,
+        "incremental": 46.293695,
+        "tide": 46.2156755
+      },
+      "tide_time_saved_pct": {
+        "official": 96.28232402699582,
+        "fast_full": 40.137834317113416,
+        "incremental": -0.14801612338444237
+      },
+      "incremental_minus_tide_paired_ms": [
+        0.015439999999998122,
+        0.30053500000000355,
+        0.2380849999999981,
+        -0.08193700000000348,
+        -1.0714070000000007,
+        -0.011814000000001101,
+        0.25880599999999987,
+        -0.19861999999999824
+      ]
+    },
+    {
+      "child": 52,
+      "parent": 48,
+      "resident_images": 7,
+      "kv_scale_full_bytes": 3708840960,
+      "kv_scale_minimum_h2d_bytes": 2207969280,
+      "mask_bytes": 878040,
+      "saved_payload_pct": 40.46740467404673,
+      "mean_ms": {
+        "official": 1030.190376625,
+        "fast_full": 80.58105462500001,
+        "incremental": 54.617056125,
+        "tide": 54.715659875
+      },
+      "median_ms": {
+        "official": 1008.0522825,
+        "fast_full": 80.631768,
+        "incremental": 54.579511999999994,
+        "tide": 54.620965999999996
+      },
+      "tide_time_saved_pct": {
+        "official": 94.68878169351052,
+        "fast_full": 32.098605398464656,
+        "incremental": -0.180536552124555
+      },
+      "incremental_minus_tide_paired_ms": [
+        0.10936900000000094,
+        0.0343250000000026,
+        -0.3069370000000049,
+        -0.479216000000001,
+        -0.10642299999999949,
+        -0.10127400000000364,
+        0.0006010000000031823,
+        0.06072499999999792
+      ]
+    },
+    {
+      "child": 68,
+      "parent": 64,
+      "resident_images": 4,
+      "kv_scale_full_bytes": 3712946688,
+      "kv_scale_minimum_h2d_bytes": 2827021824,
+      "mask_bytes": 879012,
+      "saved_payload_pct": 23.86042511365033,
+      "mean_ms": {
+        "official": 1118.558789875,
+        "fast_full": 83.39099525,
+        "incremental": 68.283824875,
+        "tide": 68.239105625
+      },
+      "median_ms": {
+        "official": 1114.6879985,
+        "fast_full": 83.3498925,
+        "incremental": 68.26248050000001,
+        "tide": 68.2580965
+      },
+      "tide_time_saved_pct": {
+        "official": 93.8993724565317,
+        "fast_full": 18.169695156624254,
+        "incremental": 0.06549025348515647
+      },
+      "incremental_minus_tide_paired_ms": [
+        -0.2232270000000085,
+        0.14762299999999584,
+        -0.16463499999998987,
+        -0.14128999999999792,
+        0.24957799999999963,
+        0.4387080000000054,
+        -0.17391299999999887,
+        0.22490999999999417
+      ]
+    }
+  ]
+}
