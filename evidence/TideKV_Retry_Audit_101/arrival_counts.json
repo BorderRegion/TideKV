@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "grid97/row": {
+      "runs": 36,
+      "retries": 126,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 1,
+      "new_by_retry_decision_gate": 1,
+      "new_only_after_retry_gate": 0
+    },
+    "grid97/tide": {
+      "runs": 36,
+      "retries": 150,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "lingbot_cancel_live_02": {
+      "runs": 32,
+      "retries": 74,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "lingbot_cancel_live_irregular_01": {
+      "runs": 32,
+      "retries": 148,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r45/tide_deadline": {
+      "runs": 3,
+      "retries": 18,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r45/row_greedy": {
+      "runs": 3,
+      "retries": 30,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r45/tide_greedy": {
+      "runs": 3,
+      "retries": 24,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r45/row_deadline": {
+      "runs": 3,
+      "retries": 19,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r42/tide_cancel": {
+      "runs": 3,
+      "retries": 14,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    },
+    "r42/row_cancel": {
+      "runs": 3,
+      "retries": 9,
+      "new_between_first_gate_and_readmission": 0,
+      "new_before_retry_publication": 0,
+      "new_by_retry_decision_gate": 0,
+      "new_only_after_retry_gate": 0
+    }
+  },
+  "grid_files": 144,
+  "grid_sha_of_sorted_manifest": "e47626f0f6f47c6895e2beddfa3e25390271dd4fd9461c9882549975440c6f93",
+  "other_sha256": {
+    "lingbot_cancel_live_02/scene00/status.json": "f9a36f2a6d122c305ccb076a8a824c4a7e299c141961d0ef0883179c0bed4ca8",
+    "lingbot_cancel_live_02/scene01/status.json": "79ee9fe4e853815cc5d9a05cbe2c759024a43d5c5e616a4857d371d88b7330f4",
+    "lingbot_cancel_live_irregular_01/scene00/status.json": "03b43024cf58c63251a7940426f5d7d30189a5e2007f73914c389dc63a30e84c",
+    "lingbot_cancel_live_irregular_01/scene01/status.json": "d2e66d516b0ae61a77eda6173856c7f456109d3f48f5217adc9ff159c29310b7",
+    "external_baseline95_r45_deadline_live/status.json": "33c89c3b45289c89c821bdcbbb78f085c29084304d20e07fc20423f8da9280b8",
+    "external_baseline95_r42_fresh_live/status.json": "45a04a64fe543b7253afb204fab1597f7bad7f7b5c7c5dd2fa9d06b0237962c4"
+  },
+  "audited_git_head": "02d718346bccc14b7dd6048964be10b36cbb5006",
+  "grid_manifest_matches_repository": true,
+  "units": "One observed retry of one output position in a timing-eligible run. Scripted inputs with real wall-clock arrival timestamps. Arms and repeats need not represent independent user episodes.",
+  "event": "A strictly newer input ID arrived after the replacement sampled its input, through the replacement host publication timestamp, inclusive at the upper boundary.",
+  "one_event": {
+    "source": "runs/tidekv_grid97_v2/scene01/formal_3_stop_turn_clustered_row.json",
+    "index": 22,
+    "held_input": 1,
+    "new_input": 2,
+    "arrival_to_publication_ms": 19.364
+  },
+  "aggregate": {
+    "runs": 154,
+    "retries": 612,
+    "new_between_first_gate_and_readmission": 0,
+    "new_by_retry_decision_gate": 1,
+    "new_before_retry_publication": 1
+  }
+}
