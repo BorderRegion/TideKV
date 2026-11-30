@@ -1,0 +1,126 @@
+{
+  "orders": {
+    "ancient-egypt_tidekv67_e11": [
+      [
+        -3,
+        "native",
+        false
+      ],
+      [
+        -2,
+        "live_eager",
+        true
+      ],
+      [
+        -1,
+        "live_retire",
+        true
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        0,
+        "live_retire",
+        false
+      ],
+      [
+        1,
+        "live_retire",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "live_retire",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        3,
+        "live_eager",
+        false
+      ],
+      [
+        3,
+        "live_retire",
+        false
+      ]
+    ],
+    "racing_tidekv67_e11": [
+      [
+        -3,
+        "native",
+        false
+      ],
+      [
+        -2,
+        "live_eager",
+        true
+      ],
+      [
+        -1,
+        "live_retire",
+        true
+      ],
+      [
+        0,
+        "live_retire",
+        false
+      ],
+      [
+        0,
+        "live_eager",
+        false
+      ],
+      [
+        1,
+        "live_eager",
+        false
+      ],
+      [
+        1,
+        "live_retire",
+        false
+      ],
+      [
+        2,
+        "live_eager",
+        false
+      ],
+      [
+        2,
+        "live_retire",
+        false
+      ],
+      [
+        3,
+        "live_retire",
+        false
+      ],
+      [
+        3,
+        "live_eager",
+        false
+      ]
+    ]
+  },
+  "comparison": "Same frozen retry, journals, stream, callbacks, fences, instrumentation and model. Keep the accepted journal until the physical slot can be reaped, or clear it on irrevocable acceptance.",
+  "primary": "Paired end-to-end ms per 4-frame block on indices 40..96 including final drain. Report all eight paired differences (held minus early) and their mean.",
+  "secondary": "PyTorch peak allocated, accepted-journal size, simultaneous private journal high-water as observed by the shared probe; output/terminal-state equivalence versus native; no graph capture during timing.",
+  "qualification": "One forced rejection in each arm and each scene; native reference all 97 blocks. Four paired repetitions per scene with balanced order.",
+  "derived_sources": {
+    "probe_matrix_transfer_81.py": "ad29bb621800a8c25e818b0a4321bbd44265a461922fc76a4d1409598a50ff6e",
+    "matrix_live_immediate_77.py": "1104ff88cd4a806443af690b5fafffd500045fdc56c6cba661355cf6ff6bd060"
+  }
+}
