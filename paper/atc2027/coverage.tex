@@ -1,0 +1,13 @@
+\begin{table*}[tb]
+\centering\small
+\caption{\Lang{What was checked after recovery. Matrix-Game permits exhaustive enumeration of a fixed set of backup choices. The other checks exercise selected continuations and compare the state their readers can observe.}{恢复后的正确性如何核查。Matrix-Game 的固定备份选择空间可以枚举。其余检查在选定的后续操作上，比较实际读者可以观察到的结果。}}\label{tab:checks}
+\begin{tabular}{@{}p{.16\linewidth}p{.355\linewidth}p{.425\linewidth}@{}}\toprule
+\Lang{Backend}{后端}&\Lang{Coverage}{覆盖范围}&\Lang{Reference and observable result}{参照与核对内容}\\\midrule
+Matrix-Game &\Lang{19 full-ring starting positions. One, two or four issued candidates. All allowed suffix lengths checked separately.}{19 个满环起点。固定已写候选数为一、二或四，分别检查每个允许回退的后缀。}&\Lang{2,584 tagged cases at one or two candidates and 311,296 at four. GPU checks at one or two candidates poison discarded rows and compare replay and terminal state.}{一、双候选共 2,584 项，四候选 311,296 项。GPU 上在一、双候选时污染可丢弃行，比对重放与终态。}\\[2pt]
+LingBot &\Lang{Five implementations, four fixed cancellations. Live pairs share an accepted prefix.}{五种实现，四个固定取消位置。定时输入下另取已接受前缀相同的配对。}&\Lang{Reference skips the discarded candidate. All 48 RGB blocks agree in the fixed replay, with full cache checks at three commits.}{参照跳过被取消的候选。固定回放的 48 块 RGB 一致，在三次提交后核对完整缓存。}\\[2pt]
+Waypoint &\Lang{CPU observer of layer reads, then two 243-block continuations at fixed visibility.}{先观察各层的实际读取，再固定发布时刻，各生成两条 243 块轨迹。}&\Lang{Parent tags locate stale reads. The advance and progressive computations agree on RGB, latents, noise, publication events and final state.}{以父版本标记定位错读。预先计算与逐组计算的 RGB、潜变量、噪声、发布事件及终态一致。}\\[2pt]
+Self Forcing &\Lang{Same-position retry across three paired seeds.}{三组配对种子，同位重试。}&\Lang{The replacement and successor match native execution on outputs, cache and RNG state.}{替代块、后继块的输出、缓存和随机数状态与上游路径一致。}\\[2pt]
+Hy-Nomas &\Lang{One archived segment undone at four depths. Additional two-layer commit/undo/recommit test.}{四种历史长度各撤销一段。另以两层缓存验证提交、连续撤销和重新提交。}&\Lang{Exact readable quantized K/V, scales, masks, action history and RNG in a synthetic archive.}{在合成归档上逐项核对可读的量化 K/V、尺度、掩码、动作历史及随机数状态。}\\
+\bottomrule
+\end{tabular}
+\end{table*}

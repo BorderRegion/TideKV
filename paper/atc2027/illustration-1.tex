@@ -1,0 +1,10 @@
+\begin{figure*}[t]
+\centering
+\ifchinese
+\includegraphics[width=\linewidth]{artwork/illustration-1-zh.pdf}
+\else
+\includegraphics[width=\linewidth]{artwork/illustration-1-en.pdf}
+\fi
+\figcap{\Lang{Same-position retry in LingBot's contiguous sliding window. (a) Each local history row spans 30 layers of K and V (274.22\,MiB); eleven surviving rows total 2.95\,GiB per shift. (b) When pre-decode cancellation fires, candidate $P$ has already shifted rows $b$--$e$ into the exact slots needed by retry $R$. (c) Row-wise recovery reverses the shift (restoring $a$ to $s_0$) only for the retry to repeat it (5.89\,GiB moved, plus a fresh copy $a^*$ on non-refresh retries). \name{} leaves $b$--$e$ in place, transfers saved $a$ for P4 acceptance-time clean-history reinstatement (0\,B on refresh blocks), and overwrites $P$ directly in $s_4$.}{LingBot 连续滑动窗口中的同位置重试。(a) 每行局部历史跨 30 层 K、V（274.22\,MiB），11 行有效历史每趟移位达 2.95\,GiB。(b) 解码前取消触发时，候选 $P$ 已将 $b$--$e$ 前移到重试 $R$ 所需的槽位。(c) 逐行恢复先撤回移位（将 $a$ 还原回 $s_0$），重试时再正向重移（共搬移 5.89\,GiB，并在非刷新块重试时新拷贝 $a^*$）；\name{} 保留 $b$--$e$ 原位不动，沿用暂存行 $a$ 供 P4 非刷新块接受时复原干净历史（刷新块全程 0\,B），直接在 $s_4$ 用 $R$ 覆写 $P$。}}{Same-position retry in LingBot's contiguous sliding window comparing row-wise undo against TideKV in-place window reuse.}
+\label{fig:illustration-1}
+\end{figure*}

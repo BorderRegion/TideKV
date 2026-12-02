@@ -1,0 +1,102 @@
+\section{Evaluation}
+\label{sec:eval}
+
+We first measure how soon a replacement frame arrives under timed camera input on LingBot. Matrix-Game then shows what it costs to keep recovery available when most blocks commit. Waypoint tests when delayed maintenance can give up a parent row. Self Forcing and Hy-Nomas provide two boundary cases. GPU measurements use one 16\,GB RTX 5080. Table~\ref{tab:checks} distinguishes the tagged CPU checks from full-model replay.
+\input{coverage}
+
+\subsection{LingBot: Faster Replacements Under Timed Camera Input}
+
+At fixed cancellation policy, command-to-frame P95 falls from 196.18\,ms with row undo to 174.94\,ms with TideKV. We time from command delivery until decoded RGB from the first block using that input ID reaches host memory.
+
+LingBot generates at 832$\times$480 with six sink blocks, a twelve-block local window, one denoising step per interactive block, and clean-history refresh every fourth block. Both implementations use our controller at the FlashDreams pre-decode callback. Row undo restores the displaced row with a single-pass Triton inverse shift. Both paths use the same model kernels, replacement admission rule and warmed Taehv decoder. No graph or kernel compiled during timing (driver 595.99.02).
+
+We compare both recovery paths with ordinary generation and with polling for new input while finishing the current block (Figure~\ref{fig:illustration-4}). Each of three scenes uses two camera trajectories: steady forward motion with slight yaw, and a sequence of moves, stops and turns. Five commands arrive at uniform 500\,ms intervals or in a burst pattern (500, 180, 820, 180, 820\,ms). Three runs per combination yield 180 delivered commands per implementation.
+\input{illustration-4}
+
+Ordinary generation and polling miss the preset 200\,ms budget on 143 and 111 of 180 commands. Both cancelling implementations meet it on all 180, delivering 84 frames per three-second trace compared with 96 when finishing the current block. At the same cancellation policy, TideKV cuts pooled P95 by 21.24\,ms (10.8\%). Applying a tighter cutoff to the same 180 responses, we find that 50 exceed 180\,ms under row undo and none under TideKV (Figure~\ref{fig:illustration-4}a). At 170\,ms the counts are 73 and 23.
+
+Across the twelve workloads the observed P95 reductions range from 8.7 to 24.5\,ms. Each workload has only 15 commands per implementation. For the pooled result, we resampled the three paired runs within each workload, keeping each run's five commands together. The central 95\% interval over 10,000 draws is 20.87--22.69\,ms.
+
+Because a faster retry finishes sooner, subsequent commands can arrive at different phases of block generation: the same timed schedule triggers 126 cancellations under row undo and 150 under \name{}. To compare identical events without trajectory drift, we follow each paired run from the same initial history and RNG while accepted input IDs, poses, and RGB hashes match. Both paths cancelled the same block on the same command in 84 matched events spanning 30 run pairs. Measured from the cancellation decision to host-ready replacement RGB, mean latency drops from 106.80 to 83.54\,ms, with all 84 matched replacements faster under \name{}. (The pooled P95 above covers all 180 commands, including those arriving after histories diverge.) A separate audit of repeated input scripts found a newer command arriving during replacement in just one of 612 retry windows. These traces primarily exercise isolated cancellations.
+
+The mean of the 36 per-run P95 output gaps falls from 208.31 to 184.92\,ms. One Stonehenge run shows why the worst gap can grow even as commands receive faster responses. A roughly 64\,ms refresh and a cancellation landed in the same output interval, increasing the longest gap in that pair from 208.52 to 240.36\,ms.
+
+\subsection{Fixed Replay: Isolating the Two LingBot Savings}
+
+To separate physical window movement from evicted-row copying, we replayed the 48 blocks of the first archived steady-motion run and forced its four observed cancellations at their exact original positions---three on history-retaining blocks and one on a refresh block. Rotating five implementations across five execution orders yields 20 cancellation timings per implementation. All five produced bit-identical RGB across all 48 blocks and matched on final camera pose, RNG state, and full cache snapshots at three commit boundaries.
+\input{ablation}
+
+Keeping the window in place accounts for 22.73\,ms of the 23.22\,ms mean saving (Table~\ref{tab:abl}). Moving eleven rows in both directions, each 274.22\,MiB across all 30 layers, accounts for 5.89\,GiB of logical payload per cancellation. The recovery interval shrinks from 8.86 to 0.11\,ms. A further 13.98\,ms is saved between recovery and host-ready replacement RGB, an interval that includes generation and decode.
+
+With the window already in place, handing its saved row to the retry saves another 0.49\,ms on average. At the three positions where old clean history must survive, the mean falls from 84.10 to 83.46\,ms. At the refresh position both paths take 83.41\,ms. A separate implementation by our team of the same two rules takes 83.42\,ms, compared with TideKV's 83.45\,ms. The table therefore attributes the saving to what the retry moves and retains.
+
+On the same 48-block replay, row undo writes 33 new journal rows (30 initial backups and three retry copies), or 9,049.22\,MiB. \name{} writes 22 rows, or 6,032.81\,MiB. This counts new backup writes across the trace. The 5.89\,GiB window shift above occurs on each full-window cancellation.
+
+We also checked the size of this saving outside the scene used for fixed replay. We took the mean saving for each of the two block types in the jungle replay and weighted those means by the observed mix in the other scenes. This gives 23.15\,ms. Across 51 matched cancellations from 19 run pairs in those scenes, the measured mean was 23.28\,ms (23.31 in Stonehenge and 23.24 in the industrial scene). At the same window size, the replay thus accounts closely for the observed saving from cancellation decision to host-ready replacement.
+
+\subsection{Matrix-Game: Protection Cost on the Commit Path}
+
+Protection also costs time on blocks that commit. Our Matrix-Game wavefront schedule overlaps foreground generation and background clean-history writes. The full-protection baseline already borrows the intact tail and releases its log at acceptance. It snapshots every potentially modified KV tensor. Disabling recovery measures the cost of the same schedule without protection (Table~\ref{tab:matrix}).
+\input{matrix}
+
+Full protection adds 0.436\,ms per four-frame block on the common schedule. TideKV adds 0.062\,ms. The 0.374\,ms saving on a roughly 80\,ms block raises throughput in all 12 run pairs. The geometric mean improvement is 0.47\%, with a 95\% percentile interval of 0.43--0.51\% from exact resampling of the three paired repeats within each fixed trajectory. Immediate publication removes three private KV tensors of 71.19\,MiB each, reducing the journal from 242.64 to 29.07\,MiB for the remaining auxiliary state. In a separate comparison, the upstream default produced 49.43 FPS and overlap with TideKV produced 50.19 FPS. That comparison includes the scheduling change.
+
+\paragraph{Rollback permission determines surviving KV backups}
+Joint rollback requires the child's evicted K and V for a parent retry (Figure~\ref{fig:illustration-2}a). Across two candidates the full journals total 485.29\,MiB. TideKV keeps the two auxiliary checkpoints and the child's two evicted tensors, totaling 200.52\,MiB. Parent commit releases both tensors while the child remains retriable. In two scenes, 38 GPU rollbacks with discarded rows poisoned matched the reference across 2,522 output blocks and post-replay state. Throughput rose 0.21\% over full protection across six paired runs.
+
+To test the placement in Figure~\ref{fig:illustration-2}b, we held four consecutive writes fixed in the upstream cache planner. At each of 19 full-ring starting positions, we tried all $8^4$ assignments of three optional backups per write (sink key, evicted key and evicted value). For each suffix length we reissued the rejected writes with distinct tags, checking K/V and indices against clean execution after every replacement and one successor. Across 311,296 CPU checks, the unique smallest assignments retain zero, two, four or six private tensors as the maximum suffix grows from one to four. The GPU timings cover the one- and two-candidate schedules.
+
+\paragraph{Acceptance and physical slot reuse decouple in time}
+We varied only the release event for the auxiliary log. Both paths use the same wavefront schedule, log contents and physical-slot fence (Figure~\ref{fig:illustration-5}a). Each of two scenes ran in four pairs, with a 40-block warm-up, 57 measured blocks and a final drain. A clean-history writer remained pending at every measured publication.
+\input{illustration-5}
+
+In all eight pairs, early release halves the maximum simultaneously live log storage, from 58.14 to 29.07\,MiB, and lowers the allocator's peak allocated memory by 30.32\,MiB. Mean block times are 79.559 and 79.540\,ms; five of eight pairs favor early release. The measurable benefit here is the removal of an overlapping allocation. A separate forced-rejection check compared both paths with the native reference on 97 RGB and latent blocks and terminal state.
+
+\subsection{Waypoint: Releasing History as Layer Groups Finish}
+
+In Waypoint-1.5, foreground generation advances while deferred clean-history maintenance layers still require an earlier parent view. At parent block 160, for instance, layer 6 expects version 145 in slot 1 after an unprotected foreground write has already installed version 161. A CPU read observer using Waypoint's masks recorded 212 stale reads out of 456 layer reads across 19 selected parent positions without protection, whereas three protected variants returned the expected version on every read. Preserving displaced rows fixes correctness; tracking each row's last consuming group determines how quickly that memory can be reclaimed.
+
+We compare two strategies that expose identical corrections at the exact same four publication boundaries: precomputing all 24 layers in advance and holding the results, versus \name{} computing six-layer groups progressively, saving only old rows needed by later groups, and freeing each group's correction upon publication. Starting from shared 136-block prefixes across two trajectories, we generated 243 further blocks and 60 maintenance passes per trajectory; all 486 blocks matched exactly on RGB, latents, noise, publication events, and terminal state.
+
+Figure~\ref{fig:illustration-5}b traces one maintenance pass at parent 160. Across its four group boundaries, the counts of displaced (layer, slot) pairs still required are 0, 13, 18, and 12 (at 2\,MiB per pair), peaking at 36\,MiB on block 162 where ten pairs serve the active group and eight await the final group. Over the full 243-block continuations, peak task-owned state drops from 48.00 to 39.40\,MiB while temporary workspace peaks separately at 12.32 and 36.32\,MiB; across the whole run, PyTorch peak allocated memory falls from 4,734.20 to 4,719.60\,MiB on both trajectories (with 5,578\,MiB reserved on both paths).
+
+A single-parent FP8 microbenchmark isolates the release event. Both paths issue identical copies and kernels on the checked stream. One holds the old rows through correction capture, while the other releases each reference once its final read has been enqueued. Peak simultaneously live task state and workspace drops by 12\,MiB, from 71.31 to 59.31\,MiB. The allocator peak stays flat across three paired runs.
+
+\paragraph{Publication visibility vs.\ output cadence}
+Staggering maintenance across foreground blocks also alters output spacing. Comparing synchronous maintenance against two interleaved schedules---one publishing all groups atomically at the end and one publishing progressively---over four runs of 64 blocks (draining all 16 maintenance passes) shows that both interleaved schedules cut P95 output gaps from about 121 to 105\,ms at a slight throughput cost (Table~\ref{tab:pacing}). Distributing computation drives the cadence gain, whereas progressive release shortens storage lifetime.
+\input{waypoint-pacing}
+\input{history}
+
+Publication timing also affects the rendered video sequence itself: relative to native synchronous maintenance, mean absolute RGB differences across three consecutive 324-frame windows grew from 12.99 to 21.71 to 28.08 levels (8-bit channels) on one trajectory and from 20.72 to 38.23 to 41.08 on the other. This divergence reflects delayed visibility relative to synchronous execution; holding publication boundaries identical yields bit-for-bit identical frames across both storage implementations.
+
+\subsection{Boundary Cases: Where Existing State Already Suffices}
+
+\paragraph{Overwrite-before-read on native retry}
+In Self Forcing~\cite{selfforcing}, a same-position retry overwrites its tail slot before attention reads it, so native execution already requires zero private KV backup. With four denoising steps and a six-latent window across three paired seeds, four replacement frames reached host memory in 1,587.9\,ms natively versus 1,585.2\,ms with our optimized path, agreeing on replacement, successor, cache, and RNG state. Because denoising dominates and the old tail has no reader, no backup overhead remains to eliminate.
+
+\paragraph{Resident spans during committed-archive rewind}
+Hy-Nomas~\cite{hynomas,hycode} undoes a committed segment by rebuilding parent history from a CPU archive, part of which may still reside on the GPU. Exercising its upstream rewind entry point with deterministic synthetic tensors matching its 54-layer INT8 layout, we removed one four-latent segment across four prior history lengths (eight trials each, timed until the GPU cache became readable).
+
+Holding pinned asynchronous transfers fixed, reusing resident rows saves 35.98\,ms when 11 of 18 target frames are already on the GPU and 15.15\,ms when four are resident (Table~\ref{tab:history}). A separately written incremental planner selected identical spans on the same executor, matching \name{} within 0.10\,ms at every point, while most of the gap against the upstream CPU-gather baseline stems from transport optimization itself. We verified K/V tensors, quantization scales, and metadata across all 54 layers and tested undo-and-recommit with upstream quantization on a two-layer instance; this measurement covers cache readability prior to subsequent generation and rendering.
+
+\section{Discussion}
+
+\paragraph{What changes with the cache layout}
+The 22.73\,ms saving from keeping LingBot's window in place depends on its contiguous layout. A ring can advance a logical head, and a paged cache can share history and discard a candidate's private tail on rejection~\cite{pagedattention}. Either design may already avoid the round trip. The question that carries across layouts is whether the evicted row still has a reader. A retaining block must keep that row accessible across retry. A refresh block can let it go. In a ring this decision can determine whether to save a row, and in a paged implementation it can determine when a page reference may be dropped.
+
+We examined both layout costs in narrower settings. In an earlier LingBot configuration, keeping V in a ring while leaving K contiguous reduced the median single-layer V update from 0.416 to 0.170\,ms. The full model already produced different outputs on the first block, so the timing characterizes the V update alone. Our Matrix-Game page pool exercised a different operation, sealing a complete parent state before advancing to its child. Initializing just the required parts of the private pages in place of whole pages changed throughput from 31.20 to 31.32 FPS on the racing trajectory and from 31.39 to 31.44 FPS in ancient Egypt (two runs per configuration). The shared wavefront, which advances without sealing a full parent, reached 52.27 and 52.24 FPS in that experiment. An end-to-end comparison on LingBot still requires a full K/V ring or paged engine with the same camera commands, clean-history policy and cancellation point.
+
+\paragraph{When released memory becomes available}
+A smaller journal lowers the allocation peak when its original lifetime overlaps the peak. On Matrix-Game, early release removes one allocation that would overlap the next candidate. On LingBot, fewer journal writes leave the 8,342\,MiB peak unchanged. An auxiliary verifier we built using Speculative Forcing~\cite{specforcing} makes the timing distinction visible at a larger scale. With a 24-latent window and one forced rejection, omitting a 1,096.9\,MiB backup lowers peak allocation during blocks 8--15 from 13,010 to 11,913\,MiB. There were no early exits in that window. Both executions reach their full-run peak of 13,371\,MiB earlier, during the prefix. The relevant measure for a local single stream is the allocation live at the time memory is needed.
+
+\section{Related Work}
+
+PagedAttention shares KV blocks and isolates writes through copy-on-write~\cite{pagedattention}. TensorRT-LLM supports cyclic windows~\cite{trtrolling}, and vLLM accounts for layer-specific windows when allocating or reusing blocks~\cite{vllmhybrid}. In Hugging Face Transformers, a dynamic sliding-window cache can retain concatenated history during speculation and crop the suffix on rejection~\cite{hfcache}. FlashDreams shifts K and V within preallocated storage~\cite{flashdreams}. Once it overwrites a row, an index change alone cannot recover it. TransKV stages speculative writes on private pages~\cite{transkv}. These mechanisms supply storage for an older version. Whether a particular version still needs storage depends on who may retry and which layers have yet to read.
+
+Speculative decoding generates tentative work and verifies it before acceptance~\cite{speculative_decoding}. ReplaySSM reconstructs recurrent state from retained inputs and checkpoints, enabling rollback in a speculative recurrent model~\cite{replayssm}. In causal video generation, ReelCache compresses and manages KV across generation rounds~\cite{reelcache}, while FlashForward reuses in-flight KV with clean anchors during diffusion~\cite{flashforward}. TideKV takes the model's cache representation and the accept or reject decision as inputs. It changes which version remains available to the existing numerical computation.
+
+The underlying reasoning draws on liveness and re-execution~\cite{kildall,idempotence}, precise retirement~\cite{precise} and deferred reclamation~\cite{ebr}. For a video cache, applying those ideas requires following version identities through the model's shift or rotation and its layer-specific attention masks. The unchanged physical address of a slot can hide a different logical value, while the same logical value may survive at a second address. Both facts matter when ordering a restore.
+
+\section{Conclusion}
+
+The same four ring writes can leave four different recovery obligations. The oldest candidate still allowed to retry determines which evicted rows must survive. In a contiguous window, a same-position retry can go further and use the surviving rows exactly where the preceding attempt put them. On LingBot this lowers command-to-host-frame P95 from 196.2 to 174.9\,ms at the same cancellation policy. On Matrix-Game, acceptance can end a backup's lifetime before a GPU slot becomes free. On Waypoint, a maintenance layer can keep a row live after the foreground has moved on. Following the next permitted read gives an implementer a concrete choice of what to save, where to find it, and when to release it.

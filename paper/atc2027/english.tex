@@ -1,0 +1,130 @@
+\title{TideKV: Reader-Guided KV Cache Recovery for Interactive Video Generation}
+
+\begin{abstract}
+An interactive video generator may receive a new camera command after it has updated its key--value (KV) cache but before it publishes a frame. A retry needs the parts of that history that its replacement will read. TideKV follows these reads to decide which old values to save, where to recover them, and when to release a backup. We implement these decisions in adapters for existing engines. In a contiguous window, the replacement can use eleven rows left in place by the interrupted computation. On a rotating ring, the same four writes require zero, two, four, or six private tensors as the permitted rollback grows from one candidate to four. Acceptance can close the last rollback path while a GPU writer still holds the physical slot. On one RTX 5080, across three LingBot-World 2.0 scenes at fixed cancellation policy, TideKV lowers command-to-host-frame P95 from 196.2 to 174.9\,ms compared with our optimized row-undo implementation. On Matrix-Game 4.0, releasing logs at acceptance halves peak live log storage from 58.14 to 29.07\,MiB in all eight paired runs.
+\end{abstract}
+\maketitle
+\pagestyle{plain}
+
+\section{Introduction}
+
+Interactive video world models synthesize video block by block in response to live camera controls~\cite{lingbot,matrixgame,waypoint}. When a new command arrives as the engine finishes denoising a block, a serving controller must either emit stale pixels or discard the unpublished block and retry at the same video position. By that point, causal attention has already mutated the key--value (KV) cache in place. In our LingBot configuration, one history row spans 274.22\,MiB across 30 layers, putting cache recovery directly on the interactive critical path.
+
+In a full contiguous sliding window, making room for the cancelled candidate shifted eleven surviving rows forward by one slot and evicted the oldest row. A same-position replacement needs those exact eleven rows in those exact shifted slots. Our row-undo baseline reverses the shift during recovery, only for the replacement's forward pass to shift the same 2.95\,GiB forward again---moving 5.89\,GiB per cancellation. As Figure~\ref{fig:illustration-1} shows, leaving the shifted window in place and overwriting only the stale tail narrows recovery to whether any permitted operation still reads the evicted row.
+\input{illustration-1}
+
+Paged KV engines such as PagedAttention and TransKV share prefixes via block tables and discard private tail pages on rejection~\cite{pagedattention,transkv}, whereas existing video generators such as LingBot and Matrix-Game update preallocated windows in place alongside compiled attention kernels~\cite{lingbot,matrixgame}. Keeping a shifted window avoids multi-gigabyte copies on a contiguous engine without rewriting its attention layout. Equally important, even on a rotating ring that never shifts multiple rows, physical writes alone do not fix what must survive---rollback permission does. Holding Matrix-Game's ring writes identical, a row evicted by a younger candidate is dead under child-only retry yet becomes mandatory the moment parent rollback is allowed; across four fixed writes, widening permission from one to four candidates raises the unique minimal private backup from 0 to 2, 4, and 6 KV tensors.
+
+Classical liveness, idempotence, and deferred reclamation~\cite{kildall,idempotence,precise,ebr} tell us in general to avoid saving dead state, yet applying them to video caches requires tracking logical versions across in-place shifts, ring rotations, layer-specific masks, compiled cache branches, and concurrent CUDA streams. We present \name{}, a reader-guided recovery design structured around a reusable per-backend authoring workflow and three executable correctness conditions, realized as lightweight manual adapters. Each adapter preserves only overwritten versions reachable by a permitted reader without an intact alias or deterministic reconstruction, and drops private backups once no further read can be issued while GPU execution order guards physical reuse.
+
+The largest latency gain comes from the contiguous window. At fixed cancellation policy on LingBot-World 2.0, command-to-host-frame P95 falls from 196.2 to 174.9\,ms. Fixed replay isolates two savings per replacement: 22.73\,ms from keeping the shifted window and another 0.49\,ms from reusing the saved row. Matrix-Game has no such window movement. There, saving just the readable state cuts the single-candidate log from 242.64 to 29.07\,MiB and improves throughput by 0.47\% over full protection on the same schedule. Waypoint-1.5~\cite{waypoint} illustrates release at a finer granularity: an old row can go when its last maintenance layer has issued its read.
+
+\paragraph{Contributions}
+\begin{itemize}
+\item We identify which versions a same-position retry can still read. On LingBot this reveals a redundant 5.89\,GiB round trip. On the Matrix-Game ring it determines which additional evicted rows a deeper rollback needs (\S\ref{sec:read}, \S\ref{sec:design}).
+\item We describe how to write a backend adapter and check three conditions on its reads and writes. These checks identify two early release points: irrevocable acceptance in Matrix-Game and the final maintenance read entering the CUDA stream in Waypoint-1.5 (\S\ref{sec:read}, \S\ref{sec:design}).
+\item We demonstrate two recovery failures: a full parent-and-child rollback hides a wrong-order restore at all 19 Matrix-Game ring positions, and a LingBot retry with the right addresses but different cache bookkeeping produces different frames. We evaluate the adapters on LingBot, Matrix-Game and Waypoint and examine boundary cases in Self Forcing and Hy-Nomas (\S\ref{sec:design}, \S\ref{sec:eval}).
+\end{itemize}
+
+\section{Background and Problem Characterization}
+\label{sec:read}
+
+Causal video diffusion models generate video as sequential latent blocks, with attention layers reading keys and values from prior blocks. To bound GPU memory over long rollouts, interactive engines pair pinned initial attention-sink blocks~\cite{streamingllm} with a fixed-capacity local window that shifts contiguously or rotates as a ring, cycling one physical slot through many logical versions. Many engines also run a \emph{clean-history} maintenance pass from finished, noise-free latents; when deferred or interleaved with foreground generation, maintenance reads extend older versions' lifetimes after foreground generation advances.
+
+\subsection{Rollback and Visibility Boundaries}
+
+What recovery must preserve depends on where an engine draws acceptance, maintenance, and commit boundaries (Table~\ref{tab:interfaces}). Three regimes span the five backends we study.
+\input{interfaces}
+
+\paragraph{Pre-decode cancellation}
+A latent block can finish denoising before its pixels leave the process. At FlashDreams' pre-decode callback for LingBot, attention has updated the KV cache when our controller checks for a newer command, while the video decoder has not yet consumed the candidate. Cancelling here restores encoder, position, and RNG state plus reachable KV history with no published frames to retract; moving cancellation past decode adds decoder-rollback obligations on the same KV window.
+
+\paragraph{Deferred clean-history maintenance}
+Synchronous maintenance finishes before the next foreground block reads history. Staggering maintenance across later blocks, as in our Waypoint schedule, smooths output spacing but creates an interval where foreground writes and trailing maintenance layers reference different versions of the same slot. Because publication timing alters subsequent trajectories, comparing protection schemes requires holding publication boundaries fixed.
+
+\paragraph{Committed-segment archive rewind}
+Hy-Nomas exposes the opposite contract: its upstream caller undoes a committed segment and reconstructs a parent view from a CPU archive, including frames evicted from the GPU window. Applying an unpublished-retry omission here would lose committed history, whereas keeping a host archive for same-position retries wastes memory and bandwidth. Across all three regimes, the common unit of analysis is the set of future operations entitled to read an overwritten version.
+
+\subsection{Reader-Lifetime Rule and Correctness Conditions}
+
+For an old logical version $v$ in physical slot $s$ about to be overwritten, let $\mathcal{R}(v)$ be the set of operations that could read $v$ on at least one legal continuation: accepting the candidate, retrying in place, undoing an uncommitted ancestor, or running a pending maintenance group. A read-modify-write counts its read before its write, and observability follows the public interface: an API promising byte-for-byte cache snapshots must keep values that a same-position retry never reads.
+
+\paragraph{Choosing and releasing a source}
+If $\mathcal{R}(v)=\emptyset$, the overwrite needs no backup. Otherwise, the adapter prefers deterministic reconstruction before the first read (such as re-rotating a retained sink key) or borrowing an intact copy from another slot $s'$ that survives until recovery reads it; only when neither exists does it save $v$ privately. A private backup's \emph{logical lifetime} ends once no remaining permitted continuation can issue another read of $v$, whereas \emph{physical storage reuse} waits for already-enqueued GPU reads and asynchronous writers to finish via single-stream order or cross-stream CUDA completion events. Classical liveness, idempotence, and deferred reclamation~\cite{kildall,idempotence,precise,ebr} meet here because acceptance, delayed layer reads, and GPU writers finish at distinct times.
+
+\paragraph{Three executable correctness conditions}
+We check the following conditions at the operations each backend permits.
+\begin{enumerate}
+\item \emph{Version availability:} Tag reads by logical position, layer, and version. On the first read of any overwritten version $v$ along every permitted continuation, the cache supplies the reference value---from an intact alias, deterministic reconstruction, or private backup---checked across the replacement and subsequent readers against a clean rerun skipping cancelled writes.
+\item \emph{Intact alias ordering:} Whenever recovery writes a backup into a slot holding a borrowed value needed by another restore step, the reads that need the borrowed version must precede the write that destroys it. Because a deeper rollback can overwrite a corrupted tail, every permitted rollback suffix is tested independently.
+\item \emph{Ordered physical reuse:} Dropping a private backup reference at logical expiration is safe only when no subsequent write can reuse that memory or physical cache slot before previously enqueued reads and asynchronous writers finish, enforced by checked single-stream order or cross-stream CUDA completion events.
+\end{enumerate}
+
+\subsection{Same Ring Writes, Different Backup Obligations}
+
+Matrix-Game 4.0's upstream ring illustrates why rollback permission---not physical writes or pool depth---governs $\mathcal{R}(v)$. Its cache holds an attention sink (reconstructible from retained state), a 19-slot rotating local ring, and a tail. Consider two consecutive speculative candidates (Figure~\ref{fig:illustration-2}a): the parent moves the prior tail $h$ into $r_0$ and writes $p$ at the tail; the child moves $p$ into $r_1$, evicting $b$, and writes $q$ at the tail.
+\begin{itemize}
+\item \emph{Child-only retry.} Recovery borrows $p$ from $r_1$, and the retried child overwrites $r_1$ before reading it, so $\mathcal{R}(b)=\emptyset$ and private KV backup is 0\,MiB (excluding the 29.07\,MiB auxiliary checkpoint per candidate).
+\item \emph{Parent-and-child rollback.} Permitting parent retry adds a reader expecting $b$ in $r_1$. Under identical ring writes, the adapter must now save the child's evicted K and V tensors, totaling 142.38\,MiB.
+\end{itemize}
+\input{illustration-2}
+
+\paragraph{Domain and necessity of $2(h-1)$}
+Consider a full ring and $h$ consecutive writes evicting distinct slots. The sequence may cross the end of the ring. Assume same-position retry, an intact copy of the previous tail, and a sink key that can be recomputed. The oldest candidate eligible for retry overwrites its own evicted slot before reading it. Each of the remaining $h-1$ writes, however, evicted a different row that this oldest candidate reads. With no other copy or reconstruction of these rows, their K and V tensors must survive. Saving these $2(h-1)$ tensors also suffices: undo a suffix in reverse order, taking the borrowed tail before restoring the saved row at each step. Section~\ref{sec:eval} enumerates the allowed tensor choices for $h=1,2,3,4$ at all 19 ring positions and checks the replacement and its successor. Repeated writes to one slot, additional aliases, or a different read schedule require a fresh analysis.
+
+\section{TideKV Design and Implementation}
+\label{sec:design}
+
+\name{} does not synthesize rules automatically; we manually author a lightweight per-backend adapter that leaves native attention layouts and kernels unchanged, following a repeatable four-step workflow.
+
+\paragraph{Per-backend authoring workflow}
+\begin{enumerate}
+\item \emph{Map mutations, masks, and boundaries:} Inspect KV update routines, layer masks, retry entries, and publication boundaries to enumerate written slots, mutated auxiliary state (indices, codec buffers, RNG), and legal continuations.
+\item \emph{Classify versions and release guards:} Apply the reader-lifetime rule (\S\ref{sec:read}) to mark each overwritten row dead, reconstructible, aliased (with alias-first restore order), or privately saved, paired with its logical release event and GPU reuse guard.
+\item \emph{Hook three out-of-kernel points:} Wrap \emph{candidate start} (auxiliary checkpoint), \emph{pre-overwrite} (live unaliased KV backup), and \emph{accept/reject commit} (restore or logical release) outside compiled attention kernels, with storage-identity, generation, or stream assertions.
+\item \emph{Verify all three conditions before timing:} Exercise each permitted rollback suffix separately. Compare with a clean reference using tagged reads, poisoning of disposable rows, or full-model replay as appropriate to the backend (Table~\ref{tab:checks}).
+\end{enumerate}
+Table~\ref{tab:rules} summarizes this workflow across our three primary backends.
+\input{rules}
+
+\subsection{Keeping a Shifted Sliding Window on Retry}
+
+In NVIDIA FlashDreams' integration of LingBot-World 2.0~\cite{lingbot,flashdreams}, an upstream pre-decode callback fires after diffusion and before decode alongside physical window-shift and K/V clone/overwrite primitives, leaving cancellation to the caller. Our controller at this callback inspects only delivered commands, allows at most one same-position retry when a newer command arrives, and advances camera pose only on acceptance. For an equal-policy baseline, we implement a single-pass Triton row-undo kernel that reverses the shift and restores the evicted row, plus a separately written implementation of \name{}'s two rules using the same CUDA primitives.
+
+\paragraph{Eliminating the shift round trip}
+At cancellation, the sliding window has already shifted forward. \name{} keeps the eleven surviving rows in place, resets the logical position index, and skips the corresponding physical shift on retry. The retry writes directly into the tail. Our row-undo baseline coalesces the reverse shift into one Triton kernel. Keeping the window eliminates that operation and also bypasses the native forward path that clones and copies those eleven rows at each of 30 layers. Section~\ref{sec:eval} measures the recovery and the subsequent retry-and-decode interval separately.
+
+\paragraph{Compiled metadata branches on retry}
+A retry can address the correct slots and still produce the wrong frame. FlashDreams' \texttt{BlockKVCache} distinguishes advancing to a new position (\texttt{curr == prev + 1}) from entering the same position (\texttt{curr == prev}). On a full window the two branches select the same tail range. In a single-latent speculative configuration, our first adapter entered the same-position branch. Addresses and window lengths matched, and all tensors were finite. Yet on the first retry the relative RMS difference from the reference reached 0.81\% for RGB and 1.59\% for latents. We restored the native new-block metadata (\texttt{prev = index - 1}) and skipped the duplicate physical shift once, outside the compiled network. All 32 accepted blocks and the final state then matched the reference exactly, including runs with six poisoned retries. This check led us to validate the entry path along with the data it addresses.
+
+\paragraph{Retaining the evicted row under P4}
+Our LingBot schedule refreshes clean history every fourth block (P4), giving the evicted oldest row $a$ two distinct reader sets $\mathcal{R}(a)$. On a \emph{refresh} block, acceptance commits the block's own clean KV permanently into the window, retiring $a$ ($\mathcal{R}(a)=\emptyset$), so \name{} saves zero private KV on either attempt. On the three intervening \emph{history-retaining} blocks, denoising shifts the window transiently to hold working KV, and acceptance reinstates the prior clean window---including $a$---so later blocks attend only to clean history. Because acceptance remains a guaranteed reader in $\mathcal{R}(a)$ even after cancellation, \name{} saves $a$ once on the first attempt and transfers that buffer to the retry, avoiding a fresh 274.22\,MiB copy and freeing it on acceptance. Encoder and RNG state are restored separately.
+
+\subsection{Copy Ordering and Decoupled Reclamation}
+
+Rotating rings and overlapping GPU pipelines add two hazards absent from synchronous sliding-window cancellation: overlapping restore destinations and asynchronous writers keeping physical slots busy after logical backup expiration.
+
+\paragraph{Alias-first restore order}
+In Matrix-Game's ring, the slot holding a borrowed value ($r_1$, holding $p$) is also the target for restoring private backup $b$. The adapter verifies generation tags on native-shift views and, to satisfy intact alias ordering (\S\ref{sec:read}), copies the borrowed row back to the tail \emph{first} (\texttt{tail} $\leftarrow r_1$), then writes saved private rows ($r_1 \leftarrow b$), restores indices, and invalidates any derived V layout so the next forward pass rebuilds it from canonical storage.
+
+\paragraph{Irrevocable acceptance vs.\ slot fence}
+Under joint rollback, a parent relies on its child's evicted rows, so releasing a child's log at local completion violates version availability. \name{} holds KV logs until acceptance is \emph{irrevocable} under every permitted ancestor rollback: once the parent commits irrevocably, $\mathcal{R}(b)$ empties and the child frees its evicted K and V immediately while remaining retriable. Immediate publication asserts a single active writer and no older uncommitted candidate before omitting private KV.
+
+In our Matrix-Game wavefront pipeline, a foreground stream generates the next block while a background stream writes clean history to canonical storage. Because all private snapshot writes precede current denoise and decode completion and pending clean writers touch only canonical storage, irrevocable acceptance publishes RGB once and drops retry-log references immediately. Recycling either of the two physical retirement slots still waits on CUDA completion events for the background writer and any output reader.
+
+\paragraph{Per-group release under stream order}
+In our staggered Waypoint-1.5 maintenance schedule, the 24-layer clean-history pass runs every fourth block across four six-layer groups interleaved with foreground generation. \name{} intercepts conflicting foreground writes to save only displaced (layer, slot) parent pairs still needed by unread groups, frees each group's correction buffer upon publication, and drops references to each saved parent pair once its \emph{final} consuming group enqueues its reads on the checked CUDA stream. In-order execution on that stream (with PyTorch's stream-ordered allocator) satisfies ordered physical reuse without host-side GPU synchronization.
+
+\subsection{Boundary Checks and Verification}
+
+Adapters wrap selected Python cache and forward methods while preserving native attention layouts, checking storage identity, generation counters, or expected CUDA streams at recovery and commit boundaries. Auxiliary checkpoints preserve shared storage across tensor views so restoring decoder state preserves aliasing, and restore RNG and position metadata before replay.
+
+\paragraph{Fault masked by full rollback}
+In our 2,584-case Matrix-Game audit, deliberately reversing the two child-recovery copies---writing $b$ into $r_1$ \emph{before} reading borrowed tail $p$---leaves $b$ instead of $p$ in the tail after child rollback (Figure~\ref{fig:illustration-3}). Yet testing only full parent-and-child rollback \emph{masks} this fault across all 19 ring positions because parent undo immediately overwrites the corrupted tail with $h$, converging both paths on $[b, h]$. Testing child-only retry independently exposes the swap at every ring position.
+\input{illustration-3}
+
+\paragraph{Contract-matched checks and boundaries}
+On Matrix-Game we tag rows in the upstream planner across all permitted suffixes and poison discardable rows with NaNs in separate GPU trials, verifying canonical and derived V layouts. On LingBot we check replacement RGB, subsequent blocks, RNG, commit-boundary cache snapshots, and tail-poisoned trials. On Waypoint a version-tagged CPU observer checks every layer read before full-model continuations verify exact agreement at fixed publication boundaries (Table~\ref{tab:checks}). Storage-identity and generation checks catch rebound buffers but cannot detect an upstream attention mask that reads another row at the same address; upstream changes to masks, update order, or callbacks therefore require rerunning the authoring audit and checks.
+
+\input{english-results}
+\paperreferences

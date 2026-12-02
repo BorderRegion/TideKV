@@ -1,0 +1,11 @@
+\begin{table*}[t]
+\centering\small
+\caption{\Lang{What each manually authored adapter saves and when memory can be reused, preserving native attention layouts.}{各手工适配器保留哪些旧值以及显存何时可复用（保持原生注意力布局不变）。}}\label{tab:rules}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.17\linewidth}>{\raggedright\arraybackslash}p{.33\linewidth}>{\raggedright\arraybackslash}p{.22\linewidth}>{\raggedright\arraybackslash}p{.18\linewidth}@{}}\toprule
+\Lang{Backend (layout)}{后端（缓存布局）}&\Lang{KV saved privately}{需要私存的 KV}&\Lang{Backup released at}{备份逻辑释放点}&\Lang{Physical reuse guard}{物理复用顺序保护}\\\midrule
+LingBot-World 2.0 \Lang{(sliding window)}{(连续滑动窗口)} &\Lang{0\,B on refresh; 1 evicted row saved once and reused on retain retry (11 rows stay in place)}{刷新块 0\,B；非刷新块首试存 1 行、重试复用（11 行原位不动）}&\Lang{Block acceptance (no KV log on refresh)}{块接受时释放（刷新块无 KV 日志）}&\Lang{Synchronous pre-decode callback}{解码前同步回调}\\[2pt]
+Matrix-Game 4.0 \Lang{(rotating ring)}{(环形缓存)} &\Lang{0\,B for $h{=}1$; $2(h{-}1)$ evicted K/V tensors for $h{\in}\{2,3,4\}$ with distinct evictions (tail borrowed first; $h{\le}2$ GPU, $h{\le}4$ CPU)}{回退深度 $h{=}1$ 为 0\,B；$h{\in}\{2,3,4\}$ 且逐出槽相异时为 $2(h{-}1)$ 个逐出 K/V 张量（先借尾行；GPU 测至 $h{\le}2$，CPU 验至 $h{\le}4$）}&\Lang{Irrevocable acceptance (parent commit frees child K/V)}{不可撤销接受时释放（父提交即释子 K/V）}&\Lang{CUDA completion events on 2 retirement slots}{2 个退休槽上的 CUDA 完成事件}\\[2pt]
+Waypoint-1.5 \Lang{(4$\times$6-layer groups)}{(4$\times$6 层维护组)} &\Lang{Displaced (layer, slot) parent pairs still required by unread groups}{未读层组仍需的被覆写（层，槽）父行}&\Lang{Group publish (corrections); final group read enqueue (old rows)}{组发布释修正；末读组入流释旧行}&\Lang{In-order execution on checked CUDA stream}{受检 CUDA 流按序执行}\\
+\bottomrule
+\end{tabular}
+\end{table*}

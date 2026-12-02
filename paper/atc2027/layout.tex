@@ -1,0 +1,28 @@
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\settopmatter{printfolios=true,printacmref=false}
+\setcopyright{none}
+\acmConference[ATC '27]{ACM SIGOPS Annual Technical Conference}{June 28--July 1, 2027}{Rennes, France}
+\acmDOI{}
+\acmISBN{}
+\usepackage{tikz}
+\usepackage{adjustbox}
+\usetikzlibrary{arrows.meta,calc,patterns}
+\usepackage{booktabs}
+\usepackage{array}
+\raggedbottom
+\definecolor{ink}{HTML}{243448}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{mist}{HTML}{E1F0EC}
+\definecolor{amber}{HTML}{87500E}
+\definecolor{sand}{HTML}{F7EACF}
+\definecolor{slate}{HTML}{5C6B7D}
+\definecolor{fog}{HTML}{E8ECF0}
+\newcommand{\Lang}[2]{\ifchinese #2\else #1\fi}
+\newcommand{\name}{TideKV}
+\newcommand{\figcap}[2]{\caption{#1}\Description{#2}}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\emergencystretch=1em
+\author{\Lang{Anonymous authors}{匿名作者}}
+\renewcommand{\shortauthors}{\Lang{Anonymous authors}{匿名作者}}
+\newcommand{\paperreferences}{\bibliographystyle{ACM-Reference-Format}\bibliography{references}}

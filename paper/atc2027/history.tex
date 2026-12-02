@@ -1,0 +1,13 @@
+\begin{table*}[tb]
+\centering\small
+\caption{\Lang{One committed segment undone in Hy-Nomas. Reusing resident rows cuts transfer volume. The ordinary incremental planner and TideKV transfer the same bytes. Means of eight trials per row.}{Hy-Nomas 撤销一个已提交片段。驻留行越多，需从主机补回的数据越少。普通增量恢复与 TideKV 搬运相同的字节。每行耗时取八次运行的平均值。}}\label{tab:history}
+\begin{tabular}{@{}rrrrrrr@{}}\toprule
+\Lang{Prior length}{撤销前潜帧数}&\Lang{Resident}{目标中已驻留}&\Lang{H2D, full $\to$ reused (GiB)}{回传量，全量 $\to$ 增量（GiB）}&\multicolumn{4}{c}{\Lang{Time until the GPU cache is readable (ms)}{至 GPU 缓存可读的耗时（ms）}}\\
+\cmidrule(l){4-7}
+&&&\Lang{Upstream}{上游原版}&\Lang{Async full}{异步全量}&\Lang{Ordinary incremental}{普通增量}&TideKV\\\midrule
+28&11/18&3.407 $\to$ 1.309&1081.03&74.03&38.13&38.05\\
+36&9/18&3.424 $\to$ 1.682&1253.30&77.83&46.52&46.59\\
+52&7/18&3.454 $\to$ 2.056&1030.19&80.58&54.62&54.72\\
+68&4/18&3.458 $\to$ 2.633&1118.56&83.39&68.28&68.24\\\bottomrule
+\end{tabular}
+\end{table*}

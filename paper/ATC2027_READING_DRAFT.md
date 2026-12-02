@@ -1,5 +1,17 @@
 # TideKV 双语阅读稿
 
+## 2026-12-02 第三次协作修订
+
+当前阅读稿为中文 10 页、英文 12 页，均含文献。两人分工改写摘要、方法、评测与讨论，交换审校后重编中英文 PDF。围绕同位重试的有效历史，正文并列说明三个决定：哪一个逻辑版本仍有读者，能从哪里取得，以及何时能释放备份而物理槽仍遵守 CUDA 次序。三种主要引擎、两个边界实例和辅助验证器的证据范围分别交代。
+
+图 4 直接从 720 条存档输入重建。固定取消策略，逐行恢复与 TideKV（各 180 条指令）的主机就绪 P95 为 196.18 与 174.94 ms。预设 200 ms 下均按时；对同一批响应应用 180 ms 阈值，分别有 50 与 0 条超时。Matrix-Game 同波前、同接受时释放的四条轨迹各三对，完整保护与 TideKV 的吞吐几何均值差 +0.468%，轨迹内配对重复的中央 95% 区间为 +0.426% 至 +0.508%。正文亦列同批共享波前 / 整父状态页池的实测，LingBot 等策略全 K/V 环或独立分页 CoW 的端到端对照仍待实测。此次无新 GPU 测量。
+
+- 本机工作稿位于 `/home/jiu/paper_go/TideKV_paper/`。本机包与 ac6 的 `/home/ubuntu/ftp/TideKV_Manuscript_Revision_3.zip` 逐字节校验一致。包内包括两种语言的 PDF、图集、LaTeX、图源、抽取的配对记录和复算程序。
+- 本仓库的 [正文与排版源码](atc2027/) 对应该版；从包中取 `artwork/`，可直接用 `build.sh` 重建。预算与区间的私库复算入口为 [recheck_review_measurements.py](../sources/recheck_review_measurements.py)。
+- `TideKV_Manuscript_Revision_3.zip` SHA-256 `8c5354cc9c475ddc1c782423ccde2b566c437d842ac2c17e483ebf9e5b8322c5`
+- `TideKV_ATC2027.pdf` SHA-256 `5fe8c76bc55b546dc70670f610c65b839848a5671095c4c2bdb03024bbe5e86c`
+- `TideKV_ATC2027_zh.pdf` SHA-256 `519adbbbcafdb6486d2243326b0ddb64388cd35a9834db3ffc7322b2c2fb8a18`
+
 ## 2026-12-02 第二次协作修订
 
 英文 11 页，中文 10 页，均含参考文献。本机正文为 `/home/jiu/paper_go/TideKV_paper/TideKV_ATC2027.pdf` 和同目录下的 `TideKV_ATC2027_zh.pdf`。ac6 的 `/home/ubuntu/ftp/TideKV_Manuscript_Revision_2.zip` 含双语论文、双语图集、LaTeX、可重建的绘图代码与审计数据。本机副本为 `/home/jiu/paper_go/TideKV_Manuscript_Revision_2.zip`。

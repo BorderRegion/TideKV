@@ -1,0 +1,27 @@
+\documentclass[sigplan,10pt]{acmart}
+\newif\ifchinese
+\chinesetrue
+\usepackage{xeCJK}
+\setCJKmainfont[AutoFakeBold=1.5]{Noto Serif CJK SC}
+\setCJKsansfont[AutoFakeBold=1.5]{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\input{layout}
+\usepackage[active,tightpage]{preview}
+\setlength\PreviewBorder{6pt}
+\begin{document}
+\makeatletter
+\newlength{\figcol}\setlength{\figcol}{\dimexpr(\textwidth-\columnsep)/2\relax}
+\newenvironment{figurepage}[1]{\begin{preview}\begin{minipage}{#1}\def\@captype{figure}}{\end{minipage}\end{preview}}
+\renewenvironment{figure}[1][]{\begin{figurepage}{\figcol}}{\end{figurepage}}
+\renewenvironment{figure*}[1][]{\begin{figurepage}{\textwidth}}{\end{figurepage}}
+\makeatother
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\input{illustration-1}
+\input{illustration-2}
+\input{illustration-3}
+\input{illustration-4}
+\input{illustration-5}
+\end{document}

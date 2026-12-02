@@ -1,0 +1,10 @@
+\begin{figure*}[t]
+\centering
+\ifchinese
+\includegraphics[width=\linewidth]{artwork/illustration-5-zh.pdf}
+\else
+\includegraphics[width=\linewidth]{artwork/illustration-5-en.pdf}
+\fi
+\figcap{\Lang{Releasing history at its last use. (a) In Matrix-Game, accepting candidate n releases its log before its GPU slot can be reused. Horizontal positions show event order. Bars below show measured peak live log storage. (b) In Waypoint, solid segments count old data read by the current layer group and hatched segments data retained for later groups. At block 162 these occupy 20 and 16 MiB, respectively. The table reports independently measured peaks at identical publication times.}{最后一次使用决定旧历史的释放时机。(a) Matrix-Game 在候选 n 被接受时释放日志，物理槽仍须等待写入结束。横向位置表示事件先后，下方为实测日志峰值。(b) Waypoint 中，实心部分为本组读取的旧行，斜纹部分留给后续组。第 162 块分别为 20 和 16 MiB。下表列出相同发布时间下分别测得的峰值。}}{Releasing history at its last use. (a) In Matrix-Game, accepting candidate n releases its log before its GPU slot can be reused. Horizontal positions show event order. Bars below show measured peak live log storage. (b) In Waypoint, solid segments count old data read by the current layer group and hatched segments data retained for later groups. At block 162 these occupy 20 and 16 MiB, respectively. The table reports independently measured peaks at identical publication times.}
+\label{fig:illustration-5}
+\end{figure*}

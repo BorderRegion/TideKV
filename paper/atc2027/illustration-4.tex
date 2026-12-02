@@ -1,0 +1,10 @@
+\begin{figure*}[t]
+\centering
+\ifchinese
+\includegraphics[width=\linewidth]{artwork/illustration-4-zh.pdf}
+\else
+\includegraphics[width=\linewidth]{artwork/illustration-4-en.pdf}
+\fi
+\figcap{\Lang{LingBot command-to-frame latency. (a) Each curve pools 180 commands. Open points mark P95, and the vertical guide marks the preset 200 ms budget. Counts at 180 ms apply a tighter cutoff to the same commands. (b) Each segment connects TideKV (diamond) and row undo (circle) for one workload. Gain is the reduction in P95 in milliseconds. The images are the official conditioning inputs for LingBot-World v2 (Robbyant, CC BY-NC-SA 4.0).}{LingBot 从指令送达到解码画面抵达主机的延迟。(a) 每条曲线合并 180 条指令，空心点为 P95，竖虚线为预设的 200 ms 预算。180 ms 一列按更紧的阈值统计同一批指令。(b) 各线段连接同一负载下的 TideKV（菱形）与逐行恢复（圆点），右列为 P95 缩短的毫秒数。三图为 LingBot-World v2 官方条件输入（Robbyant，CC BY-NC-SA 4.0）。}}{LingBot command-to-frame latency. (a) Each curve pools 180 commands. Open points mark P95, and the vertical guide marks the preset 200 ms budget. Counts at 180 ms apply a tighter cutoff to the same commands. (b) Each segment connects TideKV (diamond) and row undo (circle) for one workload. Gain is the reduction in P95 in milliseconds. The images are the official conditioning inputs for LingBot-World v2 (Robbyant, CC BY-NC-SA 4.0).}
+\label{fig:illustration-4}
+\end{figure*}

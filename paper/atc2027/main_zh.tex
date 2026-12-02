@@ -1,0 +1,17 @@
+\documentclass[sigplan,10pt,pbalance]{acmart}
+\newif\ifchinese
+\chinesetrue
+\usepackage{xeCJK}
+\setCJKmainfont[AutoFakeBold=1.5]{Noto Serif CJK SC}
+\setCJKsansfont[AutoFakeBold=1.5]{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\input{layout}
+\begin{document}
+% Chinese run-in headings use the local full stop.
+\makeatletter\def\LTX@adddotafter#1{#1。}\makeatother
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\input{chinese}
+\end{document}
