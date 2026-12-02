@@ -1,0 +1,1872 @@
+{
+  "upstream": "ced808a192c5ae26ea7b50ce2fb191fa64382650",
+  "planner_sha256": "6e06d78c52114e4088048733d10593696a4ab03f57532da0f5c4c28b38e42074",
+  "torch": "2.12.0+cu132",
+  "protocol": "rollback_depth_protocol.txt",
+  "source_sha256": "002d24edb0beb59221ac3760c71a79849788e33be10c27f58fd2571fc2fd5461",
+  "mask_bits": [
+    "K_sink",
+    "K_eviction",
+    "V_eviction"
+  ],
+  "ring_starts": 19,
+  "slots": 21,
+  "device": "cpu",
+  "cuda_initialized": false,
+  "assignment_suffix_checks": {
+    "1": 152,
+    "2": 2432,
+    "4": 311296
+  },
+  "by_depth_and_ring_start": {
+    "1": [
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 8,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0
+            ]
+          ],
+          "scalar_rechecks": 8
+        }
+      ]
+    ],
+    "2": [
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 9
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 11
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 9
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 9
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 12
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 11
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 12
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 12
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 9
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 9
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 12
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 64,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 16,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 11
+        }
+      ]
+    ],
+    "4": [
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ],
+      [
+        {
+          "max_rollback": 1,
+          "valid_assignments": 4096,
+          "minimum_private_rows": 0,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "scalar_rechecks": 10
+        },
+        {
+          "max_rollback": 2,
+          "valid_assignments": 1024,
+          "minimum_private_rows": 2,
+          "minimizers": [
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "scalar_rechecks": 13
+        },
+        {
+          "max_rollback": 3,
+          "valid_assignments": 256,
+          "minimum_private_rows": 4,
+          "minimizers": [
+            [
+              0,
+              0,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 15
+        },
+        {
+          "max_rollback": 4,
+          "valid_assignments": 64,
+          "minimum_private_rows": 6,
+          "minimizers": [
+            [
+              0,
+              6,
+              6,
+              6
+            ]
+          ],
+          "scalar_rechecks": 17
+        }
+      ]
+    ]
+  }
+}
