@@ -14,6 +14,8 @@
 - `TideKV_ATC2027.pdf` SHA-256 `e1420e4de47750a9d24b2f1e96c6e2a57f24ac58f9d89f031bc3f9b53b2aff5f`
 - `TideKV_ATC2027_zh.pdf` SHA-256 `3a7013eacf9f728c125a35cc61e9f2082f6deda07c619f119470af231336260a`
 
+[模拟评审后的证据复核](ATC2027_MOCK_REVIEW_AUDIT.md)列出预算敏感性、Matrix 的配对区间、旧页池与 V 环试验的适用范围，以及可区分布局和恢复规则的对照设计。
+
 ## 上一版
 
 英文《TideKV: Reader-Guided KV Cache Recovery for Interactive Video Generation》共 12 页，中文《TideKV：按需恢复交互式视频生成的 KV 缓存》共 10 页，均含参考文献。两种语言均在前两页完整交代问题、方法与贡献。前三图展示滑窗与环形缓存的恢复规则，后两图分别展示指令至主机的延迟和版本寿命。

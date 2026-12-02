@@ -1,0 +1,178 @@
+{
+  "status": "audited_actual_continuous_parent_online_cost",
+  "goal_complete": false,
+  "workers": 16,
+  "native_latent_RGB_pairs": 1552,
+  "timed_chunks": 432,
+  "timed_frames": 1728,
+  "internal_signal_gain_established": false,
+  "Q_established": false,
+  "independent_arrival_SLO_established": false,
+  "local_presentation_established": false,
+  "scenes": [
+    {
+      "scene": "racing",
+      "methods": [
+        {
+          "method": "native",
+          "FPS": [
+            51.63936103803286,
+            51.42531578978176
+          ],
+          "median_FPS": 51.53233841390731,
+          "wall_ms": [
+            2091.427892,
+            2100.132947
+          ],
+          "peak_board_GiB": 11.49981689453125,
+          "median_birth_CPU_ms": {}
+        },
+        {
+          "method": "shared_wavefront",
+          "FPS": [
+            52.294386780177355,
+            52.2420069915536
+          ],
+          "median_FPS": 52.26819688586548,
+          "wall_ms": [
+            2065.231216,
+            2067.301894
+          ],
+          "peak_board_GiB": 12.27520751953125,
+          "median_birth_CPU_ms": {}
+        },
+        {
+          "method": "fullpage_pool",
+          "FPS": [
+            31.175733629211212,
+            31.225034888909647
+          ],
+          "median_FPS": 31.200384259060428,
+          "wall_ms": [
+            3464.232832,
+            3458.763149
+          ],
+          "peak_board_GiB": 15.14044189453125,
+          "median_birth_CPU_ms": {
+            "plan_cpu_ms": 0.662787,
+            "map_cpu_ms": 26.243049499999998,
+            "initialize_enqueue_cpu_ms": 1.19004,
+            "total_birth_cpu_ms": 28.174376000000002
+          }
+        },
+        {
+          "method": "selective_pool",
+          "FPS": [
+            31.347551139188194,
+            31.299823413931442
+          ],
+          "median_FPS": 31.323687276559816,
+          "wall_ms": [
+            3445.245197,
+            3450.4987
+          ],
+          "peak_board_GiB": 15.14044189453125,
+          "median_birth_CPU_ms": {
+            "plan_cpu_ms": 0.6677065,
+            "map_cpu_ms": 25.99777,
+            "initialize_enqueue_cpu_ms": 2.3699255,
+            "total_birth_cpu_ms": 29.519222499999998
+          }
+        }
+      ],
+      "selective_to_fullpage_FPS_ratio_by_balanced_repeat": [
+        1.0055112579553218,
+        1.0023951462436431
+      ],
+      "selective_to_best_ordinary_median_FPS_ratio": 0.599287695823126,
+      "comparisons_descriptive_not_independent_episode_CIs": true
+    },
+    {
+      "scene": "ancient-egypt",
+      "methods": [
+        {
+          "method": "native",
+          "FPS": [
+            51.38058042503703,
+            51.368647039831984
+          ],
+          "median_FPS": 51.37461373243451,
+          "wall_ms": [
+            2101.961463,
+            2102.449767
+          ],
+          "peak_board_GiB": 11.50177001953125,
+          "median_birth_CPU_ms": {}
+        },
+        {
+          "method": "shared_wavefront",
+          "FPS": [
+            52.25620492850613,
+            52.23012595624214
+          ],
+          "median_FPS": 52.243165442374135,
+          "wall_ms": [
+            2066.740211,
+            2067.772153
+          ],
+          "peak_board_GiB": 12.27716064453125,
+          "median_birth_CPU_ms": {}
+        },
+        {
+          "method": "fullpage_pool",
+          "FPS": [
+            31.376634480722256,
+            31.413074130004244
+          ],
+          "median_FPS": 31.39485430536325,
+          "wall_ms": [
+            3442.051762,
+            3438.058929
+          ],
+          "peak_board_GiB": 15.16778564453125,
+          "median_birth_CPU_ms": {
+            "plan_cpu_ms": 0.6589799999999999,
+            "map_cpu_ms": 26.0331525,
+            "initialize_enqueue_cpu_ms": 1.1448985,
+            "total_birth_cpu_ms": 28.038145999999998
+          }
+        },
+        {
+          "method": "selective_pool",
+          "FPS": [
+            31.402095668748895,
+            31.469308720111588
+          ],
+          "median_FPS": 31.43570219443024,
+          "wall_ms": [
+            3439.260906,
+            3431.915234
+          ],
+          "peak_board_GiB": 15.16778564453125,
+          "median_birth_CPU_ms": {
+            "plan_cpu_ms": 0.666234,
+            "map_cpu_ms": 26.098938500000003,
+            "initialize_enqueue_cpu_ms": 2.3245435,
+            "total_birth_cpu_ms": 29.649942
+          }
+        }
+      ],
+      "selective_to_fullpage_FPS_ratio_by_balanced_repeat": [
+        1.0008114696954602,
+        1.0017901651355297
+      ],
+      "selective_to_best_ordinary_median_FPS_ratio": 0.6017189411905911,
+      "comparisons_descriptive_not_independent_episode_CIs": true
+    }
+  ],
+  "limitations": [
+    "Two fixed actualepisodes andtwofreshprocessreplicatespercell; chunks/repeatsarenotindependentepisodes, no independentepisodeCI/generalization.",
+    "Modelpipeline remainsfullparentsealed inpoolarms; sharedwavefront isordinarystrongcontrol, no Q-awareROB claim.",
+    "L1unpaced108timedframes cannotestablishoriginalarrivalSLO, firstcorrectresponse orlocalpresentation.",
+    "Deterministicliveness/copyengineering andordinarysinkreuse do notestablish learnedinternalfeedbackinformationvalue.",
+    "CPUbirthstagebounds includeenqueue andpossibleGPUdriverblocking, mayoverlapotherGPUfrontendwork; do notadd/subtract asprovedcriticalpath.",
+    "Sameboardreservationbudgetinpoolarms; sampledwholeboard anddriverpoolbytes aredifferentoverlappingquantities.",
+    "No downloads/FTP/media/privatearmmap transfers; sourceweights/rawstatesremain5080."
+  ],
+  "scope": "L1unpaced108timedframes/worker after70actualwarmchunks, allonlineparentmap/init/fence/epoch/codec/RNG/hostcopycharged andfinal GPUdrain. Same ordinarysinkreuse inallarms, productionpath omitsdebugpoolinspection/poison/rawstatesnapshots. Full97outputs/finalstatecheckedoutsideclock. Twoactualhistories, twofreshprocessrepeats percell, no FPS-to-realtime/Q inference."
+}
