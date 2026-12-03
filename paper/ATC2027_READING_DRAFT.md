@@ -1,5 +1,17 @@
 # TideKV 双语阅读稿
 
+## 2026-12-03 第五次协作修订
+
+围绕读者第一次读摘要、引言和主图时提出的问题修订双语稿。引言交代 LingBot 重试保留已移位窗口后，被逐出的一行在保留历史块与刷新块上的两种去向。摘要用父、子候选的不同回退权限说明相同物理写入为何需要不同备份。图 4 交代四条曲线的取消策略和从指令到首个替代块在主机就绪的端点。图 5 说明 Matrix-Game 的共同槽栅栏及 Waypoint 的相同发布时间，区分任务私有状态、工作区和分配器计量。
+
+复算三场景原始输入，各实现 180 条；相同取消策略下，本项目优化逐行恢复与 TideKV 的 P95 分别为 196.18 与 174.94 ms（缩短 10.8%）。另一个固定回放中，减少窗口往返与复用备份分别节省 22.73 和 0.49 ms/次。此次为写作修订，沿用既有 GPU 测量；完整独立分页 CoW 的同策略端到端对照仍待实测。
+
+中文 10 页，英文 11 页，均含参考文献。[当前正文源码](atc2027/) 已同步。完整包位于本机 `/home/jiu/paper_go/TideKV_Manuscript_Revision_5.zip` 和 ac6 `/home/ubuntu/ftp/TideKV_Manuscript_Revision_5.zip`。
+
+- `TideKV_Manuscript_Revision_5.zip` SHA-256 `646546a7320fc71d5a89d0644e8eb6cc93315b5c4e4800660b47c1102bf8d365`
+- `TideKV_ATC2027.pdf` SHA-256 `c0b91c0922e4c6ccceb54b6e9f4e9c56d86f7013501693356a1431c7e2843480`
+- `TideKV_ATC2027_zh.pdf` SHA-256 `94d8063971be42250e8d2c7bd681f2e6dc08d9fdc0d260e1bcc416878ced31dd`
+
 ## 2026-12-03 第四次协作修订
 
 《TideKV：交互式视频生成中的 KV 缓存版本管理》（中文 10 页，英文 11 页，含参考文献）。本次为叙事与编排修订，沿用第三版实验数据。英文标题为 *TideKV: Managing KV Cache Versions in Interactive Video Generation*。
