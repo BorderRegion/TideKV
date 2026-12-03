@@ -1,5 +1,16 @@
 # TideKV 双语阅读稿
 
+## 2026-12-03 第四次协作修订
+
+《TideKV：交互式视频生成中的 KV 缓存版本管理》（中文 10 页，英文 11 页，含参考文献）。本次为叙事与编排修订，沿用第三版实验数据。英文标题为 *TideKV: Managing KV Cache Versions in Interactive Video Generation*。
+
+引言从取消后十一行有效历史已在重试位置说起，在同一组环形写入上改变允许回退的范围来说明版本的去留。Matrix-Game 的接受事件关闭最后一条回退路径，而 GPU 物理槽仍可能在写；Waypoint 的前台越过槽位之后，尚未执行的维护层组仍需要旧版本。评测依据这三种事件展开。Self Forcing 与 Hy-Nomas 形成讨论中的适用边界；合成归档实验的四个工作点均保留，完整传输/上游计量亦收入包内 CSV。LingBot 在同取消策略下与本项目优化逐行恢复对照，从送达到使用该指令的首个块在主机就绪，逐行恢复与 TideKV 的 P95 分别为 196.18 与 174.94 ms；与外部完整分页 CoW 引擎的同策略端到端比较仍留待实测。
+
+- 本机工作稿在 `/home/jiu/paper_go/TideKV_paper/`；完整包在本机 `/home/jiu/paper_go/TideKV_Manuscript_Revision_4.zip` 和 ac6 `/home/ubuntu/ftp/TideKV_Manuscript_Revision_4.zip`。本仓库[当前 TeX 源码](atc2027/) 与该包对应。
+- `TideKV_Manuscript_Revision_4.zip` SHA-256 `f9057dec16b485f107d83b0322b794dfe1cccdc2c60b39597369835906a484bb`
+- `TideKV_ATC2027.pdf` SHA-256 `92049df838c1f082376c553e12d8a72582bcb8ae6783e8108a0f2b0ed700f433`
+- `TideKV_ATC2027_zh.pdf` SHA-256 `3cca90d09833079f6def26e9c7d9100c53dbc3d445cfb5e28bd9b6db072c7062`
+
 ## 2026-12-02 第三次协作修订
 
 当前阅读稿为中文 10 页、英文 12 页，均含文献。两人分工改写摘要、方法、评测与讨论，交换审校后重编中英文 PDF。围绕同位重试的有效历史，正文并列说明三个决定：哪一个逻辑版本仍有读者，能从哪里取得，以及何时能释放备份而物理槽仍遵守 CUDA 次序。三种主要引擎、两个边界实例和辅助验证器的证据范围分别交代。

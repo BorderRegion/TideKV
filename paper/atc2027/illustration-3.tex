@@ -5,6 +5,6 @@
 \else
 \includegraphics[width=\linewidth]{artwork/illustration-3-en.pdf}
 \fi
-\figcap{\Lang{Restore-order fault test in Matrix-Game. Each box shows $[r_1 \mid \text{tail}]$. Reading borrowed $p$ before restoring $b$ recovers $p$ on child rollback (top); deliberately reversing the two copies clobbers $p$ and leaves $b$ in the tail (bottom). Proceeding directly to parent rollback overwrites the corrupted tail with $h$ and masks the fault across all 19 ring positions, whereas child-only replay exposes it at every position.}{Matrix-Game 中的恢复次序故障测试。每框显示 $[r_1 \mid \text{尾槽}]$。先从 $r_1$ 借回 $p$ 再写回 $b$ 时，撤子后尾槽正确恢复为 $p$（上）；刻意颠倒两次复制会先覆盖 $p$，使撤子后尾槽误存 $b$（下）。若直接继续撤父，撤父操作会立刻用 $h$ 覆盖出错尾槽并在全部 19 个环位上掩盖该故障；唯有单测撤子才能逐位暴露。}}{Restore-order fault test in Matrix-Game showing a deliberately swapped copy exposed by child-only rollback and masked by full rollback.}
+\figcap{\Lang{A full rollback can hide a restore-order error. Each box shows $[r_1 \mid \text{tail}]$. The correct child rollback (top) reads $p$ before restoring $b$ to the same slot. Swapping the copies (bottom) leaves $b$ in the tail. A subsequent parent rollback overwrites either tail with $h$. At all 19 ring positions, stopping after the child rollback exposes the error.}{完整回退会掩盖一次复制次序错误。每框显示 $[r_1 \mid \text{尾槽}]$。只撤回子候选时，正确路径（上）先读 $p$，再向同一槽写回 $b$。交换次序（下）会让尾槽误存 $b$。若接着撤回父候选，两条路径都向尾槽写入 $h$。在全部 19 个环位置，停在子候选回退后检查都能发现错误。}}{The child rollback leaves different values in the tail under the two copy orders. A subsequent parent rollback makes the tails match again.}
 \label{fig:illustration-3}
 \end{figure}
