@@ -1,5 +1,15 @@
 # TideKV 双语阅读稿
 
+## 2026-12-03 第六版格式、排版与引文核查
+
+英文 11 页，中文 10 页。修正 TransKV 暂存与提交、ReplaySSM 回退的机制表述，Matrix-Game 环形写入补上实验对应函数的上游来源。两版均有 23 条被引文献、5 幅图、7 张表，各 56 个内部链接均到达已存在的目标。中文末页重排后检查了书目完整性。格式依据、页码来源和两种语言的成品检查见[核查记录](ATC2027_FORMAT_AND_CITATIONS.md)。本次沿用现有实验。
+
+本机与 ac6 FTP 的 `TideKV_Manuscript_Revision_6.zip` 已逐字节核验。
+
+- `TideKV_Manuscript_Revision_6.zip` SHA-256 `71d98aa6247d94a0add2a966d21bca25001b2ac8f6852e0b2d37c248b431ceec`
+- `TideKV_ATC2027.pdf` SHA-256 `0ed7c8210a44f98c58f710f86b66e0d61e8b7b316ec950e367ee62e1df1ce12b`
+- `TideKV_ATC2027_zh.pdf` SHA-256 `77fd64fd9019e0b9e07ce66e63ddcae825e5406d739379e6f855b41fc2618da2`
+
 ## 2026-12-03 第五次协作修订
 
 围绕读者第一次读摘要、引言和主图时提出的问题修订双语稿。引言交代 LingBot 重试保留已移位窗口后，被逐出的一行在保留历史块与刷新块上的两种去向。摘要用父、子候选的不同回退权限说明相同物理写入为何需要不同备份。图 4 交代四条曲线的取消策略和从指令到首个替代块在主机就绪的端点。图 5 说明 Matrix-Game 的共同槽栅栏及 Waypoint 的相同发布时间，区分任务私有状态、工作区和分配器计量。

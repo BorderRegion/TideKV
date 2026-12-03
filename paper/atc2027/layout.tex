@@ -23,6 +23,11 @@
 \setcounter{topnumber}{3}
 \setcounter{bottomnumber}{2}
 \emergencystretch=1em
-\author{\Lang{Anonymous authors}{匿名作者}}
-\renewcommand{\shortauthors}{\Lang{Anonymous authors}{匿名作者}}
+% Set this to the registration number when preparing the anonymous ATC submission.
+\providecommand{\TideKVPaperID}{}
+\ifdefempty{\TideKVPaperID}{
+  \author{\Lang{Anonymous authors}{匿名作者}}
+}{
+  \author{\Lang{Paper}{论文编号}~\#\TideKVPaperID}
+}
 \newcommand{\paperreferences}{\bibliographystyle{ACM-Reference-Format}\bibliography{references}}

@@ -62,9 +62,9 @@
 }
 
 @inproceedings{idempotence,
-  author = {Marc de Kruijf and Karthikeyan Sankaralingam and Somesh Jha},
+  author = {Marc A. de Kruijf and Karthikeyan Sankaralingam and Somesh Jha},
   title = {Static Analysis and Compiler Design for Idempotent Processing},
-  booktitle = {Proceedings of the ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)},
+  booktitle = {Proceedings of the 33rd ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)},
   pages = {475--486},
   publisher = {Association for Computing Machinery},
   address = {New York, NY, USA},
@@ -82,8 +82,9 @@
 }
 
 @misc{hynomas,
-  author = {Qiaoling Chen and others},
+  author = {Chen, Qiaoling and Cheng, Jiaxiang and Deng, Xueqing and Hang, Tiankai and Hou, Ji and Li, Jiaqi and Liu, Yifan and Lu, Tao and Tang, Junshu and Tang, Yu and Teng, Yao and Tian, Yu and Wang, Heng and Wang, Weizhi and Wang, Xiyao and Wu, Xilun and Yang, Mingyu and Yu, Yangbin and Zhao, Rui and Cao, Longjun and Chen, Linghao and Duan, Haoyi and Han, Jiaming and Han, Mingji and Jiang, Enhua and Li, Shunkai and Liang, Yanzhe and Ma, Qinwei and Wang, Cong and Wang, Lei and Wu, Bing and Xing, Ke and Ying, Ray and Yu, Zhentao and Zhang, Key and Zhou, Yuan and Zhou, Zhengguang and Zou, Kai},
   title = {{Hy-Nomas}: Towards Free-form Interactive World Generation},
+  howpublished = {arXiv:2610.36729},
   year = {2026},
   url = {https://arxiv.org/abs/2610.36729}
 }
@@ -103,15 +104,17 @@
 @misc{lingbot,
   author = {Zelin Gao and Qiuyu Wang and Jiapeng Zhu and Jingye Chen and Zichen Liu and Qingyan Bai and Jiahao Wang and Yufeng Yuan and Hanlin Wang and Yichong Lu and Ka Leong Cheng and Haojie Zhang and Jian Gao and Tianrui Feng and Yuzheng Liu and Yao Yao and Yinghao Xu and Xing Zhu and Yujun Shen and Hao Ouyang},
   title = {Infinite Worlds with Versatile Interactions},
-  howpublished = {arXiv:2607.07534; LingBot-World 2.0 open-source release},
+  howpublished = {arXiv:2607.07534},
   year = {2026},
-  url = {https://github.com/Robbyant/lingbot-world-v2}
+  url = {https://arxiv.org/abs/2607.07534}
 }
 
 @inproceedings{speculative_decoding,
   author = {Yaniv Leviathan and Matan Kalman and Yossi Matias},
   title = {Fast Inference from Transformers via Speculative Decoding},
   booktitle = {Proceedings of the 40th International Conference on Machine Learning (ICML)},
+  series = {Proceedings of Machine Learning Research},
+  volume = {202},
   pages = {19274--19286},
   publisher = {PMLR},
   url = {https://proceedings.mlr.press/v202/leviathan23a.html},
@@ -134,6 +137,7 @@
   title = {Practical Lock-Freedom},
   institution = {University of Cambridge, Computer Laboratory},
   number = {UCAM-CL-TR-579},
+  doi = {10.48456/tr-579},
   year = {2004},
   url = {https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-579.html}
 }
@@ -141,9 +145,10 @@
 @inproceedings{streamingllm,
   author = {Guangxuan Xiao and Yuandong Tian and Beidi Chen and Song Han and Mike Lewis},
   title = {Efficient Streaming Language Models with Attention Sinks},
-  booktitle = {International Conference on Learning Representations (ICLR)},
+  booktitle = {The Twelfth International Conference on Learning Representations (ICLR)},
+  pages = {21875--21895},
   year = {2024},
-  url = {https://arxiv.org/abs/2309.17453}
+  url = {https://proceedings.iclr.cc/paper_files/paper/2024/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html}
 }
 
 @misc{flashdreams,
@@ -173,15 +178,15 @@
   author = {{vLLM Project}},
   title = {Hybrid {KV} Cache Manager},
   year = {2026},
-  howpublished = {vLLM design documentation},
-  url = {https://docs.vllm.ai/en/latest/design/hybrid_kv_cache_manager/}
+  howpublished = {Design documentation, revision 7d7d8a9},
+  url = {https://github.com/vllm-project/vllm/blob/7d7d8a9097127c08adf3980bcb9b8dd18834ec7a/docs/design/hybrid_kv_cache_manager.md}
 }
 @misc{trtrolling,
   author = {{NVIDIA}},
   title = {Sliding Window Attention, Cyclic (Rolling Buffer) {KV} Cache},
   year = {2025},
   howpublished = {TensorRT-LLM documentation, revision 0c9430e},
-  url = {https://nvidia.github.io/TensorRT-LLM/advanced/gpt-attention.html}
+  url = {https://github.com/NVIDIA/TensorRT-LLM/blob/0c9430e5a530ba958fc9dca561a3ad865ad9f492/docs/source/advanced/gpt-attention.md}
 }
 @misc{hycode,
   author = {{Tencent Hunyuan}},
@@ -189,4 +194,12 @@
   year = {2026},
   howpublished = {Implementation, revision 5ecf99c},
   url = {https://github.com/Tencent-Hunyuan/Hy-Nomas/blob/5ecf99c981432d40a3e6b8788432f007f7acc28b/hymm/pipeline/causal_ar.py}
+}
+
+@misc{matrixcode,
+  author = {{Skywork AI}},
+  title = {{Matrix-Game 4.0}: Rotating {KV} Cache Write Planner},
+  howpublished = {Implementation, revision 5446525},
+  year = {2026},
+  url = {https://github.com/SkyworkAI/Matrix-Game/blob/5446525c80da2a4a2f87801addbbc7faa8d2486e/Matrix-Game-4/matrix_game/inference/rtx5090/causal_model.py}
 }
