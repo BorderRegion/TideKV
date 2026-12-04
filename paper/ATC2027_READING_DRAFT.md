@@ -1,5 +1,19 @@
 # TideKV 双语阅读稿
 
+## 2026-12-04 第七版，按读取依赖重组
+
+《TideKV 按读取依赖恢复交互式视频生成的 KV 缓存》。首页在同一组 Matrix-Game 环形写入上改变父子回退权限。新的结果节从 LingBot 单卡指令响应讲起，然后解释回退范围何时需要多留一行、最后一次可能读取又何时允许释放。手写适配器、上游回调、自建取消策略的职责分别标明。
+
+同一取消策略下，与本团队优化逐行恢复对照，各 180 条指令的送达至首个响应块解码并抵达主机 P95 为 196.18 和 174.94 ms，缩短 10.8%。固定回放中，单次取消至替代画面就绪平均节省 23.22 ms，其中窗口留在原位贡献 22.73 ms，复用旧行贡献 0.49 ms。两项计时起点不同。既有配对记录已复算，本次未启动新 GPU 实验。相同取消策略下独立整套分页 CoW 的端到端性能仍待实测。
+
+中文 9 页，英文 10 页，均含文献。两版均为 5 幅图、7 张表、23 条实际引用的文献。[TeX 源文件](atc2027/) · [数字索引，文件名相对于压缩包](ATC2027_NUMERICAL_INDEX.csv) · [格式与引文核查](ATC2027_FORMAT_AND_CITATIONS.md)
+
+本机阅读目录为 `/home/jiu/paper_go/TideKV_paper/`，完整包位于本机 `/home/jiu/paper_go/TideKV_Manuscript_Revision_7.zip` 及 ac6 `/home/ubuntu/ftp/TideKV_Manuscript_Revision_7.zip`。两端 SHA-256 相同。包内补充计量包含默认实现的整体效果、三种 Matrix-Game 对照、全段分配器峰值和布局原型的比较范围。
+
+- `TideKV_Manuscript_Revision_7.zip` SHA-256 `2c81276471732696b8489b93aff913b9f840728b76cab30d01ae85ce3c1cd112`
+- `TideKV_ATC2027.pdf` SHA-256 `d07b356f9287c9b354d07f11a1d4bb0a3a34821dcce3f60d51c808ea580aaaf9`
+- `TideKV_ATC2027_zh.pdf` SHA-256 `07748682d5b717f628b3a781c8e6fbef43b69214b9d7739af8a7e4d7913b4e34`
+
 ## 2026-12-03 第六版格式、排版与引文核查
 
 英文 11 页，中文 10 页。修正 TransKV 暂存与提交、ReplaySSM 回退的机制表述，Matrix-Game 环形写入补上实验对应函数的上游来源。两版均有 23 条被引文献、5 幅图、7 张表，各 56 个内部链接均到达已存在的目标。中文末页重排后检查了书目完整性。格式依据、页码来源和两种语言的成品检查见[核查记录](ATC2027_FORMAT_AND_CITATIONS.md)。本次沿用现有实验。
