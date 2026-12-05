@@ -27,8 +27,8 @@
 §3.4、§4.2、表5,0.436 → 0.062 ms/4帧块；+0.47%；4 轨迹 × 3 对,开启恢复的额外块时，吞吐比值的几何均值,共同参照为关闭恢复的同一波前；两种保护均可借用尾行、接受时释放,supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
 表5,79.71/80.14/79.77 ms；50.184/49.911/50.144 FPS；242.64/29.07 MiB,共同波前配置的块时、吞吐与日志,关闭恢复 / 保存所有需要考虑的改写张量 / 选择性保护,supplement_measurements.json#matrix_immediate
 §4.2,"38 次污染回退；+0.21%；6 对；2,522 输出块",恢复正确性与双候选吞吐,相同父子联合回退策略，完整保护与 TideKV,supplement_measurements.json#matrix_joint
-§3.4、§4.3、图5a,40 块预热、57 块计时；8 对；58.14 → 29.07 MiB；8/8 少 30.32 MiB；5/8 块时缩短,固定物理栅栏，隔离引用释放时机,接受时释放 / 等到物理槽可复用才释放,release_timing/summary.json|release_timing/release_protocol.json
-§3、§4.3、图5b、表1–2,24 层、4 组×6 层；父块 160，槽 1；第 162 块，10×2 MiB、8×2 MiB；212/456 错读,观察前台已覆盖的旧行是否仍被稍后执行的维护读到,固定交错发布，无保护与三个保护实现；按每种实现 19×24 个读数计,supplement_measurements.json#waypoint_read|waypoint_parent160.json
+§3.4、§4.3、图6a,40 块预热、57 块计时；8 对；58.14 → 29.07 MiB；8/8 少 30.32 MiB；5/8 块时缩短,固定物理栅栏，隔离引用释放时机,接受时释放 / 等到物理槽可复用才释放,release_timing/summary.json|release_timing/release_protocol.json
+§3、§4.3、图6b、表1–2,24 层、4 组×6 层；父块 160，槽 1；第 162 块，10×2 MiB、8×2 MiB；212/456 错读,观察前台已覆盖的旧行是否仍被稍后执行的维护读到,固定交错发布，无保护与三个保护实现；按每种实现 19×24 个读数计,supplement_measurements.json#waypoint_read|waypoint_parent160.json
 §3.4、§4.3、表3,136 块前缀；每条 243 块；两条共 486 块相同,连续输出、发布事件和终态一致,同一发布策略，预先计算与逐组计算,supplement_measurements.json#waypoint_exact|waypoint_storage.csv
 表6,同步 120.83–120.96 / 38.46–38.60；交错整体 104.73–104.81 / 38.26–38.43；预计算分发 122.43–122.50 / 38.41–38.45；交错分发 104.78–104.86 / 38.27–38.41,出块间隔 P95（ms）/ FPS；各组 4 次范围，完成 16 次维护,不同计算时序与发布策略,supplement_measurements.json#waypoint_pacing
 §5.1、表3,1.59 s，4 帧；3 个配对种子,取消至首批四帧到主机,Self Forcing 已有零私有备份原生执行与手写重试,supplement_measurements.json#self_forcing
@@ -37,3 +37,14 @@
 表7，历史 36 潜帧,77.83 / 46.52 / 46.59 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
 表7，历史 52 潜帧,80.58 / 54.62 / 54.72 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
 表7，历史 68 潜帧,83.39 / 68.28 / 68.24 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
+§3.2–3.3，操作摘录,满环连续双候选,父提交时释放子块逐出的键值；模拟中检查晋升后与新子块共同回退,固定上游布局，用允许的父重试区分私有副本与借用尾行,matrix_replay_live_journal_76.py|audit_replay_readset_76.py
+§4.1，图5a,位置 26、29、32、35，每处 5 个差值,固定丛林回放，取消至主机 RGB，配对均值差分别为 −0.003、0.627、0.598、0.718 ms,相同窗口位置，roll_copy 减 tide,TideKV_LingBot_Retry_102/events.csv
+§4.1，图5b,场景01 32 对，估计/实测 23.18/23.31 ms；场景02 19 对，23.09/23.24 ms,每点为一次取消决定至主机替代画面的配对差。菱形按该场景两类块的次数加权，竖线为实际均值,逐行恢复减 TideKV；估计的分类型耗时仅使用场景00固定回放,TideKV_Grid97/matched_cancellations.csv|TideKV_LingBot_Retry_102/events.csv
+§4.1,"30＋3 行与 22＋0 行；9,049.22 与 6,032.81 MiB",同一 48 块回放的新建日志字节,优化逐行恢复与 TideKV，共同初始状态和取消位置,fixed_journal_bytes.json
+§4.1,126/150 次取消；匹配的 84 对事件，106.80 → 83.54 ms；出块间隔的各次运行 P95 均值 208.31 → 184.92 ms,取消次数来自完整轨迹；事件耗时以取消为起点；出块间隔另按运行计算,优化逐行恢复与 TideKV；实际运行轨迹可分化,TideKV_Grid97/matched_cancellations.csv|TideKV_Grid97/by_arm.csv
+§4.2，上游与同调度对照,49.43 → 50.19 FPS（+1.55%），同批无恢复波前 50.25 FPS；另批固定波前提高 0.47%，估算消去整项保护成本时约 0.55%,默认配置比较同时含调度；固定调度的参照增幅按完整保护块时/关闭保护块时减一估计,上游默认与整套实现；固定调度和恢复策略的完整保护与 TideKV,supplement_measurements.json#matrix_default|supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
+§4.2，父子回退,485.29 → 200.52 MiB；吞吐 +0.21%,固定联合回退范围，两候选日志高水位,完整保护与按未来读取保存逐出值,supplement_measurements.json#matrix_joint
+§4.3,79.559 → 79.540 ms/块；8 对中 5 对较快,同一物理栅栏，比较提前释放对耗时与同时存活分配的作用,等物理槽退役释放与接受时释放,release_timing/summary.json
+§4.3，Waypoint,工作区 12.32 → 36.32 MiB；已分配少 14.60 MiB；另一个单父块实验任务加工作区少 12 MiB,独立峰值、整段分配器读数、同一时刻显式存活量分别测量,双轨迹同一发布时机；单父块仅更改释放时刻,waypoint_storage.csv|waypoint_allocator.json|supplement_measurements.json#waypoint_lastreader
+§4.3，Waypoint,两条轨迹首末三分之一 RGB MAE 12.99→28.08，20.72→41.08,8 位色阶；改变可见时刻后相对同步维护的画面差异,逐组交错与原生同步；同发布时机的两种实现则逐位一致,trajectory_metrics.json
+§5.2，布局与峰值,单层 V 更新 5 对预热计时、12 偏移；稳态约 1.07 GiB,V 算子结果与整模型资格分别核对；强制拒绝辅助验证器的稳态分配差由 1096.875 MiB 换算,环形 V 与上游 V 更新；辅助验证器固定调度与输出,layout_checks.json|supplement_measurements.json#spec_verifier

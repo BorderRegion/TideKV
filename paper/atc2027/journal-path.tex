@@ -1,0 +1,24 @@
+\begingroup
+\small
+\noindent\begin{minipage}{\linewidth}
+\hrule height .4pt
+\smallskip
+\noindent\Lang{Two-candidate ring journal, per layer}{双候选环形缓存中单层的恢复记录}\par
+\smallskip
+\noindent\textit{\Lang{Before the candidate writes}{候选开始写入前}}\par
+\quad $r \gets$ \Lang{slot selected by the next ring advance}{下次环移的目标槽}\par
+\quad \Lang{record tail and $r$ views, save position fields}{记录尾槽与 $r$ 的视图，保存位置字段}\par
+\quad \Lang{if parent may retry, save a copy of K/V at $r$}{若父块仍可重试，保存 $r$ 中旧键和值的副本}\par
+\smallskip
+\noindent\textit{\Lang{If the parent commits}{父块获准提交时}}\par
+\quad \Lang{drop private copies of the evicted K/V}{释放逐出键和值的私有副本}\par
+\smallskip
+\noindent\textit{\Lang{If this candidate rolls back}{该候选回退时}}\par
+\quad \Lang{check index advance and record stream use}{检查位置推进量，登记视图所在的执行流}\par
+\quad $\mathrm{tail} \gets \mathrm{K/V}[r]$\par
+\quad \Lang{if private copies remain, restore them to $r$}{若仍持有私有副本，将其写回 $r$}\par
+\quad \Lang{restore position fields and invalidate derived V}{还原位置字段，将派生的 V 布局标为失效}\par
+\smallskip
+\hrule height .4pt
+\end{minipage}\par
+\endgroup

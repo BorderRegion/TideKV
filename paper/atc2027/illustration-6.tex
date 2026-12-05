@@ -1,0 +1,10 @@
+\begin{figure*}[t]
+\centering
+\ifchinese
+\includegraphics[width=\linewidth]{artwork/illustration-6-zh.pdf}
+\else
+\includegraphics[width=\linewidth]{artwork/illustration-6-en.pdf}
+\fi
+\figcap{\Lang{The next use of the evicted row explains when sharing its backup saves time. (a) Each dot is a paired difference at one cancellation position on the jungle replay. At refresh the old row has no subsequent reader. At the other three positions acceptance still needs the row. (b) Each dot compares the full recovery paths for one matched event in another scene, from the decision to cancel until replacement RGB reaches the host. Diamonds weight the jungle replay's two block-type means by that scene's mix of events. Vertical ticks mark the measured means.}{逐出行的下一次读取决定了复用备份何时能节省时间。(a) 每个点对应丛林回放中同一取消位置、同一轮的耗时差。刷新块不再读取旧行，其余三个位置在接受候选时仍需这行历史。(b) 每个点比较另一场景中同一取消事件的两条完整恢复路径，计时至替代画面抵达主机。空心菱形为按该场景的事件组成对丛林回放两类块的均值加权得到的估计，竖线为实测均值。}}{At the refresh position differences cluster around zero. Reusing a row at the other positions shortens recovery. The fixed replay estimates and observed mean savings cluster near 23 milliseconds in both other scenes.}
+\label{fig:matched}
+\end{figure*}
