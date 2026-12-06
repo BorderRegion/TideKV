@@ -1,0 +1,56 @@
+[
+  {
+    "num": 1,
+    "wide": false,
+    "en": "Identical ring writes can need different backups. (a) Retrying the child alone borrows $p$ from $r_1$. Retrying the parent as well makes $b$ visible to a reader. (b) With four writes fixed, each cell gives the unique smallest private backup at that candidate for the permitted rollback lengths. K,V denote the evicted key and value. Allowing one to four candidates to roll back requires 0, 2, 4 and 6 private tensors, respectively, at all 19 ring starts.",
+    "zh": "相同的环形写入可以产生不同的备份需求。(a) 只重试子候选时，可从 $r_1$ 借回 $p$。父候选也允许重试时，重试过程会读到 $b$。(b) 固定四次写入，每格给出相应回退权限下该候选需私存的内容。K、V 表示被逐出的键和值。回退深度从一增至四，所需的私有张量依次为 0、2、4、6 个；19 个环起点均如此。",
+    "enfile": "fig2_en.pdf",
+    "zhfile": "fig2_zh.pdf",
+    "artwork_id": 2
+  },
+  {
+    "num": 2,
+    "wide": true,
+    "en": "The interrupted block has already shifted LingBot's window into the position its replacement needs. (a) Eleven surviving rows account for 2.95\\,GiB. (b) In a five-slot example the candidate $P$ shifts $b$--$e$ once and evicts $a$. (c) Row undo moves the survivors back, then forward on retry. At full size the two moves total 5.89\\,GiB of logical payload. TideKV keeps the survivors in place and writes $R$ at the tail. When acceptance still needs $a$, row undo takes a fresh copy ($a'$) and TideKV passes the saved row to the retry.",
+    "zh": "候选取消时，LingBot 的窗口已经移到替代块需要的位置。(a) 留下的十一行共占 2.95\\,GiB。(b) 在五槽示例中，候选 $P$ 前移 $b$ 至 $e$，逐出 $a$。(c) 逐行恢复将保留行移回，重试时再前移，实际窗口两趟移动的逻辑数据量共 5.89\\,GiB。TideKV 将这些行留在原位，在尾槽写入 $R$。若接受替代块还需要 $a$，逐行恢复会新存一份 $a'$，TideKV 直接将已保存的 $a$ 交给重试。",
+    "enfile": "fig1_en.pdf",
+    "zhfile": "fig1_zh.pdf",
+    "artwork_id": 1
+  },
+  {
+    "num": 3,
+    "wide": false,
+    "en": "A full rollback can hide a restore-order error. Each box shows $[r_1 \\mid \\text{tail}]$. The correct child rollback (top) reads $p$ before restoring $b$ to the same slot. Swapping the copies (bottom) leaves $b$ in the tail. A subsequent parent rollback overwrites either tail with $h$. At all 19 ring positions, stopping after the child rollback exposes the error.",
+    "zh": "完整回退会掩盖一次复制次序错误。每框显示 $[r_1 \\mid \\text{尾槽}]$。只撤回子候选时，正确路径（上）先读 $p$，再向同一槽写回 $b$。交换次序（下）会让尾槽误存 $b$。若接着撤回父候选，两条路径都向尾槽写入 $h$。在全部 19 个环位置，停在子候选回退后检查都能发现错误。",
+    "enfile": "fig3_en.pdf",
+    "zhfile": "fig3_zh.pdf",
+    "artwork_id": 3
+  },
+  {
+    "num": 4,
+    "wide": true,
+    "en": "At the same cancellation policy, TideKV lowers LingBot's command-to-host-frame P95 by 10.8\\% relative to our optimized row undo. (a) Each empirical distribution covers 180 commands, timed until the first decoded block using that command reaches host memory. The diamond and open circle mark the two cancellation paths at P95. The vertical guide marks the preset 200\\,ms budget. Counts above 180\\,ms apply a tighter cutoff to the same traces. (b) Each segment pairs the two P95s for one workload (15 commands per implementation). The images are the official LingBot-World v2 conditioning inputs (\\href{https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples}{Robbyant}, \\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}).",
+    "zh": "采用同一取消策略时，TideKV 相对本文实现的优化逐行恢复，将 LingBot 指令响应 P95 降低了 10.8\\%。(a) 每条累积分布含 180 条指令，计时至首个使用该指令的块完成解码并抵达主机。菱形和空心圆标出两条取消路径的 P95，竖虚线标出预设的 200\\,ms 预算。180\\,ms 一列对同一批记录使用更紧的阈值。(b) 每条线连接同一种负载下两种实现各 15 条指令的 P95。三张场景图为 LingBot-World v2 的官方条件输入（\\href{https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples}{Robbyant}，\\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}）。",
+    "enfile": "fig4_en.pdf",
+    "zhfile": "fig4_zh.pdf",
+    "artwork_id": 4
+  },
+  {
+    "num": 5,
+    "wide": true,
+    "enfile": "fig6_en.pdf",
+    "zhfile": "fig6_zh.pdf",
+    "artwork_id": 6,
+    "en": "Sharing a saved row pays off when the retry still needs it. (a) Each dot gives the time saved by sharing versus recopying the row, with the window kept in place in both arms. The jungle replay contributes five paired runs at each position. Block 26 refreshes the history. The other three positions retain it. (b) Each dot gives the time saved by the complete TideKV path over row undo, from cancellation to host-ready replacement RGB. The dots cover 32 matched events in Stonehenge and 19 in the industrial district. Vertical offsets separate overlapping dots. Open diamonds weight the jungle means by the target scene's mix of refresh and retaining blocks. Black ticks mark the measured means.",
+    "zh": "重试仍需读取旧行时，共享已存备份能节省时间。(a) 两边都保留已移位窗口，每个点表示共享旧行相对重新复制节省的时间。丛林回放每个位置各有五对运行；第 26 块刷新历史，其余三个位置继续保留历史。(b) 每个点表示完整 TideKV 路径相对逐行恢复节省的时间，从决定取消计至替代画面抵达主机。巨石阵有 32 对匹配事件，工业街区有 19 对，重叠点沿纵向错开。空心菱形按目标场景两类块的占比对丛林回放均值加权，黑色竖线标出实测均值。"
+  },
+  {
+    "num": 6,
+    "wide": true,
+    "en": "The last reader determines when a log or old row can be released. (a) On Matrix-Game, releasing at acceptance halves peak live log storage across eight paired runs. Both paths wait for the same writer fence before reusing the GPU slot. Horizontal positions indicate event order. (b) At Waypoint block 162 the current group needs 20\\,MiB and a later group needs 16\\,MiB. At the same publication times, groupwise release lowers peak task-private state from 48.00 to 39.40\\,MiB. Workspace and allocator peaks are measured separately over two 243-block continuations.",
+    "zh": "日志和旧行各自的最后一次读取决定了何时可以释放它们。(a) 在 Matrix-Game 的八对运行中，候选一经接受就释放日志，使同时存活的日志峰值减半。两种实现都等待同一写入栅栏再复用 GPU 槽，横向位置表示事件顺序。(b) Waypoint 第 162 块有 20\\,MiB 旧行供当前组读取，16\\,MiB 留给后续组。在相同发布时间下，逐组释放将任务私有状态峰值从 48.00 降至 39.40\\,MiB。临时工作区和分配器的峰值分别在两条各 243 块的轨迹上测量。",
+    "enfile": "fig5_en.pdf",
+    "zhfile": "fig5_zh.pdf",
+    "artwork_id": 5
+  }
+]

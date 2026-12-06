@@ -1,0 +1,9 @@
+{
+  "layers": 30,
+  "patches_per_latent_frame": 1560,
+  "hidden_width": 1536,
+  "geometry_source": "research_memory/evidence/TideKV_External_95_xcache_preflight.txt",
+  "source_sha256": "979c4dc0f619635fce196cf1dbba0b5434f776e5fa85a09314cc9f1d17fb4f0b",
+  "source_line": "Lingbot 1.3B：30 层，单帧 latent 30x52=1560 个 patch，hidden 1536，4 个去噪步；每块有 Plucker 相机条件，完整 clean pass 写 KV。",
+  "journal_receipt": "fixed_journal_bytes.json"
+}

@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "colors": {
+    "ink": "#222222",
+    "tide": "#B5251B",
+    "baseline": "#8C8C8C",
+    "muted": "#6B6B6B",
+    "paper": "#FFFFFF",
+    "hairline": "#E3E3E3",
+    "tide_tint": "#F5E2DF",
+    "baseline_tint": "#E5E5E5",
+    "muted_tint": "#F4F4F4"
+  },
+  "roles": {
+    "ink": "text, axes, outlines, the quantity being read",
+    "tide": "TideKV, a retained version, or measured saving; compare open-circle baselines with filled diamonds in Figure 4",
+    "baseline": "reference implementation; distinct line styles identify auxiliary arms",
+    "muted": "context, settled history, references, guides"
+  },
+  "fonts": {
+    "latin": "Liberation Sans",
+    "cjk": "Noto Sans CJK SC",
+    "fallback": "DejaVu Sans"
+  },
+  "type_pt": {
+    "label": 7,
+    "small": 6.5,
+    "minimum": 6,
+    "panel_letter": 9.2
+  },
+  "stroke_pt": {
+    "hairline": 0.4,
+    "normal": 0.8,
+    "strong": 1.4
+  },
+  "rules": [
+    "flat fills only on data; tints for areas, full colours for strokes and marks",
+    "colour never carries meaning alone: pair it with a label, a position or a hatch",
+    "en and zh versions share one layout; only the text changes",
+    "text stays live and searchable in the PDF"
+  ]
+}

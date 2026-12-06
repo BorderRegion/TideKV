@@ -5,6 +5,6 @@
 \else
 \includegraphics[width=\linewidth]{artwork/illustration-2-en.pdf}
 \fi
-\figcap{\Lang{Identical ring writes can need different backups. (a) Retrying the child alone borrows $p$ from $r_1$. Retrying the parent as well makes $b$ visible to a reader. (b) With four writes fixed, each cell gives the unique smallest private backup at that candidate for the permitted rollback lengths. K,V denote the evicted key and value. The same pattern holds at all 19 starting positions.}{相同的环形写入可以产生不同的备份需求。(a) 只重试子候选时，可从 $r_1$ 借回 $p$。父候选也允许重试时，重试过程会读到 $b$。(b) 固定四次写入，每格给出相应回退权限下该候选需私存的内容。K、V 表示被逐出的键和值。19 个环起点均得到同一组最小备份。}}{The same four ring updates require zero, two, four or six private tensors as the eligible rollback suffix grows.}
+\figcap{\Lang{Identical ring writes can need different backups. (a) Retrying the child alone borrows $p$ from $r_1$. Retrying the parent as well makes $b$ visible to a reader. (b) With four writes fixed, each cell gives the unique smallest private backup at that candidate for the permitted rollback lengths. K,V denote the evicted key and value. Allowing one to four candidates to roll back requires 0, 2, 4 and 6 private tensors, respectively, at all 19 ring starts.}{相同的环形写入可以产生不同的备份需求。(a) 只重试子候选时，可从 $r_1$ 借回 $p$。父候选也允许重试时，重试过程会读到 $b$。(b) 固定四次写入，每格给出相应回退权限下该候选需私存的内容。K、V 表示被逐出的键和值。回退深度从一增至四，所需的私有张量依次为 0、2、4、6 个；19 个环起点均如此。}}{The same four ring updates require zero, two, four or six private tensors as the eligible rollback suffix grows.}
 \label{fig:illustration-2}
 \end{figure}

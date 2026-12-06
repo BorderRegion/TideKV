@@ -6,7 +6,8 @@ from pathlib import Path
 from statistics import mean
 
 import cairo
-from fig5 import line, rgb, text
+from drawing import canvas, heading, line, rgb, text
+from nature_style import use_style
 
 PLATES = Path(__file__).resolve().parents[1]
 EVIDENCE = PLATES.parent / 'evidence'
@@ -75,31 +76,27 @@ def point_rows(c, xs, y):
 
 def draw(lang):
     cn = lang == 'zh'
-    surface = cairo.PDFSurface(str(PLATES / f'fig6_{lang}.pdf'), W, H)
-    surface.set_metadata(cairo.PDF_METADATA_CREATE_DATE, '2026-12-05T00:00:00Z')
-    c = cairo.Context(surface)
-    c.set_source_rgba(*rgb('paper')); c.paint()
+    use_style(cjk=cn)
+    surface,c = canvas(f'fig6_{lang}.pdf', W, H)
     replay, predicted, measured = observations()
-    text(c, 2, 11, 'a', 10, bold=True)
-    text(c, 14, 11, '复用一行备份能省多久' if cn else 'Time saved by reusing one row', 9, bold=True)
-    text(c, 252, 11, 'b', 10, bold=True)
-    text(c, 265, 11, '固定回放能否解释另外两个场景' if cn else 'From fixed replay to the other scenes', 9, bold=True)
-    text(c, 2, 26, '相同窗口位置，复制旧行与复用旧行配对' if cn else 'Window stays in place in both implementations', 7.1, 'ink')
-    text(c, 252, 26, '同一取消事件，逐行恢复与 TideKV 配对' if cn else 'Matched cancellations, row undo versus TideKV', 7.1, 'ink')
-    line(c,243,2,243,143,'hair',0.55)
+    tr=lambda en,zh: zh if cn else en
+    heading(c,2,12,'a',tr('Sharing the saved row','复用已保存的旧行'))
+    heading(c,253,12,'b',tr('The complete retry','完整重试'))
+    text(c,2,27,tr('Window kept · block position and type','均保留窗口 · 按块位置和类型配对'),7.1)
+    text(c,253,27,tr('Row undo versus TideKV · matched events','逐行恢复与 TideKV · 配对取消事件'),7.1)
     ax=lambda ms: 70 + (ms+.2)*134
     bx=lambda ms: 313 + (ms-22.6)*98
-    for t in (0,.25,.5,.75,1):
-        x=ax(t);line(c,x,34,x,110,'muted' if t==0 else 'hair',0.70 if t==0 else .38)
+    for t in (-.25,0,.25,.5,.75,1):
+        x=ax(t);line(c,x,35,x,111,'muted' if t==0 else 'hair',0.80 if t==0 else .40, [1.5,1.5] if t==0 else None)
         text(c,x,122,f'{t:g}',7,'ink',anchor='m')
     for t in (23,23.5,24):
         x=bx(t);line(c,x,34,x,110,'hair',.38)
         text(c,x,122,f'{t:g}',7,'ink',anchor='m')
     for i,y in zip((26,29,32,35),(43,62,81,100)):
         label=('刷新' if i==26 else '保留') if cn else ('refresh' if i==26 else 'retain')
-        text(c,2,y+2.5,f'{i}   {label}',7.5)
+        text(c,2,y+2.5,f'{i}   {label}',7.5,bold=i==26)
         point_rows(c,[ax(v) for v in replay[i]],y)
-    for key,eng,zh,y in [('01','Stonehenge','巨石阵',51),('02','City street','城市街巷',91)]:
+    for key,eng,zh,y in [('01','Stonehenge','巨石阵',51),('02','Industrial district','工业街区',91)]:
         text(c,252,y,zh if cn else eng,7.5,bold=True)
         text(c,252,y+10,f'n = {len(measured[key])}',6.8,'ink')
         point_rows(c,[bx(v) for v in measured[key]],y-1)
@@ -107,11 +104,11 @@ def draw(lang):
         diamond(c,x,y+13)
         x=bx(mean(measured[key]))
         line(c,x,y+9.7,x,y+16.3,'ink',1.8)
-    text(c,2,140,'每点为一次轮换配对，单位 ms' if cn else 'One point per paired replay (ms saved)',7.2,'ink')
+    text(c,144,140,tr('Time saved by reuse (ms)','复用节省的时间（ms）'),7.1,anchor='m')
     diamond(c,257,138,2.8)
-    text(c,264,140,'回放估计' if cn else 'Replay estimate',6.9)
-    line(c,339,134.5,339,141,'ink',1.8)
-    text(c,345,140,'实测均值' if cn else 'Observed mean',6.9)
+    text(c,264,140,'回放估计' if cn else 'Estimate',6.9)
+    line(c,323,134.5,323,141,'ink',1.8)
+    text(c,329,140,'实测均值' if cn else 'Mean',6.9)
     text(c,502,140,'节省时间（ms）' if cn else 'Saving (ms)',6.9,anchor='r')
     surface.finish()
 
