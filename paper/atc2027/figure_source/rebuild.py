@@ -1,5 +1,6 @@
-"""Refresh the empirical latency figure. The four diagrams are drawn directly by LaTeX."""
+"""Regenerate figures and tables whose marks come from event-level measurements."""
 from pathlib import Path
 import runpy
 
-runpy.run_path(str(Path(__file__).with_name("command_latency.py")),run_name="__main__")
+for script in ("command_latency.py", "recovery_comparisons.py", "workloads.py"):
+    runpy.run_path(str(Path(__file__).with_name(script)), run_name="__main__")

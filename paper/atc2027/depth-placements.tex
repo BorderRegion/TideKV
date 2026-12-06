@@ -1,0 +1,11 @@
+\input{depth-rows}
+\begin{table}[tb]
+\centering\small
+\caption{\Lang{Evicted tensors retained by the smallest passing placement. The four writes run from oldest to youngest.}{最小可行方案保存的逐出张量，四次写入按从早到晚排列。}}\label{tab:depthmask}
+\begin{tabular}{@{}rccccr@{}}\toprule
+ &\multicolumn{4}{c}{\Lang{Candidate writing the ring}{执行环形写入的候选}}&\\
+\cmidrule(lr){2-5}
+\Lang{Depth}{回退深度}&1&2&3&4&\Lang{Tensors}{张量数}\\\midrule
+\TideDepthRows
+\bottomrule\end{tabular}
+\end{table}

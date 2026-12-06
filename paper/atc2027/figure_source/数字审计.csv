@@ -29,3 +29,10 @@ LingBot：定时输入与出块间隔,126/150 次取消；匹配的 84 对事件
 Matrix-Game：与上游默认比较,49.43 → 50.19 FPS（+1.55%），同批无恢复波前 50.25 FPS；另批固定波前提高 0.47%，估算消去整项保护成本时约 0.55%,默认配置比较同时含调度；固定调度的参照增幅按完整保护块时/关闭保护块时减一估计,上游默认与整套实现；固定调度和恢复策略的完整保护与 TideKV,supplement_measurements.json#matrix_default|supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
 Matrix-Game：父子回退,485.29 → 200.52 MiB；吞吐 +0.21%,固定联合回退范围，两候选日志高水位,完整保护与按未来读取保存逐出值,supplement_measurements.json#matrix_joint
 Waypoint：工作区与已分配峰值,工作区 12.32 → 36.32 MiB；已分配少 14.60 MiB；另一个单父块实验任务加工作区少 12 MiB,独立峰值、整段分配器读数、同一时刻显式存活量分别测量,双轨迹同一发布时机；单父块仅更改释放时刻,waypoint_storage.csv|waypoint_allocator.json|supplement_measurements.json#waypoint_lastreader
+分页：固定回放两个终点,保留 +1.99 / −6.73 ms；刷新 +1.98 / +3.75 ms,主机就绪 / 缓存提交的平均配对耗时差,分页减 TideKV，每轮 3 个保留位置和 1 个刷新位置，共六对,TideKV_LingBot_Paged_105/fixed_events.csv
+分页：刷新比例加权,约 0.64,仅重加权已测两类固定位置时的提交耗时交点,6.7324907 / (6.7324907 + 3.750093)；未调整实际模型刷新周期,TideKV_LingBot_Paged_105/fixed_events.csv
+指令时序：逐格 P95,8.69–24.52 / 11.14–27.27 ms,逐行恢复相对 TideKV 较慢 / 分页相对同批 TideKV 较快,三场景、两种运动、两种发令间隔,TideKV_Grid97/cells.csv；TideKV_LingBot_Paged_105/cells.csv
+回退深度：具体副本,0 / 2 / 4 / 6 个逐出张量,四种权限的最小备份位置,相同四次写入、19 个起点，四深度均有唯一最小选择,rollback_depth.json
+Waypoint：父块 160,所需旧层槽对 0/13/18/12；当前组 0/4/10/12,每块逐层检查所需旧值,四个组各六层；前台块 160 至 163,waypoint_parent160.json
+Matrix：释放时机,79.559 / 79.540 ms,每块平均耗时,等到物理栅栏 / 接受时释放；八对,release_timing/summary.json
+Waypoint：轨迹分开,12.99→28.08 / 20.72→41.08 色阶,首末三分之一帧与原生同步生成的 RGB 平均绝对差,两条长轨迹，逐组发布调度，8 位通道,trajectory_metrics.json

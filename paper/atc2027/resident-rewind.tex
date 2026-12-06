@@ -1,0 +1,9 @@
+\input{resident-rows}
+\begin{table}[tb]
+\centering\small\setlength{\tabcolsep}{3.8pt}
+\caption{\Lang{Hy-Nomas archive rewind. Mean time (ms) to a readable GPU cache over eight trials. History lengths count latent frames.}{Hy-Nomas 归档回退。历史长度以潜帧计，耗时为八次回退至 GPU 缓存可读的均值（ms）。}}\label{tab:resident}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+\Lang{History}{历史长度}&\Lang{Resident}{已驻留}&\Lang{Full}{全量传输}&\Lang{Incremental}{普通增量}&TideKV\\\midrule
+\TideResidentRows
+\bottomrule\end{tabular}
+\end{table}

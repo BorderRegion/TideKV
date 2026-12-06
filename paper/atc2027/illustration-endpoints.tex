@@ -1,0 +1,36 @@
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\footnotesize,inner sep=0pt]
+% Shares a signed scale across all four comparisons. Positive means earlier with TideKV.
+\coordinate (origin) at (42,0);
+\foreach \v in {-8,-4,0,4,8}{
+ \pgfmathsetmacro{\xx}{42+3.6*\v}
+ \draw[slate!22] (\xx,0)--(\xx,29);
+ \node[below=1.2mm,text=ink] at (\xx,0) {\v};
+}
+\draw[slate,line width=.7pt] (42,0)--(42,29);
+\node[anchor=east,text=ink] at (10.5,23.5){\Lang{Retain}{保留}};
+\node[anchor=east,text=ink] at (10.5,6.5){\Lang{Refresh}{刷新}};
+\def\endframe{frame}
+\def\endpointmark#1#2#3#4{%
+ \pgfmathsetmacro{\xx}{42+3.6*(#2)}
+ \def\marker{#3}
+ \ifx\marker\endframe
+   \draw[teal,line width=.8pt] (42,#1)--(\xx,#1);
+   \fill[teal] (\xx,#1) circle (1.12mm);
+ \else
+   \draw[ink,densely dashed,line width=.7pt] (42,#1)--(\xx,#1);
+   \draw[ink,fill=white,line width=.7pt] (\xx,#1) ++(-.95,-.95) rectangle ++(1.9,1.9);
+ \fi
+ \ifdim #2pt<0pt \node[left=1.8mm,text=ink] at (\xx,#1){#4};\else
+ \node[right=1.8mm,text=ink] at (\xx,#1){#4};\fi}
+\input{endpoint-values}
+\fill[teal] (15,34.5) circle (1.1mm);
+\node[right=1.8mm] at (15,34.5){\Lang{Frame ready}{画面就绪}};
+\draw[ink,fill=white,line width=.7pt] (46,33.55) rectangle ++(1.9,1.9);
+\node[right=2mm] at (47,34.5){\Lang{Cache committed}{缓存提交}};
+\node[text=ink] at (42,-7.5){\Lang{Paging time minus TideKV time (ms)}{分页耗时减去 TideKV 耗时（ms）}};
+\end{tikzpicture}
+\figcap{\Lang{Time from a fixed cancellation to two endpoints, by clean-history update. Each of six paired runs included three retaining positions and one refresh.}{同一处取消到两个终点的耗时差。六对回放，每轮有三个保留旧历史的位置和一个刷新位置。}}{TideKV reaches the host first on both block types. Paging commits earlier on retaining blocks.}
+\label{fig:fixed-endpoints}
+\end{figure}

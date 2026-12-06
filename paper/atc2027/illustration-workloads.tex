@@ -1,0 +1,34 @@
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[x=1mm,y=.63mm,font=\sffamily\footnotesize,inner sep=0pt]
+\fill[teal] (28,44) circle (1.1mm);
+\node[right=2mm] at (28,44){\Lang{Row undo minus TideKV}{逐行恢复减去 TideKV}};
+\draw[ink,line width=.7pt] (84,44) ++(-1,-1.6) rectangle ++(2,3.2);
+\node[right=2mm] at (84,44){\Lang{Paging minus TideKV}{分页减去 TideKV}};
+\foreach \x/\title in {37/{\Lang{Jungle}{奇幻丛林}},86/{\Lang{Stonehenge}{巨石阵}},135/{\Lang{Industrial district}{工业街区}}}{
+ \node[text=ink] at (\x,34){\bfseries\title};
+ \foreach \y in {-30,-15,15,30}{\draw[slate!24,line width=.3pt] (\x-19,\y)--(\x+19,\y);}
+ \draw[slate,line width=.65pt] (\x-19,0)--(\x+19,0);
+ \foreach \xx/\txt in {-15/{\Lang{Even}{均匀}},-5/{\Lang{Burst}{簇发}},5/{\Lang{Even}{均匀}},15/{\Lang{Burst}{簇发}}}{
+   \node at (\x+\xx,-35){\txt};
+ }
+ \foreach \xx/\txt in {-10/{\Lang{Forward}{平稳前进}},10/{\Lang{Stop/turn}{走停转向}}}{
+   \draw[slate!55] (\x+\xx-8,-40)--(\x+\xx+8,-40);
+   \node at (\x+\xx,-45){\txt};
+ }
+}
+\foreach \v in {-30,-15,0,15,30}{\node[anchor=east] at (15,\v){\v};}
+\node[rotate=90] at (3,0){\Lang{Command P95 difference (ms)}{指令响应 P95 之差（ms）}};
+\def\rowname{row}
+\def\workmark#1#2#3{\def\arm{#3}\ifx\arm\rowname
+ \draw[teal!70,line width=.7pt] (#1,0)--(#1,#2);
+ \fill[teal] (#1,#2) circle (1mm);
+ \else
+ \draw[slate,densely dashed,line width=.65pt] (#1,0)--(#1,#2);
+ \draw[ink,fill=white,line width=.7pt] (#1,#2) ++(-1,-1.6) rectangle ++(2,3.2);
+ \fi}
+\input{workload-values}
+\end{tikzpicture}
+\figcap{\Lang{Command response by scene, motion and arrival spacing. Positive values favor TideKV. Each mark compares 15 commands per implementation within one experiment.}{三种场景下，运动与指令间隔对响应的影响。正值表示 TideKV 更早响应。每个标记比较同一批实验中每种实现的 15 条指令。}}{Across twelve workloads TideKV leads contiguous row undo. Paging leads TideKV in the separate same-model comparison.}
+\label{fig:workloads}
+\end{figure*}
