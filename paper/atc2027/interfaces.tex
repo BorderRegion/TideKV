@@ -1,6 +1,6 @@
 \begin{table*}[t]
 \centering\small
-\caption{\Lang{Origin and semantics of the recovery operation. The first three backends supply the main experiments. The last two test cases in which existing state already suffices.}{恢复操作的来源与读取范围。前三项为主要实验，后两项用于检验已有状态何时足以恢复。}}\label{tab:interfaces}
+\caption{\Lang{Origin and semantics of the recovery operation. The first three backends supply the main experiments. The last two examine reuse of the native retry state and of rows already on the GPU.}{恢复操作的来源与读取范围。前三项为主要实验，后两项分别考察原生重试状态和 GPU 驻留行的复用。}}\label{tab:interfaces}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{.16\linewidth}>{\raggedright\arraybackslash}p{.37\linewidth}>{\raggedright\arraybackslash}p{.40\linewidth}@{}}\toprule
 \textbf{\Lang{Backend}{后端}}&\textbf{\Lang{Operation in the experiment}{实验中执行的操作}}&\textbf{\Lang{What a subsequent consumer can observe}{后续计算可以观察到的状态}}\\\midrule
 LingBot-World 2.0 &\Lang{Our cancellation controller at the upstream pre-decode callback}{在上游解码前回调处接入我们的取消控制器}&\Lang{The replacement runs at the same position with the newest delivered command. A later block can read the retained clean history.}{替代块在同一位置使用已送达的新指令，后续块仍可能读取原有干净历史。}\\[2pt]

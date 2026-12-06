@@ -10,7 +10,9 @@
 | 表 7 | Hy-Nomas 以官方撤销实现为外部参照，并列另三条路径。54 层合成归档的 128 次正式恢复用于复算四行四列均值。异步全量与缺失行恢复的时间差隔离了驻留复用的作用。 | [四种实现的计时与传输量](atc2027/figure_source/evidence/hynomas_rewind.csv) |
 | 第 5.2 节 | 同一套基于 Speculative Forcing 的本地验证器，在同一块各强制拒绝一次。两种恢复方式各三轮的 GPU 流恢复区间中位数为 22.736、0.236 ms。归档可分别核对拒绝后的恢复、模型计算和整段分配。 | [六次恢复的逐次计时](atc2027/figure_source/evidence/verifier_fixed_rejection.csv) · [分阶段分配](../evidence/TideKV_External_95_r62_reflection.json) |
 
-第十三版在首页给出这项方法、应用收益和验证方法。备份量随回退权限变化在固定布局下检验。LingBot 满窗十一行、三十层，双向逻辑载荷为 5.89 GiB。匹配的 84 次取消均更早就绪，平均提前 23.26 ms。同策略、同三秒产出下，每次运行的出块间隔 P95 跨运行取均值为 208.31 与 184.92 ms，十二种负载各自的均值均下降。对应的原始计量来自[逐次运行](atc2027/figure_source/evidence/TideKV_Grid97/compact_rows.json)与[逐次匹配](atc2027/figure_source/evidence/TideKV_Grid97/matched_cancellations.csv)。
+首页给出这项方法、应用收益和验证方法。备份量随回退权限变化在固定布局下检验。LingBot 满窗十一行、三十层，双向逻辑载荷为 5.89 GiB。匹配的 84 次取消均更早就绪，平均提前 23.26 ms。同策略、同三秒产出下，每次运行的出块间隔 P95 跨运行取均值为 208.31 与 184.92 ms，十二种负载各自的均值均下降。对应的原始计量来自[逐次运行](atc2027/figure_source/evidence/TideKV_Grid97/compact_rows.json)与[逐次匹配](atc2027/figure_source/evidence/TideKV_Grid97/matched_cancellations.csv)。
+
+从完整定时记录依次剔除丛林、巨石阵、工业街区，在其余两场景重新汇总后，指令响应 P95 分别缩短 20.88、21.21、22.54 ms。每次每种实现保留 120 条指令。[逐次运行](atc2027/figure_source/evidence/TideKV_Grid97/compact_rows.json) · [复算程序](../sources/paired_timing.py)
 
 这些结果来自已经完成的实验。普通增量规划器在 Hy-Nomas 发出与 TideKV 相同的传输，Self Forcing 的原生同位重试已经无需私有 KV 备份。LingBot 中完整独立分页 CoW 的同取消策略比较仍缺实测。现有的单层 V 环实验、整模型资格检查和 Matrix-Game 整父状态页池均在第 5.2 节交代。
 

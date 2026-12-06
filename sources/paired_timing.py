@@ -69,6 +69,11 @@ def summarize(evidence):
         assert len(arms["row"]) == len(arms["tide"]) == 5
         strata[key[:3]].append((arms["row"], arms["tide"]))
     assert len(strata) == 12 and all(len(s) == 3 for s in strata.values())
+    # Drop one entire scene; pool both remaining scenes at the original endpoint.
+    for scene in sorted({key[0] for key in runs}):
+        kept = [(arms["row"], arms["tide"]) for key, arms in runs.items() if key[0] != scene]
+        print("Omitted scene, commands per arm, pooled P95 saving (ms)",
+              scene, sum(len(row) for row, _ in kept), pooled_saving(kept))
     rng = random.Random(102)
     bootstrap = []
     for _ in range(10000):

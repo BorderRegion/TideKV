@@ -91,7 +91,7 @@ def draw(lang,values,quant):
     a.set(xlim=(85,277),ylim=(0,1.035),xticks=[100,150,200,250],yticks=[0,.5,.95])
     a.set_yticklabels(['0','0.5','0.95'])
     a.set_xlabel(tr('Latency (ms)','延迟（ms）'))
-    names={'ordinary':tr('Ordinary generation','普通生成'),'observe':tr('Polling only','仅轮询'),
+    names={'ordinary':tr('Ordinary generation','普通生成'),'observe':tr('Always accept','始终接受'),
            'row':tr('Row undo','逐行恢复'),'tide':'TideKV'}
     label(500,12,tr('Commands over cutoff (ms)','超过阈值的指令数（阈值单位 ms）'),6.6,ha='right')
     label(306,28,tr('Implementation','实现'),6.7)

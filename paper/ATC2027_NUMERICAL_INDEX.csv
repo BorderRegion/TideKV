@@ -1,7 +1,8 @@
 正文位置,数值或条件,它说明什么及计量单位,比较对象或控制条件,包内 figure_source/evidence 来源及字段
 主结果,196.18 → 174.94 ms；10.8%,送达指令到首个使用该指令的块在主机就绪，汇总 P95。估计恢复方案对实际指令延迟的贡献,相同控制器、相同取消策略；本团队优化逐行恢复 → TideKV,TideKV_Grid97/compact_rows.json
 实验设计,180 条/实现,每种方案的已送达指令。明确 P95 的样本单位,三场景 × 两轨迹 × 两节奏，每格三次、每次五条,TideKV_Grid97/compact_rows.json
-策略参照,265.81、261.33 ms,同批指令的主机响应 P95。区分取消策略和恢复实现,普通生成、仅轮询，均完成当前块,TideKV_Grid97/compact_rows.json
+剔除单场景,20.88–22.54 ms,其余两个场景逐行恢复与 TideKV 的汇总指令响应 P95 差值,每次剔除一个完整场景、保留每种实现 120 条指令,TideKV_Grid97/compact_rows.json
+策略参照,265.81、261.33 ms,同批指令的主机响应 P95。区分取消策略和恢复实现,普通生成、准备逐行恢复并在解码前轮询的始终接受对照,TideKV_Grid97/compact_rows.json
 消融,23.22 = 22.73 + 0.49 ms,固定回放，取消决定至替代 RGB 到主机，均值差。分解单次替代画面的延迟,逐行恢复 → 保留移位窗口 → 同时借用旧行,TideKV_LingBot_Retry_102/events.csv
 实现复现,83.42 / 83.45 ms,同一固定回放的替代画面就绪均值。验证规则做出的贡献,本团队另一份手写双规则 / TideKV,TideKV_LingBot_Retry_102/events.csv
 匹配事件,84 对均更早；平均提前 23.26 ms,同输入、同已接受历史的取消决定至替代画面。核对定时输入条件下的单次重试,逐行恢复 / TideKV,TideKV_Grid97/matched_cancellations.csv
@@ -20,7 +21,7 @@
 §3.4、§4.1、图4,832×480；6 个汇点块；12 块局部窗口；1 步；三场景×两轨迹×两节奏；每格 3 次×5 条；500 ms 与 500/180/820/180/820 ms；RTX 5080 16 GB,实验设置、采样单位和输入时间表,同组输入、相同模型与硬件；各实现独立执行,TideKV_Grid97/compact_rows.json|TideKV_Grid97/结论与归因.txt|supplement_measurements.json#lingbot_setup|TideKV_LingBot_Retry_102/window_layout.json|lingbot_row_geometry.json
 §3.4、§4.1,"10,000 次；95% 区间 20.87–22.69 ms；P95 绝对缩短 21.24 ms",按运行配对并在负载内重采样；同一运行保留整段指令,优化逐行恢复减 TideKV 的汇总 P95,TideKV_Grid97/compact_rows.json
 §3.4、§4.1、表3、4,48 块、4 个取消位置、3 次缓存核对、5 个实现、5 次轮换、每臂 20 次取消,固定回放设计、单次替代时间与精确性检查,跳过废弃候选的参照执行；每个实现回放相同的已接受指令,TideKV_LingBot_Retry_102/protocol.json|TideKV_LingBot_Retry_102/events.csv
-§4.1、图4,200 ms 时 143/111/0/0；180 ms 时 179/147/50/0；每段 3 s，96/96/84/84 帧,超时条数除以各 180 条；交付帧数按时间窗,普通/轮询/逐行/TideKV，前两者完成当前块,deadline_sensitivity.json|TideKV_Grid97/by_arm.csv
+§4.1、图4,200 ms 时 143/111/0/0；180 ms 时 179/147/50/0；每段 3 s，96/96/84/84 帧,超时条数除以各 180 条；交付帧数按时间窗,普通/始终接受/逐行/TideKV，前两者完成当前块,deadline_sensitivity.json|TideKV_Grid97/by_arm.csv
 §4.1、表4,106.66、106.04、83.93、83.45 ms；8.86 → 0.11 ms；13.98 ms；刷新时两者均约 83.41 ms,表中为取消决定至主机 RGB；后两段分别为恢复、恢复后至 RGB,保持位置与复用备份正交；按 round 和 index 配对,TideKV_LingBot_Retry_102/events.csv
 §4.1,84 次全部缩短；另两场景 51 次，19 对运行；预计 23.15 ms，观察 23.28 ms,固定丛林回放分类型收益对定时输入的检验,同输入、姿态、RGB 前缀、取消位置；按其他场景两类事件所占比例加权,TideKV_LingBot_Retry_102/events.csv|TideKV_Grid97/matched_cancellations.csv
 §4.1,208.52 → 240.36 ms,同一对运行里的最长出块间隔,巨石阵，刷新与取消落在同一间隔；优化逐行 → TideKV,TideKV_Grid97/compact_rows.json|TideKV_Grid97/结论与归因.txt
