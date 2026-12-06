@@ -30,4 +30,6 @@
 }{
   \author{\Lang{Paper}{论文编号}~\#\TideKVPaperID}
 }
+% Long repository URLs should wrap without stretching author names.
+\AtBeginDocument{\apptocmd{\thebibliography}{\raggedright}{}{\PackageError{TideKV}{Cannot set bibliography alignment}{}}}
 \newcommand{\paperreferences}{\bibliographystyle{ACM-Reference-Format}\bibliography{references}}

@@ -3,7 +3,7 @@
 \caption{\Lang{Matrix-Game service with four-frame blocks. The two recovery implementations share the schedule and release logs at acceptance. The first row prices the same schedule with recovery disabled.}{Matrix-Game 每块生成四帧。两种恢复实现采用相同调度，均在接受候选时释放日志。第一行给出关闭恢复功能时的运行成本。}}
 \label{tab:matrix}
 \begin{tabular}{@{}lrrr@{}}\toprule
-\Lang{Wavefront configuration}{波前配置}&\Lang{Log (MiB)}{日志（MiB）}&ms/\Lang{block}{块}&FPS\\\midrule
+\textbf{\Lang{Wavefront configuration}{波前配置}}&\textbf{\Lang{Log (MiB)}{日志（MiB）}}&\textbf{ms/\Lang{block}{块}}&\textbf{FPS}\\\midrule
 \Lang{Recovery disabled}{关闭恢复}&\Lang{---}{---}&79.71&50.184\\
 \Lang{Save modified rows}{保存被改写的行}&242.64&80.14&49.911\\
 TideKV&29.07&79.77&50.144\\\bottomrule

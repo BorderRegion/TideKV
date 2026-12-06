@@ -10,7 +10,10 @@
 \input{layout}
 \begin{document}
 % Chinese run-in headings use the local full stop.
-\makeatletter\def\LTX@adddotafter#1{#1。}\makeatother
+\makeatletter
+\def\@adddotafter#1{#1。}
+\let\LTX@adddotafter\@adddotafter
+\makeatother
 \renewcommand{\abstractname}{摘要}
 \renewcommand{\refname}{参考文献}
 \renewcommand{\figurename}{图}

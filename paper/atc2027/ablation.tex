@@ -3,7 +3,7 @@
 \caption{\Lang{LingBot recovery at the four fixed cancellation positions. Entries are mean times from cancellation to host-ready replacement RGB (ms). The column headings describe what the retry does with the evicted row. Differences in the text use unrounded means.}{LingBot 在四个固定位置取消候选。表内为取消至替代画面抵达主机的平均耗时（ms）。列标题表示重试如何取得被逐出的行。正文的差值按四舍五入前的均值计算。}}
 \label{tab:abl}
 \begin{tabular}{@{}lrr@{}}\toprule
-\Lang{Window on retry}{重试时的窗口}&\Lang{Copy row}{复制旧行}&\Lang{Reuse row}{复用旧行}\\\midrule
+\textbf{\Lang{Window on retry}{重试时的窗口}}&\textbf{\Lang{Copy row}{复制旧行}}&\textbf{\Lang{Reuse row}{复用旧行}}\\\midrule
 \Lang{Reverse the shift}{撤回移位}&106.66&106.04\\
 \Lang{Keep surviving rows in place}{保留已前移的历史}&83.93&\textbf{83.45}\\
 \bottomrule

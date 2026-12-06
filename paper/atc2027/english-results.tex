@@ -2,12 +2,10 @@
 \label{sec:eval}
 
 All GPU experiments used one RTX~5080 with 16\,GB of memory. We compared recovery paths at the same cancellation or publication policy and checked the values visible to their consumers. Table~\ref{tab:checks} gives the reference execution and the extent of the checks for each backend.
-\input{coverage}
 
 \subsection{Keeping the shifted window shortens LingBot's response to a command}
 
 At the same cancellation policy, TideKV reduced LingBot's command-to-host-frame P95 from 196.18 to 174.94\,ms relative to our optimized row undo (Figure~\ref{fig:illustration-4}a). We matched each delivered command to the first decoded block that used it and stopped the clock when its RGB frames reached host memory. Both implementations used the same model kernels and warmed decoder.
-\input{illustration-4}
 
 We crossed three scenes with steady motion or stop-and-turn motion, and evenly spaced or clustered commands. Each implementation received 180 commands. Within each workload we resampled paired runs, keeping the commands in a run together. The central 95\% interval for the pooled reduction was 20.87--22.69\,ms.
 

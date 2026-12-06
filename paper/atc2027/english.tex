@@ -70,7 +70,9 @@ A retry can address the correct slots and still produce the wrong frame. FlashDr
 
 \subsection{Restore Order and GPU Slot Reuse}
 
-Rotating rings and overlapping GPU pipelines add two hazards absent from synchronous sliding-window cancellation: overlapping restore destinations and asynchronous writers keeping physical slots busy after logical backup expiration.
+Rotating rings and overlapping GPU pipelines add two hazards absent from synchronous sliding-window cancellation: overlapping restore destinations and asynchronous writers keeping physical slots busy after logical backup expiration. Table~\ref{tab:rules} summarizes when each adapter releases a backup and when its storage can be reused.
+
+\input{rules}
 
 \paragraph{Alias-first restore order}
 In Matrix-Game, $r_1$ is both the source of borrowed value $p$ and the destination of saved value $b$. The adapter checks that the slot still holds the expected generation after the native shift and copies $p$ back to the tail. It can then restore $b$ to $r_1$. Finally, it restores the indices and invalidates the attention kernel's derived V layout. The next forward pass rebuilds that layout from the repaired canonical cache.
@@ -92,9 +94,9 @@ In our staggered Waypoint-1.5 maintenance schedule, the 24-layer clean-history p
 
 For each backend we inspected cache writes, attention masks, retry entry and publication. We traced each readable version to an intact copy or to inputs sufficient to reproduce it. Where neither was available, we recorded the row before overwrite and identified the event that ended the backup's lifetime (Table~\ref{tab:rules}).
 
-We wrapped the relevant cache and forward methods outside the compiled attention kernel. A cancellable block also takes a checkpoint of the state that will affect a retry, including indices, codec state and random-number state as applicable. Restoring tensor views must preserve their shared storage. To check an adapter, we exercised the permitted recovery paths and compared their outputs and subsequent reads with a clean reference. Poisoning rows marked disposable made an unexpected read observable.
+We wrapped the relevant cache and forward methods outside the compiled attention kernel. A cancellable block also takes a checkpoint of the state that will affect a retry, including indices, codec state and random-number state as applicable. Restoring tensor views must preserve their shared storage. To check an adapter, we exercised the permitted recovery paths and compared their outputs and subsequent reads with a clean reference. Poisoning rows marked disposable made an unexpected read observable. Table~\ref{tab:checks} lists the reference and recovery paths checked for each backend.
 
-\input{rules}
+\input{coverage}
 
 \paragraph{Fault masked by full rollback}
 In our 2,584-case Matrix-Game audit, deliberately reversing the two child-recovery copies---writing $b$ into $r_1$ \emph{before} reading borrowed tail $p$---leaves $b$ instead of $p$ in the tail after child rollback (Figure~\ref{fig:illustration-3}). Yet testing only full parent-and-child rollback \emph{masks} this fault across all 19 ring positions because parent undo immediately overwrites the corrupted tail with $h$, converging both paths on $[b, h]$. Testing child-only retry independently exposes the swap at every ring position.
@@ -110,6 +112,7 @@ On Matrix-Game we tag rows in the upstream planner across all permitted suffixes
 
 The checks also determine where to end a comparison. An attention kernel may consume a layout derived from the canonical value tensor. Repairing that tensor leaves an existing derived view suspect until the backend invalidates or rebuilds it. Conversely, the shadow contents of an overwritten slot can differ at the return from undo and converge at the next write without reaching a consumer. We therefore compare each permitted retry at its first dependent computation, then compare its successor. The successor can expose a bad position counter or a stale derived view even when the replacement's RGB happens to match.
 
+\input{illustration-4}
 \subsection{Workloads and Timing Protocol}
 LingBot generated 832$\times$480 frames with six sink blocks, a twelve-block local window and one denoising step per interactive block. The schedule refreshed clean history every fourth block. We warmed the compiled model and Taehv decoder before timing. Each trajectory received the same five commands at uniform 500\,ms intervals or at intervals of 500, 180, 820, 180 and 820\,ms. We ran each combination three times. For tail latency we resampled the paired runs within each workload 10,000 times. The fixed replay instead used the same four cancellation positions in a 48-block trace, with five rotated runs per implementation. Three positions retained clean history and one refreshed it.
 

@@ -2,7 +2,7 @@
 \centering\small
 \caption{\Lang{Time to restore a readable GPU cache in Hy-Nomas (ms, eight trials per cell). At each prior history length, the incremental planner and TideKV transfer the same missing rows.}{Hy-Nomas 恢复至 GPU 缓存可读的耗时（ms，每格八次取均值）。在四种历史长度下，普通增量恢复与 TideKV 均只传输缺失的行。}}\label{tab:history}
 \begin{tabular}{@{}rrrrr@{}}\toprule
-\Lang{History}{历史长度}&\Lang{Resident}{已驻留}&\Lang{Async full}{异步全量}&\Lang{Incremental}{普通增量}&TideKV\\\midrule
+\textbf{\Lang{History}{历史长度}}&\textbf{\Lang{Resident}{已驻留}}&\textbf{\Lang{Async full}{异步全量}}&\textbf{\Lang{Incremental}{普通增量}}&\textbf{TideKV}\\\midrule
 28&11/18&74.03&38.13&38.05\\
 36&9/18&77.83&46.52&46.59\\
 52&7/18&80.58&54.62&54.72\\
