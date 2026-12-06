@@ -1,4 +1,4 @@
-# TideKV 第十版排版与引文核查
+# TideKV 第十一版排版与引文核查
 
 2026 年 12 月 6 日检查双语正文和两份独立图集。正文采用 ACM SIGPLAN 双栏 10 pt、US Letter 和连续页码。ATC 2027 长文限 12 页，参考文献不计入。首页以注册后的论文编号代替作者姓名。[ATC 2027 官方要求](https://atc.sigops.org/2027/call-for-papers/)
 
@@ -14,7 +14,7 @@
 
 两版的父子回退示意图均位于第一页。英文图 1–6 分别在第 1、4、5、7、9、10 页，中文在第 1、3、4、6、7、8 页。核对了最终分页、末页双栏、图表锚点、全部实际引用的文献目标、纸幅和连续页码。正文、图集和图注索引按相同顺序使用六幅插图。
 
-书目及其固定版本沿用第六版逐条核过的记录。第十版核对了图注、正文中的面板引用与编译后的跳转目标，两种语言引用的条目和次序一致。下列链接是核对相应论述时使用的来源。
+书目及其固定版本沿用第六版逐条核过的记录。第十一版核对了图注、正文中的面板引用与编译后的跳转目标，两种语言引用的条目和次序一致。下列链接是核对相应论述时使用的来源。
 
 书目源文件与第九版相同，最终 PDF 的 23 项书目已逐条核对。两种语言的书目使用自然词距和悬挂缩进，长网址可折行。终版编译日志中未检出盒子溢出、未解析引用、缺字或中文字体形状回退。
 
@@ -25,4 +25,4 @@
 - LingBot 论文条目指向原文，图 4 的场景图署名另链官方输入及许可。Hy-Nomas 的 38 位作者已按发表顺序收入书目。TensorRT-LLM 与 vLLM 的软件引文固定到支持相应论述的文档版本。[LingBot 论文](https://arxiv.org/abs/2607.07534) · [图 4 原始输入](https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples) · [Hy-Nomas 作者页](https://arxiv.org/abs/2610.36729)
 - StreamingLLM 补入 ICLR 正式论文集的页码 21875–21895。Self Forcing 的会方论文集与 DOI 登记给出了不同页码，本文采用 NeurIPS 官方论文集的 167283–167308，两个来源使用同一 DOI。[ICLR 论文集](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html) · [NeurIPS 论文集](https://proceedings.neurips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html) · [DOI 登记记录](https://api.crossref.org/works/10.52202/085713-5576)
 
-当前 PDF 首页使用匿名作者占位。正式评审稿须换成注册后分配的论文编号，填入方法见[阅读说明](阅读说明.md)。
+当前 PDF 首页使用匿名作者占位。正式评审稿须换成注册后分配的论文编号，在排版源文件中填写注册编号后重建即可。[排版设置](atc2027/layout.tex)

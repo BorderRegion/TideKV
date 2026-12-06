@@ -1,6 +1,5 @@
 # Nature 风格 matplotlib 辅助：样式、调色板、栏宽、面板字母、注释、保存
 # 用法：
-#   import sys; sys.path.insert(0, '/home/jiu/skills/nature-paper-figures/scripts')
 #   from nature_style import *
 #   use_style()
 #   fig = new_figure('2col', height_mm=70)
