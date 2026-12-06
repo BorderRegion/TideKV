@@ -1,0 +1,53 @@
+{
+  "command": "python3 src/launch.py paired01; python3 src/finalize.py paired01",
+  "run_relative_to_experiment_root": "runs/lingbot_paged_comparison/paired01",
+  "gpu": "NVIDIA GeForce RTX 5080, 16303 MiB, 595.99.02",
+  "vllm_packages": {
+    "vllm": "0.32.0",
+    "flashinfer-python": "0.7.0.post1",
+    "torch": "2.13.0"
+  },
+  "video_packages": {
+    "triton": "3.7.1",
+    "torch": "2.12.1"
+  },
+  "video_git": "57917ebc1910e5388a63a79fbabed423341dd6df",
+  "sources": {
+    "analyze.py": "d9087c243ecd56be51f9295e3e3a5f3013f79bf2e9e046e57d2883b950f2fc5e",
+    "check_native_kernel.py": "63210d8c55264ea700845f60e028bdea7c735344fcc193c172860261a103b8c3",
+    "finalize.py": "93a618bb21958095d9a5aaac2cc63a66975654f0d738a90488b045b8d6bc6ab9",
+    "launch.py": "1dbfd878e1ee79702ac4a7c61d206771b60246ac2448497a94d719f0d39df5db",
+    "page_manager.py": "ef292d15969fc74c1df3050b2e5b501f54845f10f238ae6339cf9d65fdaf2c5f",
+    "paged_backend.py": "547ca575af8498302dcf114a772c899f1db07bf8cbdd5c0916f3959f7631b16a",
+    "provenance.py": "a4e0b92355bac4243c936629337aaa408891e7543899a7eba23e1410bdb16516",
+    "run_comparison.py": "f23c5229e4169d1db71e3c5ed014987a9e77c595111a317b344ee9e296b2fde7"
+  },
+  "official_vllm_modules": {
+    "vllm/v1/core/single_type_kv_cache_manager.py": "fe38816a388bb5b615231f621adc208e3893d20349865d041cc4f646d4d89b0a",
+    "vllm/v1/core/block_pool.py": "6d1e0d89b43e3b2ae396906b9c2f0551dbe192b60d05f8c1ca2d93a91bbbeea3",
+    "vllm/v1/kv_cache_interface.py": "39ea5be3054f97238f81ba070ea661f1b5975a6268ced5f413d4a057ea449d4a",
+    "vllm/vllm_flash_attn/flash_attn_interface.py": "adea0bc66605b44f9d9f23e298535899f4d0f68323d95261ab088035c881ddc9"
+  },
+  "previous_experiment_modules": {
+    "probe_lingbot_retry_102.py": "029af0dc6d6e400a48e9111f0cc5af0790a59407ccf02e53b64d202c0f6fa6da",
+    "lingbot_retry_ablation_102.py": "a613f6d09d26afefccc438ed2004b2be9b1d9c953a60c5366377e8b12285e8bf",
+    "probe_lingbot_grid97.py": "78904c9e7c58f1f7cead700d8f8542124b5ea80fd8d8ff440c98b67cfc4386f1",
+    "lingbot_grid97_recovery.py": "3ffdb6aa500822f89a5c458a6221ec6ca6b90aab84fae0a7cfc09e3f9ce08c7b",
+    "lingbot_grid97_protocol.py": "d6df9e81b179054fe56865a637c9ada52608345432c735cfc2c677a6e72bf385",
+    "lingbot_cancellable_control_01.py": "f5531db35f35aa19e78951ce6a4d37144d0d1a20cceb6d8a8b35e0e26d0188e3",
+    "analyze_lingbot_grid97.py": "5802b2eb8e3d8edb62fa10d4d53e6ee2d07142fe9e6cdc76047634d86b71f836",
+    "lingbot_timed_input_01.py": "2bda37b0c71dd9d7cc040de93d9fee6aea4ed7f7a9b85c5003060650240be8dd"
+  },
+  "video_modules": {
+    "integrations_v2/lingbot/impl/transformer/impl/modules.py": "e9c2b7eb830eebf2beb072fcdb0a5673b3d52456b691e7af8f720f66bcf376f7",
+    "flashdreams/flashdreams/core/attention/kvcache.py": "e700c2a1533e8c267de1661b2debcb412d2541ed45bb8ecfa3bf29e275c6e028",
+    "flashdreams/flashdreams/accelerated/multi_head_attention/triton/scaled_fp8_attention.py": "69852773ab71d70f854cc15eef4a543509de6bf04d22bfdec79e6a7dc6a4e833"
+  },
+  "fixed_trace_sha256": "17e75e87f5404c5d20d1b01a831b55ce2e34ac7be663039d058039a9ffe118b1",
+  "installed_vllm_wheel_record_sha256_base64": {
+    "vllm/v1/core/single_type_kv_cache_manager.py": "_jiBajiLtbYVIx9iGtwgjjiT0gNJhl0EHMT2RtTYmwo",
+    "vllm/v1/core/block_pool.py": "bR4NibQ-OyrjlpBrnC8FUdvhkrYNBfjByi2TqRu77qM",
+    "vllm/v1/kv_cache_interface.py": "Oepb4wVPlyOPgboHDqZh8bWXWmJoztX0E9SgV-pEnUo",
+    "vllm/vllm_flash_attn/flash_attn_interface.py": "reoLxmYFtE-dnyPimFNYmfTQ9oMj2VJhqwiANciB3ck"
+  }
+}

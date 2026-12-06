@@ -1,3 +1,6 @@
+LingBot 同策略分页对照已完成。保留已移位窗口：固定回放取消至替代 RGB 主机就绪，vLLM 分页适配 85.53 ms、TideKV 83.54 ms。三场景定时输入：主机响应 P95 分页 151.47 ms、TideKV 174.00 ms，平均三秒 95.33 / 84 帧，各 180 条指令均在 200 ms 内就绪。峰值已分配显存 11,928.93 / 8,341.57 MiB；分页适配同时保有页池和供同一个 Sage 内核读取的连续视图。
+evidence/TideKV_LingBot_Paged_105/结论.md
+
 2026-12-02 第二次阅读稿核查。固定 Matrix-Game 原版规划器的四次连续写入，只改变授权回退的最深后缀。在 19 个满环起点分别枚举候选三种可选私有 K/V 备份的全部组合，重放每个回退长度并核对后继状态，共 311,296 项带标记 CPU 检查。最多回退末尾 1、2、3、4 个时，最少私有张量依次为 0、2、4、6，均有唯一最小放置方式。限定现有借回尾行的恢复方式及相异逐出槽。深度 3、4 无 GPU 性能计量。见 evidence/rollback_depth.json、evidence/rollback_depth_protocol.txt 与 sources/rollback_depth.py。私库复现需传入 --archive evidence/TideKV_Contribution_91_backup_search.json。
 
 同次核查用 LingBot 场景 00 的固定回放计算两类块的平均取消决定至主机替代 RGB 节省量，再按场景 01、02 的匹配事件类型组成加权，估计 23.146 ms。另两场景固定同一卡和窗口，51 对同历史事件、19 对运行，实测 23.280 ms。用 sources/paired_timing.py evidence 可复算。这是既有事件的跨场景分析，不产生新的 GPU 数据。

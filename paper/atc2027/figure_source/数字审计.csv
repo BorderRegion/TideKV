@@ -1,0 +1,31 @@
+证据主题（含同批辅助指标）,数值或条件,它说明什么及计量单位,比较对象或控制条件,包内 figure_source/evidence 来源及字段
+分页：取消至主机,85.53 → 83.54 ms,取消到替代画面抵达主机，六对均值,vLLM 分页视频适配 → TideKV 连续布局，同一轨迹四处取消,TideKV_LingBot_Paged_105/fixed_runs.csv
+分页：指令响应,151.47 / 174.00 ms,指令送达到首个响应块抵达主机的 P95,分页 / TideKV，各 36 次运行、180 条指令,TideKV_LingBot_Paged_105/inputs.csv
+分页：三秒产出,95.33 / 84.00 帧,每三秒平均交付,同一三场景定时输入批次，分页 / TideKV,TideKV_LingBot_Paged_105/summary.json
+分页：已分配峰值,"11,928.93 / 8,341.57 MiB",PyTorch 计时窗口已分配峰值,分页页池及Sage连续视图 / TideKV 原布局,TideKV_LingBot_Paged_105/timed_runs.csv
+连续布局：定时输入,196.18 → 174.94 ms；10.8%,送达指令到首个使用该指令的块在主机就绪，汇总 P95。估计恢复方案对实际指令延迟的贡献,相同控制器、相同取消策略；本团队优化逐行恢复 → TideKV,TideKV_Grid97/compact_rows.json
+连续布局：输入样本,180 条/实现,每种方案的已送达指令。明确 P95 的样本单位,三场景 × 两轨迹 × 两节奏，每格三次、每次五条,TideKV_Grid97/compact_rows.json
+连续布局：取消前的默认行为,265.81、261.33 ms,同批指令的主机响应 P95。区分取消策略和恢复实现,普通生成、准备逐行恢复并在解码前轮询的始终接受对照,TideKV_Grid97/compact_rows.json
+连续布局：移位与旧行借用,23.22 = 22.73 + 0.49 ms,固定回放，取消决定至替代 RGB 到主机，均值差。分解单次替代画面的延迟,逐行恢复 → 保留移位窗口 → 同时借用旧行,TideKV_LingBot_Retry_102/events.csv
+连续布局：手写复核,83.42 / 83.45 ms,同一固定回放的替代画面就绪均值。验证规则做出的贡献,本团队另一份手写双规则 / TideKV,TideKV_LingBot_Retry_102/events.csv
+连续布局：相同历史事件,84 对均更早；平均提前 23.26 ms,同输入、同已接受历史的取消决定至替代画面。核对定时输入条件下的单次重试,逐行恢复 / TideKV,TideKV_Grid97/matched_cancellations.csv
+Matrix-Game：回退权限,"0、2、4、6；311,296 项检查",满环四次写入下恢复所需私有 KV 张量。隔离合法回退深度的作用，CPU 标记状态检查,同一规划器、同一写入、允许回退一至四个候选；借用尾行，逐出槽不同,rollback_depth.json|rollback_depth_protocol.txt
+LingBot：满窗取消载荷,5.89 GiB/满窗取消,存活历史往返涉及的逻辑载荷。解释延迟改进的物理来源，区别于整段新建日志,反移后前移 / 沿用已有位置,lingbot_row_geometry.json|fixed_journal_bytes.json
+Matrix-Game：选择释放时刻,58.14 → 29.07 MiB,同时存活的恢复日志峰值。隔离逻辑释放的作用,同物理栅栏；等槽退役再释放 / 接受时释放,release_timing/summary.json
+Waypoint：私有状态,48.00 → 39.40 MiB,整段任务私有状态峰值。逐组维护下的状态节省,同发布时间；预先完成全层 / 逐组计算与释放,waypoint_allocator.json
+Waypoint：分配器,4734.20 → 4719.60 MiB；预留均为 5578 MiB,整段分配器已分配/预留峰值。区分可消除的局部状态与进程实际分配,同发布时间的两种 Waypoint 实现,waypoint_allocator.json
+LingBot 输入工作负载,832×480；6 个汇点块；12 块局部窗口；1 步；三场景×两轨迹×两节奏；每格 3 次×5 条；500 ms 与 500/180/820/180/820 ms；RTX 5080 16 GB,实验设置、采样单位和输入时间表,同组输入、相同模型与硬件；各实现独立执行,TideKV_Grid97/compact_rows.json|TideKV_Grid97/结论与归因.txt|supplement_measurements.json#lingbot_setup|TideKV_LingBot_Retry_102/window_layout.json|lingbot_row_geometry.json
+连续布局：配对区间,"10,000 次；95% 区间 20.87–22.69 ms；P95 绝对缩短 21.24 ms",按运行配对并在负载内重采样；同一运行保留整段指令,优化逐行恢复减 TideKV 的汇总 P95,TideKV_Grid97/compact_rows.json
+连续布局：两因素消融,106.66、106.04、83.93、83.45 ms；8.86 → 0.11 ms；13.98 ms；刷新时两者均约 83.41 ms,表中为取消决定至主机 RGB；后两段分别为恢复、恢复后至 RGB,保持位置与复用备份正交；按 round 和 index 配对,TideKV_LingBot_Retry_102/events.csv
+连续布局：跨场景估计,84 次全部缩短；另两场景 51 次，19 对运行；预计 23.15 ms，观察 23.28 ms,固定丛林回放分类型收益对定时输入的检验,同输入、姿态、RGB 前缀、取消位置；按其他场景两类事件所占比例加权,TideKV_LingBot_Retry_102/events.csv|TideKV_Grid97/matched_cancellations.csv
+Matrix-Game：正常块时,0.436 → 0.062 ms/4帧块；+0.47%；4 轨迹 × 3 对,开启恢复的额外块时，吞吐比值的几何均值,共同参照为关闭恢复的同一波前；两种保护均可借用尾行、接受时释放,supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
+Matrix-Game：波前后端,79.71/80.14/79.77 ms；50.184/49.911/50.144 FPS；242.64/29.07 MiB,共同波前配置的块时、吞吐与日志,关闭恢复 / 保存所有需要考虑的改写张量 / 选择性保护,supplement_measurements.json#matrix_immediate
+Matrix-Game：回退正确性,"38 次污染回退；+0.21%；6 对；2,522 输出块",恢复正确性与双候选吞吐,相同父子联合回退策略，完整保护与 TideKV,supplement_measurements.json#matrix_joint
+Matrix-Game：日志释放,40 块预热、57 块计时；8 对；58.14 → 29.07 MiB；8/8 少 30.32 MiB；5/8 块时缩短,固定物理栅栏，隔离引用释放时机,接受时释放 / 等到物理槽可复用才释放,release_timing/summary.json|release_timing/release_protocol.json
+Waypoint：同发布时间,136 块前缀；每条 243 块；两条共 486 块相同,连续输出、发布事件和终态一致,同一发布策略，预先计算与逐组计算,supplement_measurements.json#waypoint_exact|waypoint_storage.csv
+Waypoint：出块节奏,同步 120.83–120.96 / 38.46–38.60；交错整体 104.73–104.81 / 38.26–38.43；预计算分发 122.43–122.50 / 38.41–38.45；交错分发 104.78–104.86 / 38.27–38.41,出块间隔 P95（ms）/ FPS；各组 4 次范围，完成 16 次维护,不同计算时序与发布策略,supplement_measurements.json#waypoint_pacing
+LingBot：固定回放日志行,"30＋3 行与 22＋0 行；9,049.22 与 6,032.81 MiB",同一 48 块回放的新建日志字节,优化逐行恢复与 TideKV，共同初始状态和取消位置,fixed_journal_bytes.json
+LingBot：定时输入与出块间隔,126/150 次取消；匹配的 84 对事件，106.80 → 83.54 ms；出块间隔的各次运行 P95 均值 208.31 → 184.92 ms；出块间隔 P95 的跨运行均值缩短 11.2%，12 格方向一致,取消次数来自完整轨迹；事件耗时以取消为起点；出块间隔另按运行计算,优化逐行恢复与 TideKV；实际运行轨迹可分化,TideKV_Grid97/matched_cancellations.csv|TideKV_Grid97/by_arm.csv
+Matrix-Game：与上游默认比较,49.43 → 50.19 FPS（+1.55%），同批无恢复波前 50.25 FPS；另批固定波前提高 0.47%，估算消去整项保护成本时约 0.55%,默认配置比较同时含调度；固定调度的参照增幅按完整保护块时/关闭保护块时减一估计,上游默认与整套实现；固定调度和恢复策略的完整保护与 TideKV,supplement_measurements.json#matrix_default|supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
+Matrix-Game：父子回退,485.29 → 200.52 MiB；吞吐 +0.21%,固定联合回退范围，两候选日志高水位,完整保护与按未来读取保存逐出值,supplement_measurements.json#matrix_joint
+Waypoint：工作区与已分配峰值,工作区 12.32 → 36.32 MiB；已分配少 14.60 MiB；另一个单父块实验任务加工作区少 12 MiB,独立峰值、整段分配器读数、同一时刻显式存活量分别测量,双轨迹同一发布时机；单父块仅更改释放时刻,waypoint_storage.csv|waypoint_allocator.json|supplement_measurements.json#waypoint_lastreader

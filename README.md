@@ -1,5 +1,7 @@
 # TideKV（朝汐）
 
+[LingBot 与 vLLM 分页写时复制的同卡比较](evidence/TideKV_LingBot_Paged_105/结论.md)。固定重试先交付与连续指令响应的结果分别报告。
+
 [当前双语论文和 ac6 阅读包](paper/ATC2027_READING_DRAFT.md) · [中英文 LaTeX 正文](paper/atc2027/)
 
 Matrix-Game-4 日志释放时刻配对实验，两个场景共八对。在接受时释放，保留物理槽的原有写入栅栏，同时持有的日志峰值从 58.14 降至 29.07 MiB，分配器已分配峰值每对降低 30.32 MiB。每四帧块平均差 0.019 ms，八对中五对更快。同批复核另收录 LingBot 固定回放复制量与 Waypoint 整段分配器峰值。 [配对数据与复核记录](evidence/TideKV_Release_104/结论.txt)

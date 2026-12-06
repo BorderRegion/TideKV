@@ -1,10 +1,16 @@
-\begin{figure*}[t]
+\begin{figure}[tb]
 \centering
-\ifchinese
-\includegraphics[width=\linewidth]{artwork/illustration-5-zh.pdf}
-\else
-\includegraphics[width=\linewidth]{artwork/illustration-5-en.pdf}
-\fi
-\figcap{\Lang{The last reader determines when a log or old row can be released. (a) On Matrix-Game, releasing at acceptance halves peak live log storage across eight paired runs. Both paths wait for the same writer fence before reusing the GPU slot. Horizontal positions indicate event order. (b) At Waypoint block 162 the current group needs 20\,MiB and a later group needs 16\,MiB. At the same publication times, groupwise release lowers peak task-private state from 48.00 to 39.40\,MiB. Workspace and allocator peaks are measured separately over two 243-block continuations.}{日志和旧行各自的最后一次读取决定了何时可以释放它们。(a) 在 Matrix-Game 的八对运行中，候选一经接受就释放日志，使同时存活的日志峰值减半。两种实现都等待同一写入栅栏再复用 GPU 槽，横向位置表示事件顺序。(b) Waypoint 第 162 块有 20\,MiB 旧行供当前组读取，16\,MiB 留给后续组。在相同发布时间下，逐组释放将任务私有状态峰值从 48.00 降至 39.40\,MiB。临时工作区和分配器的峰值分别在两条各 243 块的轨迹上测量。}}{In Matrix-Game the physical slot remains guarded as live log storage falls from 58.14 to 29.07 MiB. In Waypoint the bars show old rows needed by the current and later maintenance groups. The peak task-private state falls from 48.00 to 39.40 MiB at the same publication times.}
+\begin{tikzpicture}[kvdiagram]
+\node[kvleft] at (0,0) {\Lang{Rollback log}{回退日志}};
+\node[kvleft] at (0,-8) {\Lang{Physical slot}{物理槽}};
+\draw[slate, line width=3pt] (26,0)--(44,0);
+\draw[tideRed, line width=3pt] (26,-8)--(68,-8);
+\draw[slate,densely dotted] (44,4)--(44,-11);
+\draw[slate,densely dotted] (68,4)--(68,-11);
+\node[above,font=\sffamily\footnotesize] at (44,4) {\Lang{Accept}{接受候选}};
+\node[above,font=\sffamily\footnotesize] at (68,4) {\Lang{GPU done}{GPU 完成}};
+\draw[kvguide] (26,-13)--(76,-13);
+\end{tikzpicture}
+\figcap{\Lang{Acceptance ends the log's lifetime. The physical slot remains occupied until its last GPU access finishes.}{候选一经接受就可释放日志；物理槽要等最后一次 GPU 访问完成才能复用。}}{The log ends at acceptance. The GPU slot spans acceptance and the later completion event.}
 \label{fig:illustration-5}
-\end{figure*}
+\end{figure}

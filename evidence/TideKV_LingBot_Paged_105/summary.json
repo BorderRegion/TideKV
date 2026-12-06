@@ -1,0 +1,121 @@
+{
+  "fixed": {
+    "qualification_blocks": 48,
+    "checked_cache_indices": [
+      "26",
+      "29",
+      "47"
+    ],
+    "per_arm": {
+      "paged": {
+        "gate_to_host_ms": 85.52754829166668,
+        "gate_to_recovered_ms": 0.16815604166666667,
+        "gate_to_committed_ms": 101.97125458333333,
+        "peak_allocated_mib": 11928.92626953125
+      },
+      "tide": {
+        "gate_to_host_ms": 83.5406275,
+        "gate_to_recovered_ms": 0.11340095833333333,
+        "gate_to_committed_ms": 106.08309941666667,
+        "peak_allocated_mib": 8341.572265625
+      }
+    },
+    "paired_gate_to_host_savings_ms": [
+      2.0277915000000064,
+      1.742578750000007,
+      2.1728370000000012,
+      1.9982477500000044,
+      1.7900175000000047,
+      2.1900522499999937
+    ],
+    "paired_mean_ci95_ms": [
+      1.8485386250000058,
+      2.120379
+    ],
+    "by_refresh": {
+      "paged": {
+        "0": {
+          "gate_to_host_ms": 85.5538325,
+          "gate_to_committed_ms": 85.71081933333333
+        },
+        "1": {
+          "gate_to_host_ms": 85.44869566666667,
+          "gate_to_committed_ms": 150.75256033333332
+        }
+      },
+      "tide": {
+        "0": {
+          "gate_to_host_ms": 83.56360905555556,
+          "gate_to_committed_ms": 92.44331
+        },
+        "1": {
+          "gate_to_host_ms": 83.47168283333333,
+          "gate_to_committed_ms": 147.00246766666666
+        }
+      }
+    },
+    "paged_formal_payload": {
+      "scatter_bytes": 15527116800,
+      "gather_bytes": 28466380800,
+      "cow_pairs": 18,
+      "attempts": 34,
+      "pool_bytes": 4049141760,
+      "page_size_tokens": 16,
+      "manager_version": "0.32.0"
+    }
+  },
+  "timed": {
+    "per_arm": {
+      "paged": {
+        "runs": 36,
+        "inputs": 180,
+        "missing": 0,
+        "misses_200ms": 0,
+        "pooled_response_p95_ms": 151.46709955,
+        "mean_run_gap_p95_ms": 183.11517740972224,
+        "worst_gap_ms": 186.91447,
+        "mean_frames_3s": 95.33333333333333,
+        "mean_stream_fps": 32.59906982794282,
+        "cancellations": 114,
+        "max_allocated_mib": 11928.92626953125,
+        "mean_peak_allocated_mib": 11928.92626953125
+      },
+      "tide": {
+        "runs": 36,
+        "inputs": 180,
+        "missing": 0,
+        "misses_200ms": 0,
+        "pooled_response_p95_ms": 173.9982776,
+        "mean_run_gap_p95_ms": 185.1626231847222,
+        "worst_gap_ms": 240.87674,
+        "mean_frames_3s": 84,
+        "mean_stream_fps": 29.633228375258614,
+        "cancellations": 144,
+        "max_allocated_mib": 8341.572265625,
+        "mean_peak_allocated_mib": 8341.572265625
+      }
+    },
+    "pooled_p95_savings_ci95_ms": [
+      -23.30702143874997,
+      -21.778245800000178
+    ],
+    "paired_paged_minus_tide_ci95": {
+      "gap_p95_ms": [
+        -2.11813059895832,
+        -1.9776042326736032
+      ],
+      "frames_3s": [
+        11.0,
+        11.666666666666671
+      ],
+      "stream_fps": [
+        2.9143182798184784,
+        3.0135965034971326
+      ]
+    },
+    "faster_tide_cells": 0,
+    "common_history_cancels": 0,
+    "matched_replacement_ms": {}
+  },
+  "method": "95% percentile bootstrap; 10,000 draws of paired runs, within each of 12 fixed cells for timed inputs. Unserved inputs count as misses and +infinity for quantiles."
+}

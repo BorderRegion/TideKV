@@ -1,10 +1,18 @@
-\begin{figure}[t]
+\begin{figure}[tb]
 \centering
-\ifchinese
-\includegraphics[width=\linewidth]{artwork/illustration-3-zh.pdf}
-\else
-\includegraphics[width=\linewidth]{artwork/illustration-3-en.pdf}
-\fi
-\figcap{\Lang{A full rollback can hide a restore-order error. Each box shows $[r_1 \mid \text{tail}]$. The correct child rollback (top) reads $p$ before restoring $b$ to the same slot. Swapping the copies (bottom) leaves $b$ in the tail. A subsequent parent rollback overwrites either tail with $h$. At all 19 ring positions, stopping after the child rollback exposes the error.}{完整回退会掩盖一次复制次序错误。每框显示 $[r_1 \mid \text{尾槽}]$。只撤回子候选时，正确路径（上）先读 $p$，再向同一槽写回 $b$。交换次序（下）会让尾槽误存 $b$。若接着撤回父候选，两条路径都向尾槽写入 $h$。在全部 19 个环位置，停在子候选回退后检查都能发现错误。}}{The child rollback leaves different values in the tail under the two copy orders. A subsequent parent rollback makes the tails match again.}
+\begin{tikzpicture}[kvdiagram]
+\node at (7,1) {\Lang{After write}{写入后}};
+\node at (37,1) {\Lang{Undo child}{撤回子块}};
+\node at (67,1) {\Lang{Undo parent}{撤回父块}};
+\node[kvrow] (S) at (7,-13) {$[p,q]$};
+\node[kvkeep] (G) at (37,-7) {$[b,p]$};
+\node[kvrow,dashed] (B) at (37,-19) {$[b,b]$};
+\node[kvrow] (E) at (67,-13) {$[b,h]$};
+\draw[kvguide,draw=tideRed] (S.east)--(G.west);
+\draw[kvguide,dashed] (S.east)--(B.west);
+\draw[kvguide,draw=tideRed] (G.east)--(E.west);
+\draw[kvguide,dashed] (B.east)--(E.west);
+\end{tikzpicture}
+\figcap{\Lang{Each pair shows the ring slot and tail. Borrowing $p$ first (solid) gives the correct child state. Restoring $b$ first (dashed) reaches the same final state after parent rollback.}{每对值依次表示环槽和尾槽。先借回 $p$（实线）可正确恢复子块；先写回 $b$（虚线）会出错，撤回父块后两条路径却再次汇合。}}{Correct and swapped restores diverge on the child state and converge after undoing the parent.}
 \label{fig:illustration-3}
 \end{figure}

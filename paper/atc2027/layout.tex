@@ -37,3 +37,13 @@
 % Long repository URLs should wrap without stretching author names.
 \AtBeginDocument{\apptocmd{\thebibliography}{\raggedright}{}{\PackageError{TideKV}{Cannot set bibliography alignment}{}}}
 \newcommand{\paperreferences}{\bibliographystyle{ACM-Reference-Format}\bibliography{references}}
+% Column-sized state diagrams. A coloured outline also carries a distinct stroke.
+\definecolor{tideRed}{HTML}{A82D24}
+\definecolor{tideWash}{HTML}{FAEEEA}
+\tikzset{kvdiagram/.style={x=1mm,y=1mm,font=\sffamily\footnotesize,inner sep=0pt},
+ kvrow/.style={draw=slate!70,fill=white,minimum width=8mm,minimum height=4.8mm},
+ kvkeep/.style={kvrow,draw=tideRed,line width=.8pt,fill=tideWash},
+ kvguide/.style={draw=slate!75,line width=.55pt,-{Stealth[length=1.35mm]}},
+ kvleft/.style={anchor=west,text=ink,font=\sffamily\footnotesize}}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}

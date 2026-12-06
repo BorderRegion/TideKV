@@ -4,7 +4,7 @@ here=$(cd -- "$(dirname -- "$0")" && pwd)
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 cp "$here"/*.tex "$here"/*.bib "$work/"
-cp -R "$here/artwork" "$work/"
+
 cd "$work"
 build() {
   latexmk "$1" -halt-on-error -interaction=nonstopmode "-jobname=$2" "$3.tex" > "$2.build" || { tail -45 "$2.build" >&2; return 1; }

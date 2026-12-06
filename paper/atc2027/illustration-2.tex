@@ -1,10 +1,16 @@
-\begin{figure}[t]
+\begin{figure}[tb]
 \centering
-\ifchinese
-\includegraphics[width=\linewidth]{artwork/illustration-2-zh.pdf}
-\else
-\includegraphics[width=\linewidth]{artwork/illustration-2-en.pdf}
-\fi
-\figcap{\Lang{Identical ring writes can need different backups. (a) Retrying the child alone borrows $p$ from $r_1$. Retrying the parent as well makes $b$ visible to a reader. (b) With four writes fixed, each cell gives the unique smallest private backup at that candidate for the permitted rollback lengths. K,V denote the evicted key and value. Allowing one to four candidates to roll back requires 0, 2, 4 and 6 private tensors, respectively, at all 19 ring starts.}{相同的环形写入可以产生不同的备份需求。(a) 只重试子候选时，可从 $r_1$ 借回 $p$。父候选也允许重试时，重试过程会读到 $b$。(b) 固定四次写入，每格给出相应回退权限下该候选需私存的内容。K、V 表示被逐出的键和值。回退深度从一增至四，所需的私有张量依次为 0、2、4、6 个；19 个环起点均如此。}}{The same four ring updates require zero, two, four or six private tensors as the eligible rollback suffix grows.}
+\begin{tikzpicture}[kvdiagram]
+\node[kvleft] at (0,0) {\Lang{Ring state}{环形缓存}};
+\foreach \x/\s in {39/{$r_0$},50/{$r_1$},61/{\Lang{Tail}{尾槽}}} \node at (\x,0) {\s};
+\node[kvleft] at (0,-6) {\Lang{Before parent}{父块写入前}};
+\node[kvleft] at (0,-13) {\Lang{Parent writes $p$}{父块写入 $p$}};
+\node[kvleft] at (0,-20) {\Lang{Child writes $q$}{子块写入 $q$}};
+\foreach \x/\y/\v in {39/-6/x,50/-6/b,61/-6/h,39/-13/h,61/-13/p,39/-20/h,61/-20/q} \node[kvrow] at (\x,\y) {$\v$};
+\node[kvrow,draw=tideRed,dashed] at (50,-13) {$b$};
+\node[kvkeep] at (50,-20) {$p$};
+\draw[kvguide] (59,-15.5)--(52,-17.5);
+\end{tikzpicture}
+\figcap{\Lang{The child displaces $b$ with the parent's tail $p$. A child retry borrows $p$; a parent retry also needs $b$.}{子块把父块尾行 $p$ 移入 $b$ 的位置。子块重试可借回 $p$；父块若能重试，还须保留 $b$。}}{Two writes to a ring with two illustrated slots and a tail. The child evicts the old value at the second slot.}
 \label{fig:illustration-2}
 \end{figure}

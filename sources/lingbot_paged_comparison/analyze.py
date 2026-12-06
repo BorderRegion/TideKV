@@ -18,9 +18,9 @@ def read(path):
     return json.loads(path.read_text())
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, columns=None):
     with path.open("w", newline="") as output:
-        writer = csv.DictWriter(output, list(rows[0]), lineterminator="\n")
+        writer = csv.DictWriter(output, columns or list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -63,6 +63,10 @@ def fixed(folder, out):
     return dict(qualification_blocks=len(reference["rgb"]), checked_cache_indices=list(reference["cache"]),
                 per_arm={arm:{k:mean([r for r in runs if r["arm"]==arm],k) for k in fields} for arm in ARMS},
                 paired_gate_to_host_savings_ms=delta, paired_mean_ci95_ms=interval(dist),
+                by_refresh={arm: {
+                    str(refresh): {k:mean([r for r in events if r["arm"]==arm and r["refresh"]==refresh],k)
+                                   for k in ("gate_to_host_ms","gate_to_committed_ms")}
+                    for refresh in (0,1)} for arm in ARMS},
                 paged_formal_payload=read(folder/"paired_0_paged.json")["paging"])
 
 
@@ -90,6 +94,7 @@ def timed(source, out, api):
                     key = dict(scene=scene,motion=motion,timing=timing,rep=rep,arm=arm)
                     flat = {k:datum[k] for k in ("frames_3s","gap_p95_ms","gap_max_ms","cancellations",
                                                   "peak_allocated_MiB","misses","missing")}
+                    flat["stream_fps"]=sum(c["frames"] for c in raw["chunks"][18:])*1e9/(raw["chunks"][-1]["released_ns"]-raw["clock_origin_ns"])
                     row = dict(**key,**flat)
                     runs.append(row)
                     group.append(row)
@@ -118,15 +123,22 @@ def timed(source, out, api):
     write_csv(out/"timed_runs.csv",runs)
     write_csv(out/"inputs.csv",responses)
     write_csv(out/"cells.csv",cells)
-    if matched:
-        write_csv(out/"matched_events.csv",matched)
+    write_csv(out/"matched_events.csv",matched,["scene","motion","timing","rep","prefix_blocks","index","refresh",
+                                               "paged_recovery_ms","tide_recovery_ms","paged_replacement_ms","tide_replacement_ms"])
     # Array: condition, paired run, arm, five scheduled input changes.
     x=np.array(paired_cells)
     assert x.shape==(12,3,2,5)
     rng=np.random.default_rng(105)
     dist=[]
+    other_metrics = ("gap_p95_ms", "frames_3s", "stream_fps")
+    measures = {metric:np.array([r[metric] for r in runs]).reshape(12,3,2) for metric in other_metrics}
+    bootstrap = {metric:[] for metric in other_metrics}
     for _ in range(100):
-        sampled=x[np.arange(12)[None,:,None],rng.integers(3,size=(100,12,3))]
+        indices = (np.arange(12)[None,:,None], rng.integers(3,size=(100,12,3)))
+        sampled=x[indices]
+        for metric, values in measures.items():
+            sample = values[indices].mean(axis=(1,2))
+            bootstrap[metric].extend(sample[:,0]-sample[:,1])
         p=np.quantile(sampled.transpose(0,3,1,2,4).reshape(100,2,-1),.95,axis=2)
         dist.extend(p[:,0]-p[:,1])
     aggregate={}
@@ -136,10 +148,11 @@ def timed(source, out, api):
         aggregate[arm]=dict(runs=len(these), inputs=lat.size,missing=sum(r["missing"] for r in these),
                             misses_200ms=sum(r["misses"] for r in these),pooled_response_p95_ms=float(np.quantile(lat,.95)),
                             mean_run_gap_p95_ms=mean(these,"gap_p95_ms"),worst_gap_ms=max(r["gap_max_ms"] for r in these),
-                            mean_frames_3s=mean(these,"frames_3s"),cancellations=sum(r["cancellations"] for r in these),
+                            mean_frames_3s=mean(these,"frames_3s"),mean_stream_fps=mean(these,"stream_fps"),cancellations=sum(r["cancellations"] for r in these),
                             max_allocated_mib=max(r["peak_allocated_MiB"] for r in these),
                             mean_peak_allocated_mib=mean(these,"peak_allocated_MiB"))
     return dict(per_arm=aggregate, pooled_p95_savings_ci95_ms=interval(dist),
+                paired_paged_minus_tide_ci95={k:interval(v) for k,v in bootstrap.items()},
                 faster_tide_cells=sum(a["pooled_response_p95_ms"]>b["pooled_response_p95_ms"]
                                       for a,b in zip(cells[::2],cells[1::2],strict=True)),
                 common_history_cancels=len(matched),

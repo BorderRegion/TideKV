@@ -4,15 +4,15 @@
   "project_name": "TideKV",
   "chinese_project_name": "朝汐",
   "snapshot_utc": "2026-11-18T02:40:38.222552+00:00",
-  "updated_utc": "2026-11-19T02:38:14.223573+00:00",
+  "updated_utc": "2026-12-06T08:27:35.427351+00:00",
   "goal_status": "complete",
   "full_goal_complete": true,
-  "phase": "completed_lingbot_retry102",
-  "current_phase": "completed_lingbot_retry102",
+  "phase": "completed_lingbot_paged105",
+  "current_phase": "completed_lingbot_paged105",
   "active_GPU_job_at_last_check": null,
   "active_gpu_job": null,
-  "last_job_check": "2026-11-19T02:15:11.691830+00:00",
-  "next_action": "按恢复语义整理 KV 版本机制的正确性、实际省下的搬运和对外部实现的适用边界。LingBot 若要主张胜过具体外部恢复方法，需同语义直接对照。",
+  "last_job_check": "2026-12-06T08:27:35.427351+00:00",
+  "next_action": "按等策略、等输出、等端点区分固定取消与定时输入，撰稿时采用第十五版。",
   "current_decision": "CURRENT_DECISION.txt",
   "next_design": "NEXT_DESIGN.json",
   "best_evidence_ledger": "BEST_EVIDENCE_LEDGER.txt",
@@ -250,5 +250,10 @@
     "active_gpu_job": null
   },
   "latest_evidence_gap_review": "evidence/TideKV_External_Evidence_Gaps_103.md",
-  "writing_readiness": "materials/WRITING_START_2027_01.md"
+  "writing_readiness": "materials/WRITING_START_2027_01.md",
+  "lingbot_paged_105": {
+    "record": "evidence/TideKV_LingBot_Paged_105/结论.md",
+    "data": "evidence/TideKV_LingBot_Paged_105/summary.json",
+    "scope": "LingBot 同策略分页对照已完成。保留已移位窗口：固定回放取消至替代 RGB 主机就绪，vLLM 分页适配 85.53 ms、TideKV 83.54 ms。三场景定时输入：主机响应 P95 分页 151.47 ms、TideKV 174.00 ms，平均三秒 95.33 / 84 帧，各 180 条指令均在 200 ms 内就绪。峰值已分配显存 11,928.93 / 8,341.57 MiB；分页适配同时保有页池和供同一个 Sage 内核读取的连续视图。"
+  }
 }

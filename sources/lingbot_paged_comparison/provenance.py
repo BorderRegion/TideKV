@@ -1,4 +1,5 @@
 """Identify exact code and packages used on the GPU host, without inheriting environment secrets."""
+import base64
 import hashlib
 import importlib.metadata
 import json
@@ -42,4 +43,13 @@ result = dict(
         upstream/"flashdreams/flashdreams/accelerated/multi_head_attention/triton/scaled_fp8_attention.py")},
     fixed_trace_sha256=fingerprint(root/"runs/tidekv_grid97_v2/scene00/formal_1_smooth_uniform_row.json")
 )
+wheel = next(d for d in importlib.metadata.distributions(path=[str(vllm)]) if d.metadata["Name"].lower()=="vllm")
+by_path = {str(entry):entry for entry in wheel.files}
+record = {}
+for name in public_files:
+    digest = by_path[name].hash
+    actual = bytes.fromhex(result["official_vllm_modules"][name])
+    assert digest.mode=="sha256" and base64.urlsafe_b64encode(actual).decode().rstrip("=")==digest.value, name
+    record[name] = digest.value
+result["installed_vllm_wheel_record_sha256_base64"] = record
 out.write_text(json.dumps(result,indent=2)+"\n")

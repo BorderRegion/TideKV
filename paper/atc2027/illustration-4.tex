@@ -1,10 +1,6 @@
-\begin{figure*}[t]
+\begin{figure}[tb]
 \centering
-\ifchinese
-\includegraphics[width=\linewidth]{artwork/illustration-4-zh.pdf}
-\else
-\includegraphics[width=\linewidth]{artwork/illustration-4-en.pdf}
-\fi
-\figcap{\Lang{At the same cancellation policy, TideKV lowers LingBot's command-to-host-frame P95 by 10.8\% relative to our optimized row undo. (a) The always-accept control prepares row undo and polls at the gate. Each distribution covers 180 commands, timed until the first decoded block using that command reaches host memory. The diamond and open circle mark the two cancellation paths at P95. The vertical guide marks the preset 200\,ms budget. Counts above 180\,ms apply a tighter cutoff to the same traces. (b) Each segment pairs the two P95s for one workload (15 commands per implementation). The images are the official LingBot-World v2 conditioning inputs (\href{https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples}{Robbyant}, \href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}).}{采用同一取消策略时，TideKV 相对本文实现的优化逐行恢复，将 LingBot 指令响应 P95 降低了 10.8\%。(a) “始终接受”对照会准备逐行恢复并在解码前轮询。每条累积分布含 180 条指令，计时至首个使用该指令的块完成解码并抵达主机。菱形和空心圆标出两条取消路径的 P95，竖虚线标出预设的 200\,ms 预算。180\,ms 一列对同一批记录使用更紧的阈值。(b) 每条线连接同一种负载下两种实现各 15 条指令的 P95。三张场景图为 LingBot-World v2 的官方条件输入（\href{https://github.com/Robbyant/lingbot-world-v2/tree/1895d300d8ac936401689b26389f51cbd36530eb/examples}{Robbyant}，\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}）。}}{Four empirical latency distributions and twelve workload pairs. With the same cancellation policy, the 95th percentile falls from 196.2 to 174.9 milliseconds. The diamond for TideKV lies to the left of the row-undo circle in all twelve workloads.}
+\input{latency-curves}
+\figcap{\Lang{Command delivery to first decoded response on the host. Each panel compares two implementations run together, with 180 input changes per curve. Markers give the pooled P95.}{从指令送达到首个响应块解码并抵达主机。每幅子图比较同批运行的两种实现，每条曲线含 180 次指令变化；标记给出汇总 P95。}}{Two paired empirical distributions of command latency. TideKV precedes row undo in the first experiment. Paging precedes TideKV in the second.}
 \label{fig:illustration-4}
-\end{figure*}
+\end{figure}

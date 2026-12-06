@@ -3,8 +3,15 @@
   "project_name": "TideKV",
   "chinese_name": "朝汐",
   "paper_title": "TideKV: Versioned KV Maintenance for Real-Time Generation",
-  "updated_utc": "2026-11-19T00:00:22.076448+00:00",
+  "updated_utc": "2026-12-06T08:27:35.427351+00:00",
   "rows": [
+    {
+      "id": "lingbot_paged105",
+      "model": "LingBot-World 2.0",
+      "baseline": "vLLM 0.32.0 官方页管理器＋本研究连续注意力适配",
+      "finding": "LingBot 同策略分页对照已完成。保留已移位窗口：固定回放取消至替代 RGB 主机就绪，vLLM 分页适配 85.53 ms、TideKV 83.54 ms。三场景定时输入：主机响应 P95 分页 151.47 ms、TideKV 174.00 ms，平均三秒 95.33 / 84 帧，各 180 条指令均在 200 ms 内就绪。峰值已分配显存 11,928.93 / 8,341.57 MiB；分页适配同时保有页池和供同一个 Sage 内核读取的连续视图。",
+      "source": "evidence/TideKV_LingBot_Paged_105/结论.md"
+    },
     {
       "id": "lingbot_implementation",
       "topic": "低成本版本隔离",
@@ -837,5 +844,10 @@
     "full_model_downloaded": false,
     "formal_sha256": "a6b30b717d7bc5053c90a64051ab487868cee86b8a331cc18c64c3711ba81fec",
     "continuation_sha256": "7fdcfcbf4f521b67a9990cfef8419c38f4f0501833c13b271e7374aefbb2dd09"
+  },
+  "lingbot_paged_105": {
+    "record": "evidence/TideKV_LingBot_Paged_105/结论.md",
+    "data": "evidence/TideKV_LingBot_Paged_105/summary.json",
+    "scope": "LingBot 同策略分页对照已完成。保留已移位窗口：固定回放取消至替代 RGB 主机就绪，vLLM 分页适配 85.53 ms、TideKV 83.54 ms。三场景定时输入：主机响应 P95 分页 151.47 ms、TideKV 174.00 ms，平均三秒 95.33 / 84 帧，各 180 条指令均在 200 ms 内就绪。峰值已分配显存 11,928.93 / 8,341.57 MiB；分页适配同时保有页池和供同一个 Sage 内核读取的连续视图。"
   }
 }

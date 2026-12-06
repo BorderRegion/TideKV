@@ -1,10 +1,17 @@
-\begin{figure*}[t]
+\begin{figure}[tb]
 \centering
-\ifchinese
-\includegraphics[width=\linewidth]{artwork/illustration-1-zh.pdf}
-\else
-\includegraphics[width=\linewidth]{artwork/illustration-1-en.pdf}
-\fi
-\figcap{\Lang{The interrupted block has already shifted LingBot's window into the position its replacement needs. (a) Eleven surviving rows account for 2.95\,GiB. (b) In a five-slot example the candidate $P$ shifts $b$--$e$ once and evicts $a$. (c) Row undo moves the survivors back, then forward on retry. At full size the two moves total 5.89\,GiB of logical payload. TideKV keeps the survivors in place and writes $R$ at the tail. When acceptance still needs $a$, row undo takes a fresh copy ($a'$) and TideKV passes the saved row to the retry.}{候选取消时，LingBot 的窗口已经移到替代块需要的位置。(a) 留下的十一行共占 2.95\,GiB。(b) 在五槽示例中，候选 $P$ 前移 $b$ 至 $e$，逐出 $a$。(c) 逐行恢复将保留行移回，重试时再前移，实际窗口两趟移动的逻辑数据量共 5.89\,GiB。TideKV 将这些行留在原位，在尾槽写入 $R$。若接受替代块还需要 $a$，逐行恢复会新存一份 $a'$，TideKV 直接将已保存的 $a$ 交给重试。}}{At cancellation, the replacement can overwrite the tail and leave already shifted history in place. Row undo first moves surviving history back and the replacement repeats the shift.}
+\begin{tikzpicture}[kvdiagram]
+\node[kvleft] at (0,0) {\Lang{Before generation}{生成前}};
+\node[kvleft] at (0,-8) {\Lang{Candidate cancelled}{候选取消}};
+\node[kvleft] at (0,-16) {\Lang{Same-position retry}{同位重试}};
+\foreach \x/\v in {34/a,44/b,54/c,64/d} \node[kvrow] at (\x,0) {$\v$};
+\foreach \y in {-8,-16} {
+ \foreach \x/\v in {34/b,44/c,54/d} \node[kvkeep] at (\x,\y) {$\v$};
+}
+\node[kvrow] at (64,-8) {$x$}; \node[kvrow] at (64,-16) {$y$};
+\foreach \x in {34,44,54} \draw[tideRed,line width=.65pt] (\x,-10.5)--(\x,-13.5);
+\draw[kvguide] (64,-10.5)--(64,-13.5);
+\end{tikzpicture}
+\figcap{\Lang{A retry keeps the shifted history in place. Only the candidate tail changes from $x$ to $y$.}{同位重试沿用已移好的历史，只将候选尾行 $x$ 改写为 $y$。}}{A four-row window shifts once. The three surviving rows occupy identical slots during retry.}
 \label{fig:illustration-1}
-\end{figure*}
+\end{figure}

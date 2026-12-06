@@ -15,6 +15,7 @@ assert (batch/"completed.json").exists()
 small=batch/"summary"
 lingbot=root/"envs/flashdreams-lingbot-01/bin/python"
 env=environment(True)
+env["FLASHINFER_NO_DOWNLOAD"]="1"
 env["PYTHONPATH"]=str(research)+os.pathsep+env.get("PYTHONPATH","")
 subprocess.run([lingbot,source/"analyze.py",batch,small,"--research",research],check=True,env=env)
 sample=batch/"native_layer_input.pt"
