@@ -33,10 +33,10 @@
 表6,同步 120.83–120.96 / 38.46–38.60；交错整体 104.73–104.81 / 38.26–38.43；预计算分发 122.43–122.50 / 38.41–38.45；交错分发 104.78–104.86 / 38.27–38.41,出块间隔 P95（ms）/ FPS；各组 4 次范围，完成 16 次维护,不同计算时序与发布策略,supplement_measurements.json#waypoint_pacing
 §5.1、表3,1.59 s，4 帧；3 个配对种子,取消至首批四帧到主机,Self Forcing 已有零私有备份原生执行与手写重试,supplement_measurements.json#self_forcing
 §5.1、表3及表7,28/36/52/68 潜帧；11/9/7/4 驻留，目标每次 18；每格 8 次；各均值差 ≤0.10 ms,重建后 GPU 缓存可读，相同合成归档、相同拷贝执行器；各原始均值在下四行,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
-表7，历史 28 潜帧,74.03 / 38.13 / 38.05 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
-表7，历史 36 潜帧,77.83 / 46.52 / 46.59 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
-表7，历史 52 潜帧,80.58 / 54.62 / 54.72 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
-表7，历史 68 潜帧,83.39 / 68.28 / 68.24 ms,每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
+表7，历史 28 潜帧,"1,081.03 / 74.03 / 38.13 / 38.05 ms",每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,官方回退 / 异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
+表7，历史 36 潜帧,"1,253.30 / 77.83 / 46.52 / 46.59 ms",每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,官方回退 / 异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
+表7，历史 52 潜帧,"1,030.19 / 80.58 / 54.62 / 54.72 ms",每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,官方回退 / 异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
+表7，历史 68 潜帧,"1,118.56 / 83.39 / 68.28 / 68.24 ms",每格 8 次的均值，满 18 个目标历史槽时 GPU 可读,官方回退 / 异步全量 / 普通增量 / TideKV,hynomas_rewind.csv
 §3.2–3.3，操作摘录,满环连续双候选,父提交时释放子块逐出的键值；模拟中检查晋升后与新子块共同回退,固定上游布局，用允许的父重试区分私有副本与借用尾行,matrix_replay_live_journal_76.py|audit_replay_readset_76.py
 §4.1，图5a,位置 26、29、32、35，每处 5 个差值,固定丛林回放，取消至主机 RGB，配对均值差分别为 −0.003、0.627、0.598、0.718 ms,相同窗口位置，roll_copy 减 tide,TideKV_LingBot_Retry_102/events.csv
 §4.1，图5b,场景01 32 对，估计/实测 23.18/23.31 ms；场景02 19 对，23.09/23.24 ms,每点为一次取消决定至主机替代画面的配对差。菱形按该场景两类块的次数加权，竖线为实际均值,逐行恢复减 TideKV；估计的分类型耗时仅使用场景00固定回放,TideKV_Grid97/matched_cancellations.csv|TideKV_LingBot_Retry_102/events.csv
@@ -48,3 +48,5 @@
 §4.3，Waypoint,工作区 12.32 → 36.32 MiB；已分配少 14.60 MiB；另一个单父块实验任务加工作区少 12 MiB,独立峰值、整段分配器读数、同一时刻显式存活量分别测量,双轨迹同一发布时机；单父块仅更改释放时刻,waypoint_storage.csv|waypoint_allocator.json|supplement_measurements.json#waypoint_lastreader
 §4.3，Waypoint,两条轨迹首末三分之一 RGB MAE 12.99→28.08，20.72→41.08,8 位色阶；改变可见时刻后相对同步维护的画面差异,逐组交错与原生同步；同发布时机的两种实现则逐位一致,trajectory_metrics.json
 §5.2，布局与峰值,单层 V 更新 5 对预热计时、12 偏移；稳态约 1.07 GiB,V 算子结果与整模型资格分别核对；强制拒绝辅助验证器的稳态分配差由 1096.875 MiB 换算,环形 V 与上游 V 更新；辅助验证器固定调度与输出,layout_checks.json|supplement_measurements.json#spec_verifier
+§5.1，表7,18.2%–48.6%,54 层合成归档；只取缺失行后，GPU 缓存可读的平均等待缩短,共用异步复制的全量恢复对 TideKV,hynomas_rewind.csv
+§5.2，固定拒绝,22.736 → 0.236 ms,3 对；在相同块强制拒绝，分别取 GPU 流恢复区间的三次中位数,同一外部算法的本地验证器和拒绝，逐行恢复对 TideKV,verifier_fixed_rejection.csv
