@@ -29,7 +29,7 @@ During timed input, the accepted prefixes occasionally diverged because the cont
 
 To test how much of this result the two kinds of retry explain, we estimated a mean saving separately on refresh and history-retaining positions in the fixed jungle replay. For each of the other scenes, we weighted those two means by the mix of matched events observed there. This estimate uses only the type of the cancelled block from the target scene. Figure~\ref{fig:matched}b places it alongside that scene's measured replacements. Across the 51 matched events outside the jungle, the estimate was 23.15\,ms per cancellation and the observed saving was 23.28\,ms. The agreement concerns the cost of serving a retry once it occurs. The command P95 also depends on how long the command waited before the controller could admit it.
 
-Frame spacing puts the recovery gain in the context of continuous generation. Averaging the per-run P95 gap over the same runs, adjacent host outputs went from 208.31 to 184.92\,ms. A single gap can still grow: in one Stonehenge pair, a refresh and a cancellation fell between the same two outputs. Its longest gap grew from 208.52 to 240.36\,ms. A quicker replacement serves the new command sooner. The gap between consecutive outputs also includes any refresh in that interval.
+Faster recovery also shortened the long gaps between host outputs at the same three-second frame count. Averaged over runs, the P95 gap fell from 208.31 to 184.92\,ms (11.2\%), with a lower mean in each of the twelve workloads. A gap can include other work besides recovery. In one Stonehenge pair, a history refresh and a cancellation fell between the same two outputs, and the longest gap grew from 208.52 to 240.36\,ms.
 
 \subsection{Deeper rollback requires more history under identical ring writes}
 
@@ -70,7 +70,7 @@ The result for output spacing depends on a different choice. Compared with synch
 
 \section{Discussion}
 
-Read dependencies determine how far back recovery must reach and how long a saved row remains useful. Matrix-Game isolates the first decision by changing which candidate may retry under identical writes. Waypoint isolates the second by holding maintenance publication times fixed. On LingBot the same reasoning applies to a costly physical operation: the replacement can use history where the cancelled block has already put it.
+The amount of recovery work depends on where the required version already resides. In LingBot a window shift leaves eleven rows exactly where the replacement needs them. In Matrix-Game a ring move leaves the old tail intact, but recovering it requires reading the borrowed row before writing an older value into its slot. Waypoint's pending maintenance groups instead need a small set of rows that foreground generation will displace. Before adding a checkpoint, an implementer can identify the operation that could still read the displaced version and the location from which it could obtain that version.
 
 \subsection{When existing state suffices}
 
@@ -95,4 +95,4 @@ Classical liveness and re-execution determine when an old value must survive a w
 
 \section{Conclusion}
 
-In a mutable video cache, a version can survive a change of address, and a reader can outlive the foreground block that displaced it. TideKV uses the permitted retries and outstanding maintenance reads to decide which versions to borrow, save and release. Holding the writes fixed on Matrix-Game exposed which evictions a parent retry still needs. Holding publication times fixed on Waypoint exposed which old rows could be released group by group. On LingBot the same reasoning removed a round trip of eleven live rows from the retry path. The resulting saving reached the next decoded frames under timed input. A backend whose native retry already supplies the right versions, as in Self Forcing, can use its existing cache directly.
+TideKV uses backend-specific recovery rules to preserve the versions that retries and pending maintenance can still read. The fixed ring experiment shows why one extra permitted retry changes the required backup. In the LingBot replay, keeping eleven rows in place removes both the reverse shift during undo and the forward shift on retry. Under timed input the next decoded response arrives sooner. The same reasoning tells a runtime when to stop paying for recovery. A backup can be released as soon as its last reader is gone, even while a GPU operation still holds its physical slot.

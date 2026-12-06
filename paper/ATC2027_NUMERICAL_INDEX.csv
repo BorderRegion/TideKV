@@ -4,7 +4,7 @@
 策略参照,265.81、261.33 ms,同批指令的主机响应 P95。区分取消策略和恢复实现,普通生成、仅轮询，均完成当前块,TideKV_Grid97/compact_rows.json
 消融,23.22 = 22.73 + 0.49 ms,固定回放，取消决定至替代 RGB 到主机，均值差。分解单次替代画面的延迟,逐行恢复 → 保留移位窗口 → 同时借用旧行,TideKV_LingBot_Retry_102/events.csv
 实现复现,83.42 / 83.45 ms,同一固定回放的替代画面就绪均值。验证规则做出的贡献,本团队另一份手写双规则 / TideKV,TideKV_LingBot_Retry_102/events.csv
-匹配事件,84 对,同输入、同已接受历史的取消决定至替代画面。核对定时输入条件下的单次重试,逐行恢复 / TideKV,TideKV_Grid97/matched_cancellations.csv
+匹配事件,84 对均更早；平均提前 23.26 ms,同输入、同已接受历史的取消决定至替代画面。核对定时输入条件下的单次重试,逐行恢复 / TideKV,TideKV_Grid97/matched_cancellations.csv
 机制主结果,"0、2、4、6；311,296 项检查",满环四次写入下恢复所需私有 KV 张量。隔离合法回退深度的作用，CPU 标记状态检查,同一规划器、同一写入、允许回退一至四个候选；借用尾行，逐出槽不同,rollback_depth.json|rollback_depth_protocol.txt
 搬运量,5.89 GiB/满窗取消,存活历史往返涉及的逻辑载荷。解释延迟改进的物理来源，区别于整段新建日志,反移后前移 / 沿用已有位置,lingbot_row_geometry.json|fixed_journal_bytes.json
 资源寿命,58.14 → 29.07 MiB,同时存活的恢复日志峰值。隔离逻辑释放的作用,同物理栅栏；等槽退役再释放 / 接受时释放,release_timing/summary.json
@@ -41,7 +41,7 @@
 §4.1，图5a,位置 26、29、32、35，每处 5 个差值,固定丛林回放，取消至主机 RGB，配对均值差分别为 −0.003、0.627、0.598、0.718 ms,相同窗口位置，roll_copy 减 tide,TideKV_LingBot_Retry_102/events.csv
 §4.1，图5b,场景01 32 对，估计/实测 23.18/23.31 ms；场景02 19 对，23.09/23.24 ms,每点为一次取消决定至主机替代画面的配对差。菱形按该场景两类块的次数加权，竖线为实际均值,逐行恢复减 TideKV；估计的分类型耗时仅使用场景00固定回放,TideKV_Grid97/matched_cancellations.csv|TideKV_LingBot_Retry_102/events.csv
 §4.1,"30＋3 行与 22＋0 行；9,049.22 与 6,032.81 MiB",同一 48 块回放的新建日志字节,优化逐行恢复与 TideKV，共同初始状态和取消位置,fixed_journal_bytes.json
-§4.1,126/150 次取消；匹配的 84 对事件，106.80 → 83.54 ms；出块间隔的各次运行 P95 均值 208.31 → 184.92 ms,取消次数来自完整轨迹；事件耗时以取消为起点；出块间隔另按运行计算,优化逐行恢复与 TideKV；实际运行轨迹可分化,TideKV_Grid97/matched_cancellations.csv|TideKV_Grid97/by_arm.csv
+§4.1,126/150 次取消；匹配的 84 对事件，106.80 → 83.54 ms；出块间隔的各次运行 P95 均值 208.31 → 184.92 ms；出块间隔 P95 的跨运行均值缩短 11.2%，12 格方向一致,取消次数来自完整轨迹；事件耗时以取消为起点；出块间隔另按运行计算,优化逐行恢复与 TideKV；实际运行轨迹可分化,TideKV_Grid97/matched_cancellations.csv|TideKV_Grid97/by_arm.csv
 §4.2，上游与同调度对照,49.43 → 50.19 FPS（+1.55%），同批无恢复波前 50.25 FPS；另批固定波前提高 0.47%，估算消去整项保护成本时约 0.55%,默认配置比较同时含调度；固定调度的参照增幅按完整保护块时/关闭保护块时减一估计,上游默认与整套实现；固定调度和恢复策略的完整保护与 TideKV,supplement_measurements.json#matrix_default|supplement_measurements.json#matrix_immediate|matrix_throughput_pairs.json
 §4.2，父子回退,485.29 → 200.52 MiB；吞吐 +0.21%,固定联合回退范围，两候选日志高水位,完整保护与按未来读取保存逐出值,supplement_measurements.json#matrix_joint
 §4.3,79.559 → 79.540 ms/块；8 对中 5 对较快,同一物理栅栏，比较提前释放对耗时与同时存活分配的作用,等物理槽退役释放与接受时释放,release_timing/summary.json
